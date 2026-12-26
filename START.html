@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MC Speedrun · 首次启动</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#122f2c;--pale:#edf2ed;--green:#186349;--line:#d5e0da}
+body{margin:0;color:var(--ink);background:#f6f7f2;font:16px/1.65 "Segoe UI","Microsoft YaHei",sans-serif}
+main{max-width:1040px;margin:auto;padding:30px clamp(18px,5vw,54px)}
+header,footer,.head,.path{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+header{font:700 14px/1.5 Consolas,monospace;letter-spacing:.05em;border-bottom:1px solid var(--line);padding-bottom:17px}
+mark{color:var(--green);background:#deebdc;padding:4px 11px;border-radius:5px}
+h1{font-size:clamp(27px,4.5vw,40px);line-height:1.35;letter-spacing:-.03em;margin:25px 0 7px}
+p{margin:6px 0;color:#47625a}
+section{background:white;border:1px solid var(--line);border-radius:14px;margin:22px 0;padding:23px clamp(15px,3vw,30px)}
+h2{font-size:19px;margin:0 0 8px}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:20px 0 14px}
+.field,.path{background:var(--pale);padding:13px 16px;border-radius:8px;min-width:0}
+label,small{font-size:14px;color:#46675e;display:block}
+code{font-family:Consolas,"Courier New",monospace;font-weight:700;overflow-wrap:anywhere}
+.path{background:var(--ink);color:#efffee}.path>div{min-width:0;flex:1 1 240px}.path label{color:#bbd4c8}
+button{padding:9px 18px;font-size:15px;border:0;border-radius:6px;color:#122f2c;background:#c8e994;font-weight:bold;cursor:pointer}
+button:hover{background:#ddffad}button:focus-visible{outline:3px solid orange}
+b{color:var(--ink)}
+hr{border:0;border-top:1px solid var(--line);margin:22px 0}
+a{color:var(--green);text-underline-offset:4px}
+footer{font-size:14px}footer nav{display:flex;gap:18px;flex-wrap:wrap}#msg{margin:9px 0 0}
+@media(max-width:560px){.fields{grid-template-columns:1fr}body{font-size:15px}}
+</style>
+</head>
+<body>
+<main>
+<header><span>MC SPEEDRUN / 00</span><mark>JAVA EDITION · 1.16.1</mark></header>
+<h1>建立独立的速通实例</h1>
+<p>先把压缩包完整解压到项目根目录。保留原有安装，首次启动只需官方启动器。</p>
+<section>
+<h2>01　新建安装配置</h2>
+<p>打开 Minecraft Launcher，选择 <b>Minecraft: Java Edition → 安装配置 → 新建</b>。以下三项按示例填写，Java 路径保留默认值。</p>
+<div class="fields"><div class="field"><label>名称</label><code>Speedrun 1.16.1</code></div><div class="field"><label>版本</label><code>release 1.16.1</code></div></div>
+<div class="path"><div><label>游戏目录</label><code id="game">D:\1_MC_Spdrun\game\1.16.1</code></div><button id="copy" type="button">复制目录</button></div>
+<small id="msg" role="status">确认目录位于项目内。启动器仍会使用原有的公共库和资源。</small>
+<hr>
+<h2>02　启动并核对版本</h2>
+<p>保存配置，在“开始游戏”旁选中 <b>Speedrun 1.16.1</b> 并启动。检查主菜单左下角是否为 1.16.1，打开“选项”，点“完成”，然后正常退出。请勿打开高版本存档。</p>
+<hr>
+<h2>03　双击项目根目录的 <code>check.cmd</code></h2>
+<p>检查程序用 Python 3.11+ 读取本机客户端和项目选项，核对游戏版本与猪灵交易表。若显示“待确认”，先检查启动器中的游戏目录。<b>无需联网或输入账号。</b></p>
+</section>
+<footer><nav><a href="README.md">项目说明</a><a href="config/project.toml">目录配置</a><a href="https://help.minecraft.net/hc/en-us/articles/360034754852-Changing-game-versions-" target="_blank" rel="noreferrer">官方版本切换指南 ↗</a></nav><small>下一步 · 验证单人世界状态读取</small></footer>
+</main>
+<script>
+const field=document.getElementById('game');
+const statusLine=document.getElementById('msg');
+if(location.protocol==='file:' && /^\/[a-z]:\//i.test(location.pathname)){
+  const base=decodeURIComponent(location.pathname).slice(1).replace(/\/[^/]*$/,'').replace(/\//g,'\\');
+  if(base.toLowerCase()!=='d:\\1_mc_spdrun'){
+    statusLine.textContent='当前页面不在预定的 D 盘项目根目录，请先确认已将压缩包内容直接解压到 D:\\1_MC_Spdrun。';
+  }
+}
+document.getElementById('copy').onclick=async()=>{
+  try{
+    await navigator.clipboard.writeText(field.textContent);
+    statusLine.textContent='已复制，请粘贴到启动器的“游戏目录”。';
+  }catch(e){
+    const selection=window.getSelection();
+    selection.selectAllChildren(field);
+    statusLine.textContent='已选中路径，按 Ctrl+C 复制。';
+  }
+};
+</script>
+</body></html>

@@ -1,0 +1,1632 @@
+[
+  {
+    "run": "20261223-234248-042925-return-trade",
+    "setup": "trade",
+    "label": "development",
+    "errors": [],
+    "ticks": 734,
+    "sections": [
+      {
+        "name": "rearrange",
+        "t": 0,
+        "length": 12
+      },
+      {
+        "name": "c37",
+        "t": 12,
+        "length": 195
+      },
+      {
+        "name": "throw",
+        "t": 207,
+        "length": 48
+      },
+      {
+        "name": "align",
+        "t": 255,
+        "length": 52
+      },
+      {
+        "name": "gate",
+        "t": 307,
+        "length": 137
+      },
+      {
+        "name": "cross",
+        "t": 444,
+        "length": 88
+      },
+      {
+        "name": "west",
+        "t": 532,
+        "length": 170
+      },
+      {
+        "name": "enter",
+        "t": 702,
+        "length": 32
+      }
+    ],
+    "initial": [
+      [
+        0,
+        "cobblestone",
+        1,
+        0
+      ],
+      [
+        1,
+        "netherrack",
+        8,
+        0
+      ],
+      [
+        2,
+        "polished_blackstone_bricks",
+        2,
+        0
+      ],
+      [
+        3,
+        "fire_charge",
+        3,
+        0
+      ],
+      [
+        4,
+        "ender_pearl",
+        13,
+        0
+      ],
+      [
+        5,
+        "obsidian",
+        1,
+        0
+      ],
+      [
+        6,
+        "obsidian",
+        4,
+        0
+      ],
+      [
+        7,
+        "water_bucket",
+        1,
+        0
+      ],
+      [
+        8,
+        "iron_pickaxe",
+        1,
+        65
+      ],
+      [
+        9,
+        "blaze_powder",
+        12,
+        0
+      ]
+    ],
+    "savedInventory": {
+      "fire_charge": 2,
+      "iron_pickaxe": 1,
+      "water_bucket": 1,
+      "polished_blackstone_bricks": 4,
+      "chest": 1,
+      "cracked_polished_blackstone_bricks": 1,
+      "string": 5,
+      "arrow": 10,
+      "bone_block": 4,
+      "gilded_blackstone": 1,
+      "crying_obsidian": 5,
+      "gold_ingot": 2,
+      "golden_sword": 1,
+      "gold_nugget": 4,
+      "magma_cream": 6,
+      "iron_nugget": 4,
+      "spectral_arrow": 5
+    },
+    "savedDim": "minecraft:the_end",
+    "serverStart": 7441,
+    "supply": [
+      "/give @s minecraft:ender_pearl 13",
+      "/give @s minecraft:blaze_powder 12"
+    ],
+    "fromCheckpointT": 3340,
+    "handoffFeet": [
+      -164.48930336071595,
+      82.0,
+      58.49187957296365
+    ],
+    "chestT": 15,
+    "padT": 186,
+    "throwT": 212,
+    "throwFeet": [
+      -164.51013999656672,
+      82.0,
+      62.48100508326042
+    ],
+    "throwInventory": [
+      [
+        0,
+        "fire_charge",
+        3,
+        0
+      ],
+      [
+        1,
+        "iron_pickaxe",
+        1,
+        68
+      ],
+      [
+        2,
+        "blaze_powder",
+        12,
+        0
+      ],
+      [
+        3,
+        "cobblestone",
+        1,
+        0
+      ],
+      [
+        4,
+        "water_bucket",
+        1,
+        0
+      ],
+      [
+        5,
+        "ender_pearl",
+        13,
+        0
+      ],
+      [
+        6,
+        "obsidian",
+        10,
+        0
+      ],
+      [
+        7,
+        "netherrack",
+        7,
+        0
+      ],
+      [
+        9,
+        "polished_blackstone_bricks",
+        4,
+        0
+      ],
+      [
+        10,
+        "chest",
+        1,
+        0
+      ],
+      [
+        11,
+        "cracked_polished_blackstone_bricks",
+        1,
+        0
+      ],
+      [
+        19,
+        "string",
+        5,
+        0
+      ],
+      [
+        26,
+        "arrow",
+        10,
+        0
+      ],
+      [
+        27,
+        "bone_block",
+        4,
+        0
+      ],
+      [
+        28,
+        "gilded_blackstone",
+        1,
+        0
+      ],
+      [
+        29,
+        "crying_obsidian",
+        5,
+        0
+      ],
+      [
+        30,
+        "gold_ingot",
+        2,
+        0
+      ],
+      [
+        31,
+        "golden_sword",
+        1,
+        0
+      ],
+      [
+        32,
+        "gold_nugget",
+        4,
+        0
+      ],
+      [
+        33,
+        "magma_cream",
+        6,
+        0
+      ],
+      [
+        34,
+        "iron_nugget",
+        4,
+        0
+      ],
+      [
+        35,
+        "spectral_arrow",
+        5,
+        0
+      ]
+    ],
+    "landT": 247,
+    "landFeet": [
+      -164.62893734288724,
+      43.0,
+      90.11319658109835
+    ],
+    "alignedFeet": [
+      -164.49686787342046,
+      43.0,
+      90.49837214603701
+    ],
+    "video": {
+      "decoded": 735,
+      "distinct": 735,
+      "minContrast": 9.85,
+      "sha256": "6c2301579459a88f7cfcf5c6cf648dd8ced2ace28857a9c45167d8525bf3886e"
+    },
+    "commandSHA": "8acfe828d4c2432efea7735690b95fbdeed24d03a92a4a178862125c696ae553",
+    "modSHA": "1276c8898dc50e40dd10b103b291742b3d4368d9045a109b97a82b07c10e6be5",
+    "frame": 10,
+    "supports": 7,
+    "netherPortal": 6,
+    "overworldPortal": 6,
+    "overworldT": 524,
+    "craftedT": 638,
+    "activeT": 693,
+    "endT": 712,
+    "savedEyes": 12,
+    "savedPortal": 9,
+    "firstDeviation": null,
+    "westFields": {},
+    "passed": true,
+    "firstDifferenceFromRound1": {
+      "serverTime": null,
+      "ground": null,
+      "velocity": null,
+      "feet": null,
+      "inventory": null,
+      "entities": null,
+      "health": null,
+      "portal": null
+    }
+  },
+  {
+    "run": "20261223-234349-639461-return-trade",
+    "setup": "trade",
+    "label": "development",
+    "errors": [],
+    "ticks": 734,
+    "sections": [
+      {
+        "name": "rearrange",
+        "t": 0,
+        "length": 12
+      },
+      {
+        "name": "c37",
+        "t": 12,
+        "length": 195
+      },
+      {
+        "name": "throw",
+        "t": 207,
+        "length": 48
+      },
+      {
+        "name": "align",
+        "t": 255,
+        "length": 52
+      },
+      {
+        "name": "gate",
+        "t": 307,
+        "length": 137
+      },
+      {
+        "name": "cross",
+        "t": 444,
+        "length": 88
+      },
+      {
+        "name": "west",
+        "t": 532,
+        "length": 170
+      },
+      {
+        "name": "enter",
+        "t": 702,
+        "length": 32
+      }
+    ],
+    "initial": [
+      [
+        0,
+        "cobblestone",
+        1,
+        0
+      ],
+      [
+        1,
+        "netherrack",
+        8,
+        0
+      ],
+      [
+        2,
+        "polished_blackstone_bricks",
+        2,
+        0
+      ],
+      [
+        3,
+        "fire_charge",
+        3,
+        0
+      ],
+      [
+        4,
+        "ender_pearl",
+        13,
+        0
+      ],
+      [
+        5,
+        "obsidian",
+        1,
+        0
+      ],
+      [
+        6,
+        "obsidian",
+        4,
+        0
+      ],
+      [
+        7,
+        "water_bucket",
+        1,
+        0
+      ],
+      [
+        8,
+        "iron_pickaxe",
+        1,
+        65
+      ],
+      [
+        9,
+        "blaze_powder",
+        12,
+        0
+      ]
+    ],
+    "savedInventory": {
+      "fire_charge": 2,
+      "iron_pickaxe": 1,
+      "water_bucket": 1,
+      "polished_blackstone_bricks": 4,
+      "chest": 1,
+      "cracked_polished_blackstone_bricks": 1,
+      "string": 5,
+      "arrow": 10,
+      "bone_block": 4,
+      "gilded_blackstone": 1,
+      "crying_obsidian": 5,
+      "gold_ingot": 2,
+      "golden_sword": 1,
+      "gold_nugget": 4,
+      "magma_cream": 6,
+      "iron_nugget": 4,
+      "spectral_arrow": 5
+    },
+    "savedDim": "minecraft:the_end",
+    "serverStart": 7441,
+    "supply": [
+      "/give @s minecraft:ender_pearl 13",
+      "/give @s minecraft:blaze_powder 12"
+    ],
+    "fromCheckpointT": 3340,
+    "handoffFeet": [
+      -164.48930336071595,
+      82.0,
+      58.49187957296365
+    ],
+    "chestT": 15,
+    "padT": 186,
+    "throwT": 212,
+    "throwFeet": [
+      -164.51013999656672,
+      82.0,
+      62.48100508326042
+    ],
+    "throwInventory": [
+      [
+        0,
+        "fire_charge",
+        3,
+        0
+      ],
+      [
+        1,
+        "iron_pickaxe",
+        1,
+        68
+      ],
+      [
+        2,
+        "blaze_powder",
+        12,
+        0
+      ],
+      [
+        3,
+        "cobblestone",
+        1,
+        0
+      ],
+      [
+        4,
+        "water_bucket",
+        1,
+        0
+      ],
+      [
+        5,
+        "ender_pearl",
+        13,
+        0
+      ],
+      [
+        6,
+        "obsidian",
+        10,
+        0
+      ],
+      [
+        7,
+        "netherrack",
+        7,
+        0
+      ],
+      [
+        9,
+        "polished_blackstone_bricks",
+        4,
+        0
+      ],
+      [
+        10,
+        "chest",
+        1,
+        0
+      ],
+      [
+        11,
+        "cracked_polished_blackstone_bricks",
+        1,
+        0
+      ],
+      [
+        19,
+        "string",
+        5,
+        0
+      ],
+      [
+        26,
+        "arrow",
+        10,
+        0
+      ],
+      [
+        27,
+        "bone_block",
+        4,
+        0
+      ],
+      [
+        28,
+        "gilded_blackstone",
+        1,
+        0
+      ],
+      [
+        29,
+        "crying_obsidian",
+        5,
+        0
+      ],
+      [
+        30,
+        "gold_ingot",
+        2,
+        0
+      ],
+      [
+        31,
+        "golden_sword",
+        1,
+        0
+      ],
+      [
+        32,
+        "gold_nugget",
+        4,
+        0
+      ],
+      [
+        33,
+        "magma_cream",
+        6,
+        0
+      ],
+      [
+        34,
+        "iron_nugget",
+        4,
+        0
+      ],
+      [
+        35,
+        "spectral_arrow",
+        5,
+        0
+      ]
+    ],
+    "landT": 246,
+    "landFeet": [
+      -164.55514060071795,
+      43.0,
+      89.85562146731093
+    ],
+    "alignedFeet": [
+      -164.49686787342046,
+      43.0,
+      90.49837214603701
+    ],
+    "video": {
+      "decoded": 735,
+      "distinct": 735,
+      "minContrast": 9.52,
+      "sha256": "0e1ddf83f72c425ee3c505c8d5c03c55819593ad888a66e71f6b39fa1de97b2e"
+    },
+    "commandSHA": "8acfe828d4c2432efea7735690b95fbdeed24d03a92a4a178862125c696ae553",
+    "modSHA": "1276c8898dc50e40dd10b103b291742b3d4368d9045a109b97a82b07c10e6be5",
+    "frame": 10,
+    "supports": 7,
+    "netherPortal": 6,
+    "overworldPortal": 6,
+    "overworldT": 524,
+    "craftedT": 638,
+    "activeT": 693,
+    "endT": 712,
+    "savedEyes": 12,
+    "savedPortal": 9,
+    "firstDeviation": null,
+    "westFields": {},
+    "passed": true,
+    "firstDifferenceFromRound1": {
+      "serverTime": null,
+      "ground": 246,
+      "velocity": 246,
+      "feet": 243,
+      "inventory": null,
+      "entities": 0,
+      "health": null,
+      "portal": null
+    }
+  },
+  {
+    "run": "20261223-234433-034908-return-trade",
+    "setup": "trade",
+    "label": "development",
+    "errors": [],
+    "ticks": 734,
+    "sections": [
+      {
+        "name": "rearrange",
+        "t": 0,
+        "length": 12
+      },
+      {
+        "name": "c37",
+        "t": 12,
+        "length": 195
+      },
+      {
+        "name": "throw",
+        "t": 207,
+        "length": 48
+      },
+      {
+        "name": "align",
+        "t": 255,
+        "length": 52
+      },
+      {
+        "name": "gate",
+        "t": 307,
+        "length": 137
+      },
+      {
+        "name": "cross",
+        "t": 444,
+        "length": 88
+      },
+      {
+        "name": "west",
+        "t": 532,
+        "length": 170
+      },
+      {
+        "name": "enter",
+        "t": 702,
+        "length": 32
+      }
+    ],
+    "initial": [
+      [
+        0,
+        "cobblestone",
+        1,
+        0
+      ],
+      [
+        1,
+        "netherrack",
+        8,
+        0
+      ],
+      [
+        2,
+        "polished_blackstone_bricks",
+        2,
+        0
+      ],
+      [
+        3,
+        "fire_charge",
+        3,
+        0
+      ],
+      [
+        4,
+        "ender_pearl",
+        13,
+        0
+      ],
+      [
+        5,
+        "obsidian",
+        1,
+        0
+      ],
+      [
+        6,
+        "obsidian",
+        4,
+        0
+      ],
+      [
+        7,
+        "water_bucket",
+        1,
+        0
+      ],
+      [
+        8,
+        "iron_pickaxe",
+        1,
+        65
+      ],
+      [
+        9,
+        "blaze_powder",
+        12,
+        0
+      ]
+    ],
+    "savedInventory": {
+      "fire_charge": 2,
+      "iron_pickaxe": 1,
+      "water_bucket": 1,
+      "polished_blackstone_bricks": 4,
+      "chest": 1,
+      "cracked_polished_blackstone_bricks": 1,
+      "string": 5,
+      "arrow": 10,
+      "bone_block": 4,
+      "gilded_blackstone": 1,
+      "crying_obsidian": 5,
+      "gold_ingot": 2,
+      "golden_sword": 1,
+      "gold_nugget": 4,
+      "magma_cream": 6,
+      "iron_nugget": 4,
+      "spectral_arrow": 5
+    },
+    "savedDim": "minecraft:the_end",
+    "serverStart": 7446,
+    "supply": [
+      "/give @s minecraft:ender_pearl 13",
+      "/give @s minecraft:blaze_powder 12"
+    ],
+    "fromCheckpointT": 3340,
+    "handoffFeet": [
+      -164.48930336071595,
+      82.0,
+      58.49187957296365
+    ],
+    "chestT": 15,
+    "padT": 186,
+    "throwT": 212,
+    "throwFeet": [
+      -164.51013999656672,
+      82.0,
+      62.48100508326042
+    ],
+    "throwInventory": [
+      [
+        0,
+        "fire_charge",
+        3,
+        0
+      ],
+      [
+        1,
+        "iron_pickaxe",
+        1,
+        68
+      ],
+      [
+        2,
+        "blaze_powder",
+        12,
+        0
+      ],
+      [
+        3,
+        "cobblestone",
+        1,
+        0
+      ],
+      [
+        4,
+        "water_bucket",
+        1,
+        0
+      ],
+      [
+        5,
+        "ender_pearl",
+        13,
+        0
+      ],
+      [
+        6,
+        "obsidian",
+        10,
+        0
+      ],
+      [
+        7,
+        "netherrack",
+        7,
+        0
+      ],
+      [
+        9,
+        "polished_blackstone_bricks",
+        4,
+        0
+      ],
+      [
+        10,
+        "chest",
+        1,
+        0
+      ],
+      [
+        11,
+        "cracked_polished_blackstone_bricks",
+        1,
+        0
+      ],
+      [
+        19,
+        "string",
+        5,
+        0
+      ],
+      [
+        26,
+        "arrow",
+        10,
+        0
+      ],
+      [
+        27,
+        "bone_block",
+        4,
+        0
+      ],
+      [
+        28,
+        "gilded_blackstone",
+        1,
+        0
+      ],
+      [
+        29,
+        "crying_obsidian",
+        5,
+        0
+      ],
+      [
+        30,
+        "gold_ingot",
+        2,
+        0
+      ],
+      [
+        31,
+        "golden_sword",
+        1,
+        0
+      ],
+      [
+        32,
+        "gold_nugget",
+        4,
+        0
+      ],
+      [
+        33,
+        "magma_cream",
+        6,
+        0
+      ],
+      [
+        34,
+        "iron_nugget",
+        4,
+        0
+      ],
+      [
+        35,
+        "spectral_arrow",
+        5,
+        0
+      ]
+    ],
+    "landT": 248,
+    "landFeet": [
+      -163.91949513890944,
+      43.0,
+      89.78655576472998
+    ],
+    "alignedFeet": [
+      -164.49686787342046,
+      43.0,
+      90.49837214603701
+    ],
+    "video": {
+      "decoded": 735,
+      "distinct": 735,
+      "minContrast": 9.39,
+      "sha256": "e6f020f24e121cf5bc67e28d0d62bf99db917f279b76964856892e94ff8a5cf4"
+    },
+    "commandSHA": "8acfe828d4c2432efea7735690b95fbdeed24d03a92a4a178862125c696ae553",
+    "modSHA": "1276c8898dc50e40dd10b103b291742b3d4368d9045a109b97a82b07c10e6be5",
+    "frame": 10,
+    "supports": 7,
+    "netherPortal": 6,
+    "overworldPortal": 6,
+    "overworldT": 524,
+    "craftedT": 638,
+    "activeT": 693,
+    "endT": 712,
+    "savedEyes": 12,
+    "savedPortal": 9,
+    "firstDeviation": null,
+    "westFields": {},
+    "passed": true,
+    "firstDifferenceFromRound1": {
+      "serverTime": 0,
+      "ground": 247,
+      "velocity": 247,
+      "feet": 243,
+      "inventory": null,
+      "entities": 0,
+      "health": 253,
+      "portal": null
+    }
+  },
+  {
+    "run": "20261223-234513-583136-return-trade",
+    "setup": "trade",
+    "label": "development",
+    "errors": [],
+    "ticks": 734,
+    "sections": [
+      {
+        "name": "rearrange",
+        "t": 0,
+        "length": 12
+      },
+      {
+        "name": "c37",
+        "t": 12,
+        "length": 195
+      },
+      {
+        "name": "throw",
+        "t": 207,
+        "length": 48
+      },
+      {
+        "name": "align",
+        "t": 255,
+        "length": 52
+      },
+      {
+        "name": "gate",
+        "t": 307,
+        "length": 137
+      },
+      {
+        "name": "cross",
+        "t": 444,
+        "length": 88
+      },
+      {
+        "name": "west",
+        "t": 532,
+        "length": 170
+      },
+      {
+        "name": "enter",
+        "t": 702,
+        "length": 32
+      }
+    ],
+    "initial": [
+      [
+        0,
+        "cobblestone",
+        1,
+        0
+      ],
+      [
+        1,
+        "netherrack",
+        8,
+        0
+      ],
+      [
+        2,
+        "polished_blackstone_bricks",
+        2,
+        0
+      ],
+      [
+        3,
+        "fire_charge",
+        3,
+        0
+      ],
+      [
+        4,
+        "ender_pearl",
+        13,
+        0
+      ],
+      [
+        5,
+        "obsidian",
+        1,
+        0
+      ],
+      [
+        6,
+        "obsidian",
+        4,
+        0
+      ],
+      [
+        7,
+        "water_bucket",
+        1,
+        0
+      ],
+      [
+        8,
+        "iron_pickaxe",
+        1,
+        65
+      ],
+      [
+        9,
+        "blaze_powder",
+        12,
+        0
+      ]
+    ],
+    "savedInventory": {
+      "fire_charge": 2,
+      "iron_pickaxe": 1,
+      "water_bucket": 1,
+      "polished_blackstone_bricks": 4,
+      "chest": 1,
+      "cracked_polished_blackstone_bricks": 1,
+      "string": 5,
+      "arrow": 10,
+      "bone_block": 4,
+      "gilded_blackstone": 1,
+      "crying_obsidian": 5,
+      "gold_ingot": 2,
+      "golden_sword": 1,
+      "gold_nugget": 4,
+      "magma_cream": 6,
+      "iron_nugget": 4,
+      "spectral_arrow": 5
+    },
+    "savedDim": "minecraft:the_end",
+    "serverStart": 7450,
+    "supply": [
+      "/give @s minecraft:ender_pearl 13",
+      "/give @s minecraft:blaze_powder 12"
+    ],
+    "fromCheckpointT": 3340,
+    "handoffFeet": [
+      -164.48930336071595,
+      82.0,
+      58.49187957296365
+    ],
+    "chestT": 15,
+    "padT": 186,
+    "throwT": 212,
+    "throwFeet": [
+      -164.51013999656672,
+      82.0,
+      62.48100508326042
+    ],
+    "throwInventory": [
+      [
+        0,
+        "fire_charge",
+        3,
+        0
+      ],
+      [
+        1,
+        "iron_pickaxe",
+        1,
+        68
+      ],
+      [
+        2,
+        "blaze_powder",
+        12,
+        0
+      ],
+      [
+        3,
+        "cobblestone",
+        1,
+        0
+      ],
+      [
+        4,
+        "water_bucket",
+        1,
+        0
+      ],
+      [
+        5,
+        "ender_pearl",
+        13,
+        0
+      ],
+      [
+        6,
+        "obsidian",
+        10,
+        0
+      ],
+      [
+        7,
+        "netherrack",
+        7,
+        0
+      ],
+      [
+        9,
+        "polished_blackstone_bricks",
+        4,
+        0
+      ],
+      [
+        10,
+        "chest",
+        1,
+        0
+      ],
+      [
+        11,
+        "cracked_polished_blackstone_bricks",
+        1,
+        0
+      ],
+      [
+        19,
+        "string",
+        5,
+        0
+      ],
+      [
+        26,
+        "arrow",
+        10,
+        0
+      ],
+      [
+        27,
+        "bone_block",
+        4,
+        0
+      ],
+      [
+        28,
+        "gilded_blackstone",
+        1,
+        0
+      ],
+      [
+        29,
+        "crying_obsidian",
+        5,
+        0
+      ],
+      [
+        30,
+        "gold_ingot",
+        2,
+        0
+      ],
+      [
+        31,
+        "golden_sword",
+        1,
+        0
+      ],
+      [
+        32,
+        "gold_nugget",
+        4,
+        0
+      ],
+      [
+        33,
+        "magma_cream",
+        6,
+        0
+      ],
+      [
+        34,
+        "iron_nugget",
+        4,
+        0
+      ],
+      [
+        35,
+        "spectral_arrow",
+        5,
+        0
+      ]
+    ],
+    "landT": 250,
+    "landFeet": [
+      -164.2856993993469,
+      42.0,
+      89.41432630587889
+    ],
+    "alignedFeet": [
+      -164.49686787342046,
+      43.0,
+      90.49837214603701
+    ],
+    "video": {
+      "decoded": 735,
+      "distinct": 734,
+      "minContrast": 8.06,
+      "sha256": "0f36c374230475670fce6f17d7072ba78ea547ca518ddcd8ae79b70f33d8cef7"
+    },
+    "commandSHA": "8acfe828d4c2432efea7735690b95fbdeed24d03a92a4a178862125c696ae553",
+    "modSHA": "b1f7efb9b4424bcf2966133880242fcca962cb46150e6dacd7e81e0a2ebbbed6",
+    "frame": 10,
+    "supports": 7,
+    "netherPortal": 6,
+    "overworldPortal": 6,
+    "overworldT": 524,
+    "craftedT": 638,
+    "activeT": 693,
+    "endT": 712,
+    "savedEyes": 12,
+    "savedPortal": 9,
+    "firstDeviation": null,
+    "westFields": {},
+    "passed": true,
+    "firstDifferenceFromRound1": {
+      "serverTime": 0,
+      "ground": 247,
+      "velocity": 247,
+      "feet": 243,
+      "inventory": null,
+      "entities": 0,
+      "health": 254,
+      "portal": null
+    }
+  },
+  {
+    "run": "20261223-234556-659437-return-trade",
+    "setup": "trade",
+    "label": "development",
+    "errors": [],
+    "ticks": 734,
+    "sections": [
+      {
+        "name": "rearrange",
+        "t": 0,
+        "length": 12
+      },
+      {
+        "name": "c37",
+        "t": 12,
+        "length": 195
+      },
+      {
+        "name": "throw",
+        "t": 207,
+        "length": 48
+      },
+      {
+        "name": "align",
+        "t": 255,
+        "length": 52
+      },
+      {
+        "name": "gate",
+        "t": 307,
+        "length": 137
+      },
+      {
+        "name": "cross",
+        "t": 444,
+        "length": 88
+      },
+      {
+        "name": "west",
+        "t": 532,
+        "length": 170
+      },
+      {
+        "name": "enter",
+        "t": 702,
+        "length": 32
+      }
+    ],
+    "initial": [
+      [
+        0,
+        "cobblestone",
+        1,
+        0
+      ],
+      [
+        1,
+        "netherrack",
+        8,
+        0
+      ],
+      [
+        2,
+        "polished_blackstone_bricks",
+        2,
+        0
+      ],
+      [
+        3,
+        "fire_charge",
+        3,
+        0
+      ],
+      [
+        4,
+        "ender_pearl",
+        13,
+        0
+      ],
+      [
+        5,
+        "obsidian",
+        1,
+        0
+      ],
+      [
+        6,
+        "obsidian",
+        4,
+        0
+      ],
+      [
+        7,
+        "water_bucket",
+        1,
+        0
+      ],
+      [
+        8,
+        "iron_pickaxe",
+        1,
+        65
+      ],
+      [
+        9,
+        "blaze_powder",
+        12,
+        0
+      ]
+    ],
+    "savedInventory": {
+      "fire_charge": 2,
+      "iron_pickaxe": 1,
+      "water_bucket": 1,
+      "polished_blackstone_bricks": 4,
+      "chest": 1,
+      "cracked_polished_blackstone_bricks": 1,
+      "string": 5,
+      "arrow": 10,
+      "bone_block": 4,
+      "gilded_blackstone": 1,
+      "crying_obsidian": 5,
+      "gold_ingot": 2,
+      "golden_sword": 1,
+      "gold_nugget": 4,
+      "magma_cream": 6,
+      "iron_nugget": 4,
+      "spectral_arrow": 5
+    },
+    "savedDim": "minecraft:the_end",
+    "serverStart": 7448,
+    "supply": [
+      "/give @s minecraft:ender_pearl 13",
+      "/give @s minecraft:blaze_powder 12"
+    ],
+    "fromCheckpointT": 3340,
+    "handoffFeet": [
+      -164.48930336071595,
+      82.0,
+      58.49187957296365
+    ],
+    "chestT": 15,
+    "padT": 186,
+    "throwT": 212,
+    "throwFeet": [
+      -164.51013999656672,
+      82.0,
+      62.48100508326042
+    ],
+    "throwInventory": [
+      [
+        0,
+        "fire_charge",
+        3,
+        0
+      ],
+      [
+        1,
+        "iron_pickaxe",
+        1,
+        68
+      ],
+      [
+        2,
+        "blaze_powder",
+        12,
+        0
+      ],
+      [
+        3,
+        "cobblestone",
+        1,
+        0
+      ],
+      [
+        4,
+        "water_bucket",
+        1,
+        0
+      ],
+      [
+        5,
+        "ender_pearl",
+        13,
+        0
+      ],
+      [
+        6,
+        "obsidian",
+        10,
+        0
+      ],
+      [
+        7,
+        "netherrack",
+        7,
+        0
+      ],
+      [
+        9,
+        "polished_blackstone_bricks",
+        4,
+        0
+      ],
+      [
+        10,
+        "chest",
+        1,
+        0
+      ],
+      [
+        11,
+        "cracked_polished_blackstone_bricks",
+        1,
+        0
+      ],
+      [
+        19,
+        "string",
+        5,
+        0
+      ],
+      [
+        26,
+        "arrow",
+        10,
+        0
+      ],
+      [
+        27,
+        "bone_block",
+        4,
+        0
+      ],
+      [
+        28,
+        "gilded_blackstone",
+        1,
+        0
+      ],
+      [
+        29,
+        "crying_obsidian",
+        5,
+        0
+      ],
+      [
+        30,
+        "gold_ingot",
+        2,
+        0
+      ],
+      [
+        31,
+        "golden_sword",
+        1,
+        0
+      ],
+      [
+        32,
+        "gold_nugget",
+        4,
+        0
+      ],
+      [
+        33,
+        "magma_cream",
+        6,
+        0
+      ],
+      [
+        34,
+        "iron_nugget",
+        4,
+        0
+      ],
+      [
+        35,
+        "spectral_arrow",
+        5,
+        0
+      ]
+    ],
+    "landT": 248,
+    "landFeet": [
+      -164.44969658310438,
+      43.0,
+      89.88466469736089
+    ],
+    "alignedFeet": [
+      -164.49686787342046,
+      43.0,
+      90.49837214603701
+    ],
+    "video": {
+      "decoded": 735,
+      "distinct": 735,
+      "minContrast": 9.58,
+      "sha256": "e52e5c28a58da4ec0d1e99eed8340004d95fb5b61619e7c8998379e93c6978ab"
+    },
+    "commandSHA": "8acfe828d4c2432efea7735690b95fbdeed24d03a92a4a178862125c696ae553",
+    "modSHA": "b1f7efb9b4424bcf2966133880242fcca962cb46150e6dacd7e81e0a2ebbbed6",
+    "frame": 10,
+    "supports": 7,
+    "netherPortal": 6,
+    "overworldPortal": 6,
+    "overworldT": 524,
+    "craftedT": 638,
+    "activeT": 693,
+    "endT": 712,
+    "savedEyes": 12,
+    "savedPortal": 9,
+    "firstDeviation": null,
+    "westFields": {},
+    "passed": true,
+    "firstDifferenceFromRound1": {
+      "serverTime": 0,
+      "ground": 247,
+      "velocity": 247,
+      "feet": 243,
+      "inventory": 129,
+      "entities": 0,
+      "health": 252,
+      "portal": null
+    }
+  }
+]

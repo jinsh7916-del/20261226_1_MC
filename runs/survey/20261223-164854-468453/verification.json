@@ -1,0 +1,1657 @@
+{
+  "primary": "D:\\1_MC_Spdrun\\game\\1.16.1\\saves\\Survey",
+  "player_pos": [
+    180.5,
+    67.0,
+    -145.5
+  ],
+  "time": 3928,
+  "enabled": [
+    "vanilla",
+    "file/MC-Survey-1764513580.zip"
+  ],
+  "original_files_rechecked": 30,
+  "forced_chunks": {
+    "Survey": {
+      "0": 0,
+      "-1": 0
+    },
+    "lab-A": {
+      "0": 0,
+      "-1": 0
+    },
+    "lab-B": {
+      "0": 0,
+      "-1": 0
+    },
+    "lab-C": {
+      "0": 0,
+      "-1": 0
+    }
+  },
+  "scheduled_events": [],
+  "scoreboard": {
+    "#other": 0,
+    "#held": 0,
+    "#seed": 1764513580,
+    "#step": 0,
+    "#released": 1
+  },
+  "batches": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "zones": {
+    "spawn": {
+      "label": "出生点附近",
+      "cells": 49,
+      "resources": {
+        "other_spawner": 3,
+        "chest": 4,
+        "hay_block": 26,
+        "obsidian": 1,
+        "lava_source": 1
+      }
+    },
+    "village": {
+      "label": "平原村庄",
+      "cells": 121,
+      "resources": {
+        "lava_source": 1,
+        "bed": 14,
+        "chest": 6,
+        "hay_block": 84,
+        "obsidian": 152,
+        "other_spawner": 2
+      }
+    },
+    "portal": {
+      "label": "废弃传送门",
+      "cells": 49,
+      "resources": {
+        "obsidian": 135,
+        "gold_block": 3,
+        "lava_source": 22,
+        "chest": 1,
+        "crying_obsidian": 4
+      }
+    },
+    "fortress": {
+      "label": "下界要塞",
+      "cells": 169,
+      "resources": {
+        "blaze_spawner": 2,
+        "chest": 5
+      }
+    },
+    "bastion": {
+      "label": "猪灵堡垒",
+      "cells": 121,
+      "resources": {
+        "gold_block": 25,
+        "chest": 9,
+        "other_spawner": 1
+      }
+    },
+    "stronghold": {
+      "label": "主世界要塞",
+      "cells": 225,
+      "resources": {
+        "obsidian": 110,
+        "lava_source": 206,
+        "chest": 15,
+        "other_spawner": 8,
+        "frame_empty": 12,
+        "bed": 1
+      }
+    }
+  },
+  "structures": {
+    "village": {
+      "start": [
+        0,
+        17,
+        -14
+      ],
+      "bounds": [
+        191,
+        51,
+        -288,
+        357,
+        96,
+        -130
+      ],
+      "pieces": 143,
+      "first_piece": "minecraft:village/plains/town_centers/plains_meeting_point_2"
+    },
+    "ruined_portal": {
+      "start": [
+        0,
+        10,
+        -21
+      ],
+      "bounds": [
+        163,
+        47,
+        -325,
+        171,
+        55,
+        -312
+      ],
+      "pieces": 1,
+      "template": "minecraft:ruined_portal/portal_8",
+      "placement": "underground"
+    },
+    "fortress": {
+      "start": [
+        -1,
+        3,
+        5
+      ],
+      "bounds": [
+        -47,
+        48,
+        -28,
+        159,
+        77,
+        186
+      ],
+      "pieces": 126,
+      "blaze_rooms": [
+        [
+          -35,
+          51,
+          88,
+          -27,
+          58,
+          94
+        ],
+        [
+          44,
+          51,
+          66,
+          50,
+          58,
+          74
+        ]
+      ]
+    },
+    "bastion_remnant": {
+      "start": [
+        -1,
+        -10,
+        2
+      ],
+      "bounds": [
+        -209,
+        17,
+        -17,
+        -146,
+        114,
+        82
+      ],
+      "pieces": 173,
+      "first_piece": "minecraft:bastion/treasure/big_air_full"
+    },
+    "stronghold": {
+      "start": [
+        0,
+        -84,
+        43
+      ],
+      "bounds": [
+        -1384,
+        10,
+        646,
+        -1268,
+        48,
+        763
+      ],
+      "pieces": 223,
+      "portal_room": [
+        -1330,
+        30,
+        723,
+        -1320,
+        37,
+        738
+      ]
+    },
+    "igloo": {
+      "start": [
+        0,
+        -84,
+        46
+      ],
+      "bounds": [
+        -1344,
+        36,
+        734,
+        -1338,
+        70,
+        743
+      ],
+      "pieces": 10
+    }
+  },
+  "beds": [
+    {
+      "foot": [
+        255,
+        69,
+        -258
+      ],
+      "head": [
+        256,
+        69,
+        -258
+      ],
+      "block": "minecraft:white_bed",
+      "facing": "east"
+    },
+    {
+      "foot": [
+        224,
+        65,
+        -246
+      ],
+      "head": [
+        224,
+        65,
+        -245
+      ],
+      "block": "minecraft:yellow_bed",
+      "facing": "south"
+    },
+    {
+      "foot": [
+        255,
+        69,
+        -249
+      ],
+      "head": [
+        256,
+        69,
+        -249
+      ],
+      "block": "minecraft:white_bed",
+      "facing": "east"
+    },
+    {
+      "foot": [
+        290,
+        71,
+        -255
+      ],
+      "head": [
+        290,
+        71,
+        -254
+      ],
+      "block": "minecraft:white_bed",
+      "facing": "south"
+    },
+    {
+      "foot": [
+        245,
+        70,
+        -232
+      ],
+      "head": [
+        244,
+        70,
+        -232
+      ],
+      "block": "minecraft:yellow_bed",
+      "facing": "west"
+    },
+    {
+      "foot": [
+        328,
+        73,
+        -231
+      ],
+      "head": [
+        328,
+        73,
+        -232
+      ],
+      "block": "minecraft:yellow_bed",
+      "facing": "north"
+    },
+    {
+      "foot": [
+        227,
+        69,
+        -220
+      ],
+      "head": [
+        227,
+        69,
+        -219
+      ],
+      "block": "minecraft:white_bed",
+      "facing": "south"
+    },
+    {
+      "foot": [
+        245,
+        71,
+        -219
+      ],
+      "head": [
+        246,
+        71,
+        -219
+      ],
+      "block": "minecraft:yellow_bed",
+      "facing": "east"
+    },
+    {
+      "foot": [
+        264,
+        70,
+        -210
+      ],
+      "head": [
+        263,
+        70,
+        -210
+      ],
+      "block": "minecraft:yellow_bed",
+      "facing": "west"
+    },
+    {
+      "foot": [
+        292,
+        71,
+        -214
+      ],
+      "head": [
+        292,
+        71,
+        -213
+      ],
+      "block": "minecraft:yellow_bed",
+      "facing": "south"
+    },
+    {
+      "foot": [
+        302,
+        72,
+        -215
+      ],
+      "head": [
+        302,
+        72,
+        -214
+      ],
+      "block": "minecraft:yellow_bed",
+      "facing": "south"
+    },
+    {
+      "foot": [
+        335,
+        74,
+        -223
+      ],
+      "head": [
+        336,
+        74,
+        -223
+      ],
+      "block": "minecraft:yellow_bed",
+      "facing": "east"
+    },
+    {
+      "foot": [
+        329,
+        74,
+        -221
+      ],
+      "head": [
+        328,
+        74,
+        -221
+      ],
+      "block": "minecraft:yellow_bed",
+      "facing": "west"
+    },
+    {
+      "foot": [
+        274,
+        65,
+        -156
+      ],
+      "head": [
+        275,
+        65,
+        -156
+      ],
+      "block": "minecraft:white_bed",
+      "facing": "east"
+    },
+    {
+      "foot": [
+        -1339,
+        67,
+        740
+      ],
+      "head": [
+        -1339,
+        67,
+        741
+      ],
+      "block": "minecraft:red_bed",
+      "facing": "south"
+    }
+  ],
+  "spawners": [
+    {
+      "dim": 0,
+      "pos": [
+        137,
+        29,
+        -181
+      ],
+      "mob": "minecraft:cave_spider",
+      "potentials": [
+        {
+          "Entity": {
+            "id": "minecraft:cave_spider"
+          },
+          "Weight": 1
+        }
+      ],
+      "requiredPlayerRange": 16
+    },
+    {
+      "dim": 0,
+      "pos": [
+        149,
+        28,
+        -184
+      ],
+      "mob": "minecraft:skeleton",
+      "potentials": [
+        {
+          "Entity": {
+            "id": "minecraft:skeleton"
+          },
+          "Weight": 1
+        }
+      ],
+      "requiredPlayerRange": 16
+    },
+    {
+      "dim": 0,
+      "pos": [
+        226,
+        17,
+        -184
+      ],
+      "mob": "minecraft:skeleton",
+      "potentials": [
+        {
+          "Entity": {
+            "id": "minecraft:skeleton"
+          },
+          "Weight": 1
+        }
+      ],
+      "requiredPlayerRange": 16
+    },
+    {
+      "dim": 0,
+      "pos": [
+        271,
+        35,
+        -168
+      ],
+      "mob": "minecraft:skeleton",
+      "potentials": [
+        {
+          "Entity": {
+            "id": "minecraft:skeleton"
+          },
+          "Weight": 1
+        }
+      ],
+      "requiredPlayerRange": 16
+    },
+    {
+      "dim": -1,
+      "pos": [
+        47,
+        56,
+        69
+      ],
+      "mob": "minecraft:blaze",
+      "potentials": [
+        {
+          "Entity": {
+            "id": "minecraft:blaze"
+          },
+          "Weight": 1
+        }
+      ],
+      "requiredPlayerRange": 16
+    },
+    {
+      "dim": -1,
+      "pos": [
+        -32,
+        56,
+        91
+      ],
+      "mob": "minecraft:blaze",
+      "potentials": [
+        {
+          "Entity": {
+            "id": "minecraft:blaze"
+          },
+          "Weight": 1
+        }
+      ],
+      "requiredPlayerRange": 16
+    },
+    {
+      "dim": -1,
+      "pos": [
+        -178,
+        39,
+        6
+      ],
+      "mob": "minecraft:magma_cube",
+      "potentials": [
+        {
+          "Entity": {
+            "id": "minecraft:magma_cube"
+          },
+          "Weight": 1
+        }
+      ],
+      "requiredPlayerRange": 16
+    },
+    {
+      "dim": 0,
+      "pos": [
+        -1221,
+        49,
+        610
+      ],
+      "mob": "minecraft:zombie",
+      "potentials": [
+        {
+          "Entity": {
+            "id": "minecraft:zombie"
+          },
+          "Weight": 1
+        }
+      ],
+      "requiredPlayerRange": 16
+    },
+    {
+      "dim": 0,
+      "pos": [
+        -1359,
+        60,
+        657
+      ],
+      "mob": "minecraft:zombie",
+      "potentials": [
+        {
+          "Entity": {
+            "id": "minecraft:zombie"
+          },
+          "Weight": 1
+        }
+      ],
+      "requiredPlayerRange": 16
+    },
+    {
+      "dim": 0,
+      "pos": [
+        -1325,
+        33,
+        729
+      ],
+      "mob": "minecraft:silverfish",
+      "potentials": [
+        {
+          "Entity": {
+            "id": "minecraft:silverfish"
+          },
+          "Weight": 1
+        }
+      ],
+      "requiredPlayerRange": 16
+    },
+    {
+      "dim": 0,
+      "pos": [
+        -1319,
+        25,
+        767
+      ],
+      "mob": "minecraft:cave_spider",
+      "potentials": [
+        {
+          "Entity": {
+            "id": "minecraft:cave_spider"
+          },
+          "Weight": 1
+        }
+      ],
+      "requiredPlayerRange": 16
+    },
+    {
+      "dim": 0,
+      "pos": [
+        -1264,
+        17,
+        763
+      ],
+      "mob": "minecraft:zombie",
+      "potentials": [
+        {
+          "Entity": {
+            "id": "minecraft:zombie"
+          },
+          "Weight": 1
+        }
+      ],
+      "requiredPlayerRange": 16
+    },
+    {
+      "dim": 0,
+      "pos": [
+        -1307,
+        26,
+        782
+      ],
+      "mob": "minecraft:cave_spider",
+      "potentials": [
+        {
+          "Entity": {
+            "id": "minecraft:cave_spider"
+          },
+          "Weight": 1
+        }
+      ],
+      "requiredPlayerRange": 16
+    },
+    {
+      "dim": 0,
+      "pos": [
+        -1370,
+        27,
+        797
+      ],
+      "mob": "minecraft:zombie",
+      "potentials": [
+        {
+          "Entity": {
+            "id": "minecraft:zombie"
+          },
+          "Weight": 1
+        }
+      ],
+      "requiredPlayerRange": 16
+    },
+    {
+      "dim": 0,
+      "pos": [
+        -1304,
+        22,
+        810
+      ],
+      "mob": "minecraft:cave_spider",
+      "potentials": [
+        {
+          "Entity": {
+            "id": "minecraft:cave_spider"
+          },
+          "Weight": 1
+        }
+      ],
+      "requiredPlayerRange": 16
+    }
+  ],
+  "entities": {
+    "spawn": [
+      {
+        "id": "minecraft:chest_minecart",
+        "pos": [
+          139.5,
+          29.0625,
+          -179.5
+        ],
+        "pending_table": "minecraft:chests/abandoned_mineshaft"
+      },
+      {
+        "id": "minecraft:villager",
+        "pos": [
+          228.49982105511683,
+          67.0,
+          -184.26766183467274
+        ]
+      },
+      {
+        "id": "minecraft:chest_minecart",
+        "pos": [
+          136.5,
+          30.0625,
+          -129.5
+        ],
+        "pending_table": "minecraft:chests/abandoned_mineshaft"
+      }
+    ],
+    "village": [
+      {
+        "id": "minecraft:villager",
+        "pos": [
+          235.5091975209744,
+          67.0,
+          -250.7206462334935
+        ]
+      },
+      {
+        "id": "minecraft:villager",
+        "pos": [
+          243.31438919934254,
+          67.9375,
+          -243.58453132642006
+        ]
+      },
+      {
+        "id": "minecraft:villager",
+        "pos": [
+          242.75764214250353,
+          68.0,
+          -249.1666805358232
+        ]
+      },
+      {
+        "id": "minecraft:villager",
+        "pos": [
+          316.24204829667076,
+          72.0,
+          -236.48545026516436
+        ]
+      },
+      {
+        "id": "minecraft:villager",
+        "pos": [
+          246.48435570352027,
+          71.0,
+          -208.77974730645488
+        ]
+      },
+      {
+        "id": "minecraft:iron_golem",
+        "pos": [
+          277.84566051454306,
+          69.9375,
+          -217.7467446680271
+        ]
+      },
+      {
+        "id": "minecraft:villager",
+        "pos": [
+          298.49275742576117,
+          70.53584062504456,
+          -214.4922293728216
+        ]
+      },
+      {
+        "id": "minecraft:villager",
+        "pos": [
+          277.5284856620948,
+          71.0,
+          -196.78282183368898
+        ]
+      },
+      {
+        "id": "minecraft:villager",
+        "pos": [
+          228.49982105511683,
+          67.0,
+          -184.26766183467274
+        ]
+      },
+      {
+        "id": "minecraft:villager",
+        "pos": [
+          261.52869237428433,
+          69.0,
+          -182.22810978303545
+        ]
+      }
+    ],
+    "portal": [],
+    "fortress": [],
+    "bastion": [
+      {
+        "id": "minecraft:piglin",
+        "pos": [
+          -189.1946483478482,
+          38.0,
+          -2.1131328853529943
+        ],
+        "can_pick_up": true,
+        "baby_flag": null,
+        "persistent": true
+      },
+      {
+        "id": "minecraft:piglin",
+        "pos": [
+          -184.05971283684394,
+          58.0,
+          -0.4988004344381799
+        ],
+        "can_pick_up": true,
+        "baby_flag": null,
+        "persistent": true
+      },
+      {
+        "id": "minecraft:piglin",
+        "pos": [
+          -178.7766366649138,
+          50.0,
+          -1.461674015709649
+        ],
+        "can_pick_up": true,
+        "baby_flag": null,
+        "persistent": true
+      },
+      {
+        "id": "minecraft:piglin",
+        "pos": [
+          -167.803932985236,
+          38.0,
+          -0.4696128026243635
+        ],
+        "can_pick_up": true,
+        "baby_flag": null,
+        "persistent": true
+      },
+      {
+        "id": "minecraft:piglin",
+        "pos": [
+          -192.34353135322357,
+          38.0,
+          6.426571984696968
+        ],
+        "can_pick_up": true,
+        "baby_flag": null,
+        "persistent": true
+      },
+      {
+        "id": "minecraft:piglin",
+        "pos": [
+          -192.59158119167623,
+          50.0,
+          15.481329906101717
+        ],
+        "can_pick_up": true,
+        "baby_flag": null,
+        "persistent": true
+      },
+      {
+        "id": "minecraft:piglin",
+        "pos": [
+          -179.43920125168242,
+          43.0,
+          2.8086244639424294
+        ],
+        "can_pick_up": true,
+        "baby_flag": null,
+        "persistent": true
+      },
+      {
+        "id": "minecraft:piglin",
+        "pos": [
+          -179.48197901395227,
+          43.0,
+          13.97156519510094
+        ],
+        "can_pick_up": true,
+        "baby_flag": null,
+        "persistent": true
+      },
+      {
+        "id": "minecraft:piglin",
+        "pos": [
+          -178.4299514498571,
+          50.5,
+          1.1771519638494334
+        ],
+        "can_pick_up": true,
+        "baby_flag": null,
+        "persistent": true
+      },
+      {
+        "id": "minecraft:piglin",
+        "pos": [
+          -191.74737233241848,
+          68.0,
+          3.811688350902971
+        ],
+        "can_pick_up": true,
+        "baby_flag": null,
+        "persistent": true
+      },
+      {
+        "id": "minecraft:piglin",
+        "pos": [
+          -175.51413183090662,
+          35.0,
+          11.510051918522535
+        ],
+        "can_pick_up": true,
+        "baby_flag": null,
+        "persistent": true
+      },
+      {
+        "id": "minecraft:piglin",
+        "pos": [
+          -163.65646864677643,
+          38.0,
+          5.573428015303032
+        ],
+        "can_pick_up": true,
+        "baby_flag": null,
+        "persistent": true
+      },
+      {
+        "id": "minecraft:piglin",
+        "pos": [
+          -162.42657198469698,
+          59.0,
+          9.656468646776446
+        ],
+        "can_pick_up": true,
+        "baby_flag": null,
+        "persistent": true
+      },
+      {
+        "id": "minecraft:piglin",
+        "pos": [
+          -162.5039214873238,
+          58.92159999847412,
+          5.468553019042545
+        ],
+        "can_pick_up": true,
+        "baby_flag": null,
+        "persistent": true
+      },
+      {
+        "id": "minecraft:piglin",
+        "pos": [
+          -192.46887144474232,
+          38.0,
+          22.527217940763826
+        ],
+        "can_pick_up": true,
+        "baby_flag": null,
+        "persistent": true
+      },
+      {
+        "id": "minecraft:piglin",
+        "pos": [
+          -192.5187019370659,
+          59.0,
+          21.037530431751705
+        ],
+        "can_pick_up": true,
+        "baby_flag": null,
+        "persistent": true
+      },
+      {
+        "id": "minecraft:piglin",
+        "pos": [
+          -192.47043225962074,
+          50.0,
+          16.27450973205098
+        ],
+        "can_pick_up": true,
+        "baby_flag": null,
+        "persistent": true
+      },
+      {
+        "id": "minecraft:piglin",
+        "pos": [
+          -188.81403653907535,
+          38.0,
+          28.048756639073293
+        ],
+        "can_pick_up": true,
+        "baby_flag": null,
+        "persistent": true
+      },
+      {
+        "id": "minecraft:piglin",
+        "pos": [
+          -185.62478853519946,
+          55.0,
+          29.411400882330476
+        ],
+        "can_pick_up": true,
+        "baby_flag": null,
+        "persistent": true
+      },
+      {
+        "id": "minecraft:piglin",
+        "pos": [
+          -184.99603423242118,
+          55.0,
+          29.73017262671787
+        ],
+        "can_pick_up": true,
+        "baby_flag": null,
+        "persistent": true
+      },
+      {
+        "id": "minecraft:piglin",
+        "pos": [
+          -177.4888331539428,
+          68.0,
+          28.48987168955604
+        ],
+        "can_pick_up": true,
+        "baby_flag": null,
+        "persistent": true
+      },
+      {
+        "id": "minecraft:piglin",
+        "pos": [
+          -178.51413183090662,
+          68.0,
+          27.510051918522535
+        ],
+        "can_pick_up": true,
+        "baby_flag": null,
+        "persistent": true
+      },
+      {
+        "id": "minecraft:piglin",
+        "pos": [
+          -167.42657198469698,
+          37.0,
+          28.656468646776446
+        ],
+        "can_pick_up": true,
+        "baby_flag": null,
+        "persistent": true
+      },
+      {
+        "id": "minecraft:piglin",
+        "pos": [
+          -162.47264478063101,
+          38.0,
+          20.790286198421533
+        ],
+        "can_pick_up": true,
+        "baby_flag": null,
+        "persistent": true
+      },
+      {
+        "id": "minecraft:piglin",
+        "pos": [
+          -168.68868063389792,
+          59.0,
+          27.766717910004914
+        ],
+        "can_pick_up": true,
+        "baby_flag": null,
+        "persistent": true
+      },
+      {
+        "id": "minecraft:piglin",
+        "pos": [
+          -179.50176129628622,
+          68.0,
+          32.10811757211145
+        ],
+        "can_pick_up": true,
+        "baby_flag": null,
+        "persistent": true
+      },
+      {
+        "id": "minecraft:piglin",
+        "pos": [
+          -181.7766502191227,
+          55.0,
+          56.46486254591003
+        ],
+        "can_pick_up": true,
+        "baby_flag": null,
+        "persistent": true
+      },
+      {
+        "id": "minecraft:piglin",
+        "pos": [
+          -179.4758095219556,
+          82.0,
+          56.50160800811315
+        ],
+        "can_pick_up": true,
+        "baby_flag": null,
+        "persistent": true
+      },
+      {
+        "id": "minecraft:piglin",
+        "pos": [
+          -180.48987168955603,
+          82.0,
+          57.51116684605721
+        ],
+        "can_pick_up": true,
+        "baby_flag": null,
+        "persistent": true
+      },
+      {
+        "id": "minecraft:piglin",
+        "pos": [
+          -180.340218977043,
+          82.0,
+          56.49408024555716
+        ],
+        "can_pick_up": true,
+        "baby_flag": null,
+        "persistent": true
+      },
+      {
+        "id": "minecraft:piglin",
+        "pos": [
+          -164.41076878872065,
+          54.0,
+          57.53629828377637
+        ],
+        "can_pick_up": true,
+        "baby_flag": null,
+        "persistent": true
+      },
+      {
+        "id": "minecraft:piglin",
+        "pos": [
+          -163.47278205923618,
+          62.0,
+          55.468871444742305
+        ],
+        "can_pick_up": true,
+        "baby_flag": null,
+        "persistent": true
+      },
+      {
+        "id": "minecraft:piglin",
+        "pos": [
+          -175.8374801560127,
+          68.0,
+          52.442707439327016
+        ],
+        "can_pick_up": true,
+        "baby_flag": null,
+        "persistent": true
+      },
+      {
+        "id": "minecraft:piglin",
+        "pos": [
+          -161.69999998807907,
+          81.0,
+          59.30000001192093
+        ],
+        "can_pick_up": true,
+        "baby_flag": null,
+        "persistent": true
+      },
+      {
+        "id": "minecraft:piglin",
+        "pos": [
+          -163.48987168955603,
+          81.0,
+          57.51116684605721
+        ],
+        "can_pick_up": true,
+        "baby_flag": null,
+        "persistent": true
+      },
+      {
+        "id": "minecraft:piglin",
+        "pos": [
+          -164.656687212648,
+          82.0,
+          57.81355486489548
+        ],
+        "can_pick_up": true,
+        "baby_flag": null,
+        "persistent": true
+      }
+    ],
+    "stronghold": [
+      {
+        "id": "minecraft:chest_minecart",
+        "pos": [
+          -1245.5,
+          13.0625,
+          607.5
+        ],
+        "pending_table": "minecraft:chests/abandoned_mineshaft"
+      },
+      {
+        "id": "minecraft:villager",
+        "pos": [
+          -1341.5,
+          37.0,
+          735.5
+        ]
+      },
+      {
+        "id": "minecraft:chest_minecart",
+        "pos": [
+          -1314.5,
+          16.0625,
+          758.5
+        ],
+        "pending_table": "minecraft:chests/abandoned_mineshaft"
+      },
+      {
+        "id": "minecraft:chest_minecart",
+        "pos": [
+          -1273.5,
+          17.0625,
+          781.5
+        ],
+        "pending_table": "minecraft:chests/abandoned_mineshaft"
+      },
+      {
+        "id": "minecraft:chest_minecart",
+        "pos": [
+          -1317.5,
+          22.0625,
+          799.5
+        ],
+        "pending_table": "minecraft:chests/abandoned_mineshaft"
+      }
+    ]
+  },
+  "end_gate": {
+    "center": [
+      -1325,
+      33,
+      733
+    ],
+    "frames": [
+      {
+        "pos": [
+          -1326,
+          33,
+          731
+        ],
+        "facing": "south",
+        "eye": false
+      },
+      {
+        "pos": [
+          -1325,
+          33,
+          731
+        ],
+        "facing": "south",
+        "eye": false
+      },
+      {
+        "pos": [
+          -1324,
+          33,
+          731
+        ],
+        "facing": "south",
+        "eye": false
+      },
+      {
+        "pos": [
+          -1327,
+          33,
+          732
+        ],
+        "facing": "east",
+        "eye": false
+      },
+      {
+        "pos": [
+          -1323,
+          33,
+          732
+        ],
+        "facing": "west",
+        "eye": false
+      },
+      {
+        "pos": [
+          -1327,
+          33,
+          733
+        ],
+        "facing": "east",
+        "eye": false
+      },
+      {
+        "pos": [
+          -1323,
+          33,
+          733
+        ],
+        "facing": "west",
+        "eye": false
+      },
+      {
+        "pos": [
+          -1327,
+          33,
+          734
+        ],
+        "facing": "east",
+        "eye": false
+      },
+      {
+        "pos": [
+          -1323,
+          33,
+          734
+        ],
+        "facing": "west",
+        "eye": false
+      },
+      {
+        "pos": [
+          -1326,
+          33,
+          735
+        ],
+        "facing": "north",
+        "eye": false
+      },
+      {
+        "pos": [
+          -1325,
+          33,
+          735
+        ],
+        "facing": "north",
+        "eye": false
+      },
+      {
+        "pos": [
+          -1324,
+          33,
+          735
+        ],
+        "facing": "north",
+        "eye": false
+      }
+    ],
+    "filled": 0,
+    "needed": 12,
+    "portal_blocks": 0
+  },
+  "portal_test": {
+    "inside_structure": {
+      "obsidian": 13,
+      "crying_obsidian": 4,
+      "chest": 1,
+      "gold_block": 3,
+      "lava_source": 20
+    },
+    "source": "lab-B",
+    "frame_changes": [
+      {
+        "pos": [
+          165,
+          51,
+          -320
+        ],
+        "before": "crying_obsidian",
+        "after": "obsidian"
+      },
+      {
+        "pos": [
+          166,
+          54,
+          -320
+        ],
+        "before": "air",
+        "after": "obsidian"
+      },
+      {
+        "pos": [
+          167,
+          54,
+          -320
+        ],
+        "before": "air",
+        "after": "obsidian"
+      },
+      {
+        "pos": [
+          168,
+          54,
+          -320
+        ],
+        "before": "air",
+        "after": "obsidian"
+      }
+    ],
+    "ignition": "setblock 167 51 -320 minecraft:fire",
+    "nether_portal": [
+      [
+        166,
+        51,
+        -320
+      ],
+      [
+        166,
+        52,
+        -320
+      ],
+      [
+        166,
+        53,
+        -320
+      ],
+      [
+        167,
+        51,
+        -320
+      ],
+      [
+        167,
+        52,
+        -320
+      ],
+      [
+        167,
+        53,
+        -320
+      ],
+      [
+        168,
+        51,
+        -320
+      ],
+      [
+        168,
+        52,
+        -320
+      ],
+      [
+        168,
+        53,
+        -320
+      ]
+    ]
+  },
+  "source_columns": [
+    {
+      "pos": [
+        191,
+        51,
+        -122
+      ],
+      "blocks_to_y80": [
+        "lava",
+        "stone",
+        "stone",
+        "stone",
+        "stone",
+        "stone",
+        "andesite",
+        "andesite",
+        "andesite",
+        "andesite",
+        "dirt",
+        "dirt",
+        "dirt",
+        "grass_block",
+        "air",
+        "air",
+        "air",
+        "air",
+        "air",
+        "air",
+        "air",
+        "air",
+        "air",
+        "air",
+        "air",
+        "air",
+        "air",
+        "air",
+        "air",
+        "air"
+      ]
+    },
+    {
+      "pos": [
+        165,
+        51,
+        -321
+      ],
+      "blocks_to_y80": [
+        "chest",
+        "air",
+        "air",
+        "air",
+        "air",
+        "stone",
+        "stone",
+        "stone",
+        "stone",
+        "stone",
+        "grass_block",
+        "cave_air",
+        "cave_air",
+        "air",
+        "air",
+        "air",
+        "air",
+        "air",
+        "air",
+        "air",
+        "air",
+        "air",
+        "air",
+        "air",
+        "air",
+        "air",
+        "air",
+        "air",
+        "air",
+        "air"
+      ]
+    },
+    {
+      "pos": [
+        207,
+        57,
+        -285
+      ],
+      "blocks_to_y80": [
+        "lava",
+        "stone",
+        "stone",
+        "stone",
+        "dirt",
+        "dirt",
+        "grass_block",
+        "air",
+        "air",
+        "air",
+        "air",
+        "air",
+        "air",
+        "air",
+        "air",
+        "air",
+        "air",
+        "air",
+        "air",
+        "air",
+        "air",
+        "air",
+        "air",
+        "air"
+      ]
+    },
+    {
+      "pos": [
+        163,
+        57,
+        -306
+      ],
+      "blocks_to_y80": [
+        "lava",
+        "stone",
+        "stone",
+        "dirt",
+        "dirt",
+        "dirt",
+        "grass_block",
+        "air",
+        "air",
+        "air",
+        "air",
+        "air",
+        "air",
+        "air",
+        "air",
+        "air",
+        "air",
+        "air",
+        "air",
+        "air",
+        "air",
+        "air",
+        "air",
+        "air"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1047 @@
+{
+  "title": "同局回档 TAS · 终末之诗",
+  "node": "clear",
+  "start": 0,
+  "end": 26614,
+  "savedThrough": 26634,
+  "decoded": 27215,
+  "fps": 20,
+  "durationMs": 1360750,
+  "width": 800,
+  "height": 450,
+  "segments": [
+    {
+      "node": "logs",
+      "run": "20261226-143524-085213-line-birth",
+      "start": 0,
+      "stop": 676,
+      "frames": [
+        0,
+        677
+      ],
+      "outputFrames": [
+        0,
+        677
+      ],
+      "inputs": [
+        0,
+        676
+      ],
+      "outputInputs": [
+        0,
+        676
+      ],
+      "firstFrameMs": 0,
+      "raw": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-143524-085213-line-birth\\window.mp4",
+      "rawSHA256": "b4dad60a9d0e5198f34275644ea0cbbdb9c069668c933c3dd198bc7252099a0e",
+      "journal": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-143524-085213-line-birth\\inputs.jsonl",
+      "journalSHA256": "b0696e9b4b97e35c477da61bd92ca8fb2b7fab87ec3ac10b9d5eaf0a5fff3f4c",
+      "frameIndex": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-143524-085213-line-birth\\frames.csv"
+    },
+    {
+      "node": "bench",
+      "run": "20261226-143651-452859-line-logs",
+      "start": 676,
+      "stop": 802,
+      "frames": [
+        1,
+        127
+      ],
+      "outputFrames": [
+        677,
+        803
+      ],
+      "inputs": [
+        0,
+        126
+      ],
+      "outputInputs": [
+        676,
+        802
+      ],
+      "firstFrameMs": 33850,
+      "raw": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-143651-452859-line-logs\\window.mp4",
+      "rawSHA256": "b998c0352383d8422ea96a301c9b8af2855248a0a44d6606115d61606741871e",
+      "journal": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-143651-452859-line-logs\\inputs.jsonl",
+      "journalSHA256": "879b3d724dbe3cba298ebaf29b223304e26cb9ed420515f7f49d2590f0642109",
+      "frameIndex": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-143651-452859-line-logs\\frames.csv"
+    },
+    {
+      "node": "iron",
+      "run": "20261226-143815-263422-line-bench",
+      "start": 802,
+      "stop": 3727,
+      "frames": [
+        1,
+        2926
+      ],
+      "outputFrames": [
+        803,
+        3728
+      ],
+      "inputs": [
+        0,
+        2925
+      ],
+      "outputInputs": [
+        802,
+        3727
+      ],
+      "firstFrameMs": 40150,
+      "raw": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-143815-263422-line-bench\\window.mp4",
+      "rawSHA256": "5c8c0a139ea091b2b099267e63de5ce629a273eefa56f1f224d341fb6daca787",
+      "journal": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-143815-263422-line-bench\\inputs.jsonl",
+      "journalSHA256": "81f70d419fbde36cef317922680b96f2f85b96761d2fe993e64e18f2114ca5f0",
+      "frameIndex": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-143815-263422-line-bench\\frames.csv"
+    },
+    {
+      "node": "surface",
+      "run": "20261226-144002-076515-line-iron",
+      "start": 3727,
+      "stop": 3867,
+      "frames": [
+        1,
+        141
+      ],
+      "outputFrames": [
+        3728,
+        3868
+      ],
+      "inputs": [
+        0,
+        140
+      ],
+      "outputInputs": [
+        3727,
+        3867
+      ],
+      "firstFrameMs": 186400,
+      "raw": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-144002-076515-line-iron\\window.mp4",
+      "rawSHA256": "27563d34cdb24579beebd368b3663245385e8cc506377a009f301cfb321c2170",
+      "journal": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-144002-076515-line-iron\\inputs.jsonl",
+      "journalSHA256": "5b7dba3eb9e00e53130b13dcc25823c484972ae1f8d020fb3d1d1a58bd5100f8",
+      "frameIndex": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-144002-076515-line-iron\\frames.csv"
+    },
+    {
+      "node": "approach",
+      "run": "20261226-144043-300636-line-surface",
+      "start": 3867,
+      "stop": 8521,
+      "frames": [
+        1,
+        4655
+      ],
+      "outputFrames": [
+        3868,
+        8522
+      ],
+      "inputs": [
+        0,
+        4654
+      ],
+      "outputInputs": [
+        3867,
+        8521
+      ],
+      "firstFrameMs": 193400,
+      "raw": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-144043-300636-line-surface\\window.mp4",
+      "rawSHA256": "b9da0ef3504c0efd3ecbf95f1e252ba87c9d42bcb28fad0d34116c04a7eb9030",
+      "journal": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-144043-300636-line-surface\\inputs.jsonl",
+      "journalSHA256": "a486935f9d41cbb9507deab14fbf4e86b136e8a36d57e2a99a24012be46b13b1",
+      "frameIndex": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-144043-300636-line-surface\\frames.csv"
+    },
+    {
+      "node": "rod1",
+      "run": "20261226-144944-643845-line-approach",
+      "start": 8521,
+      "stop": 10840,
+      "frames": [
+        1,
+        2320
+      ],
+      "outputFrames": [
+        8522,
+        10841
+      ],
+      "inputs": [
+        0,
+        2319
+      ],
+      "outputInputs": [
+        8521,
+        10840
+      ],
+      "firstFrameMs": 426100,
+      "raw": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-144944-643845-line-approach\\window.mp4",
+      "rawSHA256": "9d8761995156849133f49fb701b8e9757859dc93b5d27e11f42807dfab9ae9f8",
+      "journal": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-144944-643845-line-approach\\inputs.jsonl",
+      "journalSHA256": "26ff528d1344018365c70496aef659f30a26917c59a0f3fd0061246b586839b3",
+      "frameIndex": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-144944-643845-line-approach\\frames.csv"
+    },
+    {
+      "node": "last-hit",
+      "run": "20261226-145748-982499-line-rod1",
+      "start": 10840,
+      "stop": 11051,
+      "frames": [
+        1,
+        212
+      ],
+      "outputFrames": [
+        10841,
+        11052
+      ],
+      "inputs": [
+        0,
+        211
+      ],
+      "outputInputs": [
+        10840,
+        11051
+      ],
+      "firstFrameMs": 542050,
+      "raw": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-145748-982499-line-rod1\\window.mp4",
+      "rawSHA256": "679eb90560905ab43adf8a346bac6790cc5ed31d788ec90d16e019644c06891e",
+      "journal": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-145748-982499-line-rod1\\inputs.jsonl",
+      "journalSHA256": "d9cb9ab69019a73fa2da65635f164ca98d30d1fb69213e16c086967a589910c8",
+      "frameIndex": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-145748-982499-line-rod1\\frames.csv"
+    },
+    {
+      "node": "rod2",
+      "run": "20261226-145836-072118-line-last-hit",
+      "start": 11051,
+      "stop": 11105,
+      "frames": [
+        1,
+        55
+      ],
+      "outputFrames": [
+        11052,
+        11106
+      ],
+      "inputs": [
+        0,
+        54
+      ],
+      "outputInputs": [
+        11051,
+        11105
+      ],
+      "firstFrameMs": 552600,
+      "raw": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-145836-072118-line-last-hit\\window.mp4",
+      "rawSHA256": "e8bd6d34c191caba03a7245f4cf36d1f11c941b39c8b57a66667424486306587",
+      "journal": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-145836-072118-line-last-hit\\inputs.jsonl",
+      "journalSHA256": "289ea698bdf04299c3fc8be711719eea151e04009fe537fdd6532d9dfa6afc6e",
+      "frameIndex": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-145836-072118-line-last-hit\\frames.csv"
+    },
+    {
+      "node": "rod4",
+      "run": "20261226-145916-298250-line-rod2",
+      "start": 11105,
+      "stop": 12960,
+      "frames": [
+        1,
+        1856
+      ],
+      "outputFrames": [
+        11106,
+        12961
+      ],
+      "inputs": [
+        0,
+        1855
+      ],
+      "outputInputs": [
+        11105,
+        12960
+      ],
+      "firstFrameMs": 555300,
+      "raw": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-145916-298250-line-rod2\\window.mp4",
+      "rawSHA256": "ba92a7e013c41befadb94a2838e8976a41f90bf52bcb49b62baf3a2435c3885c",
+      "journal": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-145916-298250-line-rod2\\inputs.jsonl",
+      "journalSHA256": "aa23088cf84efcb65b00da770790322410ab8f9019a6a531a320591cabbc4e33",
+      "frameIndex": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-145916-298250-line-rod2\\frames.csv"
+    },
+    {
+      "node": "hit5",
+      "run": "20261226-150227-013297-line-rod4",
+      "start": 12960,
+      "stop": 13117,
+      "frames": [
+        1,
+        158
+      ],
+      "outputFrames": [
+        12961,
+        13118
+      ],
+      "inputs": [
+        0,
+        157
+      ],
+      "outputInputs": [
+        12960,
+        13117
+      ],
+      "firstFrameMs": 648050,
+      "raw": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-150227-013297-line-rod4\\window.mp4",
+      "rawSHA256": "61b036e394f74e879ac48acae38204f4014a517efb94d7a5407efcd824b72cfd",
+      "journal": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-150227-013297-line-rod4\\inputs.jsonl",
+      "journalSHA256": "b6b900925378952cd5c253751733678520be4322835c32b932ed64e1ba2d63c3",
+      "frameIndex": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-150227-013297-line-rod4\\frames.csv"
+    },
+    {
+      "node": "hit6",
+      "run": "20261226-150458-232263-line-hit5",
+      "start": 13117,
+      "stop": 13373,
+      "frames": [
+        1,
+        257
+      ],
+      "outputFrames": [
+        13118,
+        13374
+      ],
+      "inputs": [
+        0,
+        256
+      ],
+      "outputInputs": [
+        13117,
+        13373
+      ],
+      "firstFrameMs": 655900,
+      "raw": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-150458-232263-line-hit5\\window.mp4",
+      "rawSHA256": "ed11ab4325ec93c7ea5b08187054efd2e3c98225e91445cd048f75c0db0a1138",
+      "journal": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-150458-232263-line-hit5\\inputs.jsonl",
+      "journalSHA256": "2f6d34512f7428b1c32f11f79cce50e6dda6e36d14453eb3fc4fc32cfc44f9ba",
+      "frameIndex": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-150458-232263-line-hit5\\frames.csv"
+    },
+    {
+      "node": "o4",
+      "run": "20261226-150617-811987-line-hit6",
+      "start": 13373,
+      "stop": 17989,
+      "frames": [
+        1,
+        4617
+      ],
+      "outputFrames": [
+        13374,
+        17990
+      ],
+      "inputs": [
+        0,
+        4616
+      ],
+      "outputInputs": [
+        13373,
+        17989
+      ],
+      "firstFrameMs": 668700,
+      "raw": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-150617-811987-line-hit6\\window.mp4",
+      "rawSHA256": "76e8fc348a9dfc8241892d00a0d7a44350508ba8574c63b0f2383085bb771c6b",
+      "journal": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-150617-811987-line-hit6\\inputs.jsonl",
+      "journalSHA256": "17d1989862e34f3fcf28dd4f4ce25cd29b937170d95579e04a23069c182e7755",
+      "frameIndex": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-150617-811987-line-hit6\\frames.csv"
+    },
+    {
+      "node": "o5",
+      "run": "20261226-151658-627118-line-o4",
+      "start": 17989,
+      "stop": 18558,
+      "frames": [
+        1,
+        570
+      ],
+      "outputFrames": [
+        17990,
+        18559
+      ],
+      "inputs": [
+        0,
+        569
+      ],
+      "outputInputs": [
+        17989,
+        18558
+      ],
+      "firstFrameMs": 899500,
+      "raw": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-151658-627118-line-o4\\window.mp4",
+      "rawSHA256": "997852264355b3c4ca0b3a4a317560281a32a80d82ae9ca4de5acd3775deb392",
+      "journal": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-151658-627118-line-o4\\inputs.jsonl",
+      "journalSHA256": "78428db748ae8203066e42de8175172ee51d5a17745f9b8a8a686d9e076071df",
+      "frameIndex": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-151658-627118-line-o4\\frames.csv"
+    },
+    {
+      "node": "portal",
+      "run": "20261226-151942-137039-line-o5",
+      "start": 18558,
+      "stop": 22329,
+      "frames": [
+        1,
+        3772
+      ],
+      "outputFrames": [
+        18559,
+        22330
+      ],
+      "inputs": [
+        0,
+        3771
+      ],
+      "outputInputs": [
+        18558,
+        22329
+      ],
+      "firstFrameMs": 927950,
+      "raw": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-151942-137039-line-o5\\window.mp4",
+      "rawSHA256": "81b82992a582216a3b421985378f9e338a0398e95cd491ac199366c3d6fc12ff",
+      "journal": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-151942-137039-line-o5\\inputs.jsonl",
+      "journalSHA256": "316bb801cab9e66019d85e32f4f718aa2d81be8edb2a9d20ffc2ab4be22fb72f",
+      "frameIndex": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-151942-137039-line-o5\\frames.csv"
+    },
+    {
+      "node": "six-ready",
+      "run": "20261226-153044-709455-line-portal",
+      "start": 22329,
+      "stop": 24759,
+      "frames": [
+        1,
+        2431
+      ],
+      "outputFrames": [
+        22330,
+        24760
+      ],
+      "inputs": [
+        0,
+        2430
+      ],
+      "outputInputs": [
+        22329,
+        24759
+      ],
+      "firstFrameMs": 1116500,
+      "raw": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-153044-709455-line-portal\\window.mp4",
+      "rawSHA256": "e54b047ed6f038f903ff14fde275eb62110acafc071f12a78b30e62fdc7223ad",
+      "journal": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-153044-709455-line-portal\\inputs.jsonl",
+      "journalSHA256": "8676f6f3528846a386241d76f1f5f6c42c1a879836de432dfcd76b5951bd87a0",
+      "frameIndex": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-153044-709455-line-portal\\frames.csv"
+    },
+    {
+      "node": "hide",
+      "run": "20261226-153444-936427-line-six-ready",
+      "start": 24759,
+      "stop": 24920,
+      "frames": [
+        1,
+        162
+      ],
+      "outputFrames": [
+        24760,
+        24921
+      ],
+      "inputs": [
+        0,
+        161
+      ],
+      "outputInputs": [
+        24759,
+        24920
+      ],
+      "firstFrameMs": 1238000,
+      "raw": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-153444-936427-line-six-ready\\window.mp4",
+      "rawSHA256": "ed28e875eccbbe9b71ab3da7ec3c5051886495df97ee9540642dfae7e265b0f6",
+      "journal": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-153444-936427-line-six-ready\\inputs.jsonl",
+      "journalSHA256": "a3edfd1a663fc1e1bffcf9fdc607714b2510ea584c46c4e01b61aef02db3cdfb",
+      "frameIndex": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-153444-936427-line-six-ready\\frames.csv"
+    },
+    {
+      "node": "clear",
+      "run": "20261226-153648-455361-line-hide",
+      "start": 24920,
+      "stop": 26634,
+      "frames": [
+        1,
+        1695
+      ],
+      "outputFrames": [
+        24921,
+        26615
+      ],
+      "inputs": [
+        0,
+        1694
+      ],
+      "outputInputs": [
+        24920,
+        26614
+      ],
+      "firstFrameMs": 1246050,
+      "raw": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-153648-455361-line-hide\\window.mp4",
+      "rawSHA256": "bd683c11e661e022dc00628e1301ae33179863a27b3a476668dff2072989d06f",
+      "journal": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-153648-455361-line-hide\\inputs.jsonl",
+      "journalSHA256": "5502adbc3e3459e43d6902e722af1ad3d0f42a17b0af0710e5f02c7a53f56cb9",
+      "frameIndex": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-153648-455361-line-hide\\frames.csv"
+    }
+  ],
+  "credits": {
+    "run": "20261226-153648-455361-line-hide",
+    "local": 1694,
+    "globalTick": 26614,
+    "size": [
+      800,
+      450
+    ],
+    "fps": 20,
+    "frames": [
+      0,
+      600
+    ],
+    "outputFrames": [
+      26615,
+      27215
+    ],
+    "firstFrameMs": 1330750,
+    "distinctTailSamples": 20,
+    "raw": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-153648-455361-line-hide\\credits\\window.mp4",
+    "rawSHA256": "bff7220a8c19190450d15e54a1ea479a65f712b1c3dba121e3aae131384bdb0e",
+    "frameIndex": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-153648-455361-line-hide\\credits\\frames.csv",
+    "frameIndexSHA256": "1b7d367903024714161a0ae0fb4da850cb8e269dee17496e8dc73c5ef4c0fdaf",
+    "receipt": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-153648-455361-line-hide\\credits.json",
+    "receiptSHA256": "59853a30dd8e619fde52708bd72d88e5d7d37a5f59c161517a4989a25c560bf4",
+    "events": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-153648-455361-line-hide\\events.jsonl",
+    "escapeAfterRecording": true
+  },
+  "ranges": "Half-open frame ranges. World input [0,end), frames [0,end+1). After that only the native End poem UI advances. No world inputs or respawn footage.",
+  "milestones": {
+    "firstLog": {
+      "t": 140,
+      "run": "20261226-143524-085213-line-birth",
+      "frame": 140,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        175.50747018486936,
+        68.0,
+        -142.69999998807907
+      ],
+      "health": 20.0,
+      "food": 20,
+      "count": 1
+    },
+    "sixLogs": {
+      "t": 664,
+      "run": "20261226-143524-085213-line-birth",
+      "frame": 664,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        175.50747018486936,
+        68.0,
+        -144.42314679845222
+      ],
+      "health": 20.0,
+      "food": 20,
+      "count": 6
+    },
+    "craftingTable": {
+      "t": 708,
+      "run": "20261226-143651-452859-line-logs",
+      "frame": 32,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        175.50747018486936,
+        68.0,
+        -144.42314679845222
+      ],
+      "health": 20.0,
+      "food": 20,
+      "count": 1
+    },
+    "woodenPick": {
+      "t": 989,
+      "run": "20261226-143815-263422-line-bench",
+      "frame": 187,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        189.5466732935798,
+        63.0,
+        -144.45433713807327
+      ],
+      "health": 20.0,
+      "food": 20,
+      "count": 1
+    },
+    "sixOre": {
+      "t": 1360,
+      "run": "20261226-143815-263422-line-bench",
+      "frame": 558,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        187.60768088125673,
+        60.0,
+        -144.45433713807327
+      ],
+      "health": 20.0,
+      "food": 20,
+      "count": 6
+    },
+    "dualFurnace": {
+      "t": 1828,
+      "run": "20261226-143815-263422-line-bench",
+      "frame": 1026,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        189.69999998807907,
+        60.0,
+        -144.45433713807327
+      ],
+      "health": 20.0,
+      "food": 20,
+      "count": 2
+    },
+    "sixIngots": {
+      "t": 3678,
+      "run": "20261226-143815-263422-line-bench",
+      "frame": 2876,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        189.30000001192093,
+        60.0,
+        -144.30000001192093
+      ],
+      "health": 20.0,
+      "food": 20,
+      "count": 6
+    },
+    "ironPick": {
+      "t": 3707,
+      "run": "20261226-143815-263422-line-bench",
+      "frame": 2905,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        189.30000001192093,
+        60.0,
+        -144.30000001192093
+      ],
+      "health": 20.0,
+      "food": 20,
+      "count": 1
+    },
+    "bucket": {
+      "t": 3720,
+      "run": "20261226-143815-263422-line-bench",
+      "frame": 2918,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        189.30000001192093,
+        60.0,
+        -144.30000001192093
+      ],
+      "health": 20.0,
+      "food": 20,
+      "count": 1
+    },
+    "ironTools": {
+      "t": 3720,
+      "run": "20261226-143815-263422-line-bench",
+      "frame": 2918,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        189.30000001192093,
+        60.0,
+        -144.30000001192093
+      ],
+      "health": 20.0,
+      "food": 20
+    },
+    "C02": {
+      "t": 4568,
+      "run": "20261226-144043-300636-line-surface",
+      "frame": 701,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        245.63014419526004,
+        71.0,
+        -220.93100878128146
+      ],
+      "health": 20.0,
+      "food": 20,
+      "chest": [
+        244,
+        71,
+        -222
+      ]
+    },
+    "villageFood": {
+      "t": 4585,
+      "run": "20261226-144043-300636-line-surface",
+      "frame": 718,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        245.63014419526004,
+        71.0,
+        -220.934131044591
+      ],
+      "health": 20.0,
+      "food": 20
+    },
+    "fourBeds": {
+      "t": 5120,
+      "run": "20261226-144043-300636-line-surface",
+      "frame": 1253,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        226.12706746146338,
+        65.0,
+        -245.38137590933943
+      ],
+      "health": 20.0,
+      "food": 20,
+      "count": 4
+    },
+    "water": {
+      "t": 5668,
+      "run": "20261226-144043-300636-line-surface",
+      "frame": 1801,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        165.58107108415984,
+        62.0,
+        -320.4445241179727
+      ],
+      "health": 20.0,
+      "food": 20,
+      "count": 1
+    },
+    "C04": {
+      "t": 5803,
+      "run": "20261226-144043-300636-line-surface",
+      "frame": 1936,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        165.56924980952653,
+        51.875,
+        -320.4445241179727
+      ],
+      "health": 18.666666,
+      "food": 20,
+      "chest": [
+        165,
+        51,
+        -321
+      ]
+    },
+    "C04FireAndObsidian": {
+      "t": 5817,
+      "run": "20261226-144043-300636-line-surface",
+      "frame": 1950,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        165.56924980952653,
+        51.875,
+        -320.4445241179727
+      ],
+      "health": 19.166666,
+      "food": 20
+    },
+    "spark": {
+      "t": 5915,
+      "run": "20261226-144043-300636-line-surface",
+      "frame": 2048,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        167.43911280926577,
+        51.0,
+        -320.4445241179727
+      ],
+      "health": 20.0,
+      "food": 20,
+      "count": 1
+    },
+    "threeGoldBlocks": {
+      "t": 7042,
+      "run": "20261226-144043-300636-line-surface",
+      "frame": 3175,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        166.30000001192093,
+        47.76636799395752,
+        -320.4679712099214
+      ],
+      "health": 20.0,
+      "food": 20,
+      "count": 3
+    },
+    "nether": {
+      "t": 7224,
+      "run": "20261226-144043-300636-line-surface",
+      "frame": 3357,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        20.5,
+        50.0,
+        -38.40850147881912
+      ],
+      "health": 20.0,
+      "food": 20
+    },
+    "nearBlaze": {
+      "t": 8455,
+      "run": "20261226-144043-300636-line-surface",
+      "frame": 4588,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        65.77919246082443,
+        59.0,
+        76.73156780088532
+      ],
+      "health": 20.0,
+      "food": 19,
+      "entityFeet": [
+        71.53812757566043,
+        60.028483072916664,
+        89.1324179643279
+      ]
+    },
+    "rod": {
+      "t": 10643,
+      "run": "20261226-144944-643845-line-approach",
+      "frame": 2122,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        48.006071809091964,
+        53.0,
+        70.36879883731386
+      ],
+      "health": 7.5,
+      "food": 17,
+      "count": 1
+    },
+    "twelvePowderEquivalent": {
+      "t": 13434,
+      "run": "20261226-150617-811987-line-hit6",
+      "frame": 61,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        45.73023141392243,
+        50.0,
+        71.54930578546369
+      ],
+      "health": 12.133334,
+      "food": 20,
+      "rods": 6,
+      "powder": 0
+    },
+    "piglinHoldingGold": {
+      "t": 15724,
+      "run": "20261226-150617-811987-line-hit6",
+      "frame": 2351,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -158.86183244304743,
+        83.0,
+        59.50831349896205
+      ],
+      "health": 15.633333,
+      "food": 17,
+      "entityFeet": [
+        -160.16748046875,
+        83.0,
+        59.47119140625
+      ]
+    },
+    "pearl": {
+      "t": 16997,
+      "run": "20261226-150617-811987-line-hit6",
+      "frame": 3624,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -161.69999998807907,
+        81.0,
+        59.50831349896205
+      ],
+      "health": 15.633333,
+      "food": 17,
+      "count": 4
+    },
+    "C37": {
+      "t": 19173,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 615,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -164.43850730233157,
+        82.0,
+        61.69999998807907
+      ],
+      "health": 15.633333,
+      "food": 17,
+      "chest": [
+        -165,
+        82,
+        59
+      ]
+    },
+    "tenObsidian": {
+      "t": 19183,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 625,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -164.43850730233157,
+        82.0,
+        61.69999998807907
+      ],
+      "health": 15.633333,
+      "food": 17,
+      "count": 10
+    },
+    "thirteenPearls": {
+      "t": 21481,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 2923,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -163.89888708000285,
+        82.0,
+        58.76249998807907
+      ],
+      "health": 19.03334,
+      "food": 17,
+      "count": 17
+    },
+    "lowABudget": {
+      "t": 21481,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 2923,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -163.89888708000285,
+        82.0,
+        58.76249998807907
+      ],
+      "health": 19.03334,
+      "food": 17,
+      "inventory": {
+        "cobblestone": 23,
+        "flint_and_steel": 1,
+        "stone_axe": 1,
+        "water_bucket": 1,
+        "stone_pickaxe": 1,
+        "iron_pickaxe": 1,
+        "nether_bricks": 42,
+        "gold_ingot": 10,
+        "white_bed": 1,
+        "ender_pearl": 17,
+        "yellow_bed": 3,
+        "polished_blackstone_bricks": 14,
+        "netherrack": 63,
+        "string": 16,
+        "spruce_planks": 5,
+        "obsidian": 13,
+        "apple": 3,
+        "blaze_powder": 12,
+        "golden_boots": 1
+      }
+    },
+    "returned": {
+      "t": 22035,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 3477,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        -1335.5,
+        31.0,
+        731.5554162170777
+      ],
+      "health": 17.933334,
+      "food": 17
+    },
+    "twelveEyes": {
+      "t": 22216,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 3658,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        -1326.7708187741737,
+        33.8125,
+        733.3289893553058
+      ],
+      "health": 16.953335,
+      "food": 17,
+      "count": 12
+    },
+    "activeEndPortal": {
+      "t": 22298,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 3740,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        -1326.4804269607935,
+        34.0,
+        733.4273401101237
+      ],
+      "health": 16.953335,
+      "food": 17
+    },
+    "fiveBeds": {
+      "t": 24128,
+      "run": "20261226-153044-709455-line-portal",
+      "frame": 1799,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        -1309.9989540881863,
+        37.0,
+        731.4598458854744
+      ],
+      "health": 16.953335,
+      "food": 17,
+      "count": 6
+    },
+    "end": {
+      "t": 24303,
+      "run": "20261226-153044-709455-line-portal",
+      "frame": 1974,
+      "dimension": "minecraft:the_end",
+      "feet": [
+        100.0,
+        49.0,
+        0.0
+      ],
+      "health": 16.953335,
+      "food": 17
+    },
+    "dragonZeroHP": {
+      "t": 26382,
+      "run": "20261226-153648-455361-line-hide",
+      "frame": 1462,
+      "dimension": "minecraft:the_end",
+      "feet": [
+        -1.1795577639256731,
+        60.41999998688698,
+        0.44029788739214365
+      ],
+      "health": 19.02,
+      "food": 20
+    },
+    "exitPortal": {
+      "t": 26604,
+      "run": "20261226-153648-455361-line-hide",
+      "frame": 1684,
+      "dimension": "minecraft:the_end",
+      "feet": [
+        -3.7512113420361537,
+        61.0,
+        -1.1911884828057644
+      ],
+      "health": 7.6120005,
+      "food": 19
+    }
+  },
+  "video": "R3-First-Clear.mp4",
+  "sha256": "af0cb40f3ad442fbd57488c42a1f6d47e2cf9773644297b8da3f5da276b86364",
+  "inputs": "R3-First-Clear.inputs.json",
+  "inputsSHA256": "9ff5de3373a527941194567c8d809b7e572172b37f67ea501c804d46362bab06"
+}

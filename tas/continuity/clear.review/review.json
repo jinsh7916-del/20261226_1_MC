@@ -1,0 +1,6580 @@
+{
+  "node": "clear",
+  "sha256": "a885ea558ba3fc791b4c1643ce3a04675698a0d2b54d6c38ca10a753d0d3b4be",
+  "summary": {
+    "node": "clear",
+    "frames": 26615,
+    "cameraFrames": 0,
+    "joins": 16,
+    "measuredJoins": 0,
+    "flaggedJoins": [],
+    "reviewFrames": 0,
+    "contextFrames": 0,
+    "steps": {
+      "dimension": 3,
+      "pearl": 2
+    },
+    "turnsOver40Degrees": 435,
+    "credits": {
+      "t": 26614,
+      "time": "22:10.70",
+      "dimension": "minecraft:the_end",
+      "uiFrames": 600,
+      "postEscDimension": "minecraft:overworld",
+      "postEscFeet": [
+        170.5,
+        68.0,
+        -134.5
+      ]
+    },
+    "minimum": {},
+    "maximum": {}
+  },
+  "joins": [
+    {
+      "t": 676,
+      "fromNode": "logs",
+      "toNode": "bench",
+      "checks": [],
+      "saved": {
+        "Fire": -20,
+        "PortalCooldown": 0,
+        "HurtTime": 0
+      },
+      "changes": [
+        {
+          "i": 0,
+          "vsParent": {
+            "mean": 129.499,
+            "scene": 125.886,
+            "changedPct": 89.39,
+            "hand": 89.36
+          },
+          "vsPrev": null,
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 1,
+          "vsParent": {
+            "mean": 70.232,
+            "scene": 78.9,
+            "changedPct": 80.06,
+            "hand": 102.723
+          },
+          "vsPrev": {
+            "mean": 176.449,
+            "scene": 183.85,
+            "changedPct": 100.0,
+            "hand": 171.437
+          },
+          "look": [
+            90,
+            0
+          ],
+          "angle": 160.7732,
+          "move": 0.0
+        },
+        {
+          "i": 2,
+          "vsParent": {
+            "mean": 70.051,
+            "scene": 77.51,
+            "changedPct": 72.61,
+            "hand": 108.015
+          },
+          "vsPrev": {
+            "mean": 20.107,
+            "scene": 18.563,
+            "changedPct": 60.88,
+            "hand": 20.47
+          },
+          "look": null,
+          "angle": 160.7732,
+          "move": 0.0
+        },
+        {
+          "i": 3,
+          "vsParent": {
+            "mean": 70.226,
+            "scene": 76.776,
+            "changedPct": 73.57,
+            "hand": 108.997
+          },
+          "vsPrev": {
+            "mean": 18.295,
+            "scene": 16.773,
+            "changedPct": 52.95,
+            "hand": 17.509
+          },
+          "look": null,
+          "angle": 160.7732,
+          "move": 0.0
+        },
+        {
+          "i": 4,
+          "vsParent": {
+            "mean": 70.689,
+            "scene": 75.877,
+            "changedPct": 74.75,
+            "hand": 113.012
+          },
+          "vsPrev": {
+            "mean": 17.321,
+            "scene": 16.8,
+            "changedPct": 54.55,
+            "hand": 18.093
+          },
+          "look": null,
+          "angle": 160.7732,
+          "move": 0.0
+        },
+        {
+          "i": 5,
+          "vsParent": {
+            "mean": 72.886,
+            "scene": 78.273,
+            "changedPct": 74.35,
+            "hand": 112.348
+          },
+          "vsPrev": {
+            "mean": 24.341,
+            "scene": 25.581,
+            "changedPct": 58.35,
+            "hand": 14.646
+          },
+          "look": null,
+          "angle": 160.7732,
+          "move": 0.0
+        },
+        {
+          "i": 6,
+          "vsParent": {
+            "mean": 72.817,
+            "scene": 78.207,
+            "changedPct": 74.11,
+            "hand": 112.199
+          },
+          "vsPrev": {
+            "mean": 1.872,
+            "scene": 1.938,
+            "changedPct": 0.09,
+            "hand": 2.096
+          },
+          "look": null,
+          "angle": 160.7732,
+          "move": 0.0
+        },
+        {
+          "i": 7,
+          "vsParent": {
+            "mean": 72.834,
+            "scene": 78.118,
+            "changedPct": 74.07,
+            "hand": 112.167
+          },
+          "vsPrev": {
+            "mean": 1.347,
+            "scene": 1.381,
+            "changedPct": 0.21,
+            "hand": 1.106
+          },
+          "look": null,
+          "angle": 160.7732,
+          "move": 0.0
+        },
+        {
+          "i": 8,
+          "vsParent": {
+            "mean": 72.901,
+            "scene": 78.246,
+            "changedPct": 74.21,
+            "hand": 112.139
+          },
+          "vsPrev": {
+            "mean": 0.802,
+            "scene": 1.052,
+            "changedPct": 0.34,
+            "hand": 0.524
+          },
+          "look": null,
+          "angle": 160.7732,
+          "move": 0.0
+        }
+      ]
+    },
+    {
+      "t": 802,
+      "fromNode": "bench",
+      "toNode": "iron",
+      "checks": [],
+      "saved": {
+        "Fire": -20,
+        "PortalCooldown": 0,
+        "HurtTime": 0
+      },
+      "changes": [
+        {
+          "i": 0,
+          "vsParent": {
+            "mean": 84.751,
+            "scene": 60.511,
+            "changedPct": 45.04,
+            "hand": 111.334
+          },
+          "vsPrev": null,
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 1,
+          "vsParent": {
+            "mean": 38.163,
+            "scene": 51.489,
+            "changedPct": 60.36,
+            "hand": 38.661
+          },
+          "vsPrev": {
+            "mean": 109.581,
+            "scene": 98.052,
+            "changedPct": 72.76,
+            "hand": 136.876
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 2,
+          "vsParent": {
+            "mean": 22.545,
+            "scene": 23.804,
+            "changedPct": 38.61,
+            "hand": 37.782
+          },
+          "vsPrev": {
+            "mean": 26.13,
+            "scene": 37.282,
+            "changedPct": 52.08,
+            "hand": 14.163
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 3,
+          "vsParent": {
+            "mean": 19.409,
+            "scene": 19.359,
+            "changedPct": 31.87,
+            "hand": 36.298
+          },
+          "vsPrev": {
+            "mean": 15.38,
+            "scene": 19.205,
+            "changedPct": 34.39,
+            "hand": 11.871
+          },
+          "look": [
+            -90,
+            12
+          ],
+          "angle": 0.3147,
+          "move": 0.098
+        },
+        {
+          "i": 4,
+          "vsParent": {
+            "mean": 15.052,
+            "scene": 13.495,
+            "changedPct": 25.2,
+            "hand": 31.234
+          },
+          "vsPrev": {
+            "mean": 12.234,
+            "scene": 12.713,
+            "changedPct": 24.92,
+            "hand": 16.013
+          },
+          "look": null,
+          "angle": 0.3147,
+          "move": 0.24951
+        },
+        {
+          "i": 5,
+          "vsParent": {
+            "mean": 10.371,
+            "scene": 10.074,
+            "changedPct": 19.72,
+            "hand": 12.675
+          },
+          "vsPrev": {
+            "mean": 10.851,
+            "scene": 7.814,
+            "changedPct": 16.16,
+            "hand": 27.109
+          },
+          "look": null,
+          "angle": 0.3147,
+          "move": 0.43023
+        },
+        {
+          "i": 6,
+          "vsParent": {
+            "mean": 9.065,
+            "scene": 8.653,
+            "changedPct": 17.37,
+            "hand": 8.706
+          },
+          "vsPrev": {
+            "mean": 6.711,
+            "scene": 4.711,
+            "changedPct": 8.3,
+            "hand": 12.224
+          },
+          "look": null,
+          "angle": 0.3147,
+          "move": 0.62691
+        },
+        {
+          "i": 7,
+          "vsParent": {
+            "mean": 8.778,
+            "scene": 8.037,
+            "changedPct": 16.51,
+            "hand": 8.654
+          },
+          "vsPrev": {
+            "mean": 4.574,
+            "scene": 2.843,
+            "changedPct": 3.51,
+            "hand": 6.666
+          },
+          "look": null,
+          "angle": 0.3147,
+          "move": 0.73429
+        },
+        {
+          "i": 8,
+          "vsParent": {
+            "mean": 8.678,
+            "scene": 7.792,
+            "changedPct": 16.03,
+            "hand": 8.638
+          },
+          "vsPrev": {
+            "mean": 3.242,
+            "scene": 1.937,
+            "changedPct": 1.49,
+            "hand": 4.867
+          },
+          "look": null,
+          "angle": 0.3147,
+          "move": 0.79292
+        }
+      ]
+    },
+    {
+      "t": 3727,
+      "fromNode": "iron",
+      "toNode": "surface",
+      "checks": [],
+      "saved": {
+        "Fire": -20,
+        "PortalCooldown": 0,
+        "HurtTime": 0
+      },
+      "changes": [
+        {
+          "i": 0,
+          "vsParent": {
+            "mean": 152.135,
+            "scene": 167.06,
+            "changedPct": 99.02,
+            "hand": 144.028
+          },
+          "vsPrev": null,
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 1,
+          "vsParent": {
+            "mean": 24.18,
+            "scene": 28.004,
+            "changedPct": 44.95,
+            "hand": 30.777
+          },
+          "vsPrev": {
+            "mean": 137.045,
+            "scene": 150.419,
+            "changedPct": 100.0,
+            "hand": 120.114
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 2,
+          "vsParent": {
+            "mean": 16.586,
+            "scene": 15.177,
+            "changedPct": 30.52,
+            "hand": 29.844
+          },
+          "vsPrev": {
+            "mean": 17.344,
+            "scene": 22.762,
+            "changedPct": 38.03,
+            "hand": 11.703
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 3,
+          "vsParent": {
+            "mean": 32.464,
+            "scene": 35.524,
+            "changedPct": 93.01,
+            "hand": 31.467
+          },
+          "vsPrev": {
+            "mean": 31.953,
+            "scene": 36.399,
+            "changedPct": 92.02,
+            "hand": 22.296
+          },
+          "look": [
+            0,
+            90
+          ],
+          "angle": 171.0,
+          "move": 0.42
+        },
+        {
+          "i": 4,
+          "vsParent": {
+            "mean": 35.947,
+            "scene": 44.073,
+            "changedPct": 96.48,
+            "hand": 25.195
+          },
+          "vsPrev": {
+            "mean": 16.763,
+            "scene": 16.663,
+            "changedPct": 37.97,
+            "hand": 22.782
+          },
+          "look": null,
+          "angle": 171.0,
+          "move": 0.7532
+        },
+        {
+          "i": 5,
+          "vsParent": {
+            "mean": 36.181,
+            "scene": 45.277,
+            "changedPct": 95.39,
+            "hand": 27.183
+          },
+          "vsPrev": {
+            "mean": 14.041,
+            "scene": 13.22,
+            "changedPct": 26.77,
+            "hand": 19.486
+          },
+          "look": null,
+          "angle": 171.0,
+          "move": 1.00134
+        },
+        {
+          "i": 6,
+          "vsParent": {
+            "mean": 35.324,
+            "scene": 43.01,
+            "changedPct": 91.53,
+            "hand": 28.493
+          },
+          "vsPrev": {
+            "mean": 12.209,
+            "scene": 12.355,
+            "changedPct": 27.52,
+            "hand": 14.99
+          },
+          "look": null,
+          "angle": 171.0,
+          "move": 1.16611
+        },
+        {
+          "i": 7,
+          "vsParent": {
+            "mean": 34.744,
+            "scene": 41.803,
+            "changedPct": 88.57,
+            "hand": 28.428
+          },
+          "vsPrev": {
+            "mean": 9.843,
+            "scene": 9.914,
+            "changedPct": 20.03,
+            "hand": 11.958
+          },
+          "look": null,
+          "angle": 171.0,
+          "move": 1.24919
+        },
+        {
+          "i": 8,
+          "vsParent": {
+            "mean": 35.263,
+            "scene": 42.13,
+            "changedPct": 87.42,
+            "hand": 28.068
+          },
+          "vsPrev": {
+            "mean": 6.292,
+            "scene": 5.869,
+            "changedPct": 8.29,
+            "hand": 3.743
+          },
+          "look": null,
+          "angle": 171.0,
+          "move": 1.2522
+        }
+      ]
+    },
+    {
+      "t": 3867,
+      "fromNode": "surface",
+      "toNode": "approach",
+      "checks": [],
+      "saved": {
+        "Fire": -20,
+        "PortalCooldown": 0,
+        "HurtTime": 0
+      },
+      "changes": [
+        {
+          "i": 0,
+          "vsParent": {
+            "mean": 109.613,
+            "scene": 100.296,
+            "changedPct": 66.47,
+            "hand": 131.74
+          },
+          "vsPrev": null,
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 1,
+          "vsParent": {
+            "mean": 39.812,
+            "scene": 59.07,
+            "changedPct": 77.78,
+            "hand": 11.261
+          },
+          "vsPrev": {
+            "mean": 129.612,
+            "scene": 133.343,
+            "changedPct": 95.79,
+            "hand": 131.085
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 2,
+          "vsParent": {
+            "mean": 29.76,
+            "scene": 43.581,
+            "changedPct": 61.85,
+            "hand": 11.067
+          },
+          "vsPrev": {
+            "mean": 26.841,
+            "scene": 37.873,
+            "changedPct": 72.47,
+            "hand": 11.516
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 3,
+          "vsParent": {
+            "mean": 22.391,
+            "scene": 29.969,
+            "changedPct": 47.19,
+            "hand": 14.787
+          },
+          "vsPrev": {
+            "mean": 33.067,
+            "scene": 49.426,
+            "changedPct": 62.58,
+            "hand": 15.337
+          },
+          "look": [
+            -133.00443868346403,
+            12
+          ],
+          "angle": 20.9956,
+          "move": 0.53253
+        },
+        {
+          "i": 4,
+          "vsParent": {
+            "mean": 23.966,
+            "scene": 33.926,
+            "changedPct": 46.8,
+            "hand": 13.775
+          },
+          "vsPrev": {
+            "mean": 18.057,
+            "scene": 22.943,
+            "changedPct": 41.43,
+            "hand": 14.906
+          },
+          "look": null,
+          "angle": 20.9956,
+          "move": 0.92193
+        },
+        {
+          "i": 5,
+          "vsParent": {
+            "mean": 26.086,
+            "scene": 37.493,
+            "changedPct": 48.16,
+            "hand": 13.939
+          },
+          "vsPrev": {
+            "mean": 13.401,
+            "scene": 15.78,
+            "changedPct": 31.71,
+            "hand": 13.239
+          },
+          "look": null,
+          "angle": 20.9956,
+          "move": 1.24687
+        },
+        {
+          "i": 6,
+          "vsParent": {
+            "mean": 27.538,
+            "scene": 39.752,
+            "changedPct": 49.17,
+            "hand": 14.71
+          },
+          "vsPrev": {
+            "mean": 9.947,
+            "scene": 10.563,
+            "changedPct": 23.15,
+            "hand": 11.81
+          },
+          "look": null,
+          "angle": 20.9956,
+          "move": 1.51093
+        },
+        {
+          "i": 7,
+          "vsParent": {
+            "mean": 28.4,
+            "scene": 40.986,
+            "changedPct": 49.84,
+            "hand": 15.421
+          },
+          "vsPrev": {
+            "mean": 7.277,
+            "scene": 6.441,
+            "changedPct": 13.45,
+            "hand": 10.483
+          },
+          "look": null,
+          "angle": 20.9956,
+          "move": 1.72145
+        },
+        {
+          "i": 8,
+          "vsParent": {
+            "mean": 28.623,
+            "scene": 41.402,
+            "changedPct": 50.05,
+            "hand": 15.532
+          },
+          "vsPrev": {
+            "mean": 5.265,
+            "scene": 3.315,
+            "changedPct": 4.28,
+            "hand": 9.427
+          },
+          "look": null,
+          "angle": 20.9956,
+          "move": 1.88837
+        }
+      ]
+    },
+    {
+      "t": 8521,
+      "fromNode": "approach",
+      "toNode": "rod1",
+      "checks": [],
+      "saved": {
+        "Fire": -20,
+        "PortalCooldown": 0,
+        "HurtTime": 0
+      },
+      "changes": [
+        {
+          "i": 0,
+          "vsParent": {
+            "mean": 7.965,
+            "scene": 7.63,
+            "changedPct": 54.91,
+            "hand": 8.348
+          },
+          "vsPrev": null,
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 1,
+          "vsParent": {
+            "mean": 5.138,
+            "scene": 5.422,
+            "changedPct": 8.88,
+            "hand": 4.647
+          },
+          "vsPrev": {
+            "mean": 7.066,
+            "scene": 6.506,
+            "changedPct": 36.27,
+            "hand": 7.946
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 2,
+          "vsParent": {
+            "mean": 4.525,
+            "scene": 4.85,
+            "changedPct": 7.44,
+            "hand": 3.462
+          },
+          "vsPrev": {
+            "mean": 4.073,
+            "scene": 4.302,
+            "changedPct": 5.51,
+            "hand": 4.142
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 3,
+          "vsParent": {
+            "mean": 4.074,
+            "scene": 4.37,
+            "changedPct": 4.75,
+            "hand": 3.078
+          },
+          "vsPrev": {
+            "mean": 3.686,
+            "scene": 3.859,
+            "changedPct": 3.62,
+            "hand": 3.597
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 4,
+          "vsParent": {
+            "mean": 5.016,
+            "scene": 5.237,
+            "changedPct": 14.96,
+            "hand": 4.898
+          },
+          "vsPrev": {
+            "mean": 4.348,
+            "scene": 4.395,
+            "changedPct": 11.29,
+            "hand": 5.145
+          },
+          "look": [
+            90,
+            17
+          ],
+          "angle": 90.0,
+          "move": 0.1274
+        },
+        {
+          "i": 5,
+          "vsParent": {
+            "mean": 5.236,
+            "scene": 5.29,
+            "changedPct": 14.85,
+            "hand": 6.013
+          },
+          "vsPrev": {
+            "mean": 2.781,
+            "scene": 2.281,
+            "changedPct": 0.87,
+            "hand": 3.595
+          },
+          "look": null,
+          "angle": 90.0,
+          "move": 0.32436
+        },
+        {
+          "i": 6,
+          "vsParent": {
+            "mean": 6.629,
+            "scene": 5.402,
+            "changedPct": 16.72,
+            "hand": 14.537
+          },
+          "vsPrev": {
+            "mean": 4.56,
+            "scene": 2.165,
+            "changedPct": 0.77,
+            "hand": 16.032
+          },
+          "look": null,
+          "angle": 90.0,
+          "move": 0.5593
+        },
+        {
+          "i": 7,
+          "vsParent": {
+            "mean": 7.042,
+            "scene": 5.68,
+            "changedPct": 19.52,
+            "hand": 16.151
+          },
+          "vsPrev": {
+            "mean": 3.475,
+            "scene": 2.012,
+            "changedPct": 1.23,
+            "hand": 10.777
+          },
+          "look": null,
+          "angle": 90.0,
+          "move": 0.81498
+        },
+        {
+          "i": 8,
+          "vsParent": {
+            "mean": 7.227,
+            "scene": 5.965,
+            "changedPct": 22.77,
+            "hand": 16.237
+          },
+          "vsPrev": {
+            "mean": 2.043,
+            "scene": 1.891,
+            "changedPct": 1.26,
+            "hand": 2.48
+          },
+          "look": null,
+          "angle": 90.0,
+          "move": 1.08198
+        }
+      ]
+    },
+    {
+      "t": 10840,
+      "fromNode": "rod1",
+      "toNode": "last-hit",
+      "checks": [],
+      "saved": {
+        "Fire": -20,
+        "PortalCooldown": 0,
+        "HurtTime": 0
+      },
+      "changes": [
+        {
+          "i": 0,
+          "vsParent": {
+            "mean": 12.027,
+            "scene": 12.096,
+            "changedPct": 39.68,
+            "hand": 16.853
+          },
+          "vsPrev": null,
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 1,
+          "vsParent": {
+            "mean": 11.275,
+            "scene": 12.982,
+            "changedPct": 27.82,
+            "hand": 14.407
+          },
+          "vsPrev": {
+            "mean": 11.702,
+            "scene": 13.212,
+            "changedPct": 27.74,
+            "hand": 9.985
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 2,
+          "vsParent": {
+            "mean": 10.722,
+            "scene": 12.11,
+            "changedPct": 17.87,
+            "hand": 13.54
+          },
+          "vsPrev": {
+            "mean": 8.493,
+            "scene": 10.567,
+            "changedPct": 19.74,
+            "hand": 6.622
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 3,
+          "vsParent": {
+            "mean": 47.325,
+            "scene": 75.867,
+            "changedPct": 73.92,
+            "hand": 14.085
+          },
+          "vsPrev": {
+            "mean": 43.51,
+            "scene": 71.836,
+            "changedPct": 71.84,
+            "hand": 5.745
+          },
+          "look": [
+            177,
+            30
+          ],
+          "angle": 207.0,
+          "move": 0.0
+        },
+        {
+          "i": 4,
+          "vsParent": {
+            "mean": 43.222,
+            "scene": 66.478,
+            "changedPct": 70.4,
+            "hand": 17.651
+          },
+          "vsPrev": {
+            "mean": 18.334,
+            "scene": 25.343,
+            "changedPct": 44.88,
+            "hand": 8.985
+          },
+          "look": null,
+          "angle": 207.0,
+          "move": 0.0
+        },
+        {
+          "i": 5,
+          "vsParent": {
+            "mean": 8.788,
+            "scene": 8.293,
+            "changedPct": 15.7,
+            "hand": 15.003
+          },
+          "vsPrev": {
+            "mean": 41.145,
+            "scene": 66.407,
+            "changedPct": 69.6,
+            "hand": 8.249
+          },
+          "look": null,
+          "angle": 207.0,
+          "move": 0.0
+        },
+        {
+          "i": 6,
+          "vsParent": {
+            "mean": 8.793,
+            "scene": 8.317,
+            "changedPct": 16.11,
+            "hand": 14.764
+          },
+          "vsPrev": {
+            "mean": 2.525,
+            "scene": 2.511,
+            "changedPct": 2.76,
+            "hand": 2.588
+          },
+          "look": null,
+          "angle": 207.0,
+          "move": 0.0
+        },
+        {
+          "i": 7,
+          "vsParent": {
+            "mean": 8.737,
+            "scene": 8.296,
+            "changedPct": 16.26,
+            "hand": 14.678
+          },
+          "vsPrev": {
+            "mean": 1.396,
+            "scene": 1.457,
+            "changedPct": 0.67,
+            "hand": 1.496
+          },
+          "look": null,
+          "angle": 207.0,
+          "move": 0.0
+        },
+        {
+          "i": 8,
+          "vsParent": {
+            "mean": 8.763,
+            "scene": 8.223,
+            "changedPct": 16.13,
+            "hand": 14.846
+          },
+          "vsPrev": {
+            "mean": 0.973,
+            "scene": 0.818,
+            "changedPct": 0.07,
+            "hand": 1.534
+          },
+          "look": null,
+          "angle": 207.0,
+          "move": 0.0
+        }
+      ]
+    },
+    {
+      "t": 11051,
+      "fromNode": "last-hit",
+      "toNode": "rod2",
+      "checks": [],
+      "saved": {
+        "Fire": -20,
+        "PortalCooldown": 0,
+        "HurtTime": 0
+      },
+      "changes": [
+        {
+          "i": 0,
+          "vsParent": {
+            "mean": 12.121,
+            "scene": 13.719,
+            "changedPct": 40.58,
+            "hand": 8.697
+          },
+          "vsPrev": null,
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 1,
+          "vsParent": {
+            "mean": 11.258,
+            "scene": 13.033,
+            "changedPct": 36.31,
+            "hand": 8.23
+          },
+          "vsPrev": {
+            "mean": 9.108,
+            "scene": 9.079,
+            "changedPct": 60.21,
+            "hand": 9.461
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 2,
+          "vsParent": {
+            "mean": 11.282,
+            "scene": 13.388,
+            "changedPct": 31.25,
+            "hand": 8.375
+          },
+          "vsPrev": {
+            "mean": 6.364,
+            "scene": 5.216,
+            "changedPct": 12.73,
+            "hand": 8.654
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 3,
+          "vsParent": {
+            "mean": 10.911,
+            "scene": 13.4,
+            "changedPct": 30.71,
+            "hand": 6.519
+          },
+          "vsPrev": {
+            "mean": 7.252,
+            "scene": 7.598,
+            "changedPct": 10.15,
+            "hand": 8.035
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 4,
+          "vsParent": {
+            "mean": 10.428,
+            "scene": 12.554,
+            "changedPct": 25.71,
+            "hand": 5.99
+          },
+          "vsPrev": {
+            "mean": 8.012,
+            "scene": 9.904,
+            "changedPct": 13.3,
+            "hand": 6.261
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 5,
+          "vsParent": {
+            "mean": 10.039,
+            "scene": 11.945,
+            "changedPct": 25.21,
+            "hand": 5.959
+          },
+          "vsPrev": {
+            "mean": 7.293,
+            "scene": 9.218,
+            "changedPct": 15.49,
+            "hand": 5.966
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 6,
+          "vsParent": {
+            "mean": 9.13,
+            "scene": 11.782,
+            "changedPct": 25.51,
+            "hand": 4.043
+          },
+          "vsPrev": {
+            "mean": 5.662,
+            "scene": 7.565,
+            "changedPct": 13.85,
+            "hand": 4.131
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 7,
+          "vsParent": {
+            "mean": 8.089,
+            "scene": 10.759,
+            "changedPct": 23.39,
+            "hand": 2.516
+          },
+          "vsPrev": {
+            "mean": 4.564,
+            "scene": 6.451,
+            "changedPct": 12.8,
+            "hand": 2.296
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 8,
+          "vsParent": {
+            "mean": 7.763,
+            "scene": 10.862,
+            "changedPct": 25.14,
+            "hand": 1.727
+          },
+          "vsPrev": {
+            "mean": 4.788,
+            "scene": 7.176,
+            "changedPct": 15.96,
+            "hand": 1.301
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        }
+      ]
+    },
+    {
+      "t": 11105,
+      "fromNode": "rod2",
+      "toNode": "rod4",
+      "checks": [],
+      "saved": {
+        "Fire": -20,
+        "PortalCooldown": 0,
+        "HurtTime": 0
+      },
+      "changes": [
+        {
+          "i": 0,
+          "vsParent": {
+            "mean": 11.014,
+            "scene": 9.91,
+            "changedPct": 35.84,
+            "hand": 19.738
+          },
+          "vsPrev": null,
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 1,
+          "vsParent": {
+            "mean": 9.444,
+            "scene": 7.727,
+            "changedPct": 22.63,
+            "hand": 21.693
+          },
+          "vsPrev": {
+            "mean": 9.118,
+            "scene": 9.103,
+            "changedPct": 60.47,
+            "hand": 9.459
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 2,
+          "vsParent": {
+            "mean": 9.167,
+            "scene": 7.781,
+            "changedPct": 18.46,
+            "hand": 19.168
+          },
+          "vsPrev": {
+            "mean": 6.496,
+            "scene": 5.327,
+            "changedPct": 13.37,
+            "hand": 8.828
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 3,
+          "vsParent": {
+            "mean": 18.818,
+            "scene": 20.272,
+            "changedPct": 24.92,
+            "hand": 18.16
+          },
+          "vsPrev": {
+            "mean": 16.804,
+            "scene": 19.734,
+            "changedPct": 18.04,
+            "hand": 7.316
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 4,
+          "vsParent": {
+            "mean": 18.801,
+            "scene": 20.258,
+            "changedPct": 20.91,
+            "hand": 18.212
+          },
+          "vsPrev": {
+            "mean": 1.535,
+            "scene": 1.705,
+            "changedPct": 2.14,
+            "hand": 1.545
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 5,
+          "vsParent": {
+            "mean": 18.769,
+            "scene": 20.259,
+            "changedPct": 19.46,
+            "hand": 18.092
+          },
+          "vsPrev": {
+            "mean": 1.409,
+            "scene": 1.522,
+            "changedPct": 1.77,
+            "hand": 1.398
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 6,
+          "vsParent": {
+            "mean": 18.561,
+            "scene": 20.047,
+            "changedPct": 18.68,
+            "hand": 17.979
+          },
+          "vsPrev": {
+            "mean": 0.825,
+            "scene": 0.931,
+            "changedPct": 0.81,
+            "hand": 0.919
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 7,
+          "vsParent": {
+            "mean": 6.107,
+            "scene": 5.53,
+            "changedPct": 11.68,
+            "hand": 15.612
+          },
+          "vsPrev": {
+            "mean": 16.53,
+            "scene": 19.806,
+            "changedPct": 13.97,
+            "hand": 6.048
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 8,
+          "vsParent": {
+            "mean": 5.681,
+            "scene": 5.15,
+            "changedPct": 11.52,
+            "hand": 15.122
+          },
+          "vsPrev": {
+            "mean": 1.561,
+            "scene": 2.002,
+            "changedPct": 2.35,
+            "hand": 1.431
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        }
+      ]
+    },
+    {
+      "t": 12960,
+      "fromNode": "rod4",
+      "toNode": "hit5",
+      "checks": [],
+      "saved": {
+        "Fire": -20,
+        "PortalCooldown": 0,
+        "HurtTime": 0
+      },
+      "changes": [
+        {
+          "i": 0,
+          "vsParent": {
+            "mean": 9.759,
+            "scene": 8.939,
+            "changedPct": 78.64,
+            "hand": 14.631
+          },
+          "vsPrev": null,
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 1,
+          "vsParent": {
+            "mean": 5.309,
+            "scene": 3.457,
+            "changedPct": 0.16,
+            "hand": 14.769
+          },
+          "vsPrev": {
+            "mean": 8.833,
+            "scene": 8.515,
+            "changedPct": 59.11,
+            "hand": 9.975
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 2,
+          "vsParent": {
+            "mean": 5.2,
+            "scene": 3.182,
+            "changedPct": 0.56,
+            "hand": 12.859
+          },
+          "vsPrev": {
+            "mean": 4.792,
+            "scene": 4.019,
+            "changedPct": 0.56,
+            "hand": 6.605
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 3,
+          "vsParent": {
+            "mean": 5.873,
+            "scene": 4.452,
+            "changedPct": 5.41,
+            "hand": 13.233
+          },
+          "vsPrev": {
+            "mean": 5.262,
+            "scene": 5.586,
+            "changedPct": 13.3,
+            "hand": 4.933
+          },
+          "look": [
+            180,
+            0
+          ],
+          "angle": 90.0,
+          "move": 0.0
+        },
+        {
+          "i": 4,
+          "vsParent": {
+            "mean": 5.838,
+            "scene": 4.163,
+            "changedPct": 3.98,
+            "hand": 13.202
+          },
+          "vsPrev": {
+            "mean": 4.569,
+            "scene": 4.625,
+            "changedPct": 2.17,
+            "hand": 4.885
+          },
+          "look": null,
+          "angle": 90.0,
+          "move": 0.0
+        },
+        {
+          "i": 5,
+          "vsParent": {
+            "mean": 5.833,
+            "scene": 4.497,
+            "changedPct": 4.75,
+            "hand": 13.041
+          },
+          "vsPrev": {
+            "mean": 3.576,
+            "scene": 3.583,
+            "changedPct": 0.86,
+            "hand": 3.864
+          },
+          "look": null,
+          "angle": 90.0,
+          "move": 0.0
+        },
+        {
+          "i": 6,
+          "vsParent": {
+            "mean": 5.814,
+            "scene": 4.523,
+            "changedPct": 4.6,
+            "hand": 13.046
+          },
+          "vsPrev": {
+            "mean": 2.402,
+            "scene": 2.549,
+            "changedPct": 1.02,
+            "hand": 2.101
+          },
+          "look": null,
+          "angle": 90.0,
+          "move": 0.0
+        },
+        {
+          "i": 7,
+          "vsParent": {
+            "mean": 5.769,
+            "scene": 4.388,
+            "changedPct": 5.43,
+            "hand": 13.212
+          },
+          "vsPrev": {
+            "mean": 1.531,
+            "scene": 1.712,
+            "changedPct": 0.49,
+            "hand": 1.555
+          },
+          "look": null,
+          "angle": 90.0,
+          "move": 0.0
+        },
+        {
+          "i": 8,
+          "vsParent": {
+            "mean": 5.668,
+            "scene": 4.248,
+            "changedPct": 4.92,
+            "hand": 13.206
+          },
+          "vsPrev": {
+            "mean": 1.165,
+            "scene": 1.204,
+            "changedPct": 0.07,
+            "hand": 1.113
+          },
+          "look": null,
+          "angle": 90.0,
+          "move": 0.0
+        }
+      ]
+    },
+    {
+      "t": 13117,
+      "fromNode": "hit5",
+      "toNode": "hit6",
+      "checks": [],
+      "saved": {
+        "Fire": -20,
+        "PortalCooldown": 0,
+        "HurtTime": 0
+      },
+      "changes": [
+        {
+          "i": 0,
+          "vsParent": {
+            "mean": 29.237,
+            "scene": 30.76,
+            "changedPct": 80.13,
+            "hand": 49.06
+          },
+          "vsPrev": null,
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 1,
+          "vsParent": {
+            "mean": 28.156,
+            "scene": 29.596,
+            "changedPct": 34.64,
+            "hand": 51.385
+          },
+          "vsPrev": {
+            "mean": 8.438,
+            "scene": 8.142,
+            "changedPct": 32.07,
+            "hand": 9.193
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 2,
+          "vsParent": {
+            "mean": 28.214,
+            "scene": 29.212,
+            "changedPct": 40.49,
+            "hand": 49.591
+          },
+          "vsPrev": {
+            "mean": 10.424,
+            "scene": 13.123,
+            "changedPct": 20.72,
+            "hand": 6.424
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 3,
+          "vsParent": {
+            "mean": 28.488,
+            "scene": 30.337,
+            "changedPct": 36.31,
+            "hand": 50.553
+          },
+          "vsPrev": {
+            "mean": 9.388,
+            "scene": 11.738,
+            "changedPct": 15.45,
+            "hand": 4.95
+          },
+          "look": [
+            -90,
+            12
+          ],
+          "angle": 129.7655,
+          "move": 0.098
+        },
+        {
+          "i": 4,
+          "vsParent": {
+            "mean": 28.649,
+            "scene": 30.59,
+            "changedPct": 37.57,
+            "hand": 50.61
+          },
+          "vsPrev": {
+            "mean": 3.37,
+            "scene": 3.105,
+            "changedPct": 0.03,
+            "hand": 3.623
+          },
+          "look": null,
+          "angle": 129.7655,
+          "move": 0.15151
+        },
+        {
+          "i": 5,
+          "vsParent": {
+            "mean": 28.526,
+            "scene": 30.373,
+            "changedPct": 37.36,
+            "hand": 50.584
+          },
+          "vsPrev": {
+            "mean": 2.924,
+            "scene": 2.987,
+            "changedPct": 0.64,
+            "hand": 2.706
+          },
+          "look": null,
+          "angle": 129.7655,
+          "move": 0.18072
+        },
+        {
+          "i": 6,
+          "vsParent": {
+            "mean": 28.423,
+            "scene": 30.24,
+            "changedPct": 36.97,
+            "hand": 50.548
+          },
+          "vsPrev": {
+            "mean": 1.816,
+            "scene": 1.979,
+            "changedPct": 0.04,
+            "hand": 1.463
+          },
+          "look": null,
+          "angle": 129.7655,
+          "move": 0.19667
+        },
+        {
+          "i": 7,
+          "vsParent": {
+            "mean": 28.377,
+            "scene": 30.156,
+            "changedPct": 36.11,
+            "hand": 50.524
+          },
+          "vsPrev": {
+            "mean": 1.158,
+            "scene": 1.226,
+            "changedPct": 0.01,
+            "hand": 0.984
+          },
+          "look": null,
+          "angle": 129.7655,
+          "move": 0.20538
+        },
+        {
+          "i": 8,
+          "vsParent": {
+            "mean": 28.377,
+            "scene": 30.174,
+            "changedPct": 35.88,
+            "hand": 50.514
+          },
+          "vsPrev": {
+            "mean": 0.694,
+            "scene": 0.718,
+            "changedPct": 0.0,
+            "hand": 0.601
+          },
+          "look": null,
+          "angle": 129.7655,
+          "move": 0.21014
+        }
+      ]
+    },
+    {
+      "t": 13373,
+      "fromNode": "hit6",
+      "toNode": "o4",
+      "checks": [],
+      "saved": {
+        "Fire": -20,
+        "PortalCooldown": 0,
+        "HurtTime": 0
+      },
+      "changes": [
+        {
+          "i": 0,
+          "vsParent": {
+            "mean": 8.666,
+            "scene": 8.927,
+            "changedPct": 57.27,
+            "hand": 8.649
+          },
+          "vsPrev": null,
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 1,
+          "vsParent": {
+            "mean": 5.64,
+            "scene": 6.6,
+            "changedPct": 15.06,
+            "hand": 3.26
+          },
+          "vsPrev": {
+            "mean": 9.14,
+            "scene": 9.205,
+            "changedPct": 67.99,
+            "hand": 8.76
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 2,
+          "vsParent": {
+            "mean": 6.816,
+            "scene": 8.676,
+            "changedPct": 18.38,
+            "hand": 3.425
+          },
+          "vsPrev": {
+            "mean": 5.529,
+            "scene": 6.869,
+            "changedPct": 9.12,
+            "hand": 3.035
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 3,
+          "vsParent": {
+            "mean": 5.495,
+            "scene": 6.7,
+            "changedPct": 11.31,
+            "hand": 3.782
+          },
+          "vsPrev": {
+            "mean": 6.273,
+            "scene": 7.692,
+            "changedPct": 13.54,
+            "hand": 4.005
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 4,
+          "vsParent": {
+            "mean": 4.979,
+            "scene": 6.105,
+            "changedPct": 9.12,
+            "hand": 3.23
+          },
+          "vsPrev": {
+            "mean": 4.984,
+            "scene": 6.226,
+            "changedPct": 10.37,
+            "hand": 3.45
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 5,
+          "vsParent": {
+            "mean": 4.376,
+            "scene": 5.673,
+            "changedPct": 7.94,
+            "hand": 2.314
+          },
+          "vsPrev": {
+            "mean": 3.958,
+            "scene": 5.189,
+            "changedPct": 7.0,
+            "hand": 2.319
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 6,
+          "vsParent": {
+            "mean": 3.523,
+            "scene": 4.8,
+            "changedPct": 6.41,
+            "hand": 1.482
+          },
+          "vsPrev": {
+            "mean": 2.963,
+            "scene": 4.058,
+            "changedPct": 4.62,
+            "hand": 1.398
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 7,
+          "vsParent": {
+            "mean": 2.727,
+            "scene": 3.782,
+            "changedPct": 4.63,
+            "hand": 1.01
+          },
+          "vsPrev": {
+            "mean": 1.963,
+            "scene": 2.798,
+            "changedPct": 2.55,
+            "hand": 0.814
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 8,
+          "vsParent": {
+            "mean": 2.198,
+            "scene": 3.052,
+            "changedPct": 4.19,
+            "hand": 0.779
+          },
+          "vsPrev": {
+            "mean": 1.333,
+            "scene": 1.952,
+            "changedPct": 1.89,
+            "hand": 0.506
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        }
+      ]
+    },
+    {
+      "t": 17989,
+      "fromNode": "o4",
+      "toNode": "o5",
+      "checks": [],
+      "saved": {
+        "Fire": -20,
+        "PortalCooldown": 0,
+        "HurtTime": 0
+      },
+      "changes": [
+        {
+          "i": 0,
+          "vsParent": {
+            "mean": 81.978,
+            "scene": 81.134,
+            "changedPct": 99.99,
+            "hand": 70.617
+          },
+          "vsPrev": null,
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 1,
+          "vsParent": {
+            "mean": 30.308,
+            "scene": 28.723,
+            "changedPct": 57.22,
+            "hand": 60.089
+          },
+          "vsPrev": {
+            "mean": 95.845,
+            "scene": 92.805,
+            "changedPct": 99.99,
+            "hand": 102.147
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 2,
+          "vsParent": {
+            "mean": 28.865,
+            "scene": 26.272,
+            "changedPct": 63.05,
+            "hand": 57.547
+          },
+          "vsPrev": {
+            "mean": 17.263,
+            "scene": 19.052,
+            "changedPct": 50.9,
+            "hand": 12.856
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 3,
+          "vsParent": {
+            "mean": 26.612,
+            "scene": 23.934,
+            "changedPct": 53.7,
+            "hand": 56.823
+          },
+          "vsPrev": {
+            "mean": 15.903,
+            "scene": 17.9,
+            "changedPct": 46.32,
+            "hand": 12.787
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 4,
+          "vsParent": {
+            "mean": 31.119,
+            "scene": 30.118,
+            "changedPct": 63.19,
+            "hand": 58.996
+          },
+          "vsPrev": {
+            "mean": 20.806,
+            "scene": 24.922,
+            "changedPct": 62.76,
+            "hand": 12.966
+          },
+          "look": [
+            -170.1454048947016,
+            -19.78777943104094
+          ],
+          "angle": 53.0805,
+          "move": 0.0
+        },
+        {
+          "i": 5,
+          "vsParent": {
+            "mean": 30.85,
+            "scene": 29.81,
+            "changedPct": 63.33,
+            "hand": 57.356
+          },
+          "vsPrev": {
+            "mean": 9.991,
+            "scene": 12.202,
+            "changedPct": 28.36,
+            "hand": 7.727
+          },
+          "look": null,
+          "angle": 53.0805,
+          "move": 0.0
+        },
+        {
+          "i": 6,
+          "vsParent": {
+            "mean": 28.131,
+            "scene": 31.103,
+            "changedPct": 62.77,
+            "hand": 36.362
+          },
+          "vsPrev": {
+            "mean": 19.974,
+            "scene": 21.653,
+            "changedPct": 47.95,
+            "hand": 30.129
+          },
+          "look": [
+            -156.67394726350776,
+            -19.05062204619347
+          ],
+          "angle": 65.8148,
+          "move": 0.0
+        },
+        {
+          "i": 7,
+          "vsParent": {
+            "mean": 27.18,
+            "scene": 31.318,
+            "changedPct": 62.64,
+            "hand": 29.074
+          },
+          "vsPrev": {
+            "mean": 6.441,
+            "scene": 6.569,
+            "changedPct": 11.05,
+            "hand": 13.204
+          },
+          "look": null,
+          "angle": 65.8148,
+          "move": 0.0
+        },
+        {
+          "i": 8,
+          "vsParent": {
+            "mean": 29.885,
+            "scene": 26.274,
+            "changedPct": 58.85,
+            "hand": 69.879
+          },
+          "vsPrev": {
+            "mean": 29.605,
+            "scene": 27.29,
+            "changedPct": 60.11,
+            "hand": 60.461
+          },
+          "look": [
+            153,
+            12
+          ],
+          "angle": 28.733,
+          "move": 0.43128
+        }
+      ]
+    },
+    {
+      "t": 18558,
+      "fromNode": "o5",
+      "toNode": "portal",
+      "checks": [],
+      "saved": {
+        "Fire": -20,
+        "PortalCooldown": 0,
+        "HurtTime": 0
+      },
+      "changes": [
+        {
+          "i": 0,
+          "vsParent": {
+            "mean": 50.382,
+            "scene": 49.307,
+            "changedPct": 99.52,
+            "hand": 66.194
+          },
+          "vsPrev": null,
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 1,
+          "vsParent": {
+            "mean": 29.854,
+            "scene": 20.671,
+            "changedPct": 60.88,
+            "hand": 70.41
+          },
+          "vsPrev": {
+            "mean": 51.889,
+            "scene": 52.664,
+            "changedPct": 99.98,
+            "hand": 52.05
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 2,
+          "vsParent": {
+            "mean": 30.939,
+            "scene": 24.68,
+            "changedPct": 57.52,
+            "hand": 70.702
+          },
+          "vsPrev": {
+            "mean": 20.482,
+            "scene": 25.006,
+            "changedPct": 64.12,
+            "hand": 15.672
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 3,
+          "vsParent": {
+            "mean": 26.881,
+            "scene": 19.815,
+            "changedPct": 54.04,
+            "hand": 56.051
+          },
+          "vsPrev": {
+            "mean": 23.721,
+            "scene": 24.482,
+            "changedPct": 61.72,
+            "hand": 33.22
+          },
+          "look": [
+            12.801291441485308,
+            0.8535425450421147
+          ],
+          "angle": 100.225,
+          "move": 0.0
+        },
+        {
+          "i": 4,
+          "vsParent": {
+            "mean": 26.764,
+            "scene": 18.988,
+            "changedPct": 49.05,
+            "hand": 58.273
+          },
+          "vsPrev": {
+            "mean": 14.99,
+            "scene": 13.641,
+            "changedPct": 38.48,
+            "hand": 23.101
+          },
+          "look": null,
+          "angle": 100.225,
+          "move": 0.0
+        },
+        {
+          "i": 5,
+          "vsParent": {
+            "mean": 26.853,
+            "scene": 18.969,
+            "changedPct": 47.99,
+            "hand": 59.722
+          },
+          "vsPrev": {
+            "mean": 10.391,
+            "scene": 10.609,
+            "changedPct": 23.45,
+            "hand": 13.388
+          },
+          "look": null,
+          "angle": 100.225,
+          "move": 0.0
+        },
+        {
+          "i": 6,
+          "vsParent": {
+            "mean": 26.908,
+            "scene": 18.83,
+            "changedPct": 47.24,
+            "hand": 60.272
+          },
+          "vsPrev": {
+            "mean": 6.357,
+            "scene": 6.746,
+            "changedPct": 11.42,
+            "hand": 7.5
+          },
+          "look": null,
+          "angle": 100.225,
+          "move": 0.0
+        },
+        {
+          "i": 7,
+          "vsParent": {
+            "mean": 26.944,
+            "scene": 18.961,
+            "changedPct": 47.46,
+            "hand": 60.319
+          },
+          "vsPrev": {
+            "mean": 3.774,
+            "scene": 4.059,
+            "changedPct": 4.88,
+            "hand": 3.957
+          },
+          "look": null,
+          "angle": 100.225,
+          "move": 0.0
+        },
+        {
+          "i": 8,
+          "vsParent": {
+            "mean": 26.968,
+            "scene": 19.038,
+            "changedPct": 47.5,
+            "hand": 60.433
+          },
+          "vsPrev": {
+            "mean": 2.183,
+            "scene": 2.425,
+            "changedPct": 1.46,
+            "hand": 2.086
+          },
+          "look": null,
+          "angle": 100.225,
+          "move": 0.0
+        }
+      ]
+    },
+    {
+      "t": 22329,
+      "fromNode": "portal",
+      "toNode": "six-ready",
+      "checks": [],
+      "saved": {
+        "Fire": -20,
+        "PortalCooldown": 0,
+        "HurtTime": 0
+      },
+      "changes": [
+        {
+          "i": 0,
+          "vsParent": {
+            "mean": 39.948,
+            "scene": 38.547,
+            "changedPct": 96.69,
+            "hand": 47.266
+          },
+          "vsPrev": null,
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 1,
+          "vsParent": {
+            "mean": 46.575,
+            "scene": 47.591,
+            "changedPct": 73.62,
+            "hand": 55.21
+          },
+          "vsPrev": {
+            "mean": 20.905,
+            "scene": 20.897,
+            "changedPct": 100.0,
+            "hand": 23.039
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 2,
+          "vsParent": {
+            "mean": 41.198,
+            "scene": 41.356,
+            "changedPct": 73.14,
+            "hand": 53.364
+          },
+          "vsPrev": {
+            "mean": 16.859,
+            "scene": 19.712,
+            "changedPct": 25.93,
+            "hand": 11.897
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 3,
+          "vsParent": {
+            "mean": 46.188,
+            "scene": 40.486,
+            "changedPct": 87.47,
+            "hand": 59.528
+          },
+          "vsPrev": {
+            "mean": 51.623,
+            "scene": 44.486,
+            "changedPct": 99.35,
+            "hand": 74.461
+          },
+          "look": [
+            180,
+            12
+          ],
+          "angle": 127.0096,
+          "move": 0.098
+        },
+        {
+          "i": 4,
+          "vsParent": {
+            "mean": 45.914,
+            "scene": 40.549,
+            "changedPct": 86.76,
+            "hand": 57.38
+          },
+          "vsPrev": {
+            "mean": 13.279,
+            "scene": 9.72,
+            "changedPct": 18.59,
+            "hand": 32.077
+          },
+          "look": null,
+          "angle": 127.0096,
+          "move": 0.24951
+        },
+        {
+          "i": 5,
+          "vsParent": {
+            "mean": 45.638,
+            "scene": 40.59,
+            "changedPct": 86.0,
+            "hand": 55.197
+          },
+          "vsPrev": {
+            "mean": 10.306,
+            "scene": 6.979,
+            "changedPct": 8.72,
+            "hand": 25.408
+          },
+          "look": null,
+          "angle": 127.0096,
+          "move": 0.43023
+        },
+        {
+          "i": 6,
+          "vsParent": {
+            "mean": 45.347,
+            "scene": 40.758,
+            "changedPct": 86.44,
+            "hand": 52.401
+          },
+          "vsPrev": {
+            "mean": 8.661,
+            "scene": 4.811,
+            "changedPct": 3.38,
+            "hand": 22.792
+          },
+          "look": null,
+          "angle": 127.0096,
+          "move": 0.62691
+        },
+        {
+          "i": 7,
+          "vsParent": {
+            "mean": 45.408,
+            "scene": 40.722,
+            "changedPct": 86.3,
+            "hand": 51.607
+          },
+          "vsPrev": {
+            "mean": 8.28,
+            "scene": 4.981,
+            "changedPct": 4.21,
+            "hand": 19.698
+          },
+          "look": null,
+          "angle": 127.0096,
+          "move": 0.83229
+        },
+        {
+          "i": 8,
+          "vsParent": {
+            "mean": 45.731,
+            "scene": 40.847,
+            "changedPct": 86.94,
+            "hand": 52.834
+          },
+          "vsPrev": {
+            "mean": 8.36,
+            "scene": 4.994,
+            "changedPct": 3.48,
+            "hand": 19.596
+          },
+          "look": null,
+          "angle": 127.0096,
+          "move": 1.04243
+        }
+      ]
+    },
+    {
+      "t": 24759,
+      "fromNode": "six-ready",
+      "toNode": "hide",
+      "checks": [],
+      "saved": {
+        "Fire": -20,
+        "PortalCooldown": 0,
+        "HurtTime": 0
+      },
+      "changes": [
+        {
+          "i": 0,
+          "vsParent": {
+            "mean": 39.875,
+            "scene": 29.412,
+            "changedPct": 69.14,
+            "hand": 46.328
+          },
+          "vsPrev": null,
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 1,
+          "vsParent": {
+            "mean": 35.178,
+            "scene": 32.122,
+            "changedPct": 62.62,
+            "hand": 45.99
+          },
+          "vsPrev": {
+            "mean": 52.056,
+            "scene": 49.02,
+            "changedPct": 93.4,
+            "hand": 59.883
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 2,
+          "vsParent": {
+            "mean": 30.989,
+            "scene": 27.313,
+            "changedPct": 57.73,
+            "hand": 38.09
+          },
+          "vsPrev": {
+            "mean": 32.356,
+            "scene": 32.064,
+            "changedPct": 64.13,
+            "hand": 34.761
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 3,
+          "vsParent": {
+            "mean": 38.782,
+            "scene": 31.554,
+            "changedPct": 58.52,
+            "hand": 40.247
+          },
+          "vsPrev": {
+            "mean": 40.397,
+            "scene": 35.576,
+            "changedPct": 61.12,
+            "hand": 45.029
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 4,
+          "vsParent": {
+            "mean": 38.689,
+            "scene": 31.47,
+            "changedPct": 58.27,
+            "hand": 39.868
+          },
+          "vsPrev": {
+            "mean": 4.932,
+            "scene": 4.261,
+            "changedPct": 0.51,
+            "hand": 6.401
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 5,
+          "vsParent": {
+            "mean": 38.686,
+            "scene": 31.379,
+            "changedPct": 57.88,
+            "hand": 40.757
+          },
+          "vsPrev": {
+            "mean": 5.067,
+            "scene": 4.513,
+            "changedPct": 0.37,
+            "hand": 6.517
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 6,
+          "vsParent": {
+            "mean": 38.486,
+            "scene": 31.006,
+            "changedPct": 57.94,
+            "hand": 40.874
+          },
+          "vsPrev": {
+            "mean": 3.711,
+            "scene": 3.562,
+            "changedPct": 0.02,
+            "hand": 4.045
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 7,
+          "vsParent": {
+            "mean": 38.091,
+            "scene": 30.485,
+            "changedPct": 58.49,
+            "hand": 40.707
+          },
+          "vsPrev": {
+            "mean": 2.186,
+            "scene": 2.061,
+            "changedPct": 0.02,
+            "hand": 2.122
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 8,
+          "vsParent": {
+            "mean": 38.065,
+            "scene": 30.397,
+            "changedPct": 59.4,
+            "hand": 40.729
+          },
+          "vsPrev": {
+            "mean": 1.158,
+            "scene": 1.14,
+            "changedPct": 0.01,
+            "hand": 1.143
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        }
+      ]
+    },
+    {
+      "t": 24920,
+      "fromNode": "hide",
+      "toNode": "clear",
+      "checks": [],
+      "saved": {
+        "Fire": -20,
+        "PortalCooldown": 0,
+        "HurtTime": 0
+      },
+      "changes": [
+        {
+          "i": 0,
+          "vsParent": {
+            "mean": 16.491,
+            "scene": 14.423,
+            "changedPct": 6.76,
+            "hand": 17.965
+          },
+          "vsPrev": null,
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 1,
+          "vsParent": {
+            "mean": 22.052,
+            "scene": 23.911,
+            "changedPct": 63.34,
+            "hand": 22.44
+          },
+          "vsPrev": {
+            "mean": 22.804,
+            "scene": 20.768,
+            "changedPct": 67.63,
+            "hand": 24.712
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 2,
+          "vsParent": {
+            "mean": 15.594,
+            "scene": 13.529,
+            "changedPct": 30.06,
+            "hand": 21.412
+          },
+          "vsPrev": {
+            "mean": 10.061,
+            "scene": 13.551,
+            "changedPct": 35.43,
+            "hand": 6.142
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 3,
+          "vsParent": {
+            "mean": 10.562,
+            "scene": 8.525,
+            "changedPct": 17.04,
+            "hand": 16.528
+          },
+          "vsPrev": {
+            "mean": 7.495,
+            "scene": 6.94,
+            "changedPct": 13.65,
+            "hand": 8.045
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 4,
+          "vsParent": {
+            "mean": 7.192,
+            "scene": 5.1,
+            "changedPct": 9.26,
+            "hand": 13.06
+          },
+          "vsPrev": {
+            "mean": 5.492,
+            "scene": 4.748,
+            "changedPct": 7.82,
+            "hand": 6.509
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 5,
+          "vsParent": {
+            "mean": 4.631,
+            "scene": 2.821,
+            "changedPct": 4.86,
+            "hand": 9.982
+          },
+          "vsPrev": {
+            "mean": 3.405,
+            "scene": 2.724,
+            "changedPct": 4.56,
+            "hand": 4.71
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 6,
+          "vsParent": {
+            "mean": 3.082,
+            "scene": 1.604,
+            "changedPct": 2.71,
+            "hand": 8.088
+          },
+          "vsPrev": {
+            "mean": 2.97,
+            "scene": 1.357,
+            "changedPct": 2.26,
+            "hand": 9.853
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 7,
+          "vsParent": {
+            "mean": 2.601,
+            "scene": 1.007,
+            "changedPct": 1.73,
+            "hand": 9.188
+          },
+          "vsPrev": {
+            "mean": 1.636,
+            "scene": 0.67,
+            "changedPct": 1.1,
+            "hand": 5.742
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        },
+        {
+          "i": 8,
+          "vsParent": {
+            "mean": 2.258,
+            "scene": 0.73,
+            "changedPct": 1.23,
+            "hand": 8.872
+          },
+          "vsPrev": {
+            "mean": 0.459,
+            "scene": 0.338,
+            "changedPct": 0.59,
+            "hand": 0.571
+          },
+          "look": null,
+          "angle": 0.0,
+          "move": 0.0
+        }
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "requests": 12,
+      "errors": [],
+      "peakError": null,
+      "first": {
+        "look": {
+          "localInput": 8,
+          "inputTick": 8,
+          "frame": 9,
+          "hand": "air",
+          "resultHand": "air",
+          "input": {
+            "t": 8,
+            "look": [
+              -118,
+              12
+            ],
+            "ops": [
+              [
+                "hold",
+                "key.forward",
+                true
+              ],
+              [
+                "hold",
+                "key.sprint",
+                true
+              ]
+            ]
+          },
+          "priorTarget": {
+            "type": "MISS",
+            "point": [
+              169.5,
+              70.62000000476837,
+              -134.0
+            ]
+          },
+          "targetAfter": {
+            "type": "BLOCK",
+            "point": [
+              173.125,
+              69.77463808879881,
+              -140.4273376948489
+            ],
+            "pos": [
+              173,
+              69,
+              -141
+            ],
+            "block": "grass",
+            "face": "WEST"
+          },
+          "feet": [
+            169.5,
+            69.0,
+            -138.5
+          ],
+          "resultFeet": [
+            169.61248893544865,
+            69.0,
+            -138.5598080455446
+          ],
+          "requestedOrPrior": [
+            -118,
+            12
+          ],
+          "camera": null,
+          "error": null,
+          "ground": [
+            true,
+            true
+          ]
+        },
+        "attack": {
+          "localInput": 58,
+          "inputTick": 58,
+          "frame": 59,
+          "hand": "air",
+          "resultHand": "air",
+          "input": {
+            "t": 58,
+            "ops": [
+              [
+                "hold",
+                "key.attack",
+                true
+              ]
+            ]
+          },
+          "priorTarget": {
+            "type": "BLOCK",
+            "point": [
+              175.50747018486936,
+              69.62000000476837,
+              -143.0
+            ],
+            "pos": [
+              175,
+              69,
+              -144
+            ],
+            "block": "spruce_leaves",
+            "face": "SOUTH"
+          },
+          "targetAfter": {
+            "type": "BLOCK",
+            "point": [
+              175.50747018486936,
+              69.62000000476837,
+              -143.0
+            ],
+            "pos": [
+              175,
+              69,
+              -144
+            ],
+            "block": "spruce_leaves",
+            "face": "SOUTH"
+          },
+          "feet": [
+            175.50747018486936,
+            68.0,
+            -142.69999998807907
+          ],
+          "resultFeet": [
+            175.50747018486936,
+            68.0,
+            -142.69999998807907
+          ],
+          "requestedOrPrior": [
+            180.0,
+            0.0
+          ],
+          "camera": null,
+          "error": null,
+          "ground": [
+            true,
+            true
+          ]
+        }
+      },
+      "run": "20261226-143524-085213-line-birth",
+      "base": 0,
+      "node": "logs"
+    },
+    {
+      "requests": 2,
+      "errors": [],
+      "peakError": null,
+      "first": {
+        "look": {
+          "localInput": 0,
+          "inputTick": 676,
+          "frame": 677,
+          "hand": "air",
+          "resultHand": "air",
+          "input": {
+            "look": [
+              90,
+              0
+            ],
+            "t": 0
+          },
+          "priorTarget": {
+            "type": "BLOCK",
+            "point": [
+              176.90448164788504,
+              70.7991189288417,
+              -146.0
+            ],
+            "pos": [
+              176,
+              70,
+              -147
+            ],
+            "block": "spruce_leaves",
+            "face": "SOUTH"
+          },
+          "targetAfter": {
+            "type": "BLOCK",
+            "point": [
+              175.0,
+              69.62000000476837,
+              -144.42314679845222
+            ],
+            "pos": [
+              174,
+              69,
+              -145
+            ],
+            "block": "spruce_leaves",
+            "face": "EAST"
+          },
+          "feet": [
+            175.50747018486936,
+            68.0,
+            -144.42314679845222
+          ],
+          "resultFeet": [
+            175.50747018486936,
+            68.0,
+            -144.42314679845222
+          ],
+          "requestedOrPrior": [
+            90,
+            0
+          ],
+          "camera": null,
+          "error": null,
+          "ground": [
+            false,
+            false
+          ]
+        }
+      },
+      "run": "20261226-143651-452859-line-logs",
+      "base": 676,
+      "node": "bench"
+    },
+    {
+      "requests": 65,
+      "errors": [],
+      "peakError": null,
+      "first": {
+        "look": {
+          "localInput": 2,
+          "inputTick": 804,
+          "frame": 805,
+          "hand": "air",
+          "resultHand": "air",
+          "input": {
+            "t": 2,
+            "look": [
+              -90,
+              12
+            ],
+            "ops": [
+              [
+                "hold",
+                "key.forward",
+                true
+              ]
+            ]
+          },
+          "priorTarget": {
+            "type": "MISS",
+            "point": [
+              193.09114984489918,
+              67.6846224591136,
+              -144.47839152169948
+            ]
+          },
+          "targetAfter": {
+            "type": "MISS",
+            "point": [
+              193.18921583060862,
+              67.6846224591136,
+              -144.45433713807327
+            ]
+          },
+          "feet": [
+            188.68950376726627,
+            67.0,
+            -144.45433713807327
+          ],
+          "resultFeet": [
+            188.78750377063395,
+            67.0,
+            -144.45433713807327
+          ],
+          "requestedOrPrior": [
+            -90,
+            12
+          ],
+          "camera": null,
+          "error": null,
+          "ground": [
+            true,
+            true
+          ]
+        },
+        "attack": {
+          "localInput": 14,
+          "inputTick": 816,
+          "frame": 817,
+          "hand": "air",
+          "resultHand": "air",
+          "input": {
+            "t": 14,
+            "ops": [
+              [
+                "hold",
+                "key.attack",
+                true
+              ]
+            ]
+          },
+          "priorTarget": {
+            "type": "BLOCK",
+            "point": [
+              189.5466732935798,
+              67.0,
+              -144.45433713807327
+            ],
+            "pos": [
+              189,
+              66,
+              -145
+            ],
+            "block": "grass_block",
+            "face": "UP"
+          },
+          "targetAfter": {
+            "type": "BLOCK",
+            "point": [
+              189.5466732935798,
+              67.0,
+              -144.45433713807327
+            ],
+            "pos": [
+              189,
+              66,
+              -145
+            ],
+            "block": "grass_block",
+            "face": "UP"
+          },
+          "feet": [
+            189.5466732935798,
+            67.0,
+            -144.45433713807327
+          ],
+          "resultFeet": [
+            189.5466732935798,
+            67.0,
+            -144.45433713807327
+          ],
+          "requestedOrPrior": [
+            0.0,
+            90.0
+          ],
+          "camera": null,
+          "error": null,
+          "ground": [
+            true,
+            true
+          ]
+        },
+        "use": {
+          "localInput": 162,
+          "inputTick": 964,
+          "frame": 965,
+          "hand": "crafting_table",
+          "resultHand": "air",
+          "input": {
+            "t": 162,
+            "ops": [
+              [
+                "tap",
+                "key.use"
+              ]
+            ]
+          },
+          "priorTarget": {
+            "type": "BLOCK",
+            "point": [
+              189.5466732935798,
+              63.0,
+              -143.27724330306836
+            ],
+            "pos": [
+              189,
+              62,
+              -144
+            ],
+            "block": "stone",
+            "face": "UP"
+          },
+          "targetAfter": {
+            "type": "BLOCK",
+            "point": [
+              189.5466732935798,
+              63.99470901779954,
+              -144.0
+            ],
+            "pos": [
+              189,
+              63,
+              -144
+            ],
+            "block": "crafting_table",
+            "face": "NORTH"
+          },
+          "feet": [
+            189.5466732935798,
+            63.0,
+            -144.45433713807327
+          ],
+          "resultFeet": [
+            189.5466732935798,
+            63.0,
+            -144.45433713807327
+          ],
+          "requestedOrPrior": [
+            0.0,
+            54.0
+          ],
+          "camera": null,
+          "error": null,
+          "ground": [
+            true,
+            true
+          ]
+        }
+      },
+      "run": "20261226-143815-263422-line-bench",
+      "base": 802,
+      "node": "iron"
+    },
+    {
+      "requests": 4,
+      "errors": [],
+      "peakError": null,
+      "first": {
+        "jump": {
+          "localInput": 2,
+          "inputTick": 3729,
+          "frame": 3730,
+          "hand": "stone_pickaxe",
+          "resultHand": "cobblestone",
+          "input": {
+            "look": [
+              0,
+              90
+            ],
+            "ops": [
+              [
+                "tap",
+                "key.hotbar.2"
+              ],
+              [
+                "tap",
+                "key.jump"
+              ]
+            ],
+            "t": 2,
+            "expect": {
+              "screen": "",
+              "slot": [
+                42,
+                "iron_pickaxe"
+              ],
+              "items": {
+                "bucket": 1
+              }
+            }
+          },
+          "priorTarget": {
+            "type": "BLOCK",
+            "point": [
+              189.30000001192093,
+              63.51456710658673,
+              -144.0
+            ],
+            "pos": [
+              189,
+              63,
+              -144
+            ],
+            "block": "crafting_table",
+            "face": "NORTH"
+          },
+          "targetAfter": {
+            "type": "BLOCK",
+            "point": [
+              189.30000001192093,
+              60.0,
+              -144.30000001192093
+            ],
+            "pos": [
+              189,
+              59,
+              -145
+            ],
+            "block": "stone",
+            "face": "UP"
+          },
+          "feet": [
+            189.30000001192093,
+            60.0,
+            -144.30000001192093
+          ],
+          "resultFeet": [
+            189.30000001192093,
+            60.41999998688698,
+            -144.30000001192093
+          ],
+          "requestedOrPrior": [
+            0,
+            90
+          ],
+          "camera": null,
+          "error": null,
+          "ground": [
+            true,
+            false
+          ]
+        },
+        "look": {
+          "localInput": 2,
+          "inputTick": 3729,
+          "frame": 3730,
+          "hand": "stone_pickaxe",
+          "resultHand": "cobblestone",
+          "input": {
+            "look": [
+              0,
+              90
+            ],
+            "ops": [
+              [
+                "tap",
+                "key.hotbar.2"
+              ],
+              [
+                "tap",
+                "key.jump"
+              ]
+            ],
+            "t": 2,
+            "expect": {
+              "screen": "",
+              "slot": [
+                42,
+                "iron_pickaxe"
+              ],
+              "items": {
+                "bucket": 1
+              }
+            }
+          },
+          "priorTarget": {
+            "type": "BLOCK",
+            "point": [
+              189.30000001192093,
+              63.51456710658673,
+              -144.0
+            ],
+            "pos": [
+              189,
+              63,
+              -144
+            ],
+            "block": "crafting_table",
+            "face": "NORTH"
+          },
+          "targetAfter": {
+            "type": "BLOCK",
+            "point": [
+              189.30000001192093,
+              60.0,
+              -144.30000001192093
+            ],
+            "pos": [
+              189,
+              59,
+              -145
+            ],
+            "block": "stone",
+            "face": "UP"
+          },
+          "feet": [
+            189.30000001192093,
+            60.0,
+            -144.30000001192093
+          ],
+          "resultFeet": [
+            189.30000001192093,
+            60.41999998688698,
+            -144.30000001192093
+          ],
+          "requestedOrPrior": [
+            0,
+            90
+          ],
+          "camera": null,
+          "error": null,
+          "ground": [
+            true,
+            false
+          ]
+        },
+        "use": {
+          "localInput": 7,
+          "inputTick": 3734,
+          "frame": 3735,
+          "hand": "cobblestone",
+          "resultHand": "cobblestone",
+          "input": {
+            "ops": [
+              [
+                "tap",
+                "key.use"
+              ]
+            ],
+            "expect": {
+              "hand": "cobblestone"
+            },
+            "t": 7
+          },
+          "priorTarget": {
+            "type": "BLOCK",
+            "point": [
+              189.30000001192093,
+              60.0,
+              -144.30000001192093
+            ],
+            "pos": [
+              189,
+              59,
+              -145
+            ],
+            "block": "stone",
+            "face": "UP"
+          },
+          "targetAfter": {
+            "type": "BLOCK",
+            "point": [
+              189.30000001192093,
+              61.0,
+              -144.30000001192093
+            ],
+            "pos": [
+              189,
+              60,
+              -145
+            ],
+            "block": "cobblestone",
+            "face": "UP"
+          },
+          "feet": [
+            189.30000001192093,
+            61.24918707874468,
+            -144.30000001192093
+          ],
+          "resultFeet": [
+            189.30000001192093,
+            61.25220334025373,
+            -144.30000001192093
+          ],
+          "requestedOrPrior": [
+            0.0,
+            90.0
+          ],
+          "camera": null,
+          "error": null,
+          "ground": [
+            false,
+            false
+          ]
+        },
+        "attack": {
+          "localInput": 40,
+          "inputTick": 3767,
+          "frame": 3768,
+          "hand": "stone_axe",
+          "resultHand": "stone_axe",
+          "input": {
+            "t": 40,
+            "ops": [
+              [
+                "hold",
+                "key.attack",
+                true
+              ]
+            ]
+          },
+          "priorTarget": {
+            "type": "BLOCK",
+            "point": [
+              189.30000001192093,
+              64.0,
+              -143.91253326977565
+            ],
+            "pos": [
+              189,
+              63,
+              -144
+            ],
+            "block": "crafting_table",
+            "face": "UP"
+          },
+          "targetAfter": {
+            "type": "BLOCK",
+            "point": [
+              189.30000001192093,
+              64.0,
+              -143.91253326977565
+            ],
+            "pos": [
+              189,
+              63,
+              -144
+            ],
+            "block": "crafting_table",
+            "face": "UP"
+          },
+          "feet": [
+            189.30000001192093,
+            63.0,
+            -144.30000001192093
+          ],
+          "resultFeet": [
+            189.30000001192093,
+            63.0,
+            -144.30000001192093
+          ],
+          "requestedOrPrior": [
+            0.0,
+            58.0
+          ],
+          "camera": null,
+          "error": null,
+          "ground": [
+            true,
+            true
+          ]
+        }
+      },
+      "run": "20261226-144002-076515-line-iron",
+      "base": 3727,
+      "node": "surface"
+    },
+    {
+      "requests": 193,
+      "errors": [],
+      "peakError": null,
+      "first": {
+        "jump": {
+          "localInput": 2,
+          "inputTick": 3869,
+          "frame": 3870,
+          "hand": "stone_axe",
+          "resultHand": "stone_axe",
+          "input": {
+            "t": 2,
+            "look": [
+              -133.00443868346403,
+              12
+            ],
+            "ops": [
+              [
+                "hold",
+                "key.forward",
+                true
+              ],
+              [
+                "hold",
+                "key.sprint",
+                true
+              ],
+              [
+                "hold",
+                "key.jump",
+                true
+              ]
+            ]
+          },
+          "priorTarget": {
+            "type": "MISS",
+            "point": [
+              191.22990384697914,
+              67.6846224591136,
+              -148.25607618689537
+            ]
+          },
+          "targetAfter": {
+            "type": "MISS",
+            "point": [
+              192.75862630361715,
+              68.10462244600058,
+              -147.52527620036562
+            ]
+          },
+          "feet": [
+            189.30000001192093,
+            67.0,
+            -144.30000001192093
+          ],
+          "resultFeet": [
+            189.5394433354775,
+            67.41999998688698,
+            -144.52328832585772
+          ],
+          "requestedOrPrior": [
+            -133.00443868346403,
+            12
+          ],
+          "camera": null,
+          "error": null,
+          "ground": [
+            true,
+            false
+          ]
+        },
+        "look": {
+          "localInput": 2,
+          "inputTick": 3869,
+          "frame": 3870,
+          "hand": "stone_axe",
+          "resultHand": "stone_axe",
+          "input": {
+            "t": 2,
+            "look": [
+              -133.00443868346403,
+              12
+            ],
+            "ops": [
+              [
+                "hold",
+                "key.forward",
+                true
+              ],
+              [
+                "hold",
+                "key.sprint",
+                true
+              ],
+              [
+                "hold",
+                "key.jump",
+                true
+              ]
+            ]
+          },
+          "priorTarget": {
+            "type": "MISS",
+            "point": [
+              191.22990384697914,
+              67.6846224591136,
+              -148.25607618689537
+            ]
+          },
+          "targetAfter": {
+            "type": "MISS",
+            "point": [
+              192.75862630361715,
+              68.10462244600058,
+              -147.52527620036562
+            ]
+          },
+          "feet": [
+            189.30000001192093,
+            67.0,
+            -144.30000001192093
+          ],
+          "resultFeet": [
+            189.5394433354775,
+            67.41999998688698,
+            -144.52328832585772
+          ],
+          "requestedOrPrior": [
+            -133.00443868346403,
+            12
+          ],
+          "camera": null,
+          "error": null,
+          "ground": [
+            true,
+            false
+          ]
+        },
+        "attack": {
+          "localInput": 308,
+          "inputTick": 4175,
+          "frame": 4176,
+          "hand": "iron_pickaxe",
+          "resultHand": "iron_pickaxe",
+          "input": {
+            "t": 308,
+            "ops": [
+              [
+                "hold",
+                "key.attack",
+                true
+              ]
+            ],
+            "expect": {
+              "hand": "iron_pickaxe",
+              "target": "cobblestone",
+              "targetPos": [
+                227,
+                69,
+                -218
+              ]
+            }
+          },
+          "priorTarget": {
+            "type": "BLOCK",
+            "point": [
+              227.53901390630548,
+              69.49918954704039,
+              -217.0
+            ],
+            "pos": [
+              227,
+              69,
+              -218
+            ],
+            "block": "cobblestone",
+            "face": "SOUTH"
+          },
+          "targetAfter": {
+            "type": "BLOCK",
+            "point": [
+              227.53901390630548,
+              69.49918954704039,
+              -217.0
+            ],
+            "pos": [
+              227,
+              69,
+              -218
+            ],
+            "block": "cobblestone",
+            "face": "SOUTH"
+          },
+          "feet": [
+            226.72794584098256,
+            68.0,
+            -214.64753244102315
+          ],
+          "resultFeet": [
+            226.72794584098256,
+            68.0,
+            -214.64753244102315
+          ],
+          "requestedOrPrior": [
+            -160.98097,
+            2.7809083
+          ],
+          "camera": null,
+          "error": null,
+          "ground": [
+            true,
+            true
+          ]
+        },
+        "use": {
+          "localInput": 700,
+          "inputTick": 4567,
+          "frame": 4568,
+          "hand": "stone_axe",
+          "resultHand": "stone_axe",
+          "input": {
+            "t": 700,
+            "ops": [
+              [
+                "tap",
+                "key.use"
+              ]
+            ],
+            "expect": {
+              "target": "chest",
+              "targetPos": [
+                244,
+                71,
+                -222
+              ]
+            }
+          },
+          "priorTarget": {
+            "type": "BLOCK",
+            "point": [
+              244.8046032767773,
+              71.875,
+              -221.34739431391012
+            ],
+            "pos": [
+              244,
+              71,
+              -222
+            ],
+            "block": "chest",
+            "face": "UP"
+          },
+          "targetAfter": {
+            "type": "BLOCK",
+            "point": [
+              244.8046032767773,
+              71.875,
+              -221.34739431391012
+            ],
+            "pos": [
+              244,
+              71,
+              -222
+            ],
+            "block": "chest",
+            "face": "UP"
+          },
+          "feet": [
+            245.63014419526004,
+            71.0,
+            -220.934131044591
+          ],
+          "resultFeet": [
+            245.63014419526004,
+            71.0,
+            -220.934131044591
+          ],
+          "requestedOrPrior": [
+            116.59736,
+            38.90451
+          ],
+          "camera": null,
+          "error": null,
+          "ground": [
+            true,
+            true
+          ]
+        }
+      },
+      "run": "20261226-144043-300636-line-surface",
+      "base": 3867,
+      "node": "approach"
+    },
+    {
+      "requests": 65,
+      "errors": [],
+      "peakError": null,
+      "first": {
+        "look": {
+          "localInput": 3,
+          "inputTick": 8524,
+          "frame": 8525,
+          "hand": "cobblestone",
+          "resultHand": "cobblestone",
+          "input": {
+            "t": 3,
+            "look": [
+              90,
+              17
+            ],
+            "ops": [
+              [
+                "hold",
+                "key.forward",
+                true
+              ],
+              [
+                "hold",
+                "key.sprint",
+                true
+              ]
+            ]
+          },
+          "priorTarget": {
+            "type": "MISS",
+            "point": [
+              65.77919246082443,
+              59.30463907122612,
+              81.92886813529493
+            ]
+          },
+          "targetAfter": {
+            "type": "MISS",
+            "point": [
+              61.34832568134206,
+              59.30463907122612,
+              77.62540136822226
+            ]
+          },
+          "feet": [
+            65.77919246082443,
+            59.0,
+            77.62540136822226
+          ],
+          "resultFeet": [
+            65.65179244841474,
+            59.0,
+            77.62540136822226
+          ],
+          "requestedOrPrior": [
+            90,
+            17
+          ],
+          "camera": null,
+          "error": null,
+          "ground": [
+            true,
+            true
+          ]
+        },
+        "jump": {
+          "localInput": 42,
+          "inputTick": 8563,
+          "frame": 8564,
+          "hand": "cobblestone",
+          "resultHand": "cobblestone",
+          "input": {
+            "t": 42,
+            "look": [
+              90,
+              17
+            ],
+            "ops": [
+              [
+                "hold",
+                "key.forward",
+                true
+              ],
+              [
+                "hold",
+                "key.jump",
+                true
+              ]
+            ]
+          },
+          "priorTarget": {
+            "type": "MISS",
+            "point": [
+              52.99653324484825,
+              59.30463907122612,
+              77.62540136822226
+            ]
+          },
+          "targetAfter": {
+            "type": "MISS",
+            "point": [
+              52.99653324484825,
+              59.7246390581131,
+              77.62540136822226
+            ]
+          },
+          "feet": [
+            57.30000001192093,
+            59.0,
+            77.62540136822226
+          ],
+          "resultFeet": [
+            57.30000001192093,
+            59.41999998688698,
+            77.62540136822226
+          ],
+          "requestedOrPrior": [
+            90,
+            17
+          ],
+          "camera": null,
+          "error": null,
+          "ground": [
+            true,
+            false
+          ]
+        },
+        "use": {
+          "localInput": 80,
+          "inputTick": 8601,
+          "frame": 8602,
+          "hand": "cobblestone",
+          "resultHand": "cobblestone",
+          "input": {
+            "t": 80,
+            "ops": [
+              [
+                "tap",
+                "key.use"
+              ]
+            ]
+          },
+          "priorTarget": {
+            "type": "BLOCK",
+            "point": [
+              56.0,
+              59.40672079666033,
+              77.62540136822226
+            ],
+            "pos": [
+              56,
+              59,
+              77
+            ],
+            "block": "nether_bricks",
+            "face": "WEST"
+          },
+          "targetAfter": {
+            "type": "BLOCK",
+            "point": [
+              55.841241457141585,
+              60.0,
+              77.62540136822226
+            ],
+            "pos": [
+              55,
+              59,
+              77
+            ],
+            "block": "cobblestone",
+            "face": "UP"
+          },
+          "feet": [
+            55.70477570461376,
+            60.0,
+            77.62540136822226
+          ],
+          "resultFeet": [
+            55.64001833788196,
+            60.0,
+            77.62540136822226
+          ],
+          "requestedOrPrior": [
+            -90.0,
+            81.0
+          ],
+          "camera": null,
+          "error": null,
+          "ground": [
+            true,
+            true
+          ]
+        },
+        "attack": {
+          "localInput": 201,
+          "inputTick": 8722,
+          "frame": 8723,
+          "hand": "stone_axe",
+          "resultHand": "stone_axe",
+          "input": {
+            "t": 201,
+            "ops": [
+              [
+                "tap",
+                "key.attack"
+              ]
+            ]
+          },
+          "priorTarget": {
+            "type": "ENTITY",
+            "point": [
+              47.15960668865149,
+              56.54313151041667,
+              72.21319335450492
+            ],
+            "id": 407,
+            "entity": "blaze"
+          },
+          "targetAfter": {
+            "type": "ENTITY",
+            "point": [
+              47.165985473062605,
+              56.53662109375,
+              72.22153888296877
+            ],
+            "id": 407,
+            "entity": "blaze"
+          },
+          "feet": [
+            48.06407366198331,
+            54.0,
+            73.3965308658673
+          ],
+          "resultFeet": [
+            48.06407366198331,
+            54.0,
+            73.3965308658673
+          ],
+          "requestedOrPrior": [
+            142.61351,
+            -31.790812
+          ],
+          "camera": null,
+          "error": null,
+          "ground": [
+            true,
+            true
+          ]
+        }
+      },
+      "run": "20261226-144944-643845-line-approach",
+      "base": 8521,
+      "node": "rod1"
+    },
+    {
+      "requests": 9,
+      "errors": [],
+      "peakError": null,
+      "first": {
+        "look": {
+          "localInput": 2,
+          "inputTick": 10842,
+          "frame": 10843,
+          "hand": "stone_axe",
+          "resultHand": "nether_bricks",
+          "input": {
+            "t": 2,
+            "ops": [
+              [
+                "tap",
+                "key.hotbar.8"
+              ]
+            ],
+            "look": [
+              177,
+              30
+            ]
+          },
+          "priorTarget": {
+            "type": "MISS",
+            "point": [
+              47.56022711783028,
+              54.62000000476837,
+              73.14565202694074
+            ]
+          },
+          "targetAfter": {
+            "type": "BLOCK",
+            "point": [
+              47.50960669843557,
+              54.0625,
+              67.68129008896388
+            ],
+            "pos": [
+              47,
+              54,
+              67
+            ],
+            "block": "fire",
+            "face": "UP"
+          },
+          "feet": [
+            47.56022711783028,
+            53.0,
+            68.64565202694074
+          ],
+          "resultFeet": [
+            47.56022711783028,
+            53.0,
+            68.64565202694074
+          ],
+          "requestedOrPrior": [
+            177,
+            30
+          ],
+          "camera": null,
+          "error": null,
+          "ground": [
+            true,
+            true
+          ]
+        },
+        "use": {
+          "localInput": 4,
+          "inputTick": 10844,
+          "frame": 10845,
+          "hand": "nether_bricks",
+          "resultHand": "nether_bricks",
+          "input": {
+            "t": 4,
+            "ops": [
+              [
+                "tap",
+                "key.use"
+              ]
+            ]
+          },
+          "priorTarget": {
+            "type": "BLOCK",
+            "point": [
+              47.50960669843557,
+              54.0625,
+              67.68129008896388
+            ],
+            "pos": [
+              47,
+              54,
+              67
+            ],
+            "block": "fire",
+            "face": "UP"
+          },
+          "targetAfter": {
+            "type": "BLOCK",
+            "point": [
+              47.526336132402804,
+              54.24674698230534,
+              68.0
+            ],
+            "pos": [
+              47,
+              54,
+              67
+            ],
+            "block": "nether_bricks",
+            "face": "SOUTH"
+          },
+          "feet": [
+            47.56022711783028,
+            53.0,
+            68.64565202694074
+          ],
+          "resultFeet": [
+            47.56022711783028,
+            53.0,
+            68.64565202694074
+          ],
+          "requestedOrPrior": [
+            177.0,
+            30.0
+          ],
+          "camera": null,
+          "error": null,
+          "ground": [
+            true,
+            true
+          ]
+        },
+        "attack": {
+          "localInput": 16,
+          "inputTick": 10856,
+          "frame": 10857,
+          "hand": "iron_pickaxe",
+          "resultHand": "iron_pickaxe",
+          "input": {
+            "t": 16,
+            "ops": [
+              [
+                "hold",
+                "key.attack",
+                true
+              ]
+            ]
+          },
+          "priorTarget": {
+            "type": "BLOCK",
+            "point": [
+              46.0,
+              55.037965446182895,
+              68.64565202694074
+            ],
+            "pos": [
+              45,
+              55,
+              68
+            ],
+            "block": "nether_bricks",
+            "face": "EAST"
+          },
+          "targetAfter": {
+            "type": "BLOCK",
+            "point": [
+              46.0,
+              55.037965446182895,
+              68.64565202694074
+            ],
+            "pos": [
+              45,
+              55,
+              68
+            ],
+            "block": "nether_bricks",
+            "face": "EAST"
+          },
+          "feet": [
+            47.56022711783028,
+            53.0,
+            68.64565202694074
+          ],
+          "resultFeet": [
+            47.56022711783028,
+            53.0,
+            68.64565202694074
+          ],
+          "requestedOrPrior": [
+            90.0,
+            -15.0
+          ],
+          "camera": null,
+          "error": null,
+          "ground": [
+            true,
+            true
+          ]
+        }
+      },
+      "run": "20261226-145748-982499-line-rod1",
+      "base": 10840,
+      "node": "last-hit"
+    },
+    {
+      "requests": 1,
+      "errors": [],
+      "peakError": null,
+      "first": {
+        "look": {
+          "localInput": 26,
+          "inputTick": 11077,
+          "frame": 11078,
+          "hand": "stone_axe",
+          "resultHand": "stone_axe",
+          "input": {
+            "t": 26,
+            "look": [
+              87.53061927689201,
+              2.7356257762284892
+            ]
+          },
+          "priorTarget": {
+            "type": "ENTITY",
+            "point": [
+              46.60000002384186,
+              54.574168571662405,
+              68.68701296974798
+            ],
+            "id": 225,
+            "entity": "blaze"
+          },
+          "targetAfter": {
+            "type": "ENTITY",
+            "point": [
+              46.60000002384186,
+              54.57407621307723,
+              68.68701296998931
+            ],
+            "id": 225,
+            "entity": "blaze"
+          },
+          "feet": [
+            47.56022711783028,
+            53.0,
+            68.64565202694074
+          ],
+          "resultFeet": [
+            47.56022711783028,
+            53.0,
+            68.64565202694074
+          ],
+          "requestedOrPrior": [
+            87.53061927689201,
+            2.7356257762284892
+          ],
+          "camera": null,
+          "error": null,
+          "ground": [
+            true,
+            true
+          ]
+        },
+        "attack": {
+          "localInput": 28,
+          "inputTick": 11079,
+          "frame": 11080,
+          "hand": "stone_axe",
+          "resultHand": "stone_axe",
+          "input": {
+            "t": 28,
+            "ops": [
+              [
+                "tap",
+                "key.attack"
+              ]
+            ]
+          },
+          "priorTarget": {
+            "type": "ENTITY",
+            "point": [
+              46.60000002384186,
+              54.57407621307723,
+              68.68701296998931
+            ],
+            "id": 225,
+            "entity": "blaze"
+          },
+          "targetAfter": {
+            "type": "ENTITY",
+            "point": [
+              46.60000002384186,
+              54.57407621307723,
+              68.68701296998931
+            ],
+            "id": 225,
+            "entity": "blaze"
+          },
+          "feet": [
+            47.56022711783028,
+            53.0,
+            68.64565202694074
+          ],
+          "resultFeet": [
+            47.56022711783028,
+            53.0,
+            68.64565202694074
+          ],
+          "requestedOrPrior": [
+            87.53062,
+            2.7356257
+          ],
+          "camera": null,
+          "error": null,
+          "ground": [
+            true,
+            true
+          ]
+        }
+      },
+      "run": "20261226-145836-072118-line-last-hit",
+      "base": 11051,
+      "node": "rod2"
+    },
+    {
+      "requests": 48,
+      "errors": [],
+      "peakError": null,
+      "first": {
+        "use": {
+          "localInput": 10,
+          "inputTick": 11115,
+          "frame": 11116,
+          "hand": "bread",
+          "resultHand": "bread",
+          "input": {
+            "t": 10,
+            "ops": [
+              [
+                "hold",
+                "key.use",
+                true
+              ]
+            ]
+          },
+          "priorTarget": {
+            "type": "BLOCK",
+            "point": [
+              46.0,
+              54.54538063024886,
+              68.71285744674968
+            ],
+            "pos": [
+              45,
+              54,
+              68
+            ],
+            "block": "nether_bricks",
+            "face": "EAST"
+          },
+          "targetAfter": {
+            "type": "BLOCK",
+            "point": [
+              46.0,
+              54.54538063024886,
+              68.71285744674968
+            ],
+            "pos": [
+              45,
+              54,
+              68
+            ],
+            "block": "nether_bricks",
+            "face": "EAST"
+          },
+          "feet": [
+            47.56022711783028,
+            53.0,
+            68.64565202694074
+          ],
+          "resultFeet": [
+            47.56022711783028,
+            53.0,
+            68.64565202694074
+          ],
+          "requestedOrPrior": [
+            87.53062,
+            2.7356257
+          ],
+          "camera": null,
+          "error": null,
+          "ground": [
+            true,
+            true
+          ]
+        },
+        "look": {
+          "localInput": 100,
+          "inputTick": 11205,
+          "frame": 11206,
+          "hand": "stone_axe",
+          "resultHand": "nether_bricks",
+          "input": {
+            "t": 100,
+            "ops": [
+              [
+                "tap",
+                "key.hotbar.8"
+              ]
+            ],
+            "look": [
+              117.59320978898876,
+              14.933659492935435
+            ]
+          },
+          "priorTarget": {
+            "type": "BLOCK",
+            "point": [
+              46.0,
+              54.54538063024886,
+              68.69395525638978
+            ],
+            "pos": [
+              45,
+              54,
+              68
+            ],
+            "block": "nether_bricks",
+            "face": "EAST"
+          },
+          "targetAfter": {
+            "type": "BLOCK",
+            "point": [
+              45.49951246859124,
+              54.0,
+              67.54979311263287
+            ],
+            "pos": [
+              45,
+              53,
+              67
+            ],
+            "block": "nether_bricks",
+            "face": "UP"
+          },
+          "feet": [
+            47.56022711783028,
+            53.0,
+            68.62674983658084
+          ],
+          "resultFeet": [
+            47.56022711783028,
+            53.0,
+            68.62674983658084
+          ],
+          "requestedOrPrior": [
+            117.59320978898876,
+            14.933659492935435
+          ],
+          "camera": null,
+          "error": null,
+          "ground": [
+            true,
+            true
+          ]
+        },
+        "attack": {
+          "localInput": 773,
+          "inputTick": 11878,
+          "frame": 11879,
+          "hand": "iron_pickaxe",
+          "resultHand": "iron_pickaxe",
+          "input": {
+            "t": 773,
+            "ops": [
+              [
+                "hold",
+                "key.attack",
+                true
+              ]
+            ]
+          },
+          "priorTarget": {
+            "type": "BLOCK",
+            "point": [
+              47.56022711783028,
+              53.0,
+              68.62674983658084
+            ],
+            "pos": [
+              47,
+              52,
+              68
+            ],
+            "block": "nether_bricks",
+            "face": "UP"
+          },
+          "targetAfter": {
+            "type": "BLOCK",
+            "point": [
+              47.56022711783028,
+              53.0,
+              68.62674983658084
+            ],
+            "pos": [
+              47,
+              52,
+              68
+            ],
+            "block": "nether_bricks",
+            "face": "UP"
+          },
+          "feet": [
+            47.56022711783028,
+            53.0,
+            68.62674983658084
+          ],
+          "resultFeet": [
+            47.56022711783028,
+            53.0,
+            68.62674983658084
+          ],
+          "requestedOrPrior": [
+            0.0,
+            90.0
+          ],
+          "camera": null,
+          "error": null,
+          "ground": [
+            true,
+            true
+          ]
+        }
+      },
+      "run": "20261226-145916-298250-line-rod2",
+      "base": 11105,
+      "node": "rod4"
+    },
+    {
+      "requests": 8,
+      "errors": [],
+      "peakError": null,
+      "first": {
+        "look": {
+          "localInput": 2,
+          "inputTick": 12962,
+          "frame": 12963,
+          "hand": "stone_axe",
+          "resultHand": "iron_pickaxe",
+          "input": {
+            "t": 2,
+            "ops": [
+              [
+                "tap",
+                "key.hotbar.7"
+              ]
+            ],
+            "look": [
+              180,
+              0
+            ]
+          },
+          "priorTarget": {
+            "type": "BLOCK",
+            "point": [
+              43.0,
+              51.62000000476837,
+              70.56929612798983
+            ],
+            "pos": [
+              42,
+              51,
+              70
+            ],
+            "block": "nether_bricks",
+            "face": "EAST"
+          },
+          "targetAfter": {
+            "type": "BLOCK",
+            "point": [
+              45.44283048560743,
+              51.62000000476837,
+              70.0
+            ],
+            "pos": [
+              45,
+              51,
+              69
+            ],
+            "block": "nether_bricks",
+            "face": "SOUTH"
+          },
+          "feet": [
+            45.44283048560743,
+            50.0,
+            70.56929612798983
+          ],
+          "resultFeet": [
+            45.44283048560743,
+            50.0,
+            70.56929612798983
+          ],
+          "requestedOrPrior": [
+            180,
+            0
+          ],
+          "camera": null,
+          "error": null,
+          "ground": [
+            true,
+            true
+          ]
+        },
+        "attack": {
+          "localInput": 4,
+          "inputTick": 12964,
+          "frame": 12965,
+          "hand": "iron_pickaxe",
+          "resultHand": "iron_pickaxe",
+          "input": {
+            "t": 4,
+            "ops": [
+              [
+                "hold",
+                "key.attack",
+                true
+              ]
+            ]
+          },
+          "priorTarget": {
+            "type": "BLOCK",
+            "point": [
+              45.44283048560743,
+              51.62000000476837,
+              70.0
+            ],
+            "pos": [
+              45,
+              51,
+              69
+            ],
+            "block": "nether_bricks",
+            "face": "SOUTH"
+          },
+          "targetAfter": {
+            "type": "BLOCK",
+            "point": [
+              45.44283048560743,
+              51.62000000476837,
+              70.0
+            ],
+            "pos": [
+              45,
+              51,
+              69
+            ],
+            "block": "nether_bricks",
+            "face": "SOUTH"
+          },
+          "feet": [
+            45.44283048560743,
+            50.0,
+            70.56929612798983
+          ],
+          "resultFeet": [
+            45.44283048560743,
+            50.0,
+            70.56929612798983
+          ],
+          "requestedOrPrior": [
+            180.0,
+            0.0
+          ],
+          "camera": null,
+          "error": null,
+          "ground": [
+            true,
+            true
+          ]
+        }
+      },
+      "run": "20261226-150227-013297-line-rod4",
+      "base": 12960,
+      "node": "hit5"
+    },
+    {
+      "requests": 10,
+      "errors": [],
+      "peakError": null,
+      "first": {
+        "look": {
+          "localInput": 2,
+          "inputTick": 13119,
+          "frame": 13120,
+          "hand": "stone_axe",
+          "resultHand": "iron_pickaxe",
+          "input": {
+            "t": 2,
+            "ops": [
+              [
+                "tap",
+                "key.hotbar.7"
+              ],
+              [
+                "hold",
+                "key.forward",
+                true
+              ]
+            ],
+            "look": [
+              -90,
+              12
+            ]
+          },
+          "priorTarget": {
+            "type": "BLOCK",
+            "point": [
+              44.0,
+              51.542454694847066,
+              74.21641503566515
+            ],
+            "pos": [
+              43,
+              51,
+              74
+            ],
+            "block": "nether_bricks",
+            "face": "EAST"
+          },
+          "targetAfter": {
+            "type": "BLOCK",
+            "point": [
+              47.0,
+              51.309921931209736,
+              71.64204720549995
+            ],
+            "pos": [
+              47,
+              51,
+              71
+            ],
+            "block": "nether_bricks",
+            "face": "WEST"
+          },
+          "feet": [
+            45.44283048560743,
+            50.0,
+            71.64204720549995
+          ],
+          "resultFeet": [
+            45.54083048897509,
+            50.0,
+            71.64204720549995
+          ],
+          "requestedOrPrior": [
+            -90,
+            12
+          ],
+          "camera": null,
+          "error": null,
+          "ground": [
+            true,
+            true
+          ]
+        },
+        "attack": {
+          "localInput": 11,
+          "inputTick": 13128,
+          "frame": 13129,
+          "hand": "iron_pickaxe",
+          "resultHand": "iron_pickaxe",
+          "input": {
+            "t": 11,
+            "ops": [
+              [
+                "hold",
+                "key.attack",
+                true
+              ]
+            ]
+          },
+          "priorTarget": {
+            "type": "BLOCK",
+            "point": [
+              47.0,
+              51.62000000476837,
+              71.64204720549995
+            ],
+            "pos": [
+              47,
+              51,
+              71
+            ],
+            "block": "nether_bricks",
+            "face": "WEST"
+          },
+          "targetAfter": {
+            "type": "BLOCK",
+            "point": [
+              47.0,
+              51.62000000476837,
+              71.64204720549995
+            ],
+            "pos": [
+              47,
+              51,
+              71
+            ],
+            "block": "nether_bricks",
+            "face": "WEST"
+          },
+          "feet": [
+            45.65297047025321,
+            50.0,
+            71.64204720549995
+          ],
+          "resultFeet": [
+            45.65297047025321,
+            50.0,
+            71.64204720549995
+          ],
+          "requestedOrPrior": [
+            -90.0,
+            0.0
+          ],
+          "camera": null,
+          "error": null,
+          "ground": [
+            true,
+            true
+          ]
+        },
+        "use": {
+          "localInput": 109,
+          "inputTick": 13226,
+          "frame": 13227,
+          "hand": "apple",
+          "resultHand": "apple",
+          "input": {
+            "t": 109,
+            "ops": [
+              [
+                "hold",
+                "key.use",
+                true
+              ]
+            ]
+          },
+          "priorTarget": {
+            "type": "BLOCK",
+            "point": [
+              45.13172459795313,
+              51.532081779581716,
+              73.0
+            ],
+            "pos": [
+              45,
+              51,
+              73
+            ],
+            "block": "nether_bricks",
+            "face": "NORTH"
+          },
+          "targetAfter": {
+            "type": "BLOCK",
+            "point": [
+              45.13172459795313,
+              51.532081779581716,
+              73.0
+            ],
+            "pos": [
+              45,
+              51,
+              73
+            ],
+            "block": "nether_bricks",
+            "face": "NORTH"
+          },
+          "feet": [
+            45.30000001192093,
+            50.0,
+            72.6220568629738
+          ],
+          "resultFeet": [
+            45.30000001192093,
+            50.0,
+            72.6220568629738
+          ],
+          "requestedOrPrior": [
+            24.0,
+            12.0
+          ],
+          "camera": null,
+          "error": null,
+          "ground": [
+            true,
+            true
+          ]
+        }
+      },
+      "run": "20261226-150458-232263-line-hit5",
+      "base": 13117,
+      "node": "hit6"
+    },
+    {
+      "requests": 48,
+      "errors": [],
+      "peakError": null,
+      "first": {
+        "look": {
+          "localInput": 30,
+          "inputTick": 13403,
+          "frame": 13404,
+          "hand": "stone_axe",
+          "resultHand": "stone_axe",
+          "input": {
+            "t": 30,
+            "look": [
+              -95.93046709125753,
+              1.1692242636649368
+            ]
+          },
+          "priorTarget": {
+            "type": "ENTITY",
+            "point": [
+              47.39999997615814,
+              51.55502572867354,
+              71.4194810393196
+            ],
+            "id": 226,
+            "entity": "blaze"
+          },
+          "targetAfter": {
+            "type": "ENTITY",
+            "point": [
+              47.39999997615814,
+              51.577081673697336,
+              71.33128708511852
+            ],
+            "id": 226,
+            "entity": "blaze"
+          },
+          "feet": [
+            45.30000001192093,
+            50.0,
+            71.54930578546369
+          ],
+          "resultFeet": [
+            45.30000001192093,
+            50.0,
+            71.54930578546369
+          ],
+          "requestedOrPrior": [
+            -95.93046709125753,
+            1.1692242636649368
+          ],
+          "camera": null,
+          "error": null,
+          "ground": [
+            true,
+            true
+          ]
+        },
+        "attack": {
+          "localInput": 32,
+          "inputTick": 13405,
+          "frame": 13406,
+          "hand": "stone_axe",
+          "resultHand": "stone_axe",
+          "input": {
+            "t": 32,
+            "ops": [
+              [
+                "tap",
+                "key.attack"
+              ]
+            ]
+          },
+          "priorTarget": {
+            "type": "ENTITY",
+            "point": [
+              47.39999997615814,
+              51.577081673697336,
+              71.33128708511852
+            ],
+            "id": 226,
+            "entity": "blaze"
+          },
+          "targetAfter": {
+            "type": "ENTITY",
+            "point": [
+              47.39999997615814,
+              51.577081673697336,
+              71.33128708511852
+            ],
+            "id": 226,
+            "entity": "blaze"
+          },
+          "feet": [
+            45.30000001192093,
+            50.0,
+            71.54930578546369
+          ],
+          "resultFeet": [
+            45.30000001192093,
+            50.0,
+            71.54930578546369
+          ],
+          "requestedOrPrior": [
+            -95.930466,
+            1.1692243
+          ],
+          "camera": null,
+          "error": null,
+          "ground": [
+            true,
+            true
+          ]
+        },
+        "use": {
+          "localInput": 642,
+          "inputTick": 14015,
+          "frame": 14016,
+          "hand": "apple",
+          "resultHand": "apple",
+          "input": {
+            "t": 642,
+            "ops": [
+              [
+                "hold",
+                "key.use",
+                true
+              ]
+            ]
+          },
+          "priorTarget": {
+            "type": "BLOCK",
+            "point": [
+              34.0,
+              51.55624906626454,
+              71.54930578546369
+            ],
+            "pos": [
+              33,
+              51,
+              71
+            ],
+            "block": "nether_bricks",
+            "face": "EAST"
+          },
+          "targetAfter": {
+            "type": "BLOCK",
+            "point": [
+              34.0,
+              51.55624906626454,
+              71.54930578546369
+            ],
+            "pos": [
+              33,
+              51,
+              71
+            ],
+            "block": "nether_bricks",
+            "face": "EAST"
+          },
+          "feet": [
+            34.30000001192093,
+            50.0,
+            71.54930578546369
+          ],
+          "resultFeet": [
+            34.30000001192093,
+            50.0,
+            71.54930578546369
+          ],
+          "requestedOrPrior": [
+            90.0,
+            12.0
+          ],
+          "camera": null,
+          "error": null,
+          "ground": [
+            true,
+            true
+          ]
+        },
+        "jump": {
+          "localInput": 706,
+          "inputTick": 14079,
+          "frame": 14080,
+          "hand": "iron_pickaxe",
+          "resultHand": "nether_bricks",
+          "input": {
+            "t": 706,
+            "ops": [
+              [
+                "tap",
+                "key.hotbar.8"
+              ],
+              [
+                "hold",
+                "key.jump",
+                true
+              ]
+            ],
+            "look": [
+              90,
+              90
+            ]
+          },
+          "priorTarget": {
+            "type": "MISS",
+            "point": [
+              34.30000001192093,
+              56.12000000476837,
+              71.54930578546369
+            ]
+          },
+          "targetAfter": {
+            "type": "BLOCK",
+            "point": [
+              34.30000001192093,
+              50.0,
+              71.54930578546369
+            ],
+            "pos": [
+              34,
+              49,
+              71
+            ],
+            "block": "nether_bricks",
+            "face": "UP"
+          },
+          "feet": [
+            34.30000001192093,
+            50.0,
+            71.54930578546369
+          ],
+          "resultFeet": [
+            34.30000001192093,
+            50.41999998688698,
+            71.54930578546369
+          ],
+          "requestedOrPrior": [
+            90,
+            90
+          ],
+          "camera": null,
+          "error": null,
+          "ground": [
+            true,
+            false
+          ]
+        }
+      },
+      "run": "20261226-150617-811987-line-hit6",
+      "base": 13373,
+      "node": "o4"
+    },
+    {
+      "requests": 6,
+      "errors": [],
+      "peakError": null,
+      "first": {
+        "look": {
+          "localInput": 3,
+          "inputTick": 17992,
+          "frame": 17993,
+          "hand": "gold_ingot",
+          "resultHand": "gold_ingot",
+          "input": {
+            "t": 3,
+            "look": [
+              -170.1454048947016,
+              -19.78777943104094
+            ]
+          },
+          "priorTarget": {
+            "type": "MISS",
+            "point": [
+              -163.9400489240385,
+              83.41269710659981,
+              56.01013144850731
+            ]
+          },
+          "targetAfter": {
+            "type": "MISS",
+            "point": [
+              -160.9902796096167,
+              83.66910750283613,
+              56.8269443377889
+            ]
+          },
+          "feet": [
+            -161.48936953241596,
+            81.0,
+            59.69999998807907
+          ],
+          "resultFeet": [
+            -161.48936953241596,
+            81.0,
+            59.69999998807907
+          ],
+          "requestedOrPrior": [
+            -170.1454048947016,
+            -19.78777943104094
+          ],
+          "camera": null,
+          "error": null,
+          "ground": [
+            true,
+            true
+          ]
+        },
+        "jump": {
+          "localInput": 7,
+          "inputTick": 17996,
+          "frame": 17997,
+          "hand": "gold_ingot",
+          "resultHand": "gold_ingot",
+          "input": {
+            "t": 7,
+            "look": [
+              153,
+              12
+            ],
+            "ops": [
+              [
+                "hold",
+                "key.forward",
+                true
+              ],
+              [
+                "hold",
+                "key.jump",
+                true
+              ]
+            ]
+          },
+          "priorTarget": {
+            "type": "MISS",
+            "point": [
+              -160.3116312823228,
+              83.64696883473823,
+              56.96918946504593
+            ]
+          },
+          "targetAfter": {
+            "type": "BLOCK",
+            "point": [
+              -162.86534903705171,
+              82.41685602386825,
+              57.0
+            ],
+            "pos": [
+              -163,
+              82,
+              56
+            ],
+            "block": "cracked_polished_blackstone_bricks",
+            "face": "SOUTH"
+          },
+          "feet": [
+            -161.48936953241596,
+            81.0,
+            59.69999998807907
+          ],
+          "resultFeet": [
+            -161.5338672988901,
+            81.41999998688698,
+            59.61268475649715
+          ],
+          "requestedOrPrior": [
+            153,
+            12
+          ],
+          "camera": null,
+          "error": null,
+          "ground": [
+            true,
+            false
+          ]
+        },
+        "use": {
+          "localInput": 70,
+          "inputTick": 18059,
+          "frame": 18060,
+          "hand": "gold_ingot",
+          "resultHand": "gold_ingot",
+          "input": {
+            "t": 70,
+            "ops": [
+              [
+                "tap",
+                "key.use"
+              ]
+            ]
+          },
+          "priorTarget": {
+            "type": "ENTITY",
+            "point": [
+              -164.47319334745407,
+              82.85421056557082,
+              58.485791753431066
+            ],
+            "id": 216,
+            "entity": "piglin"
+          },
+          "targetAfter": {
+            "type": "ENTITY",
+            "point": [
+              -164.56832681099573,
+              82.8222667952861,
+              58.47681776584719
+            ],
+            "id": 216,
+            "entity": "piglin"
+          },
+          "feet": [
+            -162.19255455481536,
+            82.0,
+            58.70092556067947
+          ],
+          "resultFeet": [
+            -162.19255455481536,
+            82.0,
+            58.70092556067947
+          ],
+          "requestedOrPrior": [
+            95.39176,
+            18.488028
+          ],
+          "camera": null,
+          "error": null,
+          "ground": [
+            true,
+            true
+          ]
+        }
+      },
+      "run": "20261226-151658-627118-line-o4",
+      "base": 17989,
+      "node": "o5"
+    },
+    {
+      "requests": 180,
+      "errors": [],
+      "peakError": null,
+      "first": {
+        "look": {
+          "localInput": 2,
+          "inputTick": 18560,
+          "frame": 18561,
+          "hand": "gold_ingot",
+          "resultHand": "iron_pickaxe",
+          "input": {
+            "t": 2,
+            "ops": [
+              [
+                "tap",
+                "key.hotbar.7"
+              ]
+            ],
+            "look": [
+              12.801291441485308,
+              0.8535425450421147
+            ]
+          },
+          "priorTarget": {
+            "type": "ENTITY",
+            "point": [
+              -164.96232226671265,
+              82.68997159796957,
+              58.43965197584987
+            ],
+            "id": 218,
+            "entity": "piglin"
+          },
+          "targetAfter": {
+            "type": "BLOCK",
+            "point": [
+              -162.48768133330427,
+              83.6002014107512,
+              60.0
+            ],
+            "pos": [
+              -163,
+              83,
+              60
+            ],
+            "block": "polished_blackstone_bricks",
+            "face": "NORTH"
+          },
+          "feet": [
+            -162.19255455481536,
+            82.0,
+            58.70092556067947
+          ],
+          "resultFeet": [
+            -162.19255455481536,
+            82.0,
+            58.70092556067947
+          ],
+          "requestedOrPrior": [
+            12.801291441485308,
+            0.8535425450421147
+          ],
+          "camera": null,
+          "error": null,
+          "ground": [
+            true,
+            true
+          ]
+        },
+        "attack": {
+          "localInput": 4,
+          "inputTick": 18562,
+          "frame": 18563,
+          "hand": "iron_pickaxe",
+          "resultHand": "iron_pickaxe",
+          "input": {
+            "t": 4,
+            "ops": [
+              [
+                "hold",
+                "key.attack",
+                true
+              ]
+            ]
+          },
+          "priorTarget": {
+            "type": "BLOCK",
+            "point": [
+              -162.48768133330427,
+              83.6002014107512,
+              60.0
+            ],
+            "pos": [
+              -163,
+              83,
+              60
+            ],
+            "block": "polished_blackstone_bricks",
+            "face": "NORTH"
+          },
+          "targetAfter": {
+            "type": "BLOCK",
+            "point": [
+              -162.48768133330427,
+              83.6002014107512,
+              60.0
+            ],
+            "pos": [
+              -163,
+              83,
+              60
+            ],
+            "block": "polished_blackstone_bricks",
+            "face": "NORTH"
+          },
+          "feet": [
+            -162.19255455481536,
+            82.0,
+            58.70092556067947
+          ],
+          "resultFeet": [
+            -162.19255455481536,
+            82.0,
+            58.70092556067947
+          ],
+          "requestedOrPrior": [
+            12.801291,
+            0.85354257
+          ],
+          "camera": null,
+          "error": null,
+          "ground": [
+            true,
+            true
+          ]
+        },
+        "use": {
+          "localInput": 190,
+          "inputTick": 18748,
+          "frame": 18749,
+          "hand": "nether_bricks",
+          "resultHand": "nether_bricks",
+          "input": {
+            "t": 190,
+            "ops": [
+              [
+                "tap",
+                "key.use"
+              ]
+            ]
+          },
+          "priorTarget": {
+            "type": "BLOCK",
+            "point": [
+              -162.50009014723867,
+              82.0,
+              60.49997001421677
+            ],
+            "pos": [
+              -163,
+              81,
+              60
+            ],
+            "block": "cracked_polished_blackstone_bricks",
+            "face": "UP"
+          },
+          "targetAfter": {
+            "type": "BLOCK",
+            "point": [
+              -162.49985044833875,
+              82.67502362190672,
+              61.0
+            ],
+            "pos": [
+              -163,
+              82,
+              60
+            ],
+            "block": "nether_bricks",
+            "face": "SOUTH"
+          },
+          "feet": [
+            -162.4995148900085,
+            82.0,
+            61.69999998807907
+          ],
+          "resultFeet": [
+            -162.4995148900085,
+            82.0,
+            61.69999998807907
+          ],
+          "requestedOrPrior": [
+            179.97684,
+            53.47114
+          ],
+          "camera": null,
+          "error": null,
+          "ground": [
+            true,
+            true
+          ]
+        },
+        "jump": {
+          "localInput": 290,
+          "inputTick": 18848,
+          "frame": 18849,
+          "hand": "iron_pickaxe",
+          "resultHand": "iron_pickaxe",
+          "input": {
+            "t": 290,
+            "ops": [
+              [
+                "tap",
+                "key.jump"
+              ]
+            ]
+          },
+          "priorTarget": {
+            "type": "BLOCK",
+            "point": [
+              -160.56052247768542,
+              87.0,
+              61.69999998807907
+            ],
+            "pos": [
+              -161,
+              87,
+              61
+            ],
+            "block": "polished_blackstone_bricks",
+            "face": "DOWN"
+          },
+          "targetAfter": {
+            "type": "BLOCK",
+            "point": [
+              -160.56052247768542,
+              87.0,
+              61.69999998807907
+            ],
+            "pos": [
+              -161,
+              87,
+              61
+            ],
+            "block": "polished_blackstone_bricks",
+            "face": "DOWN"
+          },
+          "feet": [
+            -160.56052247768542,
+            82.0,
+            61.69999998807907
+          ],
+          "resultFeet": [
+            -160.56052247768542,
+            82.41999998688698,
+            61.69999998807907
+          ],
+          "requestedOrPrior": [
+            0.0,
+            -90.0
+          ],
+          "camera": null,
+          "error": null,
+          "ground": [
+            true,
+            false
+          ]
+        }
+      },
+      "run": "20261226-151942-137039-line-o5",
+      "base": 18558,
+      "node": "portal"
+    },
+    {
+      "requests": 121,
+      "errors": [],
+      "peakError": null,
+      "first": {
+        "look": {
+          "localInput": 2,
+          "inputTick": 22331,
+          "frame": 22332,
+          "hand": "crafting_table",
+          "resultHand": "iron_pickaxe",
+          "input": {
+            "t": 2,
+            "ops": [
+              [
+                "tap",
+                "key.hotbar.2"
+              ],
+              [
+                "hold",
+                "key.forward",
+                true
+              ]
+            ],
+            "look": [
+              180,
+              12
+            ]
+          },
+          "priorTarget": {
+            "type": "BLOCK",
+            "point": [
+              -1324.7330556882796,
+              33.75,
+              733.4910285969147
+            ],
+            "pos": [
+              -1325,
+              33,
+              733
+            ],
+            "block": "end_portal",
+            "face": "UP"
+          },
+          "targetAfter": {
+            "type": "MISS",
+            "point": [
+              -1326.4804269607935,
+              34.6846224591136,
+              728.9276280467814
+            ]
+          },
+          "feet": [
+            -1326.4804269607935,
+            34.0,
+            733.4273401101237
+          ],
+          "resultFeet": [
+            -1326.4804269607935,
+            34.0,
+            733.329340106756
+          ],
+          "requestedOrPrior": [
+            180,
+            12
+          ],
+          "camera": null,
+          "error": null,
+          "ground": [
+            true,
+            true
+          ]
+        },
+        "jump": {
+          "localInput": 24,
+          "inputTick": 22353,
+          "frame": 22354,
+          "hand": "iron_pickaxe",
+          "resultHand": "nether_bricks",
+          "input": {
+            "t": 24,
+            "ops": [
+              [
+                "tap",
+                "key.hotbar.8"
+              ],
+              [
+                "hold",
+                "key.jump",
+                true
+              ]
+            ],
+            "look": [
+              90,
+              90
+            ]
+          },
+          "priorTarget": {
+            "type": "MISS",
+            "point": [
+              -1326.4804269607935,
+              32.6846224591136,
+              727.2573892170587
+            ]
+          },
+          "targetAfter": {
+            "type": "BLOCK",
+            "point": [
+              -1326.4804269607935,
+              32.0,
+              731.6591012770334
+            ],
+            "pos": [
+              -1327,
+              31,
+              731
+            ],
+            "block": "stone_bricks",
+            "face": "UP"
+          },
+          "feet": [
+            -1326.4804269607935,
+            32.0,
+            731.6591012770334
+          ],
+          "resultFeet": [
+            -1326.4804269607935,
+            32.41999998688698,
+            731.6591012770334
+          ],
+          "requestedOrPrior": [
+            90,
+            90
+          ],
+          "camera": null,
+          "error": null,
+          "ground": [
+            true,
+            false
+          ]
+        },
+        "use": {
+          "localInput": 28,
+          "inputTick": 22357,
+          "frame": 22358,
+          "hand": "nether_bricks",
+          "resultHand": "nether_bricks",
+          "input": {
+            "t": 28,
+            "ops": [
+              [
+                "tap",
+                "key.use"
+              ]
+            ]
+          },
+          "priorTarget": {
+            "type": "BLOCK",
+            "point": [
+              -1326.4804269607935,
+              32.0,
+              731.6591012770334
+            ],
+            "pos": [
+              -1327,
+              31,
+              731
+            ],
+            "block": "stone_bricks",
+            "face": "UP"
+          },
+          "targetAfter": {
+            "type": "BLOCK",
+            "point": [
+              -1326.4804269607935,
+              33.0,
+              731.6591012770334
+            ],
+            "pos": [
+              -1327,
+              32,
+              731
+            ],
+            "block": "nether_bricks",
+            "face": "UP"
+          },
+          "feet": [
+            -1326.4804269607935,
+            33.166109260938214,
+            731.6591012770334
+          ],
+          "resultFeet": [
+            -1326.4804269607935,
+            33.24918707874468,
+            731.6591012770334
+          ],
+          "requestedOrPrior": [
+            90.0,
+            90.0
+          ],
+          "camera": null,
+          "error": null,
+          "ground": [
+            false,
+            false
+          ]
+        },
+        "attack": {
+          "localInput": 72,
+          "inputTick": 22401,
+          "frame": 22402,
+          "hand": "iron_pickaxe",
+          "resultHand": "iron_pickaxe",
+          "input": {
+            "t": 72,
+            "ops": [
+              [
+                "hold",
+                "key.attack",
+                true
+              ]
+            ]
+          },
+          "priorTarget": {
+            "type": "BLOCK",
+            "point": [
+              -1323.4921441740746,
+              37.0,
+              731.4604423016731
+            ],
+            "pos": [
+              -1324,
+              37,
+              731
+            ],
+            "block": "stone_bricks",
+            "face": "DOWN"
+          },
+          "targetAfter": {
+            "type": "BLOCK",
+            "point": [
+              -1323.4921441740746,
+              37.0,
+              731.4604423016731
+            ],
+            "pos": [
+              -1324,
+              37,
+              731
+            ],
+            "block": "stone_bricks",
+            "face": "DOWN"
+          },
+          "feet": [
+            -1323.4921441740746,
+            34.0,
+            731.4604423016731
+          ],
+          "resultFeet": [
+            -1323.4921441740746,
+            34.0,
+            731.4604423016731
+          ],
+          "requestedOrPrior": [
+            180.0,
+            -90.0
+          ],
+          "camera": null,
+          "error": null,
+          "ground": [
+            true,
+            true
+          ]
+        }
+      },
+      "run": "20261226-153044-709455-line-portal",
+      "base": 22329,
+      "node": "six-ready"
+    },
+    {
+      "requests": 3,
+      "errors": [],
+      "peakError": null,
+      "first": {
+        "jump": {
+          "localInput": 11,
+          "inputTick": 24770,
+          "frame": 24771,
+          "hand": "iron_pickaxe",
+          "resultHand": "iron_pickaxe",
+          "input": {
+            "t": 11,
+            "ops": [
+              [
+                "tap",
+                "key.hotbar.1"
+              ],
+              [
+                "hold",
+                "key.forward",
+                true
+              ],
+              [
+                "hold",
+                "key.jump",
+                true
+              ]
+            ],
+            "look": [
+              90,
+              50
+            ]
+          },
+          "priorTarget": {
+            "type": "BLOCK",
+            "point": [
+              -1.557938091298226,
+              60.0,
+              0.734488011159073
+            ],
+            "pos": [
+              -2,
+              59,
+              0
+            ],
+            "block": "bedrock",
+            "face": "UP"
+          },
+          "targetAfter": {
+            "type": "BLOCK",
+            "point": [
+              -2.0,
+              60.665225595905994,
+              0.43989986874010545
+            ],
+            "pos": [
+              -3,
+              60,
+              0
+            ],
+            "block": "bedrock",
+            "face": "EAST"
+          },
+          "feet": [
+            -0.7483774066636208,
+            60.0,
+            0.4398998687401055
+          ],
+          "resultFeet": [
+            -0.8463774100312833,
+            60.41999998688698,
+            0.43989986874010545
+          ],
+          "requestedOrPrior": [
+            90,
+            50
+          ],
+          "camera": null,
+          "error": null,
+          "ground": [
+            true,
+            false
+          ]
+        },
+        "look": {
+          "localInput": 11,
+          "inputTick": 24770,
+          "frame": 24771,
+          "hand": "iron_pickaxe",
+          "resultHand": "iron_pickaxe",
+          "input": {
+            "t": 11,
+            "ops": [
+              [
+                "tap",
+                "key.hotbar.1"
+              ],
+              [
+                "hold",
+                "key.forward",
+                true
+              ],
+              [
+                "hold",
+                "key.jump",
+                true
+              ]
+            ],
+            "look": [
+              90,
+              50
+            ]
+          },
+          "priorTarget": {
+            "type": "BLOCK",
+            "point": [
+              -1.557938091298226,
+              60.0,
+              0.734488011159073
+            ],
+            "pos": [
+              -2,
+              59,
+              0
+            ],
+            "block": "bedrock",
+            "face": "UP"
+          },
+          "targetAfter": {
+            "type": "BLOCK",
+            "point": [
+              -2.0,
+              60.665225595905994,
+              0.43989986874010545
+            ],
+            "pos": [
+              -3,
+              60,
+              0
+            ],
+            "block": "bedrock",
+            "face": "EAST"
+          },
+          "feet": [
+            -0.7483774066636208,
+            60.0,
+            0.4398998687401055
+          ],
+          "resultFeet": [
+            -0.8463774100312833,
+            60.41999998688698,
+            0.43989986874010545
+          ],
+          "requestedOrPrior": [
+            90,
+            50
+          ],
+          "camera": null,
+          "error": null,
+          "ground": [
+            true,
+            false
+          ]
+        },
+        "attack": {
+          "localInput": 56,
+          "inputTick": 24815,
+          "frame": 24816,
+          "hand": "iron_pickaxe",
+          "resultHand": "iron_pickaxe",
+          "input": {
+            "t": 56,
+            "ops": [
+              [
+                "hold",
+                "key.attack",
+                true
+              ]
+            ]
+          },
+          "priorTarget": {
+            "type": "BLOCK",
+            "point": [
+              -4.699999988079071,
+              61.0,
+              0.43989986874010545
+            ],
+            "pos": [
+              -5,
+              60,
+              0
+            ],
+            "block": "end_stone",
+            "face": "UP"
+          },
+          "targetAfter": {
+            "type": "BLOCK",
+            "point": [
+              -4.699999988079071,
+              61.0,
+              0.43989986874010545
+            ],
+            "pos": [
+              -5,
+              60,
+              0
+            ],
+            "block": "end_stone",
+            "face": "UP"
+          },
+          "feet": [
+            -4.699999988079071,
+            61.0,
+            0.43989986874010545
+          ],
+          "resultFeet": [
+            -4.699999988079071,
+            61.0,
+            0.43989986874010545
+          ],
+          "requestedOrPrior": [
+            90.0,
+            90.0
+          ],
+          "camera": null,
+          "error": null,
+          "ground": [
+            true,
+            true
+          ]
+        },
+        "use": {
+          "localInput": 155,
+          "inputTick": 24914,
+          "frame": 24915,
+          "hand": "nether_bricks",
+          "resultHand": "nether_bricks",
+          "input": {
+            "t": 155,
+            "ops": [
+              [
+                "tap",
+                "key.use"
+              ]
+            ]
+          },
+          "priorTarget": {
+            "type": "BLOCK",
+            "point": [
+              -4.0,
+              59.5000766849059,
+              0.440034092061966
+            ],
+            "pos": [
+              -4,
+              59,
+              0
+            ],
+            "block": "end_stone",
+            "face": "WEST"
+          },
+          "targetAfter": {
+            "type": "BLOCK",
+            "point": [
+              -4.397753606444895,
+              59.0,
+              0.4399578237601828
+            ],
+            "pos": [
+              -5,
+              59,
+              0
+            ],
+            "block": "nether_bricks",
+            "face": "DOWN"
+          },
+          "feet": [
+            -4.699999988079071,
+            57.0,
+            0.43989986874010545
+          ],
+          "resultFeet": [
+            -4.699999988079071,
+            57.0,
+            0.43989986874010545
+          ],
+          "requestedOrPrior": [
+            -89.991806,
+            -51.499348
+          ],
+          "camera": null,
+          "error": null,
+          "ground": [
+            true,
+            true
+          ]
+        }
+      },
+      "run": "20261226-153444-936427-line-six-ready",
+      "base": 24759,
+      "node": "hide"
+    },
+    {
+      "requests": 18,
+      "errors": [],
+      "peakError": null,
+      "first": {
+        "look": {
+          "localInput": 682,
+          "inputTick": 25602,
+          "frame": 25603,
+          "hand": "nether_bricks",
+          "resultHand": "iron_pickaxe",
+          "input": {
+            "t": 682,
+            "ops": [
+              [
+                "tap",
+                "key.hotbar.1"
+              ]
+            ],
+            "look": [
+              180,
+              -90
+            ]
+          },
+          "priorTarget": {
+            "type": "BLOCK",
+            "point": [
+              -4.397753606444895,
+              59.0,
+              0.4399578237601828
+            ],
+            "pos": [
+              -5,
+              59,
+              0
+            ],
+            "block": "nether_bricks",
+            "face": "DOWN"
+          },
+          "targetAfter": {
+            "type": "BLOCK",
+            "point": [
+              -4.699999988079071,
+              59.0,
+              0.43989986874010545
+            ],
+            "pos": [
+              -5,
+              59,
+              0
+            ],
+            "block": "nether_bricks",
+            "face": "DOWN"
+          },
+          "feet": [
+            -4.699999988079071,
+            57.0,
+            0.43989986874010545
+          ],
+          "resultFeet": [
+            -4.699999988079071,
+            57.0,
+            0.43989986874010545
+          ],
+          "requestedOrPrior": [
+            180,
+            -90
+          ],
+          "camera": null,
+          "error": null,
+          "ground": [
+            true,
+            true
+          ]
+        },
+        "attack": {
+          "localInput": 684,
+          "inputTick": 25604,
+          "frame": 25605,
+          "hand": "iron_pickaxe",
+          "resultHand": "iron_pickaxe",
+          "input": {
+            "t": 684,
+            "ops": [
+              [
+                "hold",
+                "key.attack",
+                true
+              ]
+            ]
+          },
+          "priorTarget": {
+            "type": "BLOCK",
+            "point": [
+              -4.699999988079071,
+              59.0,
+              0.43989986874010545
+            ],
+            "pos": [
+              -5,
+              59,
+              0
+            ],
+            "block": "nether_bricks",
+            "face": "DOWN"
+          },
+          "targetAfter": {
+            "type": "BLOCK",
+            "point": [
+              -4.699999988079071,
+              59.0,
+              0.43989986874010545
+            ],
+            "pos": [
+              -5,
+              59,
+              0
+            ],
+            "block": "nether_bricks",
+            "face": "DOWN"
+          },
+          "feet": [
+            -4.699999988079071,
+            57.0,
+            0.43989986874010545
+          ],
+          "resultFeet": [
+            -4.699999988079071,
+            57.0,
+            0.43989986874010545
+          ],
+          "requestedOrPrior": [
+            180.0,
+            -90.0
+          ],
+          "camera": null,
+          "error": null,
+          "ground": [
+            true,
+            true
+          ]
+        },
+        "jump": {
+          "localInput": 707,
+          "inputTick": 25627,
+          "frame": 25628,
+          "hand": "iron_pickaxe",
+          "resultHand": "nether_bricks",
+          "input": {
+            "t": 707,
+            "ops": [
+              [
+                "tap",
+                "key.hotbar.5"
+              ],
+              [
+                "hold",
+                "key.jump",
+                true
+              ]
+            ],
+            "look": [
+              90,
+              90
+            ]
+          },
+          "priorTarget": {
+            "type": "MISS",
+            "point": [
+              -4.699999988079071,
+              63.12000000476837,
+              0.43989986874010545
+            ]
+          },
+          "targetAfter": {
+            "type": "BLOCK",
+            "point": [
+              -4.699999988079071,
+              57.0,
+              0.43989986874010545
+            ],
+            "pos": [
+              -5,
+              56,
+              0
+            ],
+            "block": "end_stone",
+            "face": "UP"
+          },
+          "feet": [
+            -4.699999988079071,
+            57.0,
+            0.43989986874010545
+          ],
+          "resultFeet": [
+            -4.699999988079071,
+            57.41999998688698,
+            0.43989986874010545
+          ],
+          "requestedOrPrior": [
+            90,
+            90
+          ],
+          "camera": null,
+          "error": null,
+          "ground": [
+            true,
+            false
+          ]
+        },
+        "use": {
+          "localInput": 711,
+          "inputTick": 25631,
+          "frame": 25632,
+          "hand": "nether_bricks",
+          "resultHand": "nether_bricks",
+          "input": {
+            "t": 711,
+            "ops": [
+              [
+                "tap",
+                "key.use"
+              ]
+            ]
+          },
+          "priorTarget": {
+            "type": "BLOCK",
+            "point": [
+              -4.699999988079072,
+              57.0,
+              0.43989986874010545
+            ],
+            "pos": [
+              -5,
+              56,
+              0
+            ],
+            "block": "end_stone",
+            "face": "UP"
+          },
+          "targetAfter": {
+            "type": "BLOCK",
+            "point": [
+              -4.699999988079071,
+              58.0,
+              0.43989986874010545
+            ],
+            "pos": [
+              -5,
+              57,
+              0
+            ],
+            "block": "nether_bricks",
+            "face": "UP"
+          },
+          "feet": [
+            -4.699999988079071,
+            58.166109260938214,
+            0.43989986874010545
+          ],
+          "resultFeet": [
+            -4.699999988079071,
+            58.24918707874468,
+            0.43989986874010545
+          ],
+          "requestedOrPrior": [
+            90.0,
+            90.0
+          ],
+          "camera": null,
+          "error": null,
+          "ground": [
+            false,
+            false
+          ]
+        }
+      },
+      "run": "20261226-153648-455361-line-hide",
+      "base": 24920,
+      "node": "clear"
+    }
+  ],
+  "events": [],
+  "files": [
+    "joins-01.jpg",
+    "joins-02.jpg",
+    "joins-03.jpg",
+    "actions-01.jpg",
+    "actions-02.jpg",
+    "actions-03.jpg"
+  ],
+  "notes": [
+    "All raw decoded frames are reduced to 224x126. Only selected segment prefixes are used.",
+    "i=0 overlaps the previous endpoint and is excluded from the film.",
+    "scene is mean absolute RGB difference over x[4,220) y[3,74). Brightness and particles can also change.",
+    "changedPct uses max channel difference >18. hand includes the lower right HUD.",
+    "Action checks compare frame i+1 with input i or preceding pose. priorTarget precedes look commands.",
+    "Jump records a button press. It need not lift the player immediately."
+  ]
+}

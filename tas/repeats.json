@@ -1,0 +1,4475 @@
+{
+  "main": {
+    "file": "main.json",
+    "sha256": "ba4458eaa3654d10e7965983ce0e798d7468e6254d2957a5fbd146eb933818c3",
+    "checkpoint": "runs\\tas-step1\\20261223-233055-996345-spawn\\checkpoints\\birth",
+    "baseTime": 36,
+    "reference": "20261223-235335-630037-full-1",
+    "wins": 3,
+    "total": 5,
+    "trials": [
+      {
+        "run": "20261223-235335-630037-full-1",
+        "passed": true,
+        "ticks": 10884,
+        "reason": "stop",
+        "video": {
+          "decoded": 10885,
+          "distinct": 10852,
+          "minContrast": 4.72,
+          "bytes": 118348394,
+          "sha256": "c33f5051bd5726b8d04131839e96d342e6800f5846edd6e0ce135a4c11c43b92",
+          "frames": 10885,
+          "expected": 10885,
+          "complete": true
+        },
+        "inputs": "072882ebea75dca8d30e1f4ca394b39889e1284285aed00d3a75c3e60ed489ea",
+        "states": "bbdc31f2722f6422a3fcceeb6d48d4c0e96d36577d9615d1b497ed6144a8bde4",
+        "serverStart": 73,
+        "loadTicks": 37,
+        "lastDimension": "minecraft:the_end",
+        "landing": [
+          -164.59496632922475,
+          43.0,
+          89.76192445759105
+        ],
+        "milestones": {
+          "firstLog": 208,
+          "woodenPick": 827,
+          "sixOre": 1199,
+          "dualFurnace": 1666,
+          "sixIngots": 3516,
+          "ironTools": 3558,
+          "C02": 4445,
+          "villageFood": 4462,
+          "beds": 5076,
+          "water": 5584,
+          "C04": 5719,
+          "C04Loot": 5738,
+          "spark": 5816,
+          "gold": 6943,
+          "nether": 7125,
+          "east": 8624,
+          "westCage": 9009,
+          "C37": 10132,
+          "C37Open": 10168,
+          "assisted": 10149,
+          "tenObsidian": 10173,
+          "thrown": 10310,
+          "landed": 10345,
+          "returned": 10674,
+          "eyes": 10788,
+          "active": 10843,
+          "end": 10862
+        },
+        "failed": [],
+        "firstDifference": {},
+        "samples": {
+          "3574": {
+            "t": 3574,
+            "feet": [
+              189.30000001192093,
+              61.0,
+              -144.30000001192093
+            ],
+            "velocity": [
+              0.0,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                189.30000001192093,
+                61.0,
+                -144.30000001192093
+              ],
+              "pos": [
+                189,
+                60,
+                -145
+              ],
+              "block": "cobblestone",
+              "face": "UP"
+            },
+            "hand": "cobblestone",
+            "screen": "",
+            "dimension": "minecraft:overworld",
+            "held": []
+          },
+          "4383": {
+            "t": 4383,
+            "feet": [
+              245.63014419526004,
+              70.0,
+              -216.69999998807907
+            ],
+            "velocity": [
+              -2.1842801829110955e-18,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                245.63014419526004,
+                71.41415133817549,
+                -218.0
+              ],
+              "pos": [
+                245,
+                71,
+                -219
+              ],
+              "block": "yellow_bed",
+              "face": "SOUTH"
+            },
+            "hand": "stone_axe",
+            "screen": "",
+            "dimension": "minecraft:overworld",
+            "held": [
+              "key.forward",
+              "key.jump"
+            ]
+          },
+          "5367": {
+            "t": 5367,
+            "feet": [
+              186.21097988210903,
+              64.7531999805212,
+              -292.7818574330554
+            ],
+            "velocity": [
+              -0.03461180393040818,
+              0.24813599859094576,
+              -0.17009532814798978
+            ],
+            "ground": false,
+            "hit": {
+              "type": "MISS",
+              "point": [
+                183.92095864139782,
+                65.4378224396348,
+                -296.5409626385913
+              ]
+            },
+            "hand": "iron_pickaxe",
+            "screen": "",
+            "dimension": "minecraft:overworld",
+            "held": [
+              "key.forward",
+              "key.sprint",
+              "key.jump"
+            ]
+          },
+          "5368": {
+            "t": 5368,
+            "feet": [
+              186.16311193185348,
+              65.00133597911214,
+              -292.97371293040203
+            ],
+            "velocity": [
+              -0.04355983598792793,
+              0.16477328182606651,
+              -0.1745885076171277
+            ],
+            "ground": false,
+            "hit": {
+              "type": "MISS",
+              "point": [
+                183.87309069114227,
+                65.68595843822574,
+                -296.7328181359379
+              ]
+            },
+            "hand": "iron_pickaxe",
+            "screen": "",
+            "dimension": "minecraft:overworld",
+            "held": [
+              "key.forward",
+              "key.sprint",
+              "key.jump"
+            ],
+            "entities": [
+              {
+                "id": 149,
+                "type": "sheep",
+                "feet": [
+                  179.14501953125,
+                  66.0,
+                  -293.017333984375
+                ],
+                "velocity": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "health": 8.0,
+                "baby": false,
+                "main": "air",
+                "off": "air"
+              },
+              {
+                "id": 150,
+                "type": "sheep",
+                "feet": [
+                  182.154052734375,
+                  67.0,
+                  -288.2106119791667
+                ],
+                "velocity": [
+                  0.0,
+                  -0.078375,
+                  0.0
+                ],
+                "health": 8.0,
+                "baby": false,
+                "main": "air",
+                "off": "air"
+              },
+              {
+                "id": 152,
+                "type": "sheep",
+                "feet": [
+                  191.77734375,
+                  62.0,
+                  -285.4501953125
+                ],
+                "velocity": [
+                  0.0,
+                  -0.05339160692480155,
+                  0.0
+                ],
+                "health": 8.0,
+                "baby": false,
+                "main": "air",
+                "off": "air"
+              }
+            ]
+          },
+          "5496": {
+            "t": 5496,
+            "feet": [
+              170.30000001192093,
+              63.0,
+              -319.85019640957177
+            ],
+            "velocity": [
+              0.0,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                169.875,
+                64.50953583424466,
+                -320.14951518966626
+              ],
+              "pos": [
+                169,
+                64,
+                -321
+              ],
+              "block": "grass",
+              "face": "EAST"
+            },
+            "hand": "iron_pickaxe",
+            "screen": "",
+            "dimension": "minecraft:overworld",
+            "held": []
+          },
+          "5576": {
+            "t": 5576,
+            "feet": [
+              165.56924980952653,
+              62.0,
+              -320.4445241179727
+            ],
+            "velocity": [
+              0.0,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                165.56924980952653,
+                62.0,
+                -319.0851239087249
+              ],
+              "pos": [
+                165,
+                61,
+                -320
+              ],
+              "block": "grass_block",
+              "face": "UP"
+            },
+            "hand": "bucket",
+            "screen": "",
+            "dimension": "minecraft:overworld",
+            "held": []
+          },
+          "5584": {
+            "t": 5584,
+            "feet": [
+              165.56924980952653,
+              62.0,
+              -320.4445241179727
+            ],
+            "velocity": [
+              0.0,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                165.56924980952653,
+                61.0,
+                -317.4300790929941
+              ],
+              "pos": [
+                165,
+                60,
+                -318
+              ],
+              "block": "stone",
+              "face": "UP"
+            },
+            "hand": "water_bucket",
+            "screen": "",
+            "dimension": "minecraft:overworld",
+            "held": []
+          },
+          "5719": {
+            "t": 5719,
+            "feet": [
+              165.56924980952653,
+              51.875,
+              -320.4445241179727
+            ],
+            "velocity": [
+              0.0,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                165.56924980952653,
+                51.875,
+                -320.4445241179727
+              ],
+              "pos": [
+                165,
+                51,
+                -321
+              ],
+              "block": "chest",
+              "face": "UP"
+            },
+            "hand": "iron_pickaxe",
+            "screen": "GenericContainerScreen",
+            "dimension": "minecraft:overworld",
+            "held": []
+          },
+          "5725": {
+            "t": 5725,
+            "feet": [
+              165.56924980952653,
+              51.875,
+              -320.4445241179727
+            ],
+            "velocity": [
+              0.0,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                165.56924980952653,
+                51.875,
+                -320.4445241179727
+              ],
+              "pos": [
+                165,
+                51,
+                -321
+              ],
+              "block": "chest",
+              "face": "UP"
+            },
+            "hand": "iron_pickaxe",
+            "screen": "GenericContainerScreen",
+            "dimension": "minecraft:overworld",
+            "held": []
+          },
+          "10340": {
+            "t": 10340,
+            "feet": [
+              -164.59496632922475,
+              43.95479856912141,
+              89.86192445759104
+            ],
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                -164.5900383017076,
+                45.0,
+                90.42675833932985
+              ],
+              "pos": [
+                -165,
+                44,
+                90
+              ],
+              "block": "basalt",
+              "face": "UP"
+            },
+            "hand": "ender_pearl",
+            "screen": "",
+            "dimension": "minecraft:the_nether",
+            "held": []
+          },
+          "10347": {
+            "t": 10347,
+            "feet": [
+              -164.59496632922475,
+              43.0,
+              89.76192445759105
+            ],
+            "velocity": [
+              0.0,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                -164.5928891825413,
+                44.377724378820744,
+                90.0
+              ],
+              "pos": [
+                -165,
+                44,
+                90
+              ],
+              "block": "basalt",
+              "face": "NORTH"
+            },
+            "hand": "ender_pearl",
+            "screen": "",
+            "dimension": "minecraft:the_nether",
+            "held": []
+          },
+          "10348": {
+            "t": 10348,
+            "feet": [
+              -164.59496632922475,
+              43.0,
+              89.76192445759105
+            ],
+            "velocity": [
+              0.0,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                -164.5928891825413,
+                44.377724378820744,
+                90.0
+              ],
+              "pos": [
+                -165,
+                44,
+                90
+              ],
+              "block": "basalt",
+              "face": "NORTH"
+            },
+            "hand": "ender_pearl",
+            "screen": "",
+            "dimension": "minecraft:the_nether",
+            "held": []
+          },
+          "10350": {
+            "t": 10350,
+            "feet": [
+              -164.59496632922475,
+              43.0,
+              89.76192445759105
+            ],
+            "velocity": [
+              0.0,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                -164.5928891825413,
+                44.377724378820744,
+                90.0
+              ],
+              "pos": [
+                -165,
+                44,
+                90
+              ],
+              "block": "basalt",
+              "face": "NORTH"
+            },
+            "hand": "ender_pearl",
+            "screen": "",
+            "dimension": "minecraft:the_nether",
+            "held": []
+          },
+          "10362": {
+            "t": 10362,
+            "feet": [
+              -163.30000001192093,
+              43.0,
+              89.76192445759105
+            ],
+            "velocity": [
+              0.0,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                -163.0,
+                44.522549529683026,
+                89.76192445759105
+              ],
+              "pos": [
+                -163,
+                44,
+                89
+              ],
+              "block": "basalt",
+              "face": "WEST"
+            },
+            "hand": "ender_pearl",
+            "screen": "",
+            "dimension": "minecraft:the_nether",
+            "held": [
+              "key.forward"
+            ]
+          }
+        }
+      },
+      {
+        "run": "20261223-235535-880928-full-2",
+        "passed": true,
+        "ticks": 10884,
+        "reason": "stop",
+        "video": {
+          "decoded": 10885,
+          "distinct": 10846,
+          "minContrast": 4.78,
+          "bytes": 118174615,
+          "sha256": "b8adcdf7634dc941be61f49cad3f686f885ff194d816c5e691720b326735ab1a",
+          "frames": 10885,
+          "expected": 10885,
+          "complete": true
+        },
+        "inputs": "072882ebea75dca8d30e1f4ca394b39889e1284285aed00d3a75c3e60ed489ea",
+        "states": "9e32e1014c21730b216de54fdf4fc82ad5997c2cf4cfb5d02ed9119f4478b544",
+        "serverStart": 68,
+        "loadTicks": 32,
+        "lastDimension": "minecraft:the_end",
+        "landing": [
+          -164.37845343916152,
+          42.0,
+          89.47859652466425
+        ],
+        "milestones": {
+          "firstLog": 207,
+          "woodenPick": 827,
+          "sixOre": 1199,
+          "dualFurnace": 1666,
+          "sixIngots": 3516,
+          "ironTools": 3558,
+          "C02": 4445,
+          "villageFood": 4462,
+          "beds": 5078,
+          "water": 5584,
+          "C04": 5719,
+          "C04Loot": 5738,
+          "spark": 5816,
+          "gold": 6943,
+          "nether": 7125,
+          "east": 8624,
+          "westCage": 9009,
+          "C37": 10132,
+          "C37Open": 10168,
+          "assisted": 10149,
+          "tenObsidian": 10173,
+          "thrown": 10310,
+          "landed": 10346,
+          "returned": 10674,
+          "eyes": 10788,
+          "active": 10843,
+          "end": 10862
+        },
+        "failed": [],
+        "firstDifference": {
+          "serverTime": {
+            "t": 0,
+            "reference": 73,
+            "observed": 68
+          },
+          "worldTime": {
+            "t": 0,
+            "reference": 72,
+            "observed": 67
+          },
+          "inventory": {
+            "t": 207,
+            "reference": [],
+            "observed": [
+              [
+                0,
+                "spruce_log",
+                1,
+                0
+              ]
+            ]
+          },
+          "slots": {
+            "t": 207,
+            "reference": [],
+            "observed": [
+              [
+                36,
+                "spruce_log",
+                1,
+                0
+              ]
+            ]
+          },
+          "cursor": {
+            "t": 537,
+            "reference": [
+              "spruce_log",
+              5,
+              0
+            ],
+            "observed": [
+              "spruce_log",
+              4,
+              0
+            ]
+          },
+          "hit": {
+            "t": 633,
+            "reference": {
+              "type": "MISS",
+              "point": [
+                192.9671529144101,
+                67.6846224591136,
+                -144.47839152169948
+              ]
+            },
+            "observed": {
+              "type": "MISS",
+              "point": [
+                192.9939222854897,
+                67.6846224591136,
+                -144.47839152169948
+              ]
+            }
+          },
+          "hand": {
+            "t": 3571,
+            "reference": "cobblestone",
+            "observed": "air"
+          },
+          "feet": {
+            "t": 10340,
+            "reference": [
+              -164.59496632922475,
+              43.95479856912141,
+              89.86192445759104
+            ],
+            "observed": [
+              -164.51013999656672,
+              82.0,
+              62.48100508326042
+            ]
+          },
+          "velocity": {
+            "t": 10340,
+            "reference": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "observed": [
+              0.0,
+              -0.0784000015258789,
+              0.0
+            ]
+          },
+          "health": {
+            "t": 10340,
+            "reference": 15.0,
+            "observed": 20.0
+          },
+          "ground": {
+            "t": 10341,
+            "reference": false,
+            "observed": true
+          }
+        },
+        "samples": {
+          "3574": {
+            "t": 3574,
+            "feet": [
+              189.30000001192093,
+              61.0,
+              -144.30000001192093
+            ],
+            "velocity": [
+              0.0,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                189.30000001192093,
+                61.0,
+                -144.30000001192093
+              ],
+              "pos": [
+                189,
+                60,
+                -145
+              ],
+              "block": "cobblestone",
+              "face": "UP"
+            },
+            "hand": "air",
+            "screen": "",
+            "dimension": "minecraft:overworld",
+            "held": []
+          },
+          "4383": {
+            "t": 4383,
+            "feet": [
+              245.63014419526004,
+              70.0,
+              -216.69999998807907
+            ],
+            "velocity": [
+              -2.1842801829110955e-18,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                245.63014419526004,
+                71.41415133817549,
+                -218.0
+              ],
+              "pos": [
+                245,
+                71,
+                -219
+              ],
+              "block": "yellow_bed",
+              "face": "SOUTH"
+            },
+            "hand": "stone_axe",
+            "screen": "",
+            "dimension": "minecraft:overworld",
+            "held": [
+              "key.forward",
+              "key.jump"
+            ]
+          },
+          "5367": {
+            "t": 5367,
+            "feet": [
+              186.21097988210903,
+              64.7531999805212,
+              -292.7818574330554
+            ],
+            "velocity": [
+              -0.03461180393040818,
+              0.24813599859094576,
+              -0.17009532814798978
+            ],
+            "ground": false,
+            "hit": {
+              "type": "MISS",
+              "point": [
+                183.92095864139782,
+                65.4378224396348,
+                -296.5409626385913
+              ]
+            },
+            "hand": "iron_pickaxe",
+            "screen": "",
+            "dimension": "minecraft:overworld",
+            "held": [
+              "key.forward",
+              "key.sprint",
+              "key.jump"
+            ]
+          },
+          "5368": {
+            "t": 5368,
+            "feet": [
+              186.16311193185348,
+              65.00133597911214,
+              -292.97371293040203
+            ],
+            "velocity": [
+              -0.04355983598792793,
+              0.16477328182606651,
+              -0.1745885076171277
+            ],
+            "ground": false,
+            "hit": {
+              "type": "MISS",
+              "point": [
+                183.87309069114227,
+                65.68595843822574,
+                -296.7328181359379
+              ]
+            },
+            "hand": "iron_pickaxe",
+            "screen": "",
+            "dimension": "minecraft:overworld",
+            "held": [
+              "key.forward",
+              "key.sprint",
+              "key.jump"
+            ],
+            "entities": [
+              {
+                "id": 157,
+                "type": "sheep",
+                "feet": [
+                  175.89444986979169,
+                  65.0,
+                  -286.16739908854163
+                ],
+                "velocity": [
+                  0.04175,
+                  -0.078375,
+                  0.046125
+                ],
+                "health": 8.0,
+                "baby": false,
+                "main": "air",
+                "off": "air"
+              },
+              {
+                "id": 158,
+                "type": "sheep",
+                "feet": [
+                  180.1552734375,
+                  67.0,
+                  -290.155517578125
+                ],
+                "velocity": [
+                  0.0,
+                  -0.026863312580240887,
+                  0.0
+                ],
+                "health": 8.0,
+                "baby": false,
+                "main": "air",
+                "off": "air"
+              },
+              {
+                "id": 156,
+                "type": "sheep",
+                "feet": [
+                  178.0,
+                  66.0,
+                  -292.0
+                ],
+                "velocity": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "health": 8.0,
+                "baby": false,
+                "main": "air",
+                "off": "air"
+              },
+              {
+                "id": 155,
+                "type": "sheep",
+                "feet": [
+                  183.197265625,
+                  67.0,
+                  -289.80029296875
+                ],
+                "velocity": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "health": 8.0,
+                "baby": false,
+                "main": "air",
+                "off": "air"
+              }
+            ]
+          },
+          "5496": {
+            "t": 5496,
+            "feet": [
+              170.30000001192093,
+              63.0,
+              -319.85019640957177
+            ],
+            "velocity": [
+              0.0,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                169.875,
+                64.50953583424466,
+                -320.14951518966626
+              ],
+              "pos": [
+                169,
+                64,
+                -321
+              ],
+              "block": "grass",
+              "face": "EAST"
+            },
+            "hand": "iron_pickaxe",
+            "screen": "",
+            "dimension": "minecraft:overworld",
+            "held": []
+          },
+          "5576": {
+            "t": 5576,
+            "feet": [
+              165.56924980952653,
+              62.0,
+              -320.4445241179727
+            ],
+            "velocity": [
+              0.0,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                165.56924980952653,
+                62.0,
+                -319.0851239087249
+              ],
+              "pos": [
+                165,
+                61,
+                -320
+              ],
+              "block": "grass_block",
+              "face": "UP"
+            },
+            "hand": "bucket",
+            "screen": "",
+            "dimension": "minecraft:overworld",
+            "held": []
+          },
+          "5584": {
+            "t": 5584,
+            "feet": [
+              165.56924980952653,
+              62.0,
+              -320.4445241179727
+            ],
+            "velocity": [
+              0.0,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                165.56924980952653,
+                61.0,
+                -317.4300790929941
+              ],
+              "pos": [
+                165,
+                60,
+                -318
+              ],
+              "block": "stone",
+              "face": "UP"
+            },
+            "hand": "water_bucket",
+            "screen": "",
+            "dimension": "minecraft:overworld",
+            "held": []
+          },
+          "5719": {
+            "t": 5719,
+            "feet": [
+              165.56924980952653,
+              51.875,
+              -320.4445241179727
+            ],
+            "velocity": [
+              0.0,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                165.56924980952653,
+                51.875,
+                -320.4445241179727
+              ],
+              "pos": [
+                165,
+                51,
+                -321
+              ],
+              "block": "chest",
+              "face": "UP"
+            },
+            "hand": "iron_pickaxe",
+            "screen": "GenericContainerScreen",
+            "dimension": "minecraft:overworld",
+            "held": []
+          },
+          "5725": {
+            "t": 5725,
+            "feet": [
+              165.56924980952653,
+              51.875,
+              -320.4445241179727
+            ],
+            "velocity": [
+              0.0,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                165.56924980952653,
+                51.875,
+                -320.4445241179727
+              ],
+              "pos": [
+                165,
+                51,
+                -321
+              ],
+              "block": "chest",
+              "face": "UP"
+            },
+            "hand": "iron_pickaxe",
+            "screen": "GenericContainerScreen",
+            "dimension": "minecraft:overworld",
+            "held": []
+          },
+          "10340": {
+            "t": 10340,
+            "feet": [
+              -164.51013999656672,
+              82.0,
+              62.48100508326042
+            ],
+            "velocity": [
+              0.0,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "MISS",
+              "point": [
+                -164.4826223614243,
+                80.41037964820862,
+                65.63498355024802
+              ]
+            },
+            "hand": "ender_pearl",
+            "screen": "",
+            "dimension": "minecraft:the_nether",
+            "held": []
+          },
+          "10347": {
+            "t": 10347,
+            "feet": [
+              -164.37845343916152,
+              42.0,
+              89.41002155575897
+            ],
+            "velocity": [
+              0.0,
+              -0.0784000015258789,
+              -0.037441937371259414
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                -164.37330603192953,
+                43.01961327277649,
+                90.0
+              ],
+              "pos": [
+                -165,
+                43,
+                90
+              ],
+              "block": "basalt",
+              "face": "NORTH"
+            },
+            "hand": "ender_pearl",
+            "screen": "",
+            "dimension": "minecraft:the_nether",
+            "held": []
+          },
+          "10348": {
+            "t": 10348,
+            "feet": [
+              -164.37845343916152,
+              42.0,
+              89.37257961838772
+            ],
+            "velocity": [
+              0.0,
+              -0.0784000015258789,
+              -0.020443300179250674
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                -164.37297936084335,
+                42.98151079185163,
+                90.0
+              ],
+              "pos": [
+                -165,
+                42,
+                90
+              ],
+              "block": "basalt",
+              "face": "NORTH"
+            },
+            "hand": "ender_pearl",
+            "screen": "",
+            "dimension": "minecraft:the_nether",
+            "held": []
+          },
+          "10350": {
+            "t": 10350,
+            "feet": [
+              -164.37845343916152,
+              42.0,
+              89.34097427501409
+            ],
+            "velocity": [
+              0.0,
+              -0.0784000015258789,
+              -0.006094476292016282
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                -164.3727036125094,
+                42.94934787300807,
+                90.0
+              ],
+              "pos": [
+                -165,
+                42,
+                90
+              ],
+              "block": "basalt",
+              "face": "NORTH"
+            },
+            "hand": "ender_pearl",
+            "screen": "",
+            "dimension": "minecraft:the_nether",
+            "held": []
+          },
+          "10362": {
+            "t": 10362,
+            "feet": [
+              -163.30000001192093,
+              42.0,
+              89.33155221428012
+            ],
+            "velocity": [
+              0.0,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                -163.0,
+                43.522549529683026,
+                89.33155221428012
+              ],
+              "pos": [
+                -163,
+                43,
+                89
+              ],
+              "block": "basalt",
+              "face": "WEST"
+            },
+            "hand": "ender_pearl",
+            "screen": "",
+            "dimension": "minecraft:the_nether",
+            "held": [
+              "key.forward"
+            ]
+          }
+        }
+      },
+      {
+        "run": "20261223-235841-020039-full-3",
+        "passed": false,
+        "ticks": 5725,
+        "reason": "error_java.lang.IllegalStateException: tas_wrong_screen",
+        "video": {
+          "decoded": 5726,
+          "distinct": 5668,
+          "minContrast": 4.78,
+          "bytes": 66811865,
+          "sha256": "078fea519a74274616412fe355aa538b91f9acc951f13786c6a6085a4eebaa98",
+          "frames": 5726,
+          "expected": 5726,
+          "complete": true
+        },
+        "inputs": "fd5994b4a1b3303fd4e3b710ca1c4f33de7a3076e2aa3c3d667eac1f67f37dbe",
+        "states": "ea1dbd9080ff82b5bc3e8aa84aaffd8c89d658384b7edf88fbfefdb363cd40be",
+        "serverStart": 70,
+        "loadTicks": 34,
+        "lastDimension": "minecraft:overworld",
+        "landing": null,
+        "milestones": {
+          "firstLog": 211,
+          "woodenPick": 827,
+          "sixOre": 1199,
+          "dualFurnace": 1666,
+          "sixIngots": 3516,
+          "ironTools": 3558,
+          "C02": 4445,
+          "villageFood": 4462,
+          "beds": 5048,
+          "water": 5576
+        },
+        "failed": [
+          "inputJournal",
+          "stopped",
+          "C04",
+          "C04Loot",
+          "spark",
+          "gold",
+          "nether",
+          "east",
+          "westCage",
+          "C37",
+          "five",
+          "retained",
+          "C04Empty",
+          "formwork",
+          "savedFive",
+          "portal",
+          "mined",
+          "cooled",
+          "cages",
+          "handoff"
+        ],
+        "firstDifference": {
+          "serverTime": {
+            "t": 0,
+            "reference": 73,
+            "observed": 70
+          },
+          "worldTime": {
+            "t": 0,
+            "reference": 72,
+            "observed": 68
+          },
+          "inventory": {
+            "t": 208,
+            "reference": [
+              [
+                0,
+                "spruce_log",
+                1,
+                0
+              ]
+            ],
+            "observed": []
+          },
+          "slots": {
+            "t": 208,
+            "reference": [
+              [
+                36,
+                "spruce_log",
+                1,
+                0
+              ]
+            ],
+            "observed": []
+          },
+          "hit": {
+            "t": 633,
+            "reference": {
+              "type": "MISS",
+              "point": [
+                192.9671529144101,
+                67.6846224591136,
+                -144.47839152169948
+              ]
+            },
+            "observed": {
+              "type": "MISS",
+              "point": [
+                192.96882645914775,
+                67.6846224591136,
+                -144.47839152169948
+              ]
+            }
+          },
+          "hand": {
+            "t": 3566,
+            "reference": "cobblestone",
+            "observed": "air"
+          },
+          "feet": {
+            "t": 3574,
+            "reference": [
+              189.30000001192093,
+              61.0,
+              -144.30000001192093
+            ],
+            "observed": [
+              189.30000001192093,
+              60.7967356006687,
+              -144.30000001192093
+            ]
+          },
+          "velocity": {
+            "t": 3574,
+            "reference": [
+              0.0,
+              -0.0784000015258789,
+              0.0
+            ],
+            "observed": [
+              0.0,
+              -0.30153472366278034,
+              0.0
+            ]
+          },
+          "ground": {
+            "t": 3574,
+            "reference": true,
+            "observed": false
+          },
+          "health": {
+            "t": 5278,
+            "reference": 18.0,
+            "observed": 19.0
+          },
+          "screen": {
+            "t": 5719,
+            "reference": "GenericContainerScreen",
+            "observed": ""
+          }
+        },
+        "samples": {
+          "3574": {
+            "t": 3574,
+            "feet": [
+              189.30000001192093,
+              60.7967356006687,
+              -144.30000001192093
+            ],
+            "velocity": [
+              0.0,
+              -0.30153472366278034,
+              0.0
+            ],
+            "ground": false,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                189.30000001192093,
+                60.0,
+                -144.30000001192093
+              ],
+              "pos": [
+                189,
+                59,
+                -145
+              ],
+              "block": "stone",
+              "face": "UP"
+            },
+            "hand": "air",
+            "screen": "",
+            "dimension": "minecraft:overworld",
+            "held": []
+          },
+          "4383": {
+            "t": 4383,
+            "feet": [
+              245.63014419526004,
+              70.0,
+              -216.69999998807907
+            ],
+            "velocity": [
+              -2.1842801829110955e-18,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                245.63014419526004,
+                71.41415133817549,
+                -218.0
+              ],
+              "pos": [
+                245,
+                71,
+                -219
+              ],
+              "block": "yellow_bed",
+              "face": "SOUTH"
+            },
+            "hand": "stone_axe",
+            "screen": "",
+            "dimension": "minecraft:overworld",
+            "held": [
+              "key.forward",
+              "key.jump"
+            ]
+          },
+          "5367": {
+            "t": 5367,
+            "feet": [
+              186.21097988210903,
+              64.7531999805212,
+              -292.7818574330554
+            ],
+            "velocity": [
+              -0.014484363056791356,
+              0.24813599859094576,
+              -0.13215430220458296
+            ],
+            "ground": false,
+            "hit": {
+              "type": "MISS",
+              "point": [
+                183.92095864139782,
+                65.4378224396348,
+                -296.5409626385913
+              ]
+            },
+            "hand": "iron_pickaxe",
+            "screen": "",
+            "dimension": "minecraft:overworld",
+            "held": [
+              "key.forward",
+              "key.sprint",
+              "key.jump"
+            ]
+          },
+          "5368": {
+            "t": 5368,
+            "feet": [
+              186.18323937272712,
+              65.00133597911214,
+              -292.93577190445865
+            ],
+            "velocity": [
+              -0.003865313933572461,
+              0.16477328182606651,
+              -0.10758548351553579
+            ],
+            "ground": false,
+            "hit": {
+              "type": "MISS",
+              "point": [
+                183.8932181320159,
+                65.68595843822574,
+                -296.69487710999454
+              ]
+            },
+            "hand": "iron_pickaxe",
+            "screen": "",
+            "dimension": "minecraft:overworld",
+            "held": [
+              "key.forward",
+              "key.sprint",
+              "key.jump"
+            ],
+            "entities": [
+              {
+                "id": 148,
+                "type": "sheep",
+                "feet": [
+                  185.18310546875,
+                  63.0,
+                  -295.689208984375
+                ],
+                "velocity": [
+                  0.0,
+                  -0.0653449808569505,
+                  0.0
+                ],
+                "health": 8.0,
+                "baby": false,
+                "main": "air",
+                "off": "air"
+              },
+              {
+                "id": 149,
+                "type": "sheep",
+                "feet": [
+                  185.905517578125,
+                  64.0,
+                  -293.357666015625
+                ],
+                "velocity": [
+                  -0.052,
+                  -0.078375,
+                  -0.1035
+                ],
+                "health": 8.0,
+                "baby": false,
+                "main": "air",
+                "off": "air"
+              },
+              {
+                "id": 147,
+                "type": "sheep",
+                "feet": [
+                  178.0,
+                  66.0,
+                  -292.0
+                ],
+                "velocity": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "health": 8.0,
+                "baby": false,
+                "main": "air",
+                "off": "air"
+              },
+              {
+                "id": 146,
+                "type": "sheep",
+                "feet": [
+                  177.23958333333334,
+                  66.0,
+                  -286.4557291666667
+                ],
+                "velocity": [
+                  0.050875,
+                  -0.078375,
+                  0.032
+                ],
+                "health": 8.0,
+                "baby": false,
+                "main": "air",
+                "off": "air"
+              }
+            ]
+          },
+          "5496": {
+            "t": 5496,
+            "feet": [
+              170.30000001192093,
+              63.0,
+              -318.72894537233446
+            ],
+            "velocity": [
+              0.0,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                168.875,
+                64.24962014618521,
+                -319.7325436152497
+              ],
+              "pos": [
+                168,
+                64,
+                -320
+              ],
+              "block": "grass",
+              "face": "EAST"
+            },
+            "hand": "iron_pickaxe",
+            "screen": "",
+            "dimension": "minecraft:overworld",
+            "held": []
+          },
+          "5576": {
+            "t": 5576,
+            "feet": [
+              165.1758779575598,
+              62.0,
+              -319.36523741859025
+            ],
+            "velocity": [
+              0.0,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                165.1758779575598,
+                61.0,
+                -317.1667012801779
+              ],
+              "pos": [
+                165,
+                60,
+                -318
+              ],
+              "block": "stone",
+              "face": "UP"
+            },
+            "hand": "water_bucket",
+            "screen": "",
+            "dimension": "minecraft:overworld",
+            "held": []
+          },
+          "5584": {
+            "t": 5584,
+            "feet": [
+              165.1758779575598,
+              62.0,
+              -319.36523741859025
+            ],
+            "velocity": [
+              0.0,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                165.1758779575598,
+                61.0,
+                -316.35079239361164
+              ],
+              "pos": [
+                165,
+                60,
+                -317
+              ],
+              "block": "dirt",
+              "face": "UP"
+            },
+            "hand": "bucket",
+            "screen": "",
+            "dimension": "minecraft:overworld",
+            "held": []
+          },
+          "5719": {
+            "t": 5719,
+            "feet": [
+              165.1758779575598,
+              61.0,
+              -319.36523741859025
+            ],
+            "velocity": [
+              0.0,
+              -0.005,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "MISS",
+              "point": [
+                165.1758779575598,
+                58.12000000476837,
+                -319.36523741859025
+              ]
+            },
+            "hand": "iron_pickaxe",
+            "screen": "",
+            "dimension": "minecraft:overworld",
+            "held": []
+          },
+          "5725": {
+            "t": 5725,
+            "feet": [
+              165.1758779575598,
+              61.0,
+              -319.36523741859025
+            ],
+            "velocity": [
+              0.0,
+              -0.005,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "MISS",
+              "point": [
+                165.1758779575598,
+                58.12000000476837,
+                -319.36523741859025
+              ]
+            },
+            "hand": "iron_pickaxe",
+            "screen": "",
+            "dimension": "minecraft:overworld",
+            "held": []
+          }
+        }
+      },
+      {
+        "run": "20261223-235843-692213-full-4",
+        "passed": true,
+        "ticks": 10884,
+        "reason": "stop",
+        "video": {
+          "decoded": 10885,
+          "distinct": 10833,
+          "minContrast": 4.92,
+          "bytes": 118183731,
+          "sha256": "f727a1a11a58163a8cf086893dcd713c391e0f10a6bb100ccc8832bbe2e57b9c",
+          "frames": 10885,
+          "expected": 10885,
+          "complete": true
+        },
+        "inputs": "072882ebea75dca8d30e1f4ca394b39889e1284285aed00d3a75c3e60ed489ea",
+        "states": "fc4ec133167c1ff644839a67fd68d47eb90f7c32c27da1f3c1a3543c2336736f",
+        "serverStart": 71,
+        "loadTicks": 35,
+        "lastDimension": "minecraft:the_end",
+        "landing": [
+          -164.68589102494911,
+          43.0,
+          89.73683766653548
+        ],
+        "milestones": {
+          "firstLog": 140,
+          "woodenPick": 827,
+          "sixOre": 1199,
+          "dualFurnace": 1666,
+          "sixIngots": 3516,
+          "ironTools": 3558,
+          "C02": 4445,
+          "villageFood": 4462,
+          "beds": 5046,
+          "water": 5584,
+          "C04": 5719,
+          "C04Loot": 5738,
+          "spark": 5816,
+          "gold": 6943,
+          "nether": 7125,
+          "east": 8624,
+          "westCage": 9009,
+          "C37": 10132,
+          "C37Open": 10168,
+          "assisted": 10149,
+          "tenObsidian": 10173,
+          "thrown": 10310,
+          "landed": 10344,
+          "returned": 10674,
+          "eyes": 10788,
+          "active": 10843,
+          "end": 10862
+        },
+        "failed": [],
+        "firstDifference": {
+          "serverTime": {
+            "t": 0,
+            "reference": 73,
+            "observed": 71
+          },
+          "worldTime": {
+            "t": 0,
+            "reference": 72,
+            "observed": 70
+          },
+          "inventory": {
+            "t": 140,
+            "reference": [],
+            "observed": [
+              [
+                0,
+                "spruce_log",
+                1,
+                0
+              ]
+            ]
+          },
+          "slots": {
+            "t": 140,
+            "reference": [],
+            "observed": [
+              [
+                36,
+                "spruce_log",
+                1,
+                0
+              ]
+            ]
+          },
+          "cursor": {
+            "t": 544,
+            "reference": [
+              "spruce_sapling",
+              1,
+              0
+            ],
+            "observed": [
+              "air",
+              0,
+              0
+            ]
+          },
+          "hand": {
+            "t": 597,
+            "reference": "spruce_sapling",
+            "observed": "air"
+          },
+          "hit": {
+            "t": 633,
+            "reference": {
+              "type": "MISS",
+              "point": [
+                192.9671529144101,
+                67.6846224591136,
+                -144.47839152169948
+              ]
+            },
+            "observed": {
+              "type": "MISS",
+              "point": [
+                192.98890339147246,
+                67.6846224591136,
+                -144.47839152169948
+              ]
+            }
+          },
+          "feet": {
+            "t": 10340,
+            "reference": [
+              -164.59496632922475,
+              43.95479856912141,
+              89.86192445759104
+            ],
+            "observed": [
+              -164.68589102494911,
+              43.62033443994668,
+              89.83683766653547
+            ]
+          },
+          "velocity": {
+            "t": 10344,
+            "reference": [
+              0.0,
+              -0.3765297864377855,
+              0.0
+            ],
+            "observed": [
+              0.0,
+              -0.0784000015258789,
+              0.0
+            ]
+          },
+          "ground": {
+            "t": 10344,
+            "reference": false,
+            "observed": true
+          },
+          "health": {
+            "t": 10350,
+            "reference": 14.0,
+            "observed": 15.0
+          }
+        },
+        "samples": {
+          "3574": {
+            "t": 3574,
+            "feet": [
+              189.30000001192093,
+              61.0,
+              -144.30000001192093
+            ],
+            "velocity": [
+              0.0,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                189.30000001192093,
+                61.0,
+                -144.30000001192093
+              ],
+              "pos": [
+                189,
+                60,
+                -145
+              ],
+              "block": "cobblestone",
+              "face": "UP"
+            },
+            "hand": "air",
+            "screen": "",
+            "dimension": "minecraft:overworld",
+            "held": []
+          },
+          "4383": {
+            "t": 4383,
+            "feet": [
+              245.63014419526004,
+              70.0,
+              -216.69999998807907
+            ],
+            "velocity": [
+              -2.1842801829110955e-18,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                245.63014419526004,
+                71.41415133817549,
+                -218.0
+              ],
+              "pos": [
+                245,
+                71,
+                -219
+              ],
+              "block": "yellow_bed",
+              "face": "SOUTH"
+            },
+            "hand": "stone_axe",
+            "screen": "",
+            "dimension": "minecraft:overworld",
+            "held": [
+              "key.forward",
+              "key.jump"
+            ]
+          },
+          "5367": {
+            "t": 5367,
+            "feet": [
+              186.21097988210903,
+              64.7531999805212,
+              -292.7818574330554
+            ],
+            "velocity": [
+              -0.03461180393040818,
+              0.24813599859094576,
+              -0.17009532814798978
+            ],
+            "ground": false,
+            "hit": {
+              "type": "MISS",
+              "point": [
+                183.92095864139782,
+                65.4378224396348,
+                -296.5409626385913
+              ]
+            },
+            "hand": "iron_pickaxe",
+            "screen": "",
+            "dimension": "minecraft:overworld",
+            "held": [
+              "key.forward",
+              "key.sprint",
+              "key.jump"
+            ]
+          },
+          "5368": {
+            "t": 5368,
+            "feet": [
+              186.16311193185348,
+              65.00133597911214,
+              -292.97371293040203
+            ],
+            "velocity": [
+              -0.04355983598792793,
+              0.16477328182606651,
+              -0.1745885076171277
+            ],
+            "ground": false,
+            "hit": {
+              "type": "MISS",
+              "point": [
+                183.87309069114227,
+                65.68595843822574,
+                -296.7328181359379
+              ]
+            },
+            "hand": "iron_pickaxe",
+            "screen": "",
+            "dimension": "minecraft:overworld",
+            "held": [
+              "key.forward",
+              "key.sprint",
+              "key.jump"
+            ],
+            "entities": [
+              {
+                "id": 152,
+                "type": "sheep",
+                "feet": [
+                  179.0,
+                  66.0,
+                  -292.0
+                ],
+                "velocity": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "health": 8.0,
+                "baby": false,
+                "main": "air",
+                "off": "air"
+              },
+              {
+                "id": 151,
+                "type": "sheep",
+                "feet": [
+                  178.0,
+                  66.0,
+                  -292.0
+                ],
+                "velocity": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "health": 8.0,
+                "baby": false,
+                "main": "air",
+                "off": "air"
+              },
+              {
+                "id": 150,
+                "type": "sheep",
+                "feet": [
+                  181.6349444398408,
+                  65.69056041669637,
+                  -299.5353020250384
+                ],
+                "velocity": [
+                  0.04175,
+                  -0.30425,
+                  -0.009
+                ],
+                "health": 8.0,
+                "baby": false,
+                "main": "air",
+                "off": "air"
+              },
+              {
+                "id": 153,
+                "type": "sheep",
+                "feet": [
+                  178.21321614583331,
+                  66.0,
+                  -289.20271809895837
+                ],
+                "velocity": [
+                  0.043625,
+                  -0.078375,
+                  -0.044375
+                ],
+                "health": 8.0,
+                "baby": false,
+                "main": "air",
+                "off": "air"
+              }
+            ]
+          },
+          "5496": {
+            "t": 5496,
+            "feet": [
+              170.30000001192093,
+              63.0,
+              -319.85019640957177
+            ],
+            "velocity": [
+              0.0,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                169.875,
+                64.50953583424466,
+                -320.14951518966626
+              ],
+              "pos": [
+                169,
+                64,
+                -321
+              ],
+              "block": "grass",
+              "face": "EAST"
+            },
+            "hand": "iron_pickaxe",
+            "screen": "",
+            "dimension": "minecraft:overworld",
+            "held": []
+          },
+          "5576": {
+            "t": 5576,
+            "feet": [
+              165.56924980952653,
+              62.0,
+              -320.4445241179727
+            ],
+            "velocity": [
+              0.0,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                165.56924980952653,
+                62.0,
+                -319.0851239087249
+              ],
+              "pos": [
+                165,
+                61,
+                -320
+              ],
+              "block": "grass_block",
+              "face": "UP"
+            },
+            "hand": "bucket",
+            "screen": "",
+            "dimension": "minecraft:overworld",
+            "held": []
+          },
+          "5584": {
+            "t": 5584,
+            "feet": [
+              165.56924980952653,
+              62.0,
+              -320.4445241179727
+            ],
+            "velocity": [
+              0.0,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                165.56924980952653,
+                61.0,
+                -317.4300790929941
+              ],
+              "pos": [
+                165,
+                60,
+                -318
+              ],
+              "block": "stone",
+              "face": "UP"
+            },
+            "hand": "water_bucket",
+            "screen": "",
+            "dimension": "minecraft:overworld",
+            "held": []
+          },
+          "5719": {
+            "t": 5719,
+            "feet": [
+              165.56924980952653,
+              51.875,
+              -320.4445241179727
+            ],
+            "velocity": [
+              0.0,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                165.56924980952653,
+                51.875,
+                -320.4445241179727
+              ],
+              "pos": [
+                165,
+                51,
+                -321
+              ],
+              "block": "chest",
+              "face": "UP"
+            },
+            "hand": "iron_pickaxe",
+            "screen": "GenericContainerScreen",
+            "dimension": "minecraft:overworld",
+            "held": []
+          },
+          "5725": {
+            "t": 5725,
+            "feet": [
+              165.56924980952653,
+              51.875,
+              -320.4445241179727
+            ],
+            "velocity": [
+              0.0,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                165.56924980952653,
+                51.875,
+                -320.4445241179727
+              ],
+              "pos": [
+                165,
+                51,
+                -321
+              ],
+              "block": "chest",
+              "face": "UP"
+            },
+            "hand": "iron_pickaxe",
+            "screen": "GenericContainerScreen",
+            "dimension": "minecraft:overworld",
+            "held": []
+          },
+          "10340": {
+            "t": 10340,
+            "feet": [
+              -164.68589102494911,
+              43.62033443994668,
+              89.83683766653547
+            ],
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                -164.68383052095575,
+                45.0,
+                90.0730056799759
+              ],
+              "pos": [
+                -165,
+                44,
+                90
+              ],
+              "block": "basalt",
+              "face": "UP"
+            },
+            "hand": "ender_pearl",
+            "screen": "",
+            "dimension": "minecraft:the_nether",
+            "held": []
+          },
+          "10347": {
+            "t": 10347,
+            "feet": [
+              -164.68589102494911,
+              43.0,
+              89.73683766653548
+            ],
+            "velocity": [
+              0.0,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                -164.68359500259155,
+                44.352195011358184,
+                90.0
+              ],
+              "pos": [
+                -165,
+                44,
+                90
+              ],
+              "block": "basalt",
+              "face": "NORTH"
+            },
+            "hand": "ender_pearl",
+            "screen": "",
+            "dimension": "minecraft:the_nether",
+            "held": []
+          },
+          "10348": {
+            "t": 10348,
+            "feet": [
+              -164.68589102494911,
+              43.0,
+              89.73683766653548
+            ],
+            "velocity": [
+              0.0,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                -164.68359500259155,
+                44.352195011358184,
+                90.0
+              ],
+              "pos": [
+                -165,
+                44,
+                90
+              ],
+              "block": "basalt",
+              "face": "NORTH"
+            },
+            "hand": "ender_pearl",
+            "screen": "",
+            "dimension": "minecraft:the_nether",
+            "held": []
+          },
+          "10350": {
+            "t": 10350,
+            "feet": [
+              -164.68589102494911,
+              43.0,
+              89.73683766653548
+            ],
+            "velocity": [
+              0.0,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                -164.68359500259155,
+                44.352195011358184,
+                90.0
+              ],
+              "pos": [
+                -165,
+                44,
+                90
+              ],
+              "block": "basalt",
+              "face": "NORTH"
+            },
+            "hand": "ender_pearl",
+            "screen": "",
+            "dimension": "minecraft:the_nether",
+            "held": []
+          },
+          "10362": {
+            "t": 10362,
+            "feet": [
+              -163.30000001192093,
+              43.0,
+              89.73683766653548
+            ],
+            "velocity": [
+              0.0,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                -163.0,
+                44.522549529683026,
+                89.73683766653548
+              ],
+              "pos": [
+                -163,
+                44,
+                89
+              ],
+              "block": "basalt",
+              "face": "WEST"
+            },
+            "hand": "ender_pearl",
+            "screen": "",
+            "dimension": "minecraft:the_nether",
+            "held": [
+              "key.forward"
+            ]
+          }
+        }
+      },
+      {
+        "run": "20261223-235917-140705-full-5",
+        "passed": false,
+        "ticks": 10884,
+        "reason": "stop",
+        "video": {
+          "decoded": 10885,
+          "distinct": 10841,
+          "minContrast": 5.63,
+          "bytes": 116439068,
+          "sha256": "3b3b33a88cbe5031446bafe68453f35138c739c16e730ca02ac51c42a073b193",
+          "frames": 10885,
+          "expected": 10885,
+          "complete": true
+        },
+        "inputs": "072882ebea75dca8d30e1f4ca394b39889e1284285aed00d3a75c3e60ed489ea",
+        "states": "1ba6a29cfff2ef33d652ba3ba70aaefeb443c566658993eda9ec2266c7eec13a",
+        "serverStart": 70,
+        "loadTicks": 34,
+        "lastDimension": "minecraft:the_nether",
+        "landing": [
+          -165.22185642427908,
+          42.0,
+          89.38747765551771
+        ],
+        "milestones": {
+          "firstLog": 209,
+          "woodenPick": 827,
+          "sixOre": 1198,
+          "dualFurnace": 1666,
+          "sixIngots": 3516,
+          "ironTools": 3558,
+          "C02": 4445,
+          "villageFood": 4462,
+          "beds": 5078,
+          "water": 5584,
+          "C04": 5719,
+          "C04Loot": 5738,
+          "spark": 5816,
+          "gold": 6943,
+          "nether": 7125,
+          "east": 8624,
+          "westCage": 9009,
+          "C37": 10132,
+          "C37Open": 10168,
+          "assisted": 10149,
+          "tenObsidian": 10173,
+          "thrown": 10310,
+          "landed": 10347,
+          "eyes": 10788
+        },
+        "failed": [
+          "returned",
+          "active",
+          "end",
+          "savedEnd",
+          "savedRing",
+          "tenPlaced",
+          "savedEyes",
+          "returnBlocks"
+        ],
+        "firstDifference": {
+          "serverTime": {
+            "t": 0,
+            "reference": 73,
+            "observed": 70
+          },
+          "worldTime": {
+            "t": 0,
+            "reference": 72,
+            "observed": 69
+          },
+          "inventory": {
+            "t": 208,
+            "reference": [
+              [
+                0,
+                "spruce_log",
+                1,
+                0
+              ]
+            ],
+            "observed": []
+          },
+          "slots": {
+            "t": 208,
+            "reference": [
+              [
+                36,
+                "spruce_log",
+                1,
+                0
+              ]
+            ],
+            "observed": []
+          },
+          "hit": {
+            "t": 507,
+            "reference": {
+              "type": "BLOCK",
+              "point": [
+                176.0,
+                69.62000000476837,
+                -144.42314679845222
+              ],
+              "pos": [
+                176,
+                69,
+                -145
+              ],
+              "block": "spruce_leaves",
+              "face": "WEST"
+            },
+            "observed": {
+              "type": "MISS",
+              "point": [
+                180.00764097523344,
+                69.62000000476837,
+                -144.42314679845222
+              ]
+            }
+          },
+          "feet": {
+            "t": 672,
+            "reference": [
+              189.54684408394388,
+              67.0,
+              -144.45433713807327
+            ],
+            "observed": [
+              189.54684408394388,
+              66.92159999847412,
+              -144.45433713807327
+            ]
+          },
+          "velocity": {
+            "t": 672,
+            "reference": [
+              0.0,
+              -0.0784000015258789,
+              0.0
+            ],
+            "observed": [
+              0.0,
+              -0.1552320045166016,
+              0.0
+            ]
+          },
+          "ground": {
+            "t": 672,
+            "reference": true,
+            "observed": false
+          },
+          "hand": {
+            "t": 681,
+            "reference": "air",
+            "observed": "dirt"
+          },
+          "health": {
+            "t": 10350,
+            "reference": 14.0,
+            "observed": 15.0
+          },
+          "dimension": {
+            "t": 10674,
+            "reference": "minecraft:overworld",
+            "observed": "minecraft:the_nether"
+          },
+          "mask": {
+            "t": 10799,
+            "reference": 1,
+            "observed": 0
+          },
+          "portal": {
+            "t": 10843,
+            "reference": 9,
+            "observed": 0
+          },
+          "yaw": {
+            "t": 10862,
+            "reference": 90.0,
+            "observed": -88.0
+          },
+          "pitch": {
+            "t": 10862,
+            "reference": 0.0,
+            "observed": 34.0
+          }
+        },
+        "samples": {
+          "3574": {
+            "t": 3574,
+            "feet": [
+              189.30000001192093,
+              61.0,
+              -144.30000001192093
+            ],
+            "velocity": [
+              0.0,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                189.30000001192093,
+                61.0,
+                -144.30000001192093
+              ],
+              "pos": [
+                189,
+                60,
+                -145
+              ],
+              "block": "cobblestone",
+              "face": "UP"
+            },
+            "hand": "cobblestone",
+            "screen": "",
+            "dimension": "minecraft:overworld",
+            "held": []
+          },
+          "4383": {
+            "t": 4383,
+            "feet": [
+              245.63014419526004,
+              70.0,
+              -216.69999998807907
+            ],
+            "velocity": [
+              -2.1842801829110955e-18,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                245.63014419526004,
+                71.41415133817549,
+                -218.0
+              ],
+              "pos": [
+                245,
+                71,
+                -219
+              ],
+              "block": "yellow_bed",
+              "face": "SOUTH"
+            },
+            "hand": "stone_axe",
+            "screen": "",
+            "dimension": "minecraft:overworld",
+            "held": [
+              "key.forward",
+              "key.jump"
+            ]
+          },
+          "5367": {
+            "t": 5367,
+            "feet": [
+              186.21097988210903,
+              64.7531999805212,
+              -292.7818574330554
+            ],
+            "velocity": [
+              -0.03461180393040818,
+              0.24813599859094576,
+              -0.17009532814798978
+            ],
+            "ground": false,
+            "hit": {
+              "type": "MISS",
+              "point": [
+                183.92095864139782,
+                65.4378224396348,
+                -296.5409626385913
+              ]
+            },
+            "hand": "iron_pickaxe",
+            "screen": "",
+            "dimension": "minecraft:overworld",
+            "held": [
+              "key.forward",
+              "key.sprint",
+              "key.jump"
+            ]
+          },
+          "5368": {
+            "t": 5368,
+            "feet": [
+              186.16311193185348,
+              65.00133597911214,
+              -292.97371293040203
+            ],
+            "velocity": [
+              -0.04355983598792793,
+              0.16477328182606651,
+              -0.1745885076171277
+            ],
+            "ground": false,
+            "hit": {
+              "type": "MISS",
+              "point": [
+                183.87309069114227,
+                65.68595843822574,
+                -296.7328181359379
+              ]
+            },
+            "hand": "iron_pickaxe",
+            "screen": "",
+            "dimension": "minecraft:overworld",
+            "held": [
+              "key.forward",
+              "key.sprint",
+              "key.jump"
+            ],
+            "entities": [
+              {
+                "id": 147,
+                "type": "sheep",
+                "feet": [
+                  179.5498046875,
+                  66.0,
+                  -291.584228515625
+                ],
+                "velocity": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "health": 8.0,
+                "baby": false,
+                "main": "air",
+                "off": "air"
+              },
+              {
+                "id": 146,
+                "type": "sheep",
+                "feet": [
+                  179.5498046875,
+                  66.0,
+                  -293.488525390625
+                ],
+                "velocity": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "health": 8.0,
+                "baby": false,
+                "main": "air",
+                "off": "air"
+              }
+            ]
+          },
+          "5496": {
+            "t": 5496,
+            "feet": [
+              170.30000001192093,
+              63.0,
+              -319.85019640957177
+            ],
+            "velocity": [
+              0.0,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                169.875,
+                64.50953583424466,
+                -320.14951518966626
+              ],
+              "pos": [
+                169,
+                64,
+                -321
+              ],
+              "block": "grass",
+              "face": "EAST"
+            },
+            "hand": "iron_pickaxe",
+            "screen": "",
+            "dimension": "minecraft:overworld",
+            "held": []
+          },
+          "5576": {
+            "t": 5576,
+            "feet": [
+              165.56924980952653,
+              62.0,
+              -320.4445241179727
+            ],
+            "velocity": [
+              0.0,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                165.56924980952653,
+                62.0,
+                -319.0851239087249
+              ],
+              "pos": [
+                165,
+                61,
+                -320
+              ],
+              "block": "grass_block",
+              "face": "UP"
+            },
+            "hand": "bucket",
+            "screen": "",
+            "dimension": "minecraft:overworld",
+            "held": []
+          },
+          "5584": {
+            "t": 5584,
+            "feet": [
+              165.56924980952653,
+              62.0,
+              -320.4445241179727
+            ],
+            "velocity": [
+              0.0,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                165.56924980952653,
+                61.0,
+                -317.4300790929941
+              ],
+              "pos": [
+                165,
+                60,
+                -318
+              ],
+              "block": "stone",
+              "face": "UP"
+            },
+            "hand": "water_bucket",
+            "screen": "",
+            "dimension": "minecraft:overworld",
+            "held": []
+          },
+          "5719": {
+            "t": 5719,
+            "feet": [
+              165.56924980952653,
+              51.875,
+              -320.4445241179727
+            ],
+            "velocity": [
+              0.0,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                165.56924980952653,
+                51.875,
+                -320.4445241179727
+              ],
+              "pos": [
+                165,
+                51,
+                -321
+              ],
+              "block": "chest",
+              "face": "UP"
+            },
+            "hand": "iron_pickaxe",
+            "screen": "GenericContainerScreen",
+            "dimension": "minecraft:overworld",
+            "held": []
+          },
+          "5725": {
+            "t": 5725,
+            "feet": [
+              165.56924980952653,
+              51.875,
+              -320.4445241179727
+            ],
+            "velocity": [
+              0.0,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                165.56924980952653,
+                51.875,
+                -320.4445241179727
+              ],
+              "pos": [
+                165,
+                51,
+                -321
+              ],
+              "block": "chest",
+              "face": "UP"
+            },
+            "hand": "iron_pickaxe",
+            "screen": "GenericContainerScreen",
+            "dimension": "minecraft:overworld",
+            "held": []
+          },
+          "10340": {
+            "t": 10340,
+            "feet": [
+              -164.6417111179605,
+              43.87223428487639,
+              89.96762296183631
+            ],
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                -164.63749095417717,
+                45.0,
+                90.45132389147416
+              ],
+              "pos": [
+                -165,
+                44,
+                90
+              ],
+              "block": "basalt",
+              "face": "UP"
+            },
+            "hand": "ender_pearl",
+            "screen": "",
+            "dimension": "minecraft:the_nether",
+            "held": []
+          },
+          "10347": {
+            "t": 10347,
+            "feet": [
+              -165.22185642427908,
+              42.0,
+              89.38747765551771
+            ],
+            "velocity": [
+              -0.05678693502363729,
+              -0.0784000015258789,
+              -0.05678693502363729
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                -165.20796737694337,
+                42.0,
+                90.97939338508887
+              ],
+              "pos": [
+                -166,
+                41,
+                90
+              ],
+              "block": "basalt",
+              "face": "UP"
+            },
+            "hand": "ender_pearl",
+            "screen": "",
+            "dimension": "minecraft:the_nether",
+            "held": []
+          },
+          "10348": {
+            "t": 10348,
+            "feet": [
+              -165.27864335930272,
+              42.0,
+              89.33069072049408
+            ],
+            "velocity": [
+              -0.031005670124296017,
+              -0.0784000015258789,
+              -0.031005670124296017
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                -165.264754311967,
+                42.0,
+                90.92260645006523
+              ],
+              "pos": [
+                -166,
+                41,
+                90
+              ],
+              "block": "basalt",
+              "face": "UP"
+            },
+            "hand": "ender_pearl",
+            "screen": "",
+            "dimension": "minecraft:the_nether",
+            "held": []
+          },
+          "10350": {
+            "t": 10350,
+            "feet": [
+              -165.32657812728124,
+              41.92159999847412,
+              89.28275595251554
+            ],
+            "velocity": [
+              -0.009243288502039001,
+              -0.1552320045166016,
+              -0.009243288502039001
+            ],
+            "ground": false,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                -165.31336124125977,
+                42.0,
+                90.79763082081504
+              ],
+              "pos": [
+                -166,
+                41,
+                90
+              ],
+              "block": "basalt",
+              "face": "UP"
+            },
+            "hand": "ender_pearl",
+            "screen": "",
+            "dimension": "minecraft:the_nether",
+            "held": []
+          },
+          "10362": {
+            "t": 10362,
+            "feet": [
+              -165.30000001192093,
+              36.0,
+              89.2131720043922
+            ],
+            "velocity": [
+              0.0,
+              -0.078375,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                -165.0,
+                37.522549529683026,
+                89.2131720043922
+              ],
+              "pos": [
+                -165,
+                37,
+                89
+              ],
+              "block": "basalt",
+              "face": "WEST"
+            },
+            "hand": "ender_pearl",
+            "screen": "",
+            "dimension": "minecraft:the_nether",
+            "held": [
+              "key.forward"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "shore": {
+    "file": "shore.json",
+    "sha256": "fc66189f9f86341219a3d76343333269b4649b5809f36dd33ad41cb7a758cc25",
+    "checkpoint": "runs\\tas-step1\\20261223-233055-996345-spawn\\checkpoints\\birth",
+    "baseTime": 36,
+    "reference": "20261224-000300-303796-shore-test",
+    "wins": 2,
+    "total": 3,
+    "trials": [
+      {
+        "run": "20261224-000300-303796-shore-test",
+        "passed": true,
+        "ticks": 10937,
+        "reason": "stop",
+        "video": {
+          "decoded": 10938,
+          "distinct": 10893,
+          "minContrast": 4.87,
+          "bytes": 119595212,
+          "sha256": "7adc310e29478bd95ad860cc5f2a18646d5e125625061ecfa8ca2fc9766f67d1",
+          "frames": 10938,
+          "expected": 10938,
+          "complete": true
+        },
+        "inputs": "e03600fac0ba4a61d3311982463e42b9506cbd7719c6fda3f904dd480572f847",
+        "states": "ee1b82fbbbe70a07d4493822202ae0178dcc91f42655c1c7afa13b494285fc0b",
+        "serverStart": 70,
+        "loadTicks": 34,
+        "lastDimension": "minecraft:the_end",
+        "landing": [
+          -164.45329488771443,
+          42.0,
+          89.59359455369999
+        ],
+        "milestones": {
+          "firstLog": 209,
+          "woodenPick": 827,
+          "sixOre": 1199,
+          "dualFurnace": 1666,
+          "sixIngots": 3516,
+          "ironTools": 3558,
+          "C02": 4445,
+          "villageFood": 4462,
+          "beds": 5078,
+          "water": 5637,
+          "C04": 5772,
+          "C04Loot": 5791,
+          "spark": 5869,
+          "gold": 6996,
+          "nether": 7178,
+          "east": 8677,
+          "westCage": 9062,
+          "C37": 10185,
+          "C37Open": 10221,
+          "assisted": 10202,
+          "tenObsidian": 10226,
+          "thrown": 10363,
+          "landed": 10401,
+          "returned": 10727,
+          "eyes": 10841,
+          "active": 10896,
+          "end": 10915
+        },
+        "failed": [],
+        "firstDifference": {},
+        "samples": {
+          "5496": {
+            "t": 5496,
+            "feet": [
+              170.30000001192093,
+              63.0,
+              -319.85019640957177
+            ],
+            "velocity": [
+              0.0,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                169.875,
+                64.50953583424466,
+                -320.14951518966626
+              ],
+              "pos": [
+                169,
+                64,
+                -321
+              ],
+              "block": "grass",
+              "face": "EAST"
+            },
+            "hand": "iron_pickaxe",
+            "screen": "",
+            "dimension": "minecraft:overworld",
+            "held": []
+          },
+          "5549": {
+            "t": 5549,
+            "feet": [
+              170.30000001192093,
+              63.0,
+              -319.85019683147846
+            ],
+            "velocity": [
+              0.0,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                169.875,
+                64.39572812811728,
+                -320.81622233649665
+              ],
+              "pos": [
+                169,
+                64,
+                -321
+              ],
+              "block": "grass",
+              "face": "EAST"
+            },
+            "hand": "iron_pickaxe",
+            "screen": "",
+            "dimension": "minecraft:overworld",
+            "held": []
+          },
+          "5772": {
+            "t": 5772,
+            "feet": [
+              165.56924980952653,
+              51.875,
+              -320.4445245398794
+            ],
+            "velocity": [
+              0.0,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                165.56924980952653,
+                51.875,
+                -320.4445245398794
+              ],
+              "pos": [
+                165,
+                51,
+                -321
+              ],
+              "block": "chest",
+              "face": "UP"
+            },
+            "hand": "iron_pickaxe",
+            "screen": "GenericContainerScreen",
+            "dimension": "minecraft:overworld",
+            "held": []
+          },
+          "10122": {
+            "t": 10122,
+            "feet": [
+              -158.2927337122423,
+              83.0,
+              59.507812535073995
+            ],
+            "velocity": [
+              -0.06407353977514504,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "MISS",
+              "point": [
+                -162.59620047931497,
+                83.30463907122612,
+                59.507812535073995
+              ]
+            },
+            "hand": "iron_pickaxe",
+            "screen": "",
+            "dimension": "minecraft:the_nether",
+            "held": []
+          },
+          "10123": {
+            "t": 10123,
+            "feet": [
+              -158.35680725201743,
+              83.0,
+              59.507812535073995
+            ],
+            "velocity": [
+              -0.03498415678073093,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "MISS",
+              "point": [
+                -162.6602740190901,
+                83.30463907122612,
+                59.507812535073995
+              ]
+            },
+            "hand": "iron_pickaxe",
+            "screen": "",
+            "dimension": "minecraft:the_nether",
+            "held": [],
+            "entities": [
+              {
+                "id": 1482,
+                "type": "piglin",
+                "feet": [
+                  -166.29091778177914,
+                  82.06258841306584,
+                  55.69366762282886
+                ],
+                "velocity": [
+                  -0.028,
+                  -0.078375,
+                  -0.00375
+                ],
+                "health": 16.0,
+                "baby": false,
+                "main": "golden_sword",
+                "off": "air"
+              },
+              {
+                "id": 1483,
+                "type": "piglin",
+                "feet": [
+                  -166.96548083285643,
+                  82.82025239186358,
+                  55.29981862010616
+                ],
+                "velocity": [
+                  -0.048125,
+                  -0.30425,
+                  0.0
+                ],
+                "health": 16.0,
+                "baby": false,
+                "main": "golden_sword",
+                "off": "air"
+              },
+              {
+                "id": 1479,
+                "type": "piglin",
+                "feet": [
+                  -164.287353515625,
+                  80.0,
+                  55.498291015625
+                ],
+                "velocity": [
+                  0.0,
+                  -0.05339160692480155,
+                  0.0
+                ],
+                "health": 16.0,
+                "baby": false,
+                "main": "golden_sword",
+                "off": "air"
+              }
+            ]
+          },
+          "10150": {
+            "t": 10150,
+            "feet": [
+              -159.0570320597342,
+              83.0,
+              57.568820122750935
+            ],
+            "velocity": [
+              -0.10738455387183765,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "MISS",
+              "point": [
+                -163.3604988268069,
+                83.30463907122612,
+                57.568820122750935
+              ]
+            },
+            "hand": "iron_pickaxe",
+            "screen": "",
+            "dimension": "minecraft:the_nether",
+            "held": [
+              "key.forward"
+            ]
+          },
+          "10197": {
+            "t": 10197,
+            "feet": [
+              -164.48930336071595,
+              82.0,
+              58.49187957296365
+            ],
+            "velocity": [
+              0.0,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                -164.48930336071595,
+                82.875,
+                59.095200179113455
+              ],
+              "pos": [
+                -165,
+                82,
+                59
+              ],
+              "block": "chest",
+              "face": "UP"
+            },
+            "hand": "iron_pickaxe",
+            "screen": "",
+            "dimension": "minecraft:the_nether",
+            "held": []
+          },
+          "10202": {
+            "t": 10202,
+            "feet": [
+              -164.48930336071595,
+              82.0,
+              58.49187957296365
+            ],
+            "velocity": [
+              0.0,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                -164.48930336071595,
+                82.875,
+                59.095200179113455
+              ],
+              "pos": [
+                -165,
+                82,
+                59
+              ],
+              "block": "chest",
+              "face": "UP"
+            },
+            "hand": "iron_pickaxe",
+            "screen": "",
+            "dimension": "minecraft:the_nether",
+            "held": []
+          }
+        }
+      },
+      {
+        "run": "20261224-000846-322960-shore-2",
+        "passed": false,
+        "ticks": 10202,
+        "reason": "error_java.io.IOException: not_C37_handoff",
+        "video": {
+          "decoded": 10203,
+          "distinct": 10167,
+          "minContrast": 4.71,
+          "bytes": 110735716,
+          "sha256": "17bdc3dda8dfd419a30d988cd6564fb5fe98cc15e00dfc6bb0ab3bf4e47407a1",
+          "frames": 10203,
+          "expected": 10203,
+          "complete": true
+        },
+        "inputs": "b5f562048de679a10900fff9ebc46b9f9689bf08030a47465115b89164276167",
+        "states": "b3c7e3c1d0cfd039547fc520dd034f8e90ba56c5f8fb9018e7c6dce328628f63",
+        "serverStart": 67,
+        "loadTicks": 31,
+        "lastDimension": "minecraft:the_nether",
+        "landing": null,
+        "milestones": {
+          "firstLog": 212,
+          "woodenPick": 827,
+          "sixOre": 1199,
+          "dualFurnace": 1666,
+          "sixIngots": 3516,
+          "ironTools": 3558,
+          "C02": 4445,
+          "villageFood": 4462,
+          "beds": 5077,
+          "water": 5637,
+          "C04": 5772,
+          "C04Loot": 5791,
+          "spark": 5869,
+          "gold": 6996,
+          "nether": 7178,
+          "east": 8677,
+          "westCage": 9062,
+          "C37": 10164
+        },
+        "failed": [
+          "inputJournal",
+          "stopped",
+          "handoff"
+        ],
+        "firstDifference": {
+          "serverTime": {
+            "t": 0,
+            "reference": 70,
+            "observed": 67
+          },
+          "worldTime": {
+            "t": 0,
+            "reference": 69,
+            "observed": 66
+          },
+          "inventory": {
+            "t": 209,
+            "reference": [
+              [
+                0,
+                "spruce_log",
+                2,
+                0
+              ]
+            ],
+            "observed": []
+          },
+          "slots": {
+            "t": 209,
+            "reference": [
+              [
+                36,
+                "spruce_log",
+                2,
+                0
+              ]
+            ],
+            "observed": []
+          },
+          "hit": {
+            "t": 633,
+            "reference": {
+              "type": "MISS",
+              "point": [
+                192.98221083803415,
+                67.6846224591136,
+                -144.47839152169948
+              ]
+            },
+            "observed": {
+              "type": "MISS",
+              "point": [
+                192.933690688225,
+                67.6846224591136,
+                -144.47839152169948
+              ]
+            }
+          },
+          "hand": {
+            "t": 3571,
+            "reference": "cobblestone",
+            "observed": "air"
+          },
+          "velocity": {
+            "t": 10122,
+            "reference": [
+              -0.06407353977514504,
+              -0.0784000015258789,
+              0.0
+            ],
+            "observed": [
+              -0.0288395738768525,
+              -0.0784000015258789,
+              0.007951175944675674
+            ]
+          },
+          "feet": {
+            "t": 10123,
+            "reference": [
+              -158.35680725201743,
+              83.0,
+              59.507812535073995
+            ],
+            "observed": [
+              -158.32157328611916,
+              83.0,
+              59.51576371101867
+            ]
+          },
+          "ground": {
+            "t": 10157,
+            "reference": false,
+            "observed": true
+          }
+        },
+        "samples": {
+          "5496": {
+            "t": 5496,
+            "feet": [
+              170.30000001192093,
+              63.0,
+              -319.85019640957177
+            ],
+            "velocity": [
+              0.0,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                169.875,
+                64.50953583424466,
+                -320.14951518966626
+              ],
+              "pos": [
+                169,
+                64,
+                -321
+              ],
+              "block": "grass",
+              "face": "EAST"
+            },
+            "hand": "iron_pickaxe",
+            "screen": "",
+            "dimension": "minecraft:overworld",
+            "held": []
+          },
+          "5549": {
+            "t": 5549,
+            "feet": [
+              170.30000001192093,
+              63.0,
+              -319.85019683147846
+            ],
+            "velocity": [
+              0.0,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                169.875,
+                64.39572812811728,
+                -320.81622233649665
+              ],
+              "pos": [
+                169,
+                64,
+                -321
+              ],
+              "block": "grass",
+              "face": "EAST"
+            },
+            "hand": "iron_pickaxe",
+            "screen": "",
+            "dimension": "minecraft:overworld",
+            "held": []
+          },
+          "5772": {
+            "t": 5772,
+            "feet": [
+              165.56924980952653,
+              51.875,
+              -320.4445245398794
+            ],
+            "velocity": [
+              0.0,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                165.56924980952653,
+                51.875,
+                -320.4445245398794
+              ],
+              "pos": [
+                165,
+                51,
+                -321
+              ],
+              "block": "chest",
+              "face": "UP"
+            },
+            "hand": "iron_pickaxe",
+            "screen": "GenericContainerScreen",
+            "dimension": "minecraft:overworld",
+            "held": []
+          },
+          "10122": {
+            "t": 10122,
+            "feet": [
+              -158.2927337122423,
+              83.0,
+              59.507812535073995
+            ],
+            "velocity": [
+              -0.0288395738768525,
+              -0.0784000015258789,
+              0.007951175944675674
+            ],
+            "ground": true,
+            "hit": {
+              "type": "ENTITY",
+              "point": [
+                -158.48930662870407,
+                84.5599172043423,
+                59.507812535073995
+              ],
+              "id": 1502,
+              "entity": "piglin"
+            },
+            "hand": "iron_pickaxe",
+            "screen": "",
+            "dimension": "minecraft:the_nether",
+            "held": []
+          },
+          "10123": {
+            "t": 10123,
+            "feet": [
+              -158.32157328611916,
+              83.0,
+              59.51576371101867
+            ],
+            "velocity": [
+              0.01747435148411955,
+              -0.0784000015258789,
+              0.0195091725284093
+            ],
+            "ground": true,
+            "hit": {
+              "type": "ENTITY",
+              "point": [
+                -158.4630208214124,
+                84.57676635800382,
+                59.51576371101867
+              ],
+              "id": 1502,
+              "entity": "piglin"
+            },
+            "hand": "iron_pickaxe",
+            "screen": "",
+            "dimension": "minecraft:the_nether",
+            "held": [],
+            "entities": [
+              {
+                "id": 1498,
+                "type": "piglin",
+                "feet": [
+                  -167.756103515625,
+                  83.0,
+                  59.530029296875
+                ],
+                "velocity": [
+                  0.0,
+                  -0.01905473232487923,
+                  0.0
+                ],
+                "health": 16.0,
+                "baby": false,
+                "main": "golden_sword",
+                "off": "air"
+              },
+              {
+                "id": 1501,
+                "type": "piglin",
+                "feet": [
+                  -163.49837239583334,
+                  86.0,
+                  56.092122395833336
+                ],
+                "velocity": [
+                  0.0,
+                  -0.078375,
+                  0.05175
+                ],
+                "health": 16.0,
+                "baby": false,
+                "main": "golden_sword",
+                "off": "air"
+              },
+              {
+                "id": 1502,
+                "type": "piglin",
+                "feet": [
+                  -158.76302083333334,
+                  83.0,
+                  59.314208984375
+                ],
+                "velocity": [
+                  -0.09475,
+                  -0.078375,
+                  -0.148
+                ],
+                "health": 16.0,
+                "baby": false,
+                "main": "golden_sword",
+                "off": "air"
+              }
+            ]
+          },
+          "10150": {
+            "t": 10150,
+            "feet": [
+              -158.76415851339902,
+              83.0,
+              59.30000001192093
+            ],
+            "velocity": [
+              -0.10738455387183765,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "MISS",
+              "point": [
+                -163.0676252804717,
+                83.30463907122612,
+                59.30000001192093
+              ]
+            },
+            "hand": "iron_pickaxe",
+            "screen": "",
+            "dimension": "minecraft:the_nether",
+            "held": [
+              "key.forward"
+            ]
+          },
+          "10197": {
+            "t": 10197,
+            "feet": [
+              -161.69999998807907,
+              81.0,
+              59.69999998807907
+            ],
+            "velocity": [
+              0.0,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                -161.69999998807907,
+                82.24955018416982,
+                60.0
+              ],
+              "pos": [
+                -162,
+                82,
+                60
+              ],
+              "block": "polished_blackstone_bricks",
+              "face": "NORTH"
+            },
+            "hand": "iron_pickaxe",
+            "screen": "",
+            "dimension": "minecraft:the_nether",
+            "held": []
+          },
+          "10202": {
+            "t": 10202,
+            "feet": [
+              -161.69999998807907,
+              81.0,
+              59.69999998807907
+            ],
+            "velocity": [
+              0.0,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                -161.69999998807907,
+                82.24955018416982,
+                60.0
+              ],
+              "pos": [
+                -162,
+                82,
+                60
+              ],
+              "block": "polished_blackstone_bricks",
+              "face": "NORTH"
+            },
+            "hand": "iron_pickaxe",
+            "screen": "",
+            "dimension": "minecraft:the_nether",
+            "held": []
+          }
+        }
+      },
+      {
+        "run": "20261224-000856-832700-shore-3",
+        "passed": true,
+        "ticks": 10937,
+        "reason": "stop",
+        "video": {
+          "decoded": 10938,
+          "distinct": 10896,
+          "minContrast": 4.76,
+          "bytes": 119444299,
+          "sha256": "7434b15cfcdf77f97ad5a0c21429daa66bb645373b51631223e3a9c31b011dcc",
+          "frames": 10938,
+          "expected": 10938,
+          "complete": true
+        },
+        "inputs": "e03600fac0ba4a61d3311982463e42b9506cbd7719c6fda3f904dd480572f847",
+        "states": "a3b148f2b880a9af389ba3398f82e9845ad67262f3942b941089546095897de1",
+        "serverStart": 66,
+        "loadTicks": 30,
+        "lastDimension": "minecraft:the_end",
+        "landing": [
+          -164.45550588193376,
+          42.0,
+          89.61779084937992
+        ],
+        "milestones": {
+          "firstLog": 209,
+          "woodenPick": 827,
+          "sixOre": 1199,
+          "dualFurnace": 1666,
+          "sixIngots": 3516,
+          "ironTools": 3558,
+          "C02": 4445,
+          "villageFood": 4462,
+          "beds": 5076,
+          "water": 5637,
+          "C04": 5772,
+          "C04Loot": 5791,
+          "spark": 5869,
+          "gold": 6996,
+          "nether": 7178,
+          "east": 8677,
+          "westCage": 9062,
+          "C37": 10185,
+          "C37Open": 10221,
+          "assisted": 10202,
+          "tenObsidian": 10226,
+          "thrown": 10363,
+          "landed": 10402,
+          "returned": 10727,
+          "eyes": 10841,
+          "active": 10896,
+          "end": 10915
+        },
+        "failed": [],
+        "firstDifference": {
+          "serverTime": {
+            "t": 0,
+            "reference": 70,
+            "observed": 66
+          },
+          "worldTime": {
+            "t": 0,
+            "reference": 69,
+            "observed": 64
+          },
+          "inventory": {
+            "t": 362,
+            "reference": [
+              [
+                0,
+                "spruce_log",
+                3,
+                0
+              ]
+            ],
+            "observed": [
+              [
+                0,
+                "spruce_log",
+                4,
+                0
+              ]
+            ]
+          },
+          "slots": {
+            "t": 362,
+            "reference": [
+              [
+                36,
+                "spruce_log",
+                3,
+                0
+              ]
+            ],
+            "observed": [
+              [
+                36,
+                "spruce_log",
+                4,
+                0
+              ]
+            ]
+          },
+          "hit": {
+            "t": 633,
+            "reference": {
+              "type": "MISS",
+              "point": [
+                192.98221083803415,
+                67.6846224591136,
+                -144.47839152169948
+              ]
+            },
+            "observed": {
+              "type": "MISS",
+              "point": [
+                192.96213369628762,
+                67.6846224591136,
+                -144.47839152169948
+              ]
+            }
+          },
+          "hand": {
+            "t": 3566,
+            "reference": "cobblestone",
+            "observed": "air"
+          },
+          "feet": {
+            "t": 3574,
+            "reference": [
+              189.30000001192093,
+              61.0,
+              -144.30000001192093
+            ],
+            "observed": [
+              189.30000001192093,
+              60.7967356006687,
+              -144.30000001192093
+            ]
+          },
+          "velocity": {
+            "t": 3574,
+            "reference": [
+              0.0,
+              -0.0784000015258789,
+              0.0
+            ],
+            "observed": [
+              0.0,
+              -0.30153472366278034,
+              0.0
+            ]
+          },
+          "ground": {
+            "t": 3574,
+            "reference": true,
+            "observed": false
+          },
+          "health": {
+            "t": 5278,
+            "reference": 18.0,
+            "observed": 19.0
+          }
+        },
+        "samples": {
+          "5496": {
+            "t": 5496,
+            "feet": [
+              170.30000001192093,
+              63.0,
+              -319.85019640957177
+            ],
+            "velocity": [
+              0.0,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                169.875,
+                64.50953583424466,
+                -320.14951518966626
+              ],
+              "pos": [
+                169,
+                64,
+                -321
+              ],
+              "block": "grass",
+              "face": "EAST"
+            },
+            "hand": "iron_pickaxe",
+            "screen": "",
+            "dimension": "minecraft:overworld",
+            "held": []
+          },
+          "5549": {
+            "t": 5549,
+            "feet": [
+              170.30000001192093,
+              63.0,
+              -319.85019683147846
+            ],
+            "velocity": [
+              0.0,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                169.875,
+                64.39572812811728,
+                -320.81622233649665
+              ],
+              "pos": [
+                169,
+                64,
+                -321
+              ],
+              "block": "grass",
+              "face": "EAST"
+            },
+            "hand": "iron_pickaxe",
+            "screen": "",
+            "dimension": "minecraft:overworld",
+            "held": []
+          },
+          "5772": {
+            "t": 5772,
+            "feet": [
+              165.56924980952653,
+              51.875,
+              -320.4445245398794
+            ],
+            "velocity": [
+              0.0,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                165.56924980952653,
+                51.875,
+                -320.4445245398794
+              ],
+              "pos": [
+                165,
+                51,
+                -321
+              ],
+              "block": "chest",
+              "face": "UP"
+            },
+            "hand": "iron_pickaxe",
+            "screen": "GenericContainerScreen",
+            "dimension": "minecraft:overworld",
+            "held": []
+          },
+          "10122": {
+            "t": 10122,
+            "feet": [
+              -158.2927337122423,
+              83.0,
+              59.507812535073995
+            ],
+            "velocity": [
+              -0.06407353977514504,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "MISS",
+              "point": [
+                -162.59620047931497,
+                83.30463907122612,
+                59.507812535073995
+              ]
+            },
+            "hand": "iron_pickaxe",
+            "screen": "",
+            "dimension": "minecraft:the_nether",
+            "held": []
+          },
+          "10123": {
+            "t": 10123,
+            "feet": [
+              -158.35680725201743,
+              83.0,
+              59.507812535073995
+            ],
+            "velocity": [
+              -0.03498415678073093,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "MISS",
+              "point": [
+                -162.6602740190901,
+                83.30463907122612,
+                59.507812535073995
+              ]
+            },
+            "hand": "iron_pickaxe",
+            "screen": "",
+            "dimension": "minecraft:the_nether",
+            "held": [],
+            "entities": [
+              {
+                "id": 1512,
+                "type": "piglin",
+                "feet": [
+                  -163.49224631926057,
+                  86.279999991258,
+                  56.52831001884812
+                ],
+                "velocity": [
+                  0.0,
+                  0.333125,
+                  0.051875
+                ],
+                "health": 16.0,
+                "baby": false,
+                "main": "golden_sword",
+                "off": "air"
+              },
+              {
+                "id": 1515,
+                "type": "piglin",
+                "feet": [
+                  -163.300048828125,
+                  88.0,
+                  58.699951171875
+                ],
+                "velocity": [
+                  0.0,
+                  -0.04635061723249261,
+                  0.0
+                ],
+                "health": 16.0,
+                "baby": false,
+                "main": "golden_sword",
+                "off": "air"
+              },
+              {
+                "id": 1516,
+                "type": "piglin",
+                "feet": [
+                  -163.646240234375,
+                  88.0,
+                  58.0751953125
+                ],
+                "velocity": [
+                  0.0,
+                  -0.04635061723249261,
+                  0.0
+                ],
+                "health": 16.0,
+                "baby": false,
+                "main": "golden_sword",
+                "off": "air"
+              }
+            ]
+          },
+          "10150": {
+            "t": 10150,
+            "feet": [
+              -159.0570320597342,
+              83.0,
+              57.568820122750935
+            ],
+            "velocity": [
+              -0.10738455387183765,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "MISS",
+              "point": [
+                -163.3604988268069,
+                83.30463907122612,
+                57.568820122750935
+              ]
+            },
+            "hand": "iron_pickaxe",
+            "screen": "",
+            "dimension": "minecraft:the_nether",
+            "held": [
+              "key.forward"
+            ]
+          },
+          "10197": {
+            "t": 10197,
+            "feet": [
+              -164.48930336071595,
+              82.0,
+              58.49187957296365
+            ],
+            "velocity": [
+              0.0,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                -164.48930336071595,
+                82.875,
+                59.095200179113455
+              ],
+              "pos": [
+                -165,
+                82,
+                59
+              ],
+              "block": "chest",
+              "face": "UP"
+            },
+            "hand": "iron_pickaxe",
+            "screen": "",
+            "dimension": "minecraft:the_nether",
+            "held": []
+          },
+          "10202": {
+            "t": 10202,
+            "feet": [
+              -164.48930336071595,
+              82.0,
+              58.49187957296365
+            ],
+            "velocity": [
+              0.0,
+              -0.0784000015258789,
+              0.0
+            ],
+            "ground": true,
+            "hit": {
+              "type": "BLOCK",
+              "point": [
+                -164.48930336071595,
+                82.875,
+                59.095200179113455
+              ],
+              "pos": [
+                -165,
+                82,
+                59
+              ],
+              "block": "chest",
+              "face": "UP"
+            },
+            "hand": "iron_pickaxe",
+            "screen": "",
+            "dimension": "minecraft:the_nether",
+            "held": []
+          }
+        }
+      }
+    ]
+  }
+}

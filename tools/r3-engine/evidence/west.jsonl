@@ -1,0 +1,14 @@
+{"event":"ready","seed":1764513580,"case":"west"}
+{"event":"use","step":1,"target":[-1327,33,732],"yaw":-180.0000,"pitch":58.3136,"eye":true,"before":12,"after":11,"result":"CONSUME","active":0,"feet":[-1326.50000,33.81250,733.50000]}
+{"event":"use","step":2,"target":[-1326,33,731],"yaw":-153.4349,"pitch":35.9228,"eye":true,"before":11,"after":10,"result":"CONSUME","active":0,"feet":[-1326.50000,33.81250,733.50000]}
+{"event":"use","step":3,"target":[-1325,33,731],"yaw":-135.0000,"pitch":29.8022,"eye":true,"before":10,"after":9,"result":"CONSUME","active":0,"feet":[-1326.50000,33.81250,733.50000]}
+{"event":"use","step":4,"target":[-1324,33,731],"yaw":-123.6901,"pitch":24.1947,"eye":true,"before":9,"after":8,"result":"CONSUME","active":0,"feet":[-1326.50000,33.81250,733.50000]}
+{"event":"use","step":5,"target":[-1323,33,732],"yaw":-105.3215,"pitch":23.1739,"eye":true,"before":8,"after":7,"result":"CONSUME","active":0,"feet":[-1326.50000,33.81250,733.50000]}
+{"event":"use","step":6,"target":[-1323,33,733],"yaw":-90.0000,"pitch":23.9334,"eye":true,"before":7,"after":6,"result":"CONSUME","active":0,"feet":[-1326.50000,33.81250,733.50000]}
+{"event":"use","step":7,"target":[-1323,33,734],"yaw":-74.6785,"pitch":23.1739,"eye":true,"before":6,"after":5,"result":"CONSUME","active":0,"feet":[-1326.50000,33.81250,733.50000]}
+{"event":"use","step":8,"target":[-1324,33,735],"yaw":-56.3099,"pitch":24.1947,"eye":true,"before":5,"after":4,"result":"CONSUME","active":0,"feet":[-1326.50000,33.81250,733.50000]}
+{"event":"use","step":9,"target":[-1325,33,735],"yaw":-45.0000,"pitch":29.8022,"eye":true,"before":4,"after":3,"result":"CONSUME","active":0,"feet":[-1326.50000,33.81250,733.50000]}
+{"event":"use","step":10,"target":[-1326,33,735],"yaw":-26.5651,"pitch":35.9228,"eye":true,"before":3,"after":2,"result":"CONSUME","active":0,"feet":[-1326.50000,33.81250,733.50000]}
+{"event":"use","step":11,"target":[-1327,33,734],"yaw":0.0000,"pitch":58.3136,"eye":true,"before":2,"after":1,"result":"CONSUME","active":0,"feet":[-1326.50000,33.81250,733.50000]}
+{"event":"use","step":12,"target":[-1327,33,733],"yaw":0.0000,"pitch":90.0000,"eye":true,"before":1,"after":0,"result":"CONSUME","active":9,"feet":[-1326.50000,33.81250,733.50000]}
+{"event":"pass"}

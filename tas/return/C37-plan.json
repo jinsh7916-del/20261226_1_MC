@@ -1,0 +1,577 @@
+{
+  "world": "R3Lab",
+  "task": "chain",
+  "side": "west",
+  "mode": "A_low",
+  "dimension": "minecraft:the_nether",
+  "throwAngles": [
+    -0.5,
+    45.5
+  ],
+  "routeFrame": [
+    [
+      -167,
+      42,
+      90
+    ],
+    [
+      -167,
+      46,
+      90
+    ],
+    [
+      -166,
+      42,
+      90
+    ],
+    [
+      -166,
+      46,
+      90
+    ],
+    [
+      -168,
+      43,
+      90
+    ],
+    [
+      -168,
+      44,
+      90
+    ],
+    [
+      -168,
+      45,
+      90
+    ],
+    [
+      -165,
+      43,
+      90
+    ],
+    [
+      -165,
+      44,
+      90
+    ],
+    [
+      -165,
+      45,
+      90
+    ]
+  ],
+  "expectedAnchor": [
+    -1336,
+    31,
+    731
+  ],
+  "skills": [
+    "pearl",
+    "build",
+    "travel",
+    "approach",
+    "craft",
+    "fill"
+  ],
+  "lootEnd": 0,
+  "construction": [
+    {
+      "op": "walk",
+      "point": [
+        -164.5,
+        43,
+        90.5
+      ]
+    },
+    {
+      "op": "support",
+      "point": [
+        -165,
+        42,
+        89
+      ]
+    },
+    {
+      "op": "walk",
+      "point": [
+        -164.5,
+        43,
+        89.48
+      ]
+    },
+    {
+      "op": "obsidian",
+      "point": [
+        -166,
+        42,
+        90
+      ]
+    },
+    {
+      "op": "support",
+      "point": [
+        -166,
+        42,
+        89
+      ]
+    },
+    {
+      "op": "walk",
+      "point": [
+        -165.5,
+        43,
+        89.5
+      ]
+    },
+    {
+      "op": "support",
+      "point": [
+        -168,
+        42,
+        90
+      ]
+    },
+    {
+      "op": "obsidian",
+      "point": [
+        -167,
+        42,
+        90
+      ]
+    },
+    {
+      "op": "support",
+      "point": [
+        -167,
+        42,
+        89
+      ]
+    },
+    {
+      "op": "obsidian",
+      "point": [
+        -168,
+        43,
+        90
+      ]
+    },
+    {
+      "op": "obsidian",
+      "point": [
+        -165,
+        43,
+        90
+      ]
+    },
+    {
+      "op": "obsidian",
+      "point": [
+        -168,
+        44,
+        90
+      ]
+    },
+    {
+      "op": "obsidian",
+      "point": [
+        -165,
+        44,
+        90
+      ]
+    },
+    {
+      "op": "pillar",
+      "point": [
+        -166,
+        43,
+        89
+      ]
+    },
+    {
+      "op": "pillar",
+      "point": [
+        -166,
+        44,
+        89
+      ]
+    },
+    {
+      "op": "obsidian",
+      "point": [
+        -168,
+        45,
+        90
+      ]
+    },
+    {
+      "op": "obsidian",
+      "point": [
+        -165,
+        45,
+        90
+      ]
+    },
+    {
+      "op": "support",
+      "point": [
+        -168,
+        46,
+        90
+      ]
+    },
+    {
+      "op": "obsidian",
+      "point": [
+        -167,
+        46,
+        90
+      ]
+    },
+    {
+      "op": "obsidian",
+      "point": [
+        -166,
+        46,
+        90
+      ]
+    },
+    {
+      "op": "walk",
+      "point": [
+        -166.5,
+        43,
+        89.5
+      ]
+    },
+    {
+      "op": "walk",
+      "point": [
+        -166.45,
+        43,
+        90.48
+      ]
+    }
+  ],
+  "gateFeet": [
+    -166.45,
+    43,
+    90.48
+  ],
+  "chest": [
+    -1308,
+    38,
+    702
+  ],
+  "cast": null,
+  "initialEyes": 0,
+  "initialPearls": 13,
+  "gate_center": [
+    -1325,
+    33,
+    733
+  ],
+  "feet": [
+    -1326.5,
+    33.8125,
+    733.5
+  ],
+  "sequence": [
+    {
+      "frame": [
+        -1327,
+        33,
+        732
+      ],
+      "hit_top": [
+        -1326.5,
+        33.8125,
+        732.5
+      ],
+      "reach": 1.903786,
+      "yaw": -180.0,
+      "pitch": 58.3136,
+      "pos": [
+        -1327,
+        33,
+        732
+      ]
+    },
+    {
+      "frame": [
+        -1326,
+        33,
+        731
+      ],
+      "hit_top": [
+        -1325.5,
+        33.8125,
+        731.5
+      ],
+      "reach": 2.761232,
+      "yaw": -153.4349,
+      "pitch": 35.9228,
+      "pos": [
+        -1326,
+        33,
+        731
+      ]
+    },
+    {
+      "frame": [
+        -1325,
+        33,
+        731
+      ],
+      "hit_top": [
+        -1324.5,
+        33.8125,
+        731.5
+      ],
+      "reach": 3.259509,
+      "yaw": -135.0,
+      "pitch": 29.8022,
+      "pos": [
+        -1325,
+        33,
+        731
+      ]
+    },
+    {
+      "frame": [
+        -1324,
+        33,
+        731
+      ],
+      "hit_top": [
+        -1323.5,
+        33.8125,
+        731.5
+      ],
+      "reach": 3.952771,
+      "yaw": -123.6901,
+      "pitch": 24.1947,
+      "pos": [
+        -1324,
+        33,
+        731
+      ]
+    },
+    {
+      "frame": [
+        -1323,
+        33,
+        732
+      ],
+      "hit_top": [
+        -1322.85,
+        33.8125,
+        732.5
+      ],
+      "reach": 4.116661,
+      "yaw": -105.3215,
+      "pitch": 23.1739,
+      "pos": [
+        -1323,
+        33,
+        732
+      ]
+    },
+    {
+      "frame": [
+        -1323,
+        33,
+        733
+      ],
+      "hit_top": [
+        -1322.85,
+        33.8125,
+        733.5
+      ],
+      "reach": 3.993357,
+      "yaw": -90.0,
+      "pitch": 23.9334,
+      "pos": [
+        -1323,
+        33,
+        733
+      ]
+    },
+    {
+      "frame": [
+        -1323,
+        33,
+        734
+      ],
+      "hit_top": [
+        -1322.85,
+        33.8125,
+        734.5
+      ],
+      "reach": 4.116661,
+      "yaw": -74.6785,
+      "pitch": 23.1739,
+      "pos": [
+        -1323,
+        33,
+        734
+      ]
+    },
+    {
+      "frame": [
+        -1324,
+        33,
+        735
+      ],
+      "hit_top": [
+        -1323.5,
+        33.8125,
+        735.5
+      ],
+      "reach": 3.952771,
+      "yaw": -56.3099,
+      "pitch": 24.1947,
+      "pos": [
+        -1324,
+        33,
+        735
+      ]
+    },
+    {
+      "frame": [
+        -1325,
+        33,
+        735
+      ],
+      "hit_top": [
+        -1324.5,
+        33.8125,
+        735.5
+      ],
+      "reach": 3.259509,
+      "yaw": -45.0,
+      "pitch": 29.8022,
+      "pos": [
+        -1325,
+        33,
+        735
+      ]
+    },
+    {
+      "frame": [
+        -1326,
+        33,
+        735
+      ],
+      "hit_top": [
+        -1325.5,
+        33.8125,
+        735.5
+      ],
+      "reach": 2.761232,
+      "yaw": -26.5651,
+      "pitch": 35.9228,
+      "pos": [
+        -1326,
+        33,
+        735
+      ]
+    },
+    {
+      "frame": [
+        -1327,
+        33,
+        734
+      ],
+      "hit_top": [
+        -1326.5,
+        33.8125,
+        734.5
+      ],
+      "reach": 1.903786,
+      "yaw": -0.0,
+      "pitch": 58.3136,
+      "pos": [
+        -1327,
+        33,
+        734
+      ]
+    },
+    {
+      "frame": [
+        -1327,
+        33,
+        733
+      ],
+      "hit_top": [
+        -1326.5,
+        33.8125,
+        733.5
+      ],
+      "reach": 1.62,
+      "yaw": null,
+      "pitch": 90.0,
+      "pos": [
+        -1327,
+        33,
+        733
+      ]
+    }
+  ],
+  "legs": [
+    {
+      "op": "walk",
+      "point": [
+        -1327.55,
+        31,
+        731.5
+      ]
+    },
+    {
+      "op": "jump",
+      "point": [
+        -1326.5,
+        32,
+        731.5
+      ]
+    },
+    {
+      "op": "pillar",
+      "point": [
+        -1326.5,
+        33,
+        731.5
+      ]
+    },
+    {
+      "op": "jump",
+      "point": [
+        -1326.5,
+        33.8125,
+        733.5
+      ]
+    }
+  ],
+  "start": [
+    -164.5,
+    82,
+    58.5
+  ],
+  "prepare": [
+    "/gamerule sendCommandFeedback false",
+    "/difficulty peaceful",
+    "/replaceitem entity @s hotbar.0 minecraft:flint_and_steel 1",
+    "/replaceitem entity @s hotbar.1 minecraft:iron_pickaxe 1",
+    "/replaceitem entity @s hotbar.2 minecraft:blaze_powder 12",
+    "/replaceitem entity @s hotbar.3 minecraft:stone_axe 1",
+    "/replaceitem entity @s hotbar.5 minecraft:ender_pearl 13",
+    "/replaceitem entity @s hotbar.6 minecraft:obsidian 5",
+    "/replaceitem entity @s hotbar.7 minecraft:cobblestone 9",
+    "/gamemode spectator @s",
+    "/execute in minecraft:the_nether run tp @s -164.5 82 58.5",
+    "/tp @s -164.5 82 58.5 0 50",
+    "/gamemode survival @s"
+  ],
+  "settleTicks": 2,
+  "confirmTicks": 20,
+  "maxTicks": 2000
+}

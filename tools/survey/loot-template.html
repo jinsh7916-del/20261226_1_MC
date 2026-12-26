@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Survey · 副本开箱清单</title>
+<style>
+*{box-sizing:border-box}
+body{margin:auto;max-width:1160px;padding:32px 22px 80px;background:#f4f6f3;color:#1b3033;font:16px/1.65 "Segoe UI","Microsoft YaHei",sans-serif}
+nav,.bar,.stats{display:flex;align-items:center;flex-wrap:wrap;gap:12px 20px}
+nav{justify-content:space-between;font-weight:600;font-size:14px}
+h1{margin:28px 0 8px;font-size:clamp(26px,4vw,36px);line-height:1.3}
+a{color:#036353;text-underline-offset:4px}
+p,small{color:#445f61}p{max-width:950px;margin:10px 0}
+.stats{margin:22px 0;padding:16px 22px;background:#0a5247;border-radius:12px;color:#e7faf4;gap:12px 30px}
+.stats strong{color:white;font-size:25px;margin-right:6px;font-variant-numeric:tabular-nums}
+.bar{padding-bottom:16px;gap:10px}
+input,select,button{font:inherit;color:#173e39;background:white;border:1px solid #a3b8b3;border-radius:6px;padding:8px 12px;max-width:100%}
+input{flex:1;min-width:220px}button{cursor:pointer}
+table{width:100%;text-align:left;border-collapse:collapse;background:white}
+th{padding:14px 12px;color:#496362;font-size:14px;position:sticky;top:0;background:#ddebe6}
+td{border-bottom:1px solid #dde5e3;padding:15px 12px;vertical-align:top}
+tr{scroll-margin-top:70px}tr:hover,tr:target{background:#fbf8eb}
+td:first-child{min-width:121px;font-weight:600}
+td:nth-child(2){min-width:119px}
+td:nth-child(3){min-width:163px}
+code{font:15px/1.6 Consolas,monospace}
+small{display:block;font-weight:400;font-size:13px}
+td span{display:inline-block;font-size:14px;margin:0 4px 5px 0;background:#edf4f1;color:#1d4b44;padding:2px 7px;border-radius:4px}
+#status{font-size:14px;font-weight:600;color:#085a4c}
+@media(max-width:760px){body{padding:18px 12px}thead{display:none}td{display:block;border:none;padding:3px 10px}td:first-child{padding-top:13px}
+tr{display:block;border-bottom:2px solid #dbe6e1;padding:6px}td small{display:inline-block;margin-left:10px}td:last-child{padding-bottom:14px}}
+[hidden]{display:none!important}
+</style></head><body>
+<nav><a href="survey.html">← 回到勘测地图</a><a href="loot.json">逐格物品与原始附魔数据</a></nav>
+<h1>副本开箱清单</h1>
+<p>Java 1.16.1　·　种子 1764513580　·　点击编号查看开箱截图，坐标按 X、Y、Z 排列。</p>
+<div class="stats"><div><strong>43</strong>次有效开箱</div><div><strong>36</strong>单箱</div><div><strong>1</strong>双箱</div><div><strong>6</strong>运输矿车</div></div>
+<p>原档 Survey 保留未结算的战利品表。以下物资来自关闭后复制的测试世界，按游戏内实际开箱并保存后的物品栏统计。双箱 C37 合并左右两格。矿车为实体补查，未加入地图的方块数。</p>
+<p>副本 A 对应 C01–C20，副本 B 对应 C21–C37，副本 C 对应 M01–M06。原档尚未领取这些物资。<a href="evidence/portal_lit.png">查看副本 B 修门点火实拍</a></p>
+<div class="bar"><input type="search" aria-label="搜索物品或坐标" id="q" placeholder="搜索物品、附魔、英文 ID 或坐标"><select id="group" aria-label="筛选战利品来源"><option value="">全部来源</option></select><button id="reset">清除筛选</button><output aria-live="polite" id="status"></output></div>
+<table><thead><tr><th>编号与截图</th><th>来源</th><th>原档坐标</th><th>副本实测物品</th></tr></thead><tbody>
+<!--ROWS-->
+</tbody></table>
+<script>
+const rows=[...document.querySelectorAll('tbody tr')], q=document.querySelector('#q'), group=document.querySelector('#group');
+for (const s of new Set(rows.map(r=>r.dataset.group))) group.add(new Option(s,s));
+function update(){
+ const term=q.value.trim().toLowerCase();let count=0;
+ for (const r of rows){
+  r.hidden=!!((group.value&&r.dataset.group!==group.value)||!(r.textContent+' '+r.dataset.ids).toLowerCase().includes(term));
+  if(!r.hidden) count++;
+ }
+ document.querySelector('#status').textContent='显示 '+count+' / '+rows.length;
+}
+q.oninput=group.onchange=update;
+document.querySelector('#reset').onclick=()=>{q.value=group.value='';update()};
+update();
+</script></body></html>

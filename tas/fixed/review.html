@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>R3 · 固定世界录像对照</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#101815;color:#eff4ec;font:15px/1.65 "Segoe UI","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1450px;margin:auto;padding:28px clamp(14px,4vw,60px) 50px}
+header,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1{font-size:clamp(23px,3vw,34px);margin:.2em 0}h2{font-size:19px;margin:26px 0 10px}
+header div:first-child span,small{color:#91cbaa;letter-spacing:.09em}
+p{margin:4px 0 14px;color:#bacac0}a{color:#a1dfbe;text-underline-offset:4px;margin-right:12px}
+select,input,button{font:inherit;color:inherit;background:#22342c;border:1px solid #466251;border-radius:6px;padding:6px 10px;cursor:pointer}
+button:hover,button:focus,select:hover{border-color:#8ed9ae;background:#2c4b3c}
+.primary,.active{background:#b0efc8;color:#12281d;font-weight:650}
+.primary:hover,.primary:focus,.active:hover{color:white}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+article{min-width:0;padding:12px;background:#19251f;border:1px solid #33463a;border-radius:10px}
+video{display:block;background:#060b08;width:100%;aspect-ratio:16/9;margin:10px 0}
+output{font-size:14px;color:#dbebdf}footer{font-size:14px}
+#jump{display:flex;flex-wrap:wrap;gap:7px}
+#slider{flex:1;min-width:100px;accent-color:#96e7b7}
+#tick{width:95px}#bar{margin:16px 0;justify-content:flex-start}
+#sample{background:#1d3026;border-left:4px solid #9ae0b4;padding:12px 18px;margin:14px 0;min-height:52px}
+table{border-collapse:collapse;width:100%;white-space:nowrap;font-size:14px;text-align:left}
+td,th{padding:7px 12px;border-bottom:1px solid #304339}th{color:#9fd5b8}
+.pass{color:#a1dfbe}.fail{color:#ffcb91}.scroll{overflow:auto}
+@media(max-width:780px){.pair{grid-template-columns:1fr}video{max-height:32vh}.row{gap:6px}main{padding-top:10px}}
+</style>
+<main>
+<header><div><span>MINECRAFT JAVA 1.16.1　 /　 R3 和平生存</span><h1>固定输入 · 双局录像对照</h1></div>
+<nav><a href="REPORT.md">实测报告</a><a href="main-case.json">分歧明细</a><a href="README.md">实验手册</a></nav></header>
+<p>左右按同一逻辑刻定位。每秒 20 刻，首帧为 t0。不同时间轴没有自动对齐，播放只到较短一局的末帧。精确比较以原始状态日志为准。</p>
+<div class="pair">
+<article><div class="row"><select aria-label="左侧实例" id="left"></select><output id="lStatus"></output></div>
+<video muted playsinline preload="metadata" id="lVid"></video><footer id="lLinks"></footer></article>
+<article><div class="row"><select aria-label="右侧实例" id="right"></select><output id="rStatus"></output></div>
+<video muted playsinline preload="metadata" id="rVid"></video><footer id="rLinks"></footer></article>
+</div>
+<div class="row" id="bar"><button id="play" class="primary">同步播放</button><button id="back">−1 刻</button><button id="next">+1 刻</button>
+<label>t <input id="tick" type="number" min="0" value="0"></label>
+<input type="range" id="slider" aria-label="逻辑刻" min="0" value="0">
+<output id="end"></output><select id="speed" aria-label="速度"><option value=".25">¼ 倍</option><option value=".5">½ 倍</option><option selected value="1">1 倍</option><option value="2">2 倍</option></select></div>
+<h2>历史主版 1 与本轮主版 C1 的关键刻</h2>
+<p>选择任一节点会切回这两局。下方显示客户端输入前记录，录像只作辅助。</p>
+<div id="jump"></div><div id="sample"></div>
+<h2>逐局证据</h2>
+<p>可将任意一局放到左侧或右侧，也可独立打开原片。C37 补给列只显示已经执行的交接。</p>
+<div class="scroll"><table><thead><tr><th>实例</th><th>接管年龄</th><th>执行刻数</th><th>四床</th><th>C04</th><th>进下界</th><th>C37 补给</th><th>进末地</th><th>路线核验</th><th>定位</th><th>文件</th></tr></thead><tbody id="results"></tbody></table></div>
+</main>
+<script src="trials.js"></script>
+<script>
+const $=s=>document.getElementById(s), {rows,failure}=catalogue, videos=[$('lVid'),$('rVid')], sides=[$('left'),$('right')];
+const mainIndex=rows.findIndex(x=>x.name===failure.candidate), base=r=>'../../runs/tas-step1/'+r.name+'/';
+const link=(r,file,text)=>'<a target="_blank" rel="noopener" href="'+base(r)+file+'">'+text+'</a>';
+const selected=()=>sides.map(s=>rows[s.selectedIndex]);
+let limit=0,pos=0,running=false,frame=0,generation=0;
+const words={stick:'木棍',iron_pickaxe:'铁镐',cobblestone:'圆石',cobblestone_stairs:'圆石楼梯',white_bed:'白床',chest:'箱子',air:'空手',spruce_log:'云杉原木',stone_axe:'石斧'};
+Object.assign(words,{spruce_sapling:'云杉树苗',spruce_leaves:'云杉树叶',spruce_planks:'云杉木板',dirt:'泥土',stone_pickaxe:'石镐',MISS:'未命中'});
+const item=s=>words[s]||s;
+const detail=s=>{
+ const slot=s.inventory.find(x=>x[0]===6),pick=s.inventory.find(x=>x[1]==='iron_pickaxe');
+ return '手持'+item(s.hand)+' · 第七格'+(slot?item(slot[1])+' × '+slot[2]:'空')+(pick?' · 铁镐索引 '+pick[0]:'')+' · 准星 '+item(s.hit.block||s.hit.entity||s.hit.type)+(s.screen?' · '+s.screen:'');
+};
+function show(t){
+ pos=t;$('tick').value=t;$('slider').value=t;
+ const r=failure.samples.find(x=>x.t===t);
+ $('sample').textContent= r && selected()[0].name===failure.reference && selected()[1].name===failure.candidate ?
+ '历史主版 1　'+detail(r.historical)+'\n本轮主版 C1　'+detail(r.client)+(r.accepted===null?' · 本行被拒绝':'') : 't'+t+'　'+(t/20).toFixed(2)+' 秒';
+ $('sample').style.whiteSpace='pre-line';
+ for(const b of $('jump').children)b.classList.toggle('active',!!r && Number(b.dataset.t)===t && selected()[0].name===failure.reference && selected()[1].name===failure.candidate);
+}
+function stop(){
+ running=false;generation++;cancelAnimationFrame(frame);videos.forEach(v=>v.pause());$('play').textContent='同步播放';
+}
+function place(t){
+ stop();t=Math.max(0,Math.min(limit,Math.round(Number(t)||0)));show(t);
+ for(const v of videos)if(v.readyState>=1)v.currentTime=(t+.15)/20;
+}
+function refresh(t){
+ stop();let records=selected();limit=Math.min(...records.map(r=>r.n));
+ $('tick').max=$('slider').max=limit;$('end').textContent='/ '+limit;
+ records.forEach((r,i)=>{
+  let side=i?'r':'l',v=videos[i],url=base(r)+'window.mp4';
+  $(side+'Status').textContent='年龄 '+r.age+' · '+r.n+' 刻 · '+(r.passed?'通过':'未通过');
+  $(side+'Links').innerHTML=link(r,'window.mp4','原片')+link(r,'verification.json','核验')+link(r,'inputs.jsonl','实发输入')+link(r,'states.jsonl','客户端')+(r.group==='历史'?'':link(r,'server.jsonl','服务端')+link(r,'fixed-run.json','路径与摘要'));
+  if(v.getAttribute('src')!==url){v.onloadedmetadata=()=>{v.currentTime=(pos+.15)/20};v.src=url;}
+  v.onerror=()=>{$(side+'Status').textContent='无法播放，请检查相对路径和 H.264 支持';};
+ });place(t);
+}
+function update(){
+ if(!running)return;
+ const [a,b]=videos;
+ if(a.ended||b.ended||a.currentTime>=limit/20){place(limit);return;}
+ if(!b.seeking&&Math.abs(a.currentTime-b.currentTime)>.075)b.currentTime=a.currentTime;
+ show(Math.floor(a.currentTime*20));frame=requestAnimationFrame(update);
+}
+$('play').onclick=async()=>{
+ if(running){place(pos);return;}
+ if(pos===limit)place(0);
+ running=true;let token=++generation;$('play').textContent='暂停';
+ try{await Promise.all(videos.map(v=>v.play()));if(running&&generation===token)update();}
+ catch(e){if(generation===token){stop();$('sample').textContent='播放器无法启动，可点击原片链接独立复核。';}}
+};
+$('back').onclick=()=>place(pos-1);$('next').onclick=()=>place(pos+1);
+$('tick').onchange=e=>place(e.target.value);$('slider').oninput=e=>place(e.target.value);
+$('speed').onchange=e=>videos.forEach(v=>v.playbackRate=Number(e.target.value));
+for(const s of sides){rows.forEach((r,i)=>s.add(new Option(r.label,i)));s.onchange=()=>refresh(pos);}
+rows.forEach((r,i)=>{
+ const tr=document.createElement('tr');
+ const m=r.marks;
+ for(const label of [r.label,r.age,r.n,m.beds,m.C04,m.nether,m.assisted,m.end,r.passed?'通过':'未通过']){
+  const td=tr.insertCell();td.textContent=label??'—';
+ }
+ tr.lastChild.className=r.passed?'pass':'fail';let td=tr.insertCell();
+ sides.forEach((sel,j)=>{const b=document.createElement('button');b.textContent=j?'右':'左';b.onclick=()=>{sel.selectedIndex=i;refresh(pos)};td.append(b);});
+ tr.insertCell().innerHTML=link(r,'window.mp4','原片')+link(r,'verification.json','核验')+link(r,'result.json','终态');
+ $('results').append(tr);
+});
+function focusCase(t){sides[0].selectedIndex=0;sides[1].selectedIndex=mainIndex;refresh(t);}
+for(const [t,label] of [[0,'接管'],[131,'原木掉落'],[530,'木棍掉落'],[550,'丢弃'],[597,'重新拾取'],[3545,'铁镐入包'],[4052,'破墙'],[4064,'白床与圆石'],[4158,'脚位分开'],[4445,'C02'],[4450,'停机']]){
+ const b=document.createElement('button');b.textContent='t'+t+'　'+label;b.dataset.t=t;b.onclick=()=>focusCase(t);$('jump').append(b);
+}
+focusCase(4064);
+</script>
+</html>

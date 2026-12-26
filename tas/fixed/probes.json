@@ -1,0 +1,1741 @@
+{
+  "formal": false,
+  "trials": [
+    {
+      "run": "20261224-102106-747484-fixed-probe1-main-C-1",
+      "mod": "acd80ffa4a5733327933d43c45d0d4e6d71761f180f48aa142aff8e83d809355",
+      "reason": "RuntimeError('JVM stopped before t0, see client.log')"
+    },
+    {
+      "run": "20261224-102138-135105-fixed-probe2-main-C-1",
+      "mod": "47c1a1f1a5a3bd133fca853caf8bd6038fc7ec3af0d7797d3ac911420e9ea7d4",
+      "reason": "stop"
+    },
+    {
+      "run": "20261224-102214-694497-fixed-probe3-main-C-1",
+      "mod": "47c1a1f1a5a3bd133fca853caf8bd6038fc7ec3af0d7797d3ac911420e9ea7d4",
+      "reason": "stop"
+    },
+    {
+      "run": "20261224-102348-595498-fixed-phase-main-C-1",
+      "mod": "eddfca48c84b23498a0a6cc13032dc9c66c59553ead5dc2b3310396d26f5c124",
+      "reason": "stop"
+    },
+    {
+      "run": "20261224-102419-845585-fixed-phase-main-C-2",
+      "mod": "eddfca48c84b23498a0a6cc13032dc9c66c59553ead5dc2b3310396d26f5c124",
+      "reason": "stop"
+    }
+  ],
+  "probe2vs3": {
+    "reference": "20261224-102138-135105-fixed-probe2-main-C-1",
+    "observed": "20261224-102214-694497-fixed-probe3-main-C-1",
+    "referenceTicks": 230,
+    "observedTicks": 550,
+    "inputs": {
+      "commonTicks": 230,
+      "firstDifference": null,
+      "equalPrefix": 230,
+      "referenceSHA256": "e88b7eef64716cc55bfd16799d061c4296e80770f4e00d1a84e8620cbb625d92",
+      "observedSHA256": "e88b7eef64716cc55bfd16799d061c4296e80770f4e00d1a84e8620cbb625d92"
+    },
+    "client": {
+      "start": 0,
+      "samples": 230,
+      "first": {},
+      "prefix": {
+        "clock": 230,
+        "worldTime": 230,
+        "mobs": 230,
+        "drops": 230,
+        "inventory": 230,
+        "hit": 230,
+        "gameplayHit": 230,
+        "target": 230,
+        "motion": 230,
+        "feet": 230,
+        "velocity": 230,
+        "ground": 230,
+        "collision": 230,
+        "screen": 230,
+        "container": 230,
+        "dimension": 230,
+        "view": 230,
+        "held": 230,
+        "hand": 230
+      },
+      "different": {
+        "clock": 0,
+        "worldTime": 0,
+        "mobs": 0,
+        "drops": 0,
+        "inventory": 0,
+        "hit": 0,
+        "gameplayHit": 0,
+        "target": 0,
+        "motion": 0,
+        "feet": 0,
+        "velocity": 0,
+        "ground": 0,
+        "collision": 0,
+        "screen": 0,
+        "container": 0,
+        "dimension": 0,
+        "view": 0,
+        "held": 0,
+        "hand": 0
+      },
+      "last": {},
+      "motionEpisodes": []
+    },
+    "server": {
+      "start": 0,
+      "samples": 231,
+      "first": {
+        "lifecycle": {
+          "t": 2,
+          "reference": [
+            [
+              "unload",
+              "overworld",
+              "item",
+              "77c2520a-5824-43d3-afb2-38a6812dd3a6",
+              1,
+              [
+                296.8458930796427,
+                10.0,
+                -20.33853258811575
+              ],
+              [
+                0.00030069913665244525,
+                -0.08,
+                2.316801158434104e-06
+              ],
+              35,
+              "7be4867cc07ecd09:4:0:660d283da3f24c2"
+            ]
+          ],
+          "observed": [
+            [
+              "unload",
+              "overworld",
+              "item",
+              "77c2520a-5824-43d3-afb2-38a6812dd3a6",
+              1,
+              [
+                296.8458930796427,
+                10.0,
+                -20.33853258811575
+              ],
+              [
+                0.00030069913665244525,
+                -0.04,
+                2.316801158434104e-06
+              ],
+              35,
+              "7be4867cc07ecd09:4:0:660d283da3f24c2"
+            ]
+          ]
+        }
+      },
+      "prefix": {
+        "clock": 231,
+        "dimension": 231,
+        "motion": 231,
+        "inventory": 231,
+        "screen": 231,
+        "interactions": 231,
+        "mobs": 231,
+        "drops": 231,
+        "projectiles": 231,
+        "behavior": 231,
+        "contacts": 231,
+        "rng": 231,
+        "streams": 231,
+        "order": 231,
+        "chunks": 231,
+        "lifecycle": 2,
+        "mobPhysics": 231,
+        "dropPhysics": 231,
+        "mobs.villager": 231,
+        "path.villager": 231,
+        "behavior.villager": 231,
+        "contacts.villager": 231,
+        "mobs.cat": 231,
+        "path.cat": 231,
+        "behavior.cat": 231,
+        "contacts.cat": 231,
+        "mobs.sheep": 231,
+        "path.sheep": 231,
+        "behavior.sheep": 231,
+        "contacts.sheep": 231,
+        "mobs.piglin": 231,
+        "path.piglin": 231,
+        "behavior.piglin": 231,
+        "contacts.piglin": 231,
+        "pearl": 231,
+        "lifecycle.villager": 231,
+        "lifecycle.cat": 231,
+        "lifecycle.sheep": 231,
+        "lifecycle.piglin": 231
+      },
+      "different": {
+        "clock": 0,
+        "dimension": 0,
+        "motion": 0,
+        "inventory": 0,
+        "screen": 0,
+        "interactions": 0,
+        "mobs": 0,
+        "drops": 0,
+        "projectiles": 0,
+        "behavior": 0,
+        "contacts": 0,
+        "rng": 0,
+        "streams": 0,
+        "order": 0,
+        "chunks": 0,
+        "lifecycle": 1,
+        "mobPhysics": 0,
+        "dropPhysics": 0,
+        "mobs.villager": 0,
+        "path.villager": 0,
+        "behavior.villager": 0,
+        "contacts.villager": 0,
+        "mobs.cat": 0,
+        "path.cat": 0,
+        "behavior.cat": 0,
+        "contacts.cat": 0,
+        "mobs.sheep": 0,
+        "path.sheep": 0,
+        "behavior.sheep": 0,
+        "contacts.sheep": 0,
+        "mobs.piglin": 0,
+        "path.piglin": 0,
+        "behavior.piglin": 0,
+        "contacts.piglin": 0,
+        "pearl": 0,
+        "lifecycle.villager": 0,
+        "lifecycle.cat": 0,
+        "lifecycle.sheep": 0,
+        "lifecycle.piglin": 0
+      },
+      "last": {
+        "lifecycle": 2
+      },
+      "speciesTicks": {
+        "villager": {
+          "reference": 0,
+          "observed": 0,
+          "both": 0
+        },
+        "cat": {
+          "reference": 0,
+          "observed": 0,
+          "both": 0
+        },
+        "sheep": {
+          "reference": 0,
+          "observed": 0,
+          "both": 0
+        },
+        "piglin": {
+          "reference": 0,
+          "observed": 0,
+          "both": 0
+        }
+      }
+    },
+    "warmup": {
+      "start": -34,
+      "samples": 34,
+      "first": {
+        "lifecycle": {
+          "t": -34,
+          "reference": [
+            [
+              "load",
+              "overworld",
+              "squid",
+              "4abd19f2-9268-4f76-82c2-a2b67c343d86",
+              1,
+              [
+                120.5,
+                58.0,
+                -214.5
+              ],
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              0,
+              "e3a25378a0c00066:5:0:a82da263f69d380e/init=7d609e38c9ae93d6:6:0:a163e4f5ace50cb8"
+            ],
+            [
+              "load",
+              "overworld",
+              "item",
+              "4c399be9-d236-4696-bcaa-04a9e9cde4c8",
+              1,
+              [
+                86.97637573939555,
+                20.017184703478918,
+                -162.6908562240063
+              ],
+              [
+                -0.09158694621475798,
+                0.003656306120411466,
+                -0.2209470748954599
+              ],
+              0,
+              "d14dbe121f8cb4ae:4:0:512273ac6442065"
+            ],
+            [
+              "load",
+              "overworld",
+              "sheep",
+              "4f7b1788-23a5-494d-a9eb-dd2f800c39e1",
+              1,
+              [
+                325.02090793367955,
+                72.0,
+                -243.4853809966494
+              ],
+              [
+                0.0,
+                -0.0784000015258789,
+                0.0
+              ],
+              0,
+              "ab0bf02153584775:4:0:496ccf4eeaf28aa/init=a7bdb1dfc8fc8c05:6:0:199fcea694791ffb"
+            ]
+          ],
+          "observed": [
+            [
+              "load",
+              "overworld",
+              "squid",
+              "4abd19f2-9268-4f76-82c2-a2b67c343d86",
+              1,
+              [
+                120.5,
+                58.0,
+                -214.5
+              ],
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              0,
+              "e3a25378a0c00066:5:0:a82da263f69d538b/init=7d609e38c9ae93d6:6:0:a163e4f5ace50cb8"
+            ],
+            [
+              "load",
+              "overworld",
+              "item",
+              "4c399be9-d236-4696-bcaa-04a9e9cde4c8",
+              1,
+              [
+                86.97637573939555,
+                20.017184703478918,
+                -162.6908562240063
+              ],
+              [
+                -0.09158694621475798,
+                0.003656306120411466,
+                -0.2209470748954599
+              ],
+              0,
+              "d14dbe121f8cb4ae:4:0:512273ac6442065"
+            ],
+            [
+              "load",
+              "overworld",
+              "sheep",
+              "4f7b1788-23a5-494d-a9eb-dd2f800c39e1",
+              1,
+              [
+                325.02090793367955,
+                72.0,
+                -243.4853809966494
+              ],
+              [
+                0.0,
+                -0.0784000015258789,
+                0.0
+              ],
+              0,
+              "ab0bf02153584775:4:0:496ccf4eeaf28aa/init=a7bdb1dfc8fc8c05:6:0:199fcea694791ffb"
+            ]
+          ],
+          "firstIndex": 46,
+          "sizes": [
+            168,
+            168
+          ]
+        }
+      },
+      "prefix": {
+        "clock": 34,
+        "dimension": 34,
+        "motion": 34,
+        "inventory": 34,
+        "screen": 34,
+        "interactions": 34,
+        "mobs": 34,
+        "drops": 34,
+        "projectiles": 34,
+        "behavior": 34,
+        "contacts": 34,
+        "rng": 34,
+        "streams": 34,
+        "order": 34,
+        "chunks": 34,
+        "lifecycle": 0,
+        "mobPhysics": 34,
+        "dropPhysics": 34,
+        "mobs.villager": 34,
+        "path.villager": 34,
+        "behavior.villager": 34,
+        "contacts.villager": 34,
+        "mobs.cat": 34,
+        "path.cat": 34,
+        "behavior.cat": 34,
+        "contacts.cat": 34,
+        "mobs.sheep": 34,
+        "path.sheep": 34,
+        "behavior.sheep": 34,
+        "contacts.sheep": 34,
+        "mobs.piglin": 34,
+        "path.piglin": 34,
+        "behavior.piglin": 34,
+        "contacts.piglin": 34,
+        "pearl": 34,
+        "lifecycle.villager": 34,
+        "lifecycle.cat": 34,
+        "lifecycle.sheep": 34,
+        "lifecycle.piglin": 34
+      },
+      "different": {
+        "clock": 0,
+        "dimension": 0,
+        "motion": 0,
+        "inventory": 0,
+        "screen": 0,
+        "interactions": 0,
+        "mobs": 0,
+        "drops": 0,
+        "projectiles": 0,
+        "behavior": 0,
+        "contacts": 0,
+        "rng": 0,
+        "streams": 0,
+        "order": 0,
+        "chunks": 0,
+        "lifecycle": 2,
+        "mobPhysics": 0,
+        "dropPhysics": 0,
+        "mobs.villager": 0,
+        "path.villager": 0,
+        "behavior.villager": 0,
+        "contacts.villager": 0,
+        "mobs.cat": 0,
+        "path.cat": 0,
+        "behavior.cat": 0,
+        "contacts.cat": 0,
+        "mobs.sheep": 0,
+        "path.sheep": 0,
+        "behavior.sheep": 0,
+        "contacts.sheep": 0,
+        "mobs.piglin": 0,
+        "path.piglin": 0,
+        "behavior.piglin": 0,
+        "contacts.piglin": 0,
+        "pearl": 0,
+        "lifecycle.villager": 0,
+        "lifecycle.cat": 0,
+        "lifecycle.sheep": 0,
+        "lifecycle.piglin": 0
+      },
+      "last": {
+        "lifecycle": -33
+      },
+      "speciesTicks": {
+        "villager": {
+          "reference": 0,
+          "observed": 0,
+          "both": 0
+        },
+        "cat": {
+          "reference": 0,
+          "observed": 0,
+          "both": 0
+        },
+        "sheep": {
+          "reference": 0,
+          "observed": 0,
+          "both": 0
+        },
+        "piglin": {
+          "reference": 0,
+          "observed": 0,
+          "both": 0
+        }
+      }
+    },
+    "arrival": {
+      "server": {
+        "start": 0,
+        "samples": 231,
+        "first": {},
+        "last": {},
+        "prefix": {
+          "callbackOrder": 231
+        },
+        "different": {
+          "callbackOrder": 0
+        },
+        "orderOnly": 0
+      },
+      "warmup": {
+        "start": -34,
+        "samples": 34,
+        "first": {
+          "callbackOrder": {
+            "t": -34,
+            "reference": [
+              [
+                "load",
+                "overworld",
+                "chest_minecart",
+                "27574503-07fc-4473-9a09-a8ee54f455aa",
+                1
+              ],
+              [
+                "load",
+                "overworld",
+                "sheep",
+                "2c0a02fe-0bbc-4ce9-b999-3d6fca8265b0",
+                1
+              ],
+              [
+                "load",
+                "overworld",
+                "sheep",
+                "f2c83003-6561-4145-bfa5-d30b12b73831",
+                1
+              ]
+            ],
+            "observed": [
+              [
+                "load",
+                "overworld",
+                "donkey",
+                "34f9787f-516f-4abe-a0d6-66458e266dde",
+                1
+              ],
+              [
+                "load",
+                "overworld",
+                "donkey",
+                "f320504f-d080-4ec5-b175-9450813ea91d",
+                1
+              ],
+              [
+                "load",
+                "overworld",
+                "donkey",
+                "e707924b-0930-4255-aac4-a1a4af300b44",
+                1
+              ]
+            ],
+            "firstIndex": 4,
+            "sizes": [
+              168,
+              168
+            ]
+          }
+        },
+        "last": {
+          "callbackOrder": -34
+        },
+        "prefix": {
+          "callbackOrder": 0
+        },
+        "different": {
+          "callbackOrder": 1
+        },
+        "orderOnly": 1
+      }
+    }
+  },
+  "phase": {
+    "reference": "20261224-102348-595498-fixed-phase-main-C-1",
+    "observed": "20261224-102419-845585-fixed-phase-main-C-2",
+    "referenceTicks": 680,
+    "observedTicks": 680,
+    "inputs": {
+      "commonTicks": 680,
+      "firstDifference": null,
+      "equalPrefix": 680,
+      "referenceSHA256": "b828ac72968306f63d7d14b90d238e39b36a3f3f414e7f4e7276764b40ebb71e",
+      "observedSHA256": "b828ac72968306f63d7d14b90d238e39b36a3f3f414e7f4e7276764b40ebb71e"
+    },
+    "client": {
+      "start": 0,
+      "samples": 680,
+      "first": {
+        "hit": {
+          "t": 633,
+          "reference": {
+            "type": "MISS",
+            "point": [
+              192.97886200337686,
+              67.6846224591136,
+              -144.47839152169948
+            ]
+          },
+          "observed": {
+            "type": "MISS",
+            "point": [
+              192.9905739594283,
+              67.6846224591136,
+              -144.47839152169948
+            ]
+          }
+        }
+      },
+      "prefix": {
+        "clock": 680,
+        "worldTime": 680,
+        "mobs": 680,
+        "drops": 680,
+        "inventory": 680,
+        "hit": 633,
+        "gameplayHit": 680,
+        "target": 680,
+        "motion": 680,
+        "feet": 680,
+        "velocity": 680,
+        "ground": 680,
+        "collision": 680,
+        "screen": 680,
+        "container": 680,
+        "dimension": 680,
+        "view": 680,
+        "held": 680,
+        "hand": 680
+      },
+      "different": {
+        "clock": 0,
+        "worldTime": 0,
+        "mobs": 0,
+        "drops": 0,
+        "inventory": 0,
+        "hit": 6,
+        "gameplayHit": 0,
+        "target": 0,
+        "motion": 0,
+        "feet": 0,
+        "velocity": 0,
+        "ground": 0,
+        "collision": 0,
+        "screen": 0,
+        "container": 0,
+        "dimension": 0,
+        "view": 0,
+        "held": 0,
+        "hand": 0
+      },
+      "last": {
+        "hit": 638
+      },
+      "motionEpisodes": []
+    },
+    "server": {
+      "start": 0,
+      "samples": 681,
+      "first": {
+        "lifecycle": {
+          "t": 6,
+          "reference": [
+            [
+              "unload",
+              "overworld",
+              "item",
+              "57a1563f-3265-4c37-a23f-5cf854ac3a92",
+              1,
+              [
+                285.25,
+                10.0,
+                -21.615302284592406
+              ],
+              [
+                0.0,
+                -0.08,
+                -0.00010319091027511321
+              ],
+              40,
+              "a3ba12c3d27a1fd9:4:0:22eb0a19ace6364"
+            ],
+            [
+              "unload",
+              "overworld",
+              "item",
+              "ea646c27-9c90-41b0-9e48-d644ffa6ec1b",
+              1,
+              [
+                86.6658939917706,
+                20.0,
+                -153.60209294079147
+              ],
+              [
+                3.1151240319686325e-05,
+                -0.08,
+                0.0007741575466482311
+              ],
+              35,
+              "df2bef8b54a7830a:71:0:f2a1fe4fba225476"
+            ]
+          ],
+          "observed": [
+            [
+              "unload",
+              "overworld",
+              "item",
+              "ea646c27-9c90-41b0-9e48-d644ffa6ec1b",
+              1,
+              [
+                86.6658939917706,
+                20.0,
+                -153.60209294079147
+              ],
+              [
+                3.1151240319686325e-05,
+                -0.08,
+                0.0007741575466482311
+              ],
+              35,
+              "df2bef8b54a7830a:71:0:f2a1fe4fba225476"
+            ]
+          ]
+        },
+        "order": {
+          "t": 7,
+          "reference": "aYDWxLA+I/2C6gNgbINlExo6ryglQrcah7yDAWEyFW0",
+          "observed": "XHlIMyODzZIvdeUKrJ/YT2TFm01HvcGSfEmCL4ONjhA",
+          "detail": {
+            "t": 7,
+            "reference": [
+              "57b5e384-639d-41fe-a4d1-20d56d865297",
+              "584d5ca8-2274-4fbd-837d-7051bc24ecc6",
+              "59ad3aa0-b45b-4546-8425-6631f958a606"
+            ],
+            "observed": [
+              "57a1563f-3265-4c37-a23f-5cf854ac3a92",
+              "57b5e384-639d-41fe-a4d1-20d56d865297",
+              "584d5ca8-2274-4fbd-837d-7051bc24ecc6"
+            ],
+            "firstIndex": 48,
+            "sizes": [
+              153,
+              154
+            ]
+          }
+        }
+      },
+      "prefix": {
+        "clock": 681,
+        "dimension": 681,
+        "motion": 681,
+        "inventory": 681,
+        "screen": 681,
+        "interactions": 681,
+        "mobs": 681,
+        "drops": 681,
+        "projectiles": 681,
+        "behavior": 681,
+        "contacts": 681,
+        "rng": 681,
+        "streams": 681,
+        "order": 7,
+        "chunks": 681,
+        "lifecycle": 6,
+        "mobPhysics": 681,
+        "dropPhysics": 681,
+        "mobs.villager": 681,
+        "path.villager": 681,
+        "behavior.villager": 681,
+        "contacts.villager": 681,
+        "mobs.cat": 681,
+        "path.cat": 681,
+        "behavior.cat": 681,
+        "contacts.cat": 681,
+        "mobs.sheep": 681,
+        "path.sheep": 681,
+        "behavior.sheep": 681,
+        "contacts.sheep": 681,
+        "mobs.piglin": 681,
+        "path.piglin": 681,
+        "behavior.piglin": 681,
+        "contacts.piglin": 681,
+        "pearl": 681,
+        "lifecycle.villager": 681,
+        "lifecycle.cat": 681,
+        "lifecycle.sheep": 681,
+        "lifecycle.piglin": 681
+      },
+      "different": {
+        "clock": 0,
+        "dimension": 0,
+        "motion": 0,
+        "inventory": 0,
+        "screen": 0,
+        "interactions": 0,
+        "mobs": 0,
+        "drops": 0,
+        "projectiles": 0,
+        "behavior": 0,
+        "contacts": 0,
+        "rng": 0,
+        "streams": 0,
+        "order": 674,
+        "chunks": 0,
+        "lifecycle": 1,
+        "mobPhysics": 0,
+        "dropPhysics": 0,
+        "mobs.villager": 0,
+        "path.villager": 0,
+        "behavior.villager": 0,
+        "contacts.villager": 0,
+        "mobs.cat": 0,
+        "path.cat": 0,
+        "behavior.cat": 0,
+        "contacts.cat": 0,
+        "mobs.sheep": 0,
+        "path.sheep": 0,
+        "behavior.sheep": 0,
+        "contacts.sheep": 0,
+        "mobs.piglin": 0,
+        "path.piglin": 0,
+        "behavior.piglin": 0,
+        "contacts.piglin": 0,
+        "pearl": 0,
+        "lifecycle.villager": 0,
+        "lifecycle.cat": 0,
+        "lifecycle.sheep": 0,
+        "lifecycle.piglin": 0
+      },
+      "last": {
+        "lifecycle": 6,
+        "order": 680
+      },
+      "speciesTicks": {
+        "villager": {
+          "reference": 0,
+          "observed": 0,
+          "both": 0
+        },
+        "cat": {
+          "reference": 0,
+          "observed": 0,
+          "both": 0
+        },
+        "sheep": {
+          "reference": 0,
+          "observed": 0,
+          "both": 0
+        },
+        "piglin": {
+          "reference": 0,
+          "observed": 0,
+          "both": 0
+        }
+      }
+    },
+    "warmup": {
+      "start": -34,
+      "samples": 34,
+      "first": {
+        "lifecycle": {
+          "t": -29,
+          "reference": [
+            [
+              "load",
+              "overworld",
+              "item",
+              "1da75e79-92b9-4082-ab0e-08ba0574d6e2",
+              1,
+              [
+                295.26675847172737,
+                10.553155362606049,
+                -20.297301024198532
+              ],
+              [
+                0.038591341246717314,
+                0.2,
+                -0.07650507550935659
+              ],
+              0,
+              "e72511d916d8f3f6:9:0:68d61d3d0affa5e1"
+            ],
+            [
+              "first",
+              "overworld",
+              "item",
+              "1da75e79-92b9-4082-ab0e-08ba0574d6e2",
+              1,
+              [
+                295.26675847172737,
+                10.553155362606049,
+                -20.297301024198532
+              ],
+              [
+                0.038591341246717314,
+                0.2,
+                -0.07650507550935659
+              ],
+              1,
+              "e72511d916d8f3f6:9:0:68d61d3d0affa5e1"
+            ],
+            [
+              "unload",
+              "overworld",
+              "item",
+              "1da75e79-92b9-4082-ab0e-08ba0574d6e2",
+              1,
+              [
+                295.3053498129741,
+                10.713155362606049,
+                -20.37380609970789
+              ],
+              [
+                0.03781951515785439,
+                0.1568,
+                -0.07497497545838797
+              ],
+              1,
+              "e72511d916d8f3f6:9:0:68d61d3d0affa5e1"
+            ],
+            [
+              "load",
+              "overworld",
+              "item",
+              "1dab3bbc-f2ac-4b62-80a1-e69cb190dcda",
+              1,
+              [
+                284.3421029448509,
+                10.71287214756012,
+                -2.635648399591446
+              ],
+              [
+                -0.04409700430450314,
+                0.2,
+                0.08791891091865109
+              ],
+              0,
+              "c877effff8477c2:9:0:613e7eaef9e8e803"
+            ],
+            [
+              "first",
+              "overworld",
+              "item",
+              "1dab3bbc-f2ac-4b62-80a1-e69cb190dcda",
+              1,
+              [
+                284.3421029448509,
+                10.71287214756012,
+                -2.635648399591446
+              ],
+              [
+                -0.04409700430450314,
+                0.2,
+                0.08791891091865109
+              ],
+              1,
+              "c877effff8477c2:9:0:613e7eaef9e8e803"
+            ],
+            [
+              "load",
+              "overworld",
+              "item",
+              "55596e0f-45aa-424f-906a-bb0eb0621748",
+              1,
+              [
+                91.45311802625656,
+                24.59409961104393,
+                -167.39250642061234
+              ],
+              [
+                -0.047733235458757475,
+                0.2,
+                -0.07352592819236259
+              ],
+              0,
+              "209b06efa0eb708e:9:0:d6d70e499717b8d9"
+            ],
+            [
+              "first",
+              "overworld",
+              "item",
+              "55596e0f-45aa-424f-906a-bb0eb0621748",
+              1,
+              [
+                91.45311802625656,
+                24.59409961104393,
+                -167.39250642061234
+              ],
+              [
+                -0.047733235458757475,
+                0.2,
+                -0.07352592819236259
+              ],
+              1,
+              "209b06efa0eb708e:9:0:d6d70e499717b8d9"
+            ],
+            [
+              "unload",
+              "overworld",
+              "item",
+              "55596e0f-45aa-424f-906a-bb0eb0621748",
+              1,
+              [
+                91.4053847907978,
+                24.75409961104393,
+                -167.4660323488047
+              ],
+              [
+                -0.04677857166002154,
+                0.1568,
+                -0.07205541103091112
+              ],
+              1,
+              "209b06efa0eb708e:9:0:d6d70e499717b8d9"
+            ],
+            [
+              "unload",
+              "overworld",
+              "item",
+              "5f557394-1f1e-4937-8483-b6483d33ddf6",
+              1,
+              [
+                286.88712419420625,
+                10.017184703478916,
+                -19.125
+              ],
+              [
+                -0.20476216443882297,
+                0.003656306120411466,
+                0.0072005285740428145
+              ],
+              5,
+              "20d65d55115c1b10:4:0:160338869245712"
+            ],
+            [
+              "load",
+              "overworld",
+              "item",
+              "6e586ce5-8eb2-4945-aafa-9b56ee1799d4",
+              1,
+              [
+                134.3484791815281,
+                21.310414850711823,
+                -249.65604335069656
+              ],
+              [
+                0.05889184603498035,
+                0.2,
+                -0.07423383958721697
+              ],
+              0,
+              "253fe113891bec7c:9:0:7a42b0fc75c5af33"
+            ],
+            [
+              "first",
+              "overworld",
+              "item",
+              "6e586ce5-8eb2-4945-aafa-9b56ee1799d4",
+              1,
+              [
+                134.3484791815281,
+                21.310414850711823,
+                -249.65604335069656
+              ],
+              [
+                0.05889184603498035,
+                0.2,
+                -0.07423383958721697
+              ],
+              1,
+              "253fe113891bec7c:9:0:7a42b0fc75c5af33"
+            ],
+            [
+              "load",
+              "overworld",
+              "item",
+              "ea646c27-9c90-41b0-9e48-d644ffa6ec1b",
+              1,
+              [
+                86.2571182847023,
+                20.522505402565002,
+                -154.44957342743874
+              ],
+              [
+                0.028146927869910215,
+                0.2,
+                -0.03840468957765626
+              ],
+              0,
+              "df2bef8b54a7830a:9:0:99c93dc3604fb2dc"
+            ],
+            [
+              "first",
+              "overworld",
+              "item",
+              "ea646c27-9c90-41b0-9e48-d644ffa6ec1b",
+              1,
+              [
+                86.2571182847023,
+                20.522505402565002,
+                -154.44957342743874
+              ],
+              [
+                0.028146927869910215,
+                0.2,
+                -0.03840468957765626
+              ],
+              1,
+              "df2bef8b54a7830a:9:0:99c93dc3604fb2dc"
+            ],
+            [
+              "load",
+              "overworld",
+              "item",
+              "f66c00b8-09be-41d2-b3b1-11e1a012723c",
+              1,
+              [
+                281.3354855775833,
+                10.720872819423676,
+                -5.735836565494537
+              ],
+              [
+                0.03428695149439534,
+                0.2,
+                -0.024386407707546118
+              ],
+              0,
+              "4ae58a0547e3fe39:9:0:eee089b46f178580"
+            ],
+            [
+              "first",
+              "overworld",
+              "item",
+              "f66c00b8-09be-41d2-b3b1-11e1a012723c",
+              1,
+              [
+                281.3354855775833,
+                10.720872819423676,
+                -5.735836565494537
+              ],
+              [
+                0.03428695149439534,
+                0.2,
+                -0.024386407707546118
+              ],
+              1,
+              "4ae58a0547e3fe39:9:0:eee089b46f178580"
+            ],
+            [
+              "load",
+              "overworld",
+              "item",
+              "f9475d29-c9e9-4885-bd21-948bd41cea64",
+              1,
+              [
+                283.6846541762352,
+                10.662469625473022,
+                -20.707999140024185
+              ],
+              [
+                0.09242227432332378,
+                0.2,
+                -0.05085405865438324
+              ],
+              0,
+              "e27908d025e74847:9:0:e4d8c527e98e0753"
+            ],
+            [
+              "first",
+              "overworld",
+              "item",
+              "f9475d29-c9e9-4885-bd21-948bd41cea64",
+              1,
+              [
+                283.6846541762352,
+                10.662469625473022,
+                -20.707999140024185
+              ],
+              [
+                0.09242227432332378,
+                0.2,
+                -0.05085405865438324
+              ],
+              1,
+              "e27908d025e74847:9:0:e4d8c527e98e0753"
+            ]
+          ],
+          "observed": [
+            [
+              "load",
+              "overworld",
+              "item",
+              "1da75e79-92b9-4082-ab0e-08ba0574d6e2",
+              1,
+              [
+                295.26675847172737,
+                10.553155362606049,
+                -20.297301024198532
+              ],
+              [
+                0.038591341246717314,
+                0.2,
+                -0.07650507550935659
+              ],
+              0,
+              "e72511d916d8f3f6:9:0:68d61d3d0affa5e1"
+            ],
+            [
+              "first",
+              "overworld",
+              "item",
+              "1da75e79-92b9-4082-ab0e-08ba0574d6e2",
+              1,
+              [
+                295.26675847172737,
+                10.553155362606049,
+                -20.297301024198532
+              ],
+              [
+                0.038591341246717314,
+                0.2,
+                -0.07650507550935659
+              ],
+              1,
+              "e72511d916d8f3f6:9:0:68d61d3d0affa5e1"
+            ],
+            [
+              "unload",
+              "overworld",
+              "item",
+              "1da75e79-92b9-4082-ab0e-08ba0574d6e2",
+              1,
+              [
+                295.3053498129741,
+                10.713155362606049,
+                -20.37380609970789
+              ],
+              [
+                0.03781951515785439,
+                0.1568,
+                -0.07497497545838797
+              ],
+              1,
+              "e72511d916d8f3f6:9:0:68d61d3d0affa5e1"
+            ],
+            [
+              "load",
+              "overworld",
+              "item",
+              "1dab3bbc-f2ac-4b62-80a1-e69cb190dcda",
+              1,
+              [
+                284.3421029448509,
+                10.71287214756012,
+                -2.635648399591446
+              ],
+              [
+                -0.04409700430450314,
+                0.2,
+                0.08791891091865109
+              ],
+              0,
+              "c877effff8477c2:9:0:613e7eaef9e8e803"
+            ],
+            [
+              "first",
+              "overworld",
+              "item",
+              "1dab3bbc-f2ac-4b62-80a1-e69cb190dcda",
+              1,
+              [
+                284.3421029448509,
+                10.71287214756012,
+                -2.635648399591446
+              ],
+              [
+                -0.04409700430450314,
+                0.2,
+                0.08791891091865109
+              ],
+              1,
+              "c877effff8477c2:9:0:613e7eaef9e8e803"
+            ],
+            [
+              "load",
+              "overworld",
+              "item",
+              "55596e0f-45aa-424f-906a-bb0eb0621748",
+              1,
+              [
+                91.45311802625656,
+                24.59409961104393,
+                -167.39250642061234
+              ],
+              [
+                -0.047733235458757475,
+                0.2,
+                -0.07352592819236259
+              ],
+              0,
+              "209b06efa0eb708e:9:0:d6d70e499717b8d9"
+            ],
+            [
+              "first",
+              "overworld",
+              "item",
+              "55596e0f-45aa-424f-906a-bb0eb0621748",
+              1,
+              [
+                91.45311802625656,
+                24.59409961104393,
+                -167.39250642061234
+              ],
+              [
+                -0.047733235458757475,
+                0.2,
+                -0.07352592819236259
+              ],
+              1,
+              "209b06efa0eb708e:9:0:d6d70e499717b8d9"
+            ],
+            [
+              "unload",
+              "overworld",
+              "item",
+              "55596e0f-45aa-424f-906a-bb0eb0621748",
+              1,
+              [
+                91.4053847907978,
+                24.75409961104393,
+                -167.4660323488047
+              ],
+              [
+                -0.04677857166002154,
+                0.1568,
+                -0.07205541103091112
+              ],
+              1,
+              "209b06efa0eb708e:9:0:d6d70e499717b8d9"
+            ],
+            [
+              "unload",
+              "overworld",
+              "item",
+              "5f557394-1f1e-4937-8483-b6483d33ddf6",
+              1,
+              [
+                286.88712419420625,
+                10.017184703478916,
+                -19.125
+              ],
+              [
+                -0.20476216443882297,
+                0.003656306120411466,
+                0.0072005285740428145
+              ],
+              5,
+              "20d65d55115c1b10:4:0:160338869245712"
+            ],
+            [
+              "load",
+              "overworld",
+              "item",
+              "6e586ce5-8eb2-4945-aafa-9b56ee1799d4",
+              1,
+              [
+                283.3484791815281,
+                10.310414850711823,
+                -20.656043350696564
+              ],
+              [
+                0.05889184603498035,
+                0.2,
+                -0.07423383958721697
+              ],
+              0,
+              "253fe113891bec7c:9:0:7a42b0fc75c5af33"
+            ],
+            [
+              "first",
+              "overworld",
+              "item",
+              "6e586ce5-8eb2-4945-aafa-9b56ee1799d4",
+              1,
+              [
+                283.3484791815281,
+                10.310414850711823,
+                -20.656043350696564
+              ],
+              [
+                0.05889184603498035,
+                0.2,
+                -0.07423383958721697
+              ],
+              1,
+              "253fe113891bec7c:9:0:7a42b0fc75c5af33"
+            ],
+            [
+              "load",
+              "overworld",
+              "item",
+              "ea646c27-9c90-41b0-9e48-d644ffa6ec1b",
+              1,
+              [
+                86.2571182847023,
+                20.522505402565002,
+                -154.44957342743874
+              ],
+              [
+                0.028146927869910215,
+                0.2,
+                -0.03840468957765626
+              ],
+              0,
+              "df2bef8b54a7830a:9:0:99c93dc3604fb2dc"
+            ],
+            [
+              "first",
+              "overworld",
+              "item",
+              "ea646c27-9c90-41b0-9e48-d644ffa6ec1b",
+              1,
+              [
+                86.2571182847023,
+                20.522505402565002,
+                -154.44957342743874
+              ],
+              [
+                0.028146927869910215,
+                0.2,
+                -0.03840468957765626
+              ],
+              1,
+              "df2bef8b54a7830a:9:0:99c93dc3604fb2dc"
+            ],
+            [
+              "load",
+              "overworld",
+              "item",
+              "f66c00b8-09be-41d2-b3b1-11e1a012723c",
+              1,
+              [
+                281.3354855775833,
+                10.720872819423676,
+                -5.735836565494537
+              ],
+              [
+                0.03428695149439534,
+                0.2,
+                -0.024386407707546118
+              ],
+              0,
+              "4ae58a0547e3fe39:9:0:eee089b46f178580"
+            ],
+            [
+              "first",
+              "overworld",
+              "item",
+              "f66c00b8-09be-41d2-b3b1-11e1a012723c",
+              1,
+              [
+                281.3354855775833,
+                10.720872819423676,
+                -5.735836565494537
+              ],
+              [
+                0.03428695149439534,
+                0.2,
+                -0.024386407707546118
+              ],
+              1,
+              "4ae58a0547e3fe39:9:0:eee089b46f178580"
+            ],
+            [
+              "load",
+              "overworld",
+              "item",
+              "f9475d29-c9e9-4885-bd21-948bd41cea64",
+              1,
+              [
+                134.6846541762352,
+                21.662469625473022,
+                -249.70799914002419
+              ],
+              [
+                0.09242227432332378,
+                0.2,
+                -0.05085405865438324
+              ],
+              0,
+              "e27908d025e74847:9:0:e4d8c527e98e0753"
+            ],
+            [
+              "first",
+              "overworld",
+              "item",
+              "f9475d29-c9e9-4885-bd21-948bd41cea64",
+              1,
+              [
+                134.6846541762352,
+                21.662469625473022,
+                -249.70799914002419
+              ],
+              [
+                0.09242227432332378,
+                0.2,
+                -0.05085405865438324
+              ],
+              1,
+              "e27908d025e74847:9:0:e4d8c527e98e0753"
+            ]
+          ]
+        }
+      },
+      "prefix": {
+        "clock": 34,
+        "dimension": 34,
+        "motion": 34,
+        "inventory": 34,
+        "screen": 34,
+        "interactions": 34,
+        "mobs": 34,
+        "drops": 34,
+        "projectiles": 34,
+        "behavior": 34,
+        "contacts": 34,
+        "rng": 34,
+        "streams": 34,
+        "order": 34,
+        "chunks": 34,
+        "lifecycle": 5,
+        "mobPhysics": 34,
+        "dropPhysics": 34,
+        "mobs.villager": 34,
+        "path.villager": 34,
+        "behavior.villager": 34,
+        "contacts.villager": 34,
+        "mobs.cat": 34,
+        "path.cat": 34,
+        "behavior.cat": 34,
+        "contacts.cat": 34,
+        "mobs.sheep": 34,
+        "path.sheep": 34,
+        "behavior.sheep": 34,
+        "contacts.sheep": 34,
+        "mobs.piglin": 34,
+        "path.piglin": 34,
+        "behavior.piglin": 34,
+        "contacts.piglin": 34,
+        "pearl": 34,
+        "lifecycle.villager": 34,
+        "lifecycle.cat": 34,
+        "lifecycle.sheep": 34,
+        "lifecycle.piglin": 34
+      },
+      "different": {
+        "clock": 0,
+        "dimension": 0,
+        "motion": 0,
+        "inventory": 0,
+        "screen": 0,
+        "interactions": 0,
+        "mobs": 0,
+        "drops": 0,
+        "projectiles": 0,
+        "behavior": 0,
+        "contacts": 0,
+        "rng": 0,
+        "streams": 0,
+        "order": 0,
+        "chunks": 0,
+        "lifecycle": 1,
+        "mobPhysics": 0,
+        "dropPhysics": 0,
+        "mobs.villager": 0,
+        "path.villager": 0,
+        "behavior.villager": 0,
+        "contacts.villager": 0,
+        "mobs.cat": 0,
+        "path.cat": 0,
+        "behavior.cat": 0,
+        "contacts.cat": 0,
+        "mobs.sheep": 0,
+        "path.sheep": 0,
+        "behavior.sheep": 0,
+        "contacts.sheep": 0,
+        "mobs.piglin": 0,
+        "path.piglin": 0,
+        "behavior.piglin": 0,
+        "contacts.piglin": 0,
+        "pearl": 0,
+        "lifecycle.villager": 0,
+        "lifecycle.cat": 0,
+        "lifecycle.sheep": 0,
+        "lifecycle.piglin": 0
+      },
+      "last": {
+        "lifecycle": -29
+      },
+      "speciesTicks": {
+        "villager": {
+          "reference": 0,
+          "observed": 0,
+          "both": 0
+        },
+        "cat": {
+          "reference": 0,
+          "observed": 0,
+          "both": 0
+        },
+        "sheep": {
+          "reference": 0,
+          "observed": 0,
+          "both": 0
+        },
+        "piglin": {
+          "reference": 0,
+          "observed": 0,
+          "both": 0
+        }
+      }
+    },
+    "arrival": {
+      "server": {
+        "start": 0,
+        "samples": 681,
+        "first": {
+          "callbackOrder": {
+            "t": 6,
+            "reference": [
+              [
+                "unload",
+                "overworld",
+                "item",
+                "57a1563f-3265-4c37-a23f-5cf854ac3a92",
+                1
+              ],
+              [
+                "unload",
+                "overworld",
+                "item",
+                "ea646c27-9c90-41b0-9e48-d644ffa6ec1b",
+                1
+              ]
+            ],
+            "observed": [
+              [
+                "unload",
+                "overworld",
+                "item",
+                "ea646c27-9c90-41b0-9e48-d644ffa6ec1b",
+                1
+              ]
+            ]
+          }
+        },
+        "last": {
+          "callbackOrder": 6
+        },
+        "prefix": {
+          "callbackOrder": 6
+        },
+        "different": {
+          "callbackOrder": 1
+        },
+        "orderOnly": 0
+      },
+      "warmup": {
+        "start": -34,
+        "samples": 34,
+        "first": {
+          "callbackOrder": {
+            "t": -34,
+            "reference": [
+              [
+                "load",
+                "overworld",
+                "sheep",
+                "8e23e1f0-6105-4c43-91f0-c6c1da90e2b0",
+                1
+              ],
+              [
+                "load",
+                "overworld",
+                "sheep",
+                "3157397c-8b57-4b90-ad58-b66985d8d3b2",
+                1
+              ],
+              [
+                "load",
+                "overworld",
+                "sheep",
+                "e7f5a9af-71e5-45b0-abba-52eff6ff5316",
+                1
+              ]
+            ],
+            "observed": [
+              [
+                "load",
+                "overworld",
+                "chicken",
+                "b9920d57-9f42-43b8-bf73-e3be17e6f6b6",
+                1
+              ],
+              [
+                "load",
+                "overworld",
+                "chicken",
+                "92be6a57-6121-4324-8367-004b2d6fae7c",
+                1
+              ],
+              [
+                "load",
+                "overworld",
+                "chicken",
+                "71d64799-966f-4744-b249-acbe3657eab3",
+                1
+              ]
+            ],
+            "firstIndex": 0,
+            "sizes": [
+              168,
+              168
+            ]
+          }
+        },
+        "last": {
+          "callbackOrder": -34
+        },
+        "prefix": {
+          "callbackOrder": 0
+        },
+        "different": {
+          "callbackOrder": 1
+        },
+        "orderOnly": 1
+      }
+    }
+  }
+}

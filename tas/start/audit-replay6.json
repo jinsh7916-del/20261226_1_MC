@@ -1,0 +1,559 @@
+{
+  "folder": "20261223-234402-791597-birth-replay6",
+  "source": "20261223-233055-996345-spawn",
+  "firstDeviation": {
+    "serverTime": {
+      "tSource": 0,
+      "t": 0,
+      "expected": 36,
+      "actual": 68
+    },
+    "inventory": {
+      "tSource": 140,
+      "t": 140,
+      "expected": [
+        [
+          0,
+          "spruce_log",
+          1,
+          0
+        ]
+      ],
+      "actual": []
+    },
+    "hand": {
+      "tSource": 140,
+      "t": 140,
+      "expected": "spruce_log",
+      "actual": "air"
+    },
+    "hit": {
+      "tSource": 198,
+      "t": 198,
+      "expected": {
+        "type": "BLOCK",
+        "point": [
+          175.50203232315488,
+          68.73904666051459,
+          -144.0
+        ],
+        "pos": [
+          175,
+          68,
+          -145
+        ],
+        "block": "spruce_log",
+        "face": "SOUTH"
+      },
+      "actual": {
+        "type": "BLOCK",
+        "point": [
+          175.49732713006412,
+          68.0,
+          -145.09059199757385
+        ],
+        "pos": [
+          175,
+          67,
+          -146
+        ],
+        "block": "grass_block",
+        "face": "UP"
+      }
+    },
+    "cursor": {
+      "tSource": 537,
+      "t": 537,
+      "expected": [
+        "air",
+        0,
+        0
+      ],
+      "actual": [
+        "spruce_log",
+        5,
+        0
+      ]
+    },
+    "screen": {
+      "tSource": 633,
+      "t": 633,
+      "expected": "",
+      "actual": "InventoryScreen"
+    },
+    "feet": {
+      "tSource": 3869,
+      "t": 3869,
+      "expected": [
+        221.52076106040778,
+        70.12160004615784,
+        -183.931318475522
+      ],
+      "actual": [
+        221.56262346780525,
+        70.12160004615784,
+        -183.89421631756963
+      ]
+    },
+    "velocity": {
+      "tSource": 3869,
+      "t": 3869,
+      "expected": [
+        0.003329627970806491,
+        -0.1552320045166016,
+        -0.10550905906835854
+      ],
+      "actual": [
+        0.041424419800382334,
+        -0.1552320045166016,
+        -0.07174609435864204
+      ]
+    },
+    "yaw": {
+      "tSource": 3894,
+      "t": 3894,
+      "expected": -171.74556,
+      "actual": -176.00922
+    }
+  },
+  "lastDeviation": {
+    "serverTime": 10037,
+    "inventory": 10037,
+    "hand": 539,
+    "hit": 9987,
+    "cursor": 540,
+    "screen": 3599,
+    "feet": 4212,
+    "velocity": 3960,
+    "yaw": 3913
+  },
+  "identicalMotionInclusive": [
+    [
+      0,
+      3868
+    ],
+    [
+      4213,
+      10037
+    ]
+  ],
+  "firstNether": 7019,
+  "firstBedCount": [
+    4379,
+    4972,
+    null,
+    null
+  ],
+  "sameAsAuthoringTape": false,
+  "status": {
+    "ticks": 10038,
+    "seconds": 501.9,
+    "serverClock": true,
+    "frames": 10039,
+    "frameIndex": true,
+    "finalBeds": 2,
+    "gold": 3,
+    "sameExitPosition": true,
+    "sameExitVelocity": true,
+    "dimension": "minecraft:the_nether",
+    "sameExitInventory": false
+  },
+  "milestones": {
+    "539": {
+      "t": 539,
+      "feet": [
+        175.50764097523344,
+        68.0,
+        -144.42314679845222
+      ],
+      "sameFeet": true,
+      "sameVelocity": true,
+      "sameInventory": false,
+      "beds": 0,
+      "wood": 0,
+      "ore": 0,
+      "ingots": 0,
+      "gold": 0,
+      "screen": "InventoryScreen",
+      "dimension": "minecraft:overworld"
+    },
+    "941": {
+      "t": 941,
+      "feet": [
+        189.54684408394388,
+        60.0,
+        -144.45433713807327
+      ],
+      "sameFeet": true,
+      "sameVelocity": true,
+      "sameInventory": true,
+      "beds": 0,
+      "wood": 0,
+      "ore": 0,
+      "ingots": 0,
+      "gold": 0,
+      "screen": "CraftingScreen",
+      "dimension": "minecraft:overworld"
+    },
+    "1207": {
+      "t": 1207,
+      "feet": [
+        187.6078516716208,
+        60.0,
+        -144.45433713807327
+      ],
+      "sameFeet": true,
+      "sameVelocity": true,
+      "sameInventory": true,
+      "beds": 0,
+      "wood": 0,
+      "ore": 6,
+      "ingots": 0,
+      "gold": 0,
+      "screen": "",
+      "dimension": "minecraft:overworld"
+    },
+    "1780": {
+      "t": 1780,
+      "feet": [
+        189.69999998807907,
+        60.0,
+        -144.45433713807327
+      ],
+      "sameFeet": true,
+      "sameVelocity": true,
+      "sameInventory": true,
+      "beds": 0,
+      "wood": 0,
+      "ore": 0,
+      "ingots": 0,
+      "gold": 0,
+      "screen": "FurnaceScreen",
+      "dimension": "minecraft:overworld"
+    },
+    "3498": {
+      "t": 3498,
+      "feet": [
+        189.30000001192093,
+        60.0,
+        -144.30000001192093
+      ],
+      "sameFeet": true,
+      "sameVelocity": true,
+      "sameInventory": true,
+      "beds": 0,
+      "wood": 0,
+      "ore": 0,
+      "ingots": 0,
+      "gold": 0,
+      "screen": "FurnaceScreen",
+      "dimension": "minecraft:overworld"
+    },
+    "3532": {
+      "t": 3532,
+      "feet": [
+        189.30000001192093,
+        60.0,
+        -144.30000001192093
+      ],
+      "sameFeet": true,
+      "sameVelocity": true,
+      "sameInventory": true,
+      "beds": 0,
+      "wood": 0,
+      "ore": 0,
+      "ingots": 6,
+      "gold": 0,
+      "screen": "CraftingScreen",
+      "dimension": "minecraft:overworld"
+    },
+    "3690": {
+      "t": 3690,
+      "feet": [
+        189.30000001192093,
+        67.0,
+        -144.30000001192093
+      ],
+      "sameFeet": true,
+      "sameVelocity": true,
+      "sameInventory": true,
+      "beds": 0,
+      "wood": 0,
+      "ore": 0,
+      "ingots": 0,
+      "gold": 0,
+      "screen": "",
+      "dimension": "minecraft:overworld"
+    },
+    "3868": {
+      "t": 3868,
+      "feet": [
+        221.51710212867718,
+        70.20000004768372,
+        -183.81537445790926
+      ],
+      "sameFeet": true,
+      "sameVelocity": true,
+      "sameInventory": true,
+      "beds": 0,
+      "wood": 0,
+      "ore": 0,
+      "ingots": 0,
+      "gold": 0,
+      "screen": "",
+      "dimension": "minecraft:overworld"
+    },
+    "3933": {
+      "t": 3933,
+      "feet": [
+        223.3784874877426,
+        70.0,
+        -186.69999998807907
+      ],
+      "sameFeet": false,
+      "sameVelocity": false,
+      "sameInventory": true,
+      "beds": 0,
+      "wood": 0,
+      "ore": 0,
+      "ingots": 0,
+      "gold": 0,
+      "screen": "",
+      "dimension": "minecraft:overworld"
+    },
+    "4050": {
+      "t": 4050,
+      "feet": [
+        226.6949178527239,
+        68.0,
+        -214.66441122482516
+      ],
+      "sameFeet": false,
+      "sameVelocity": true,
+      "sameInventory": true,
+      "beds": 0,
+      "wood": 0,
+      "ore": 0,
+      "ingots": 0,
+      "gold": 0,
+      "screen": "",
+      "dimension": "minecraft:overworld"
+    },
+    "4170": {
+      "t": 4170,
+      "feet": [
+        227.5381406288059,
+        69.0,
+        -217.05738201664636
+      ],
+      "sameFeet": false,
+      "sameVelocity": true,
+      "sameInventory": false,
+      "beds": 0,
+      "wood": 0,
+      "ore": 0,
+      "ingots": 0,
+      "gold": 0,
+      "screen": "",
+      "dimension": "minecraft:overworld"
+    },
+    "4410": {
+      "t": 4410,
+      "feet": [
+        245.63014419526004,
+        71.0,
+        -220.934131044591
+      ],
+      "sameFeet": true,
+      "sameVelocity": true,
+      "sameInventory": false,
+      "beds": 1,
+      "wood": 0,
+      "ore": 0,
+      "ingots": 0,
+      "gold": 0,
+      "screen": "GenericContainerScreen",
+      "dimension": "minecraft:overworld"
+    },
+    "4771": {
+      "t": 4771,
+      "feet": [
+        245.63014419526004,
+        70.0,
+        -230.33549491874982
+      ],
+      "sameFeet": true,
+      "sameVelocity": true,
+      "sameInventory": false,
+      "beds": 1,
+      "wood": 0,
+      "ore": 0,
+      "ingots": 0,
+      "gold": 0,
+      "screen": "",
+      "dimension": "minecraft:overworld"
+    },
+    "5003": {
+      "t": 5003,
+      "feet": [
+        224.30000001192093,
+        65.0,
+        -245.38137590933943
+      ],
+      "sameFeet": true,
+      "sameVelocity": true,
+      "sameInventory": false,
+      "beds": 2,
+      "wood": 0,
+      "ore": 0,
+      "ingots": 0,
+      "gold": 0,
+      "screen": "",
+      "dimension": "minecraft:overworld"
+    },
+    "5484": {
+      "t": 5484,
+      "feet": [
+        165.56924980952653,
+        62.0,
+        -320.4445241179727
+      ],
+      "sameFeet": true,
+      "sameVelocity": true,
+      "sameInventory": false,
+      "beds": 2,
+      "wood": 0,
+      "ore": 0,
+      "ingots": 0,
+      "gold": 0,
+      "screen": "",
+      "dimension": "minecraft:overworld"
+    },
+    "5619": {
+      "t": 5619,
+      "feet": [
+        165.56924980952653,
+        51.875,
+        -320.4445241179727
+      ],
+      "sameFeet": true,
+      "sameVelocity": true,
+      "sameInventory": false,
+      "beds": 2,
+      "wood": 0,
+      "ore": 0,
+      "ingots": 0,
+      "gold": 0,
+      "screen": "GenericContainerScreen",
+      "dimension": "minecraft:overworld"
+    },
+    "6033": {
+      "t": 6033,
+      "feet": [
+        167.514651594706,
+        51.0,
+        -316.71090571848697
+      ],
+      "sameFeet": true,
+      "sameVelocity": true,
+      "sameInventory": false,
+      "beds": 2,
+      "wood": 0,
+      "ore": 0,
+      "ingots": 0,
+      "gold": 0,
+      "screen": "",
+      "dimension": "minecraft:overworld"
+    },
+    "6937": {
+      "t": 6937,
+      "feet": [
+        167.59149852118088,
+        51.0,
+        -319.6108016836079
+      ],
+      "sameFeet": true,
+      "sameVelocity": true,
+      "sameInventory": false,
+      "beds": 2,
+      "wood": 0,
+      "ore": 0,
+      "ingots": 0,
+      "gold": 3,
+      "screen": "",
+      "dimension": "minecraft:overworld"
+    },
+    "7055": {
+      "t": 7055,
+      "feet": [
+        20.5,
+        50.0,
+        -38.40850147881912
+      ],
+      "sameFeet": true,
+      "sameVelocity": true,
+      "sameInventory": false,
+      "beds": 2,
+      "wood": 0,
+      "ore": 0,
+      "ingots": 0,
+      "gold": 3,
+      "screen": "",
+      "dimension": "minecraft:the_nether"
+    },
+    "8528": {
+      "t": 8528,
+      "feet": [
+        46.591550809690496,
+        56.0,
+        69.48010758100052
+      ],
+      "sameFeet": true,
+      "sameVelocity": true,
+      "sameInventory": false,
+      "beds": 2,
+      "wood": 0,
+      "ore": 0,
+      "ingots": 0,
+      "gold": 3,
+      "screen": "",
+      "dimension": "minecraft:the_nether"
+    },
+    "9155": {
+      "t": 9155,
+      "feet": [
+        -31.504955404456773,
+        80.0,
+        90.48394170757719
+      ],
+      "sameFeet": true,
+      "sameVelocity": true,
+      "sameInventory": false,
+      "beds": 2,
+      "wood": 0,
+      "ore": 0,
+      "ingots": 0,
+      "gold": 3,
+      "screen": "",
+      "dimension": "minecraft:the_nether"
+    },
+    "10037": {
+      "t": 10037,
+      "feet": [
+        -164.48930336071595,
+        82.0,
+        58.49187957296365
+      ],
+      "sameFeet": true,
+      "sameVelocity": true,
+      "sameInventory": false,
+      "beds": 2,
+      "wood": 0,
+      "ore": 0,
+      "ingots": 0,
+      "gold": 3,
+      "screen": "",
+      "dimension": "minecraft:the_nether"
+    }
+  }
+}

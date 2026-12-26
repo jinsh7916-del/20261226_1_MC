@@ -1,0 +1,2630 @@
+{
+  "tape": "smooth",
+  "batch": "20261224-103940-401955-smooth1",
+  "formal": true,
+  "groups": {
+    "C": {
+      "reference": "20261224-103941-043275-fixed-smooth1-smooth-C-1",
+      "trials": [
+        {
+          "run": "20261224-103941-043275-fixed-smooth1-smooth-C-1",
+          "group": "C",
+          "index": 1,
+          "reason": "error_java.lang.IllegalStateException: tas_wrong_screen",
+          "ticks": 4376,
+          "planned": 10770,
+          "passed": false,
+          "verified": true,
+          "singleSubmission": true,
+          "tapeSHA256": "666694fb81a1b3369f693b34fa6421d16046b17045aea62fb771f7aa188621d9",
+          "endDimension": "minecraft:overworld",
+          "milestones": {
+            "firstLog": 211,
+            "woodenPick": 827,
+            "sixOre": 1199,
+            "dualFurnace": 1666,
+            "sixIngots": 3516,
+            "ironTools": 3558
+          },
+          "rejectedPreStates": 1,
+          "firstInputMismatch": null,
+          "serverStart": 70,
+          "serverTick": 34,
+          "clientStart": 69,
+          "rejected": {
+            "state": {
+              "source": "client",
+              "world": "R3Lab",
+              "worldTime": 4445,
+              "dimension": "minecraft:overworld",
+              "mode": "SURVIVAL",
+              "feet": [
+                249.432097952825,
+                69.9375,
+                -219.84393768931116
+              ],
+              "eye": [
+                249.432097952825,
+                71.55750000476837,
+                -219.84393768931116
+              ],
+              "velocity": [
+                0.0,
+                -0.0784000015258789,
+                0.0
+              ],
+              "yaw": 116.59736,
+              "pitch": 38.90451,
+              "health": 20.0,
+              "food": 20,
+              "construction": [],
+              "hurt": 0,
+              "focused": true,
+              "screen": "",
+              "ground": true,
+              "collision": false,
+              "selected": 3,
+              "hand": "stone_axe",
+              "count": 1,
+              "inventory": [
+                [
+                  0,
+                  "cobblestone",
+                  2,
+                  0
+                ],
+                [
+                  1,
+                  "cobblestone",
+                  62,
+                  0
+                ],
+                [
+                  2,
+                  "crafting_table",
+                  1,
+                  0
+                ],
+                [
+                  3,
+                  "stone_axe",
+                  1,
+                  1
+                ],
+                [
+                  4,
+                  "bucket",
+                  1,
+                  0
+                ],
+                [
+                  5,
+                  "stone_pickaxe",
+                  1,
+                  91
+                ],
+                [
+                  6,
+                  "stick",
+                  1,
+                  0
+                ],
+                [
+                  7,
+                  "wooden_pickaxe",
+                  1,
+                  3
+                ],
+                [
+                  8,
+                  "spruce_planks",
+                  9,
+                  0
+                ],
+                [
+                  35,
+                  "iron_pickaxe",
+                  1,
+                  0
+                ]
+              ],
+              "eyes": 0,
+              "hit": {
+                "type": "BLOCK",
+                "point": [
+                  248.5,
+                  70.71633881729451,
+                  -220.3105430854653
+                ],
+                "pos": [
+                  248,
+                  70,
+                  -221
+                ],
+                "block": "cobblestone_stairs",
+                "face": "EAST"
+              },
+              "nearbyBlocks": [
+                [
+                  -2,
+                  -1,
+                  -2,
+                  "dirt"
+                ],
+                [
+                  -2,
+                  0,
+                  -2,
+                  "dirt"
+                ],
+                [
+                  -2,
+                  1,
+                  -2,
+                  "cobblestone"
+                ],
+                [
+                  -2,
+                  2,
+                  -2,
+                  "cobblestone"
+                ],
+                [
+                  -2,
+                  -1,
+                  -1,
+                  "dirt"
+                ],
+                [
+                  -2,
+                  0,
+                  -1,
+                  "dirt"
+                ],
+                [
+                  -2,
+                  1,
+                  -1,
+                  "cobblestone"
+                ],
+                [
+                  -2,
+                  2,
+                  -1,
+                  "oak_door"
+                ],
+                [
+                  -2,
+                  -1,
+                  0,
+                  "dirt"
+                ],
+                [
+                  -2,
+                  0,
+                  0,
+                  "dirt"
+                ],
+                [
+                  -2,
+                  1,
+                  0,
+                  "cobblestone"
+                ],
+                [
+                  -2,
+                  2,
+                  0,
+                  "oak_door"
+                ],
+                [
+                  -2,
+                  -1,
+                  1,
+                  "dirt"
+                ],
+                [
+                  -2,
+                  0,
+                  1,
+                  "dirt"
+                ],
+                [
+                  -2,
+                  1,
+                  1,
+                  "cobblestone"
+                ],
+                [
+                  -2,
+                  2,
+                  1,
+                  "cobblestone"
+                ],
+                [
+                  -2,
+                  -1,
+                  2,
+                  "dirt"
+                ],
+                [
+                  -2,
+                  0,
+                  2,
+                  "dirt"
+                ],
+                [
+                  -2,
+                  1,
+                  2,
+                  "oak_log"
+                ],
+                [
+                  -2,
+                  2,
+                  2,
+                  "oak_log"
+                ],
+                [
+                  -1,
+                  -1,
+                  -2,
+                  "dirt"
+                ],
+                [
+                  -1,
+                  0,
+                  -2,
+                  "dirt"
+                ],
+                [
+                  -1,
+                  1,
+                  -2,
+                  "cobblestone_stairs"
+                ],
+                [
+                  -1,
+                  -1,
+                  -1,
+                  "dirt"
+                ],
+                [
+                  -1,
+                  0,
+                  -1,
+                  "dirt"
+                ],
+                [
+                  -1,
+                  1,
+                  -1,
+                  "cobblestone_stairs"
+                ],
+                [
+                  -1,
+                  -1,
+                  0,
+                  "dirt"
+                ],
+                [
+                  -1,
+                  0,
+                  0,
+                  "dirt"
+                ],
+                [
+                  -1,
+                  1,
+                  0,
+                  "cobblestone_stairs"
+                ],
+                [
+                  -1,
+                  -1,
+                  1,
+                  "dirt"
+                ],
+                [
+                  -1,
+                  0,
+                  1,
+                  "dirt"
+                ],
+                [
+                  -1,
+                  1,
+                  1,
+                  "cobblestone_stairs"
+                ],
+                [
+                  -1,
+                  -1,
+                  2,
+                  "dirt"
+                ],
+                [
+                  -1,
+                  0,
+                  2,
+                  "grass_block"
+                ],
+                [
+                  0,
+                  -1,
+                  -2,
+                  "dirt"
+                ],
+                [
+                  0,
+                  0,
+                  -2,
+                  "grass_path"
+                ],
+                [
+                  0,
+                  -1,
+                  -1,
+                  "dirt"
+                ],
+                [
+                  0,
+                  0,
+                  -1,
+                  "grass_path"
+                ],
+                [
+                  0,
+                  -1,
+                  0,
+                  "dirt"
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  "grass_path"
+                ],
+                [
+                  0,
+                  -1,
+                  1,
+                  "dirt"
+                ],
+                [
+                  0,
+                  0,
+                  1,
+                  "grass_path"
+                ],
+                [
+                  0,
+                  -1,
+                  2,
+                  "dirt"
+                ],
+                [
+                  0,
+                  0,
+                  2,
+                  "grass_path"
+                ],
+                [
+                  1,
+                  -1,
+                  -2,
+                  "dirt"
+                ],
+                [
+                  1,
+                  0,
+                  -2,
+                  "grass_path"
+                ],
+                [
+                  1,
+                  -1,
+                  -1,
+                  "dirt"
+                ],
+                [
+                  1,
+                  0,
+                  -1,
+                  "grass_path"
+                ],
+                [
+                  1,
+                  -1,
+                  0,
+                  "dirt"
+                ],
+                [
+                  1,
+                  0,
+                  0,
+                  "grass_path"
+                ],
+                [
+                  1,
+                  -1,
+                  1,
+                  "dirt"
+                ],
+                [
+                  1,
+                  0,
+                  1,
+                  "grass_path"
+                ],
+                [
+                  1,
+                  -1,
+                  2,
+                  "dirt"
+                ],
+                [
+                  1,
+                  0,
+                  2,
+                  "grass_path"
+                ],
+                [
+                  2,
+                  -1,
+                  -2,
+                  "dirt"
+                ],
+                [
+                  2,
+                  0,
+                  -2,
+                  "grass_path"
+                ],
+                [
+                  2,
+                  -1,
+                  -1,
+                  "dirt"
+                ],
+                [
+                  2,
+                  0,
+                  -1,
+                  "grass_path"
+                ],
+                [
+                  2,
+                  -1,
+                  0,
+                  "dirt"
+                ],
+                [
+                  2,
+                  0,
+                  0,
+                  "grass_path"
+                ],
+                [
+                  2,
+                  -1,
+                  1,
+                  "dirt"
+                ],
+                [
+                  2,
+                  0,
+                  1,
+                  "grass_path"
+                ],
+                [
+                  2,
+                  -1,
+                  2,
+                  "dirt"
+                ],
+                [
+                  2,
+                  0,
+                  2,
+                  "grass_path"
+                ]
+              ],
+              "entities": [
+                {
+                  "id": 853,
+                  "type": "bat",
+                  "feet": [
+                    254.225830078125,
+                    60.505615234375,
+                    -219.25
+                  ],
+                  "velocity": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "health": 6.0,
+                  "baby": false,
+                  "main": "air",
+                  "off": "air"
+                },
+                {
+                  "id": 33,
+                  "type": "villager",
+                  "feet": [
+                    242.78515625,
+                    71.16853841145834,
+                    -209.27433268229169
+                  ],
+                  "velocity": [
+                    -0.039625,
+                    -0.075375,
+                    0.01275
+                  ],
+                  "health": 20.0,
+                  "baby": false,
+                  "main": "air",
+                  "off": "air"
+                },
+                {
+                  "id": 804,
+                  "type": "bat",
+                  "feet": [
+                    258.106689453125,
+                    61.031982421875,
+                    -223.149658203125
+                  ],
+                  "velocity": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "health": 6.0,
+                  "baby": false,
+                  "main": "air",
+                  "off": "air"
+                }
+              ],
+              "frames": 0,
+              "filled": 0,
+              "mask": 0,
+              "portal": 0,
+              "centerMask": 0,
+              "verticalCollision": true,
+              "sprinting": false,
+              "sneaking": false,
+              "water": false,
+              "breaking": false,
+              "held": [],
+              "cursor": [
+                "air",
+                0,
+                0
+              ],
+              "handler": "PlayerScreenHandler",
+              "syncId": 0,
+              "slotCount": 46,
+              "slots": [
+                [
+                  35,
+                  "iron_pickaxe",
+                  1,
+                  0
+                ],
+                [
+                  36,
+                  "cobblestone",
+                  2,
+                  0
+                ],
+                [
+                  37,
+                  "cobblestone",
+                  62,
+                  0
+                ],
+                [
+                  38,
+                  "crafting_table",
+                  1,
+                  0
+                ],
+                [
+                  39,
+                  "stone_axe",
+                  1,
+                  1
+                ],
+                [
+                  40,
+                  "bucket",
+                  1,
+                  0
+                ],
+                [
+                  41,
+                  "stone_pickaxe",
+                  1,
+                  91
+                ],
+                [
+                  42,
+                  "stick",
+                  1,
+                  0
+                ],
+                [
+                  43,
+                  "wooden_pickaxe",
+                  1,
+                  3
+                ],
+                [
+                  44,
+                  "spruce_planks",
+                  9,
+                  0
+                ]
+              ],
+              "t": 4376,
+              "ms": 68655,
+              "serverTick": 4410,
+              "serverTime": 4446,
+              "difficulty": "PEACEFUL",
+              "framesRecorded": 4377
+            },
+            "command": {
+              "t": 4376,
+              "ops": [
+                [
+                  "click_slot",
+                  1,
+                  0,
+                  "QUICK_MOVE"
+                ]
+              ]
+            },
+            "section": {
+              "t": 4376,
+              "length": 72,
+              "name": "C02-15-food"
+            }
+          },
+          "clientSHA256": {
+            "clock": "e960b8506d923243eb728f9ce1c3a25c92990e44071a421555a92af69c31d44b",
+            "worldTime": "33fdbe6845b0b74b2f357364681b95319396dd3215296d018dc98f0cee6d4ca4",
+            "mobs": "865191b362cb0752e031fc7ca743cdac2e42c05f05fc14093326444c41c4e9da",
+            "drops": "e701a2f09b7d6f230c782fdc8672d6b2b855018f875259526a8b1bb68d0f75ca",
+            "inventory": "8a7fdb6ee0ed3a11d15e3e75f9c2fb19f9eca4413567f4b56f19131702a38d09",
+            "hit": "c2da1cfc59341d52ab6999016dd83330daf6e49dee38feace39d51644d8d69e6",
+            "gameplayHit": "76443006d198684d589948196b321594191daf1c562600362efcaee24d1c3fa5",
+            "target": "14e33e17a575958885b7048879b3427268c88b017e97e67597f4150d2a9d1f77",
+            "motion": "99c4542e98658b27aa54bceb2f4739729636e40a2a10ca053d104e772ae73b3f",
+            "feet": "35058dc9f047e0ffc2f63b73c74b47ee7bb5614efe34fdd354d342ba222c438d",
+            "velocity": "119f41a680c944d149d6608b37a59622a465641adf70023c3ddd7da6bdc2a557",
+            "ground": "0ecce4c30eb857105aa904a84ee62301cded2dee5ff03b07f8ffd9e2152ef6a6",
+            "collision": "09d53a63b52369df080cdfa9b242ff336a021599ff9b919b7592d84fcada1f5d",
+            "screen": "e3501741a421a1be1edd125f9d6f8fe387cdcd3ac05286d5d260b369b246da48",
+            "container": "5f44826c6c3c2c0143c6029c3f8301e68793b6a425993c8b8889a4e57d577b99",
+            "dimension": "031fce8eaa957290474b72dd3320b6505b4cdff4ac92d612bd028584f7810a48",
+            "view": "ce0d9dca4ab1c69a0d98ce11ff7624d81c22c4c6724d99e680750c3b1cd0ac23",
+            "held": "14740146f49b87c1a85e540346e259a290836246f346f96d967c3b15b3ee9a18",
+            "hand": "b00a5510e343296693d955ada1fea6e87109ea97914fdd900969a78fe1307c15"
+          },
+          "statesSHA256": "8fe1e442be527b6da3a9baf9dc1c86d826cdc644e180261173dce1705c0b3ee0",
+          "inputsSHA256": "0256adc676fd9011eb06a3c417e47a3937679e32a38f24bdd159efd0e8b3dae8",
+          "server": {
+            "samples": 4377,
+            "species": {
+              "villager": {
+                "entities": [
+                  "6bb159ca-d50d-4f8d-9609-8944485c2729",
+                  "1f755048-0abf-4ac1-9724-d020a1f3c7c4",
+                  "584d5ca8-2274-4fbd-837d-7051bc24ecc6",
+                  "1aa8e694-4888-4917-a9c8-64a4c666e6c7"
+                ],
+                "samples": 1221,
+                "moved": 777,
+                "changedBehavior": 987,
+                "contactTicks": [],
+                "contacts": 0,
+                "pushVelocityChanged": 0,
+                "aiDisabled": 0,
+                "withPath": 726,
+                "sensorEvents": 525,
+                "withTarget": 0,
+                "first": 3851,
+                "last": 4376,
+                "firstBehaviorChange": {
+                  "t": 3853,
+                  "uuid": "6bb159ca-d50d-4f8d-9609-8944485c2729",
+                  "before": [
+                    "",
+                    [
+                      245,
+                      71,
+                      -208
+                    ],
+                    null,
+                    "work",
+                    [
+                      "RandomTask"
+                    ],
+                    [],
+                    false,
+                    269.84113,
+                    0.0
+                  ],
+                  "after": [
+                    "",
+                    [
+                      245,
+                      71,
+                      -208
+                    ],
+                    null,
+                    "work",
+                    [
+                      "RandomTask"
+                    ],
+                    [
+                      "NearestPlayersSensor",
+                      "GolemLastSeenSensor"
+                    ],
+                    false,
+                    269.84113,
+                    0.0
+                  ]
+                },
+                "firstMove": {
+                  "t": 3859,
+                  "before": [
+                    "villager",
+                    "6bb159ca-d50d-4f8d-9609-8944485c2729",
+                    [
+                      242.62337415419796,
+                      71.0,
+                      -208.30017030754428
+                    ],
+                    [
+                      0.0,
+                      -0.0784000015258789,
+                      0.0
+                    ],
+                    3892,
+                    true,
+                    20.0
+                  ],
+                  "after": [
+                    "villager",
+                    "6bb159ca-d50d-4f8d-9609-8944485c2729",
+                    [
+                      242.62326516499408,
+                      71.0,
+                      -208.33937015821078
+                    ],
+                    [
+                      -5.950811223553312e-05,
+                      -0.0784000015258789,
+                      -0.02140312094994493
+                    ],
+                    3893,
+                    true,
+                    20.0
+                  ]
+                }
+              },
+              "cat": {
+                "entities": [
+                  "08fb289b-e497-420b-9a9a-462ccfee2125"
+                ],
+                "samples": 221,
+                "moved": 179,
+                "changedBehavior": 171,
+                "contactTicks": [],
+                "contacts": 0,
+                "pushVelocityChanged": 0,
+                "aiDisabled": 0,
+                "withPath": 182,
+                "sensorEvents": 0,
+                "withTarget": 0,
+                "first": 4156,
+                "last": 4376,
+                "firstMove": {
+                  "t": 4171,
+                  "before": [
+                    "cat",
+                    "08fb289b-e497-420b-9a9a-462ccfee2125",
+                    [
+                      254.49629132560983,
+                      70.0,
+                      -204.20388967991605
+                    ],
+                    [
+                      -0.010528451293281465,
+                      -0.0784000015258789,
+                      -0.03785790074533734
+                    ],
+                    4204,
+                    true,
+                    10.0
+                  ],
+                  "after": [
+                    "cat",
+                    "08fb289b-e497-420b-9a9a-462ccfee2125",
+                    [
+                      254.48591981877803,
+                      70.0,
+                      -204.29819536845358
+                    ],
+                    [
+                      -0.016110124521639718,
+                      -0.0784000015258789,
+                      -0.08954016146235508
+                    ],
+                    4205,
+                    true,
+                    10.0
+                  ]
+                },
+                "firstBehaviorChange": {
+                  "t": 4171,
+                  "uuid": "08fb289b-e497-420b-9a9a-462ccfee2125",
+                  "before": [
+                    "",
+                    [
+                      254,
+                      70,
+                      -206
+                    ],
+                    null,
+                    "",
+                    [],
+                    [],
+                    false,
+                    180.4165,
+                    0.0
+                  ],
+                  "after": [
+                    "",
+                    [
+                      254,
+                      70,
+                      -209
+                    ],
+                    [
+                      [
+                        254,
+                        70,
+                        -209
+                      ],
+                      1,
+                      4,
+                      true
+                    ],
+                    "",
+                    [],
+                    [],
+                    false,
+                    180.16403,
+                    0.0
+                  ]
+                }
+              },
+              "sheep": {
+                "entities": [
+                  "8c389353-96b4-4ec8-9e4f-aad3f38b039c",
+                  "451c86c0-1c1b-4dd3-9f5a-6d8fdbb2dce5",
+                  "2c0a02fe-0bbc-4ce9-b999-3d6fca8265b0",
+                  "f2c83003-6561-4145-bfa5-d30b12b73831"
+                ],
+                "samples": 1569,
+                "moved": 465,
+                "changedBehavior": 397,
+                "contactTicks": [],
+                "contacts": 0,
+                "pushVelocityChanged": 0,
+                "aiDisabled": 0,
+                "withPath": 449,
+                "sensorEvents": 0,
+                "withTarget": 0,
+                "first": 2982,
+                "last": 3950,
+                "firstMove": {
+                  "t": 2983,
+                  "before": [
+                    "sheep",
+                    "8c389353-96b4-4ec8-9e4f-aad3f38b039c",
+                    [
+                      223.5761904863071,
+                      66.0,
+                      -161.57699318327118
+                    ],
+                    [
+                      -0.04405982421710087,
+                      -0.0784000015258789,
+                      0.044112762624270135
+                    ],
+                    3016,
+                    true,
+                    8.0
+                  ],
+                  "after": [
+                    "sheep",
+                    "8c389353-96b4-4ec8-9e4f-aad3f38b039c",
+                    [
+                      223.49548688935724,
+                      66.0,
+                      -161.49620853178337
+                    ],
+                    [
+                      -0.04406416905279483,
+                      -0.0784000015258789,
+                      0.04410842483566394
+                    ],
+                    3017,
+                    true,
+                    8.0
+                  ]
+                },
+                "firstBehaviorChange": {
+                  "t": 2983,
+                  "uuid": "8c389353-96b4-4ec8-9e4f-aad3f38b039c",
+                  "before": [
+                    "",
+                    [
+                      220,
+                      66,
+                      -158
+                    ],
+                    [
+                      [
+                        220,
+                        66,
+                        -158
+                      ],
+                      5,
+                      8,
+                      true
+                    ],
+                    "",
+                    [],
+                    [],
+                    false,
+                    44.977753,
+                    0.0
+                  ],
+                  "after": [
+                    "",
+                    [
+                      220,
+                      66,
+                      -158
+                    ],
+                    [
+                      [
+                        220,
+                        66,
+                        -158
+                      ],
+                      5,
+                      8,
+                      true
+                    ],
+                    "",
+                    [],
+                    [],
+                    false,
+                    44.978653,
+                    0.0
+                  ]
+                }
+              },
+              "piglin": {
+                "entities": [],
+                "samples": 0,
+                "moved": 0,
+                "changedBehavior": 0,
+                "contactTicks": [],
+                "contacts": 0,
+                "pushVelocityChanged": 0,
+                "aiDisabled": 0,
+                "withPath": 0,
+                "sensorEvents": 0,
+                "withTarget": 0
+              }
+            },
+            "start": {
+              "clock": [
+                34,
+                70
+              ],
+              "dimension": "minecraft:overworld",
+              "motion": [
+                [
+                  169.5,
+                  69.0,
+                  -138.5
+                ],
+                [
+                  0.0,
+                  -0.0784000015258789,
+                  0.0
+                ],
+                true,
+                0.0,
+                0.0,
+                20.0
+              ],
+              "mobs": [],
+              "drops": [],
+              "order": "jMd9gJWAleIryampByxOrq+9w/ZNBrccmfNqexkVOQM",
+              "chunks": "4Kdj/wx9hU7ex7ZFTxhA5j9eI8cptFnzHxxnhtbttjg",
+              "rng": {
+                "overworld": "e95fe094d6e07ff6:55559:0:eb33cb3b5b8ae97d/lcg=899649169",
+                "player": "84f021f5073ae073:5:0:6bc34f5030ca877/init=549f92df6b52301b:6:0:901cdfd3288f762c",
+                "the_end": "d8a4760b3d01ba7d:0:0:0/lcg=-396500259",
+                "the_nether": "15cad1b6bb882a8b:0:0:0/lcg=-292012862"
+              },
+              "streams": {
+                "minecraft:overworld/blockLoot": "5c7fffe2b83a9aca:2:0:301832f6504d",
+                "minecraft:overworld/chunks": "13394d311fe28728:68816:0:d56a14a8956a2a76",
+                "minecraft:overworld/drop": "c14df919efe80ffe:36:0:a62340f001b5ed73",
+                "minecraft:overworld/lcg": "22846baff2e08f0b:1:0:2028dd8602",
+                "minecraft:the_end/chunks": "246cb0cf7dfee382:0:0:0",
+                "minecraft:the_end/lcg": "90b56e938fe439b7:1:0:20e85de2dd",
+                "minecraft:the_nether/chunks": "b2a198c78ab95f8c:0:0:0",
+                "minecraft:the_nether/lcg": "f961500e388d10bb:1:0:20ee983cc2"
+              }
+            },
+            "sha256": "e508aa9ea3ee433daff33ecd56f2b4e90d5c3bd69462a535bc55fad1acf66219",
+            "fieldSHA256": {
+              "clock": "8c540462129a4284efce58cbcfa7f74fe78d11f646691e61a77bc898abd3229d",
+              "dimension": "0cf64e7f77aedf2600ae761d5a07a41bf9c44a438ad5208d4b1ce476e89b57e9",
+              "motion": "8d1a9210543d52ca714901015fe639de13ab96414b072c9e216aa128ff454e2f",
+              "inventory": "fd9c53802f2ffdde4d80279f601605a917a800d8cf7167bd78a5f7ff05552e2e",
+              "screen": "0379d8b5e5eab95a807eabac7676bab30f90f63b6b98e53eeb06f24a2b490f74",
+              "interactions": "57e2672608a7d1c235c72642415297d9b3ffd1192d6fabceff391a0ec38574ef",
+              "mobs": "16c8a5039123810a4c3a63c6152b4a74e5b4383127e8f9b0193576d0d9cb5b7b",
+              "drops": "4654fa2a111afa2e06d52a23b79b6eb8bd060d2645e8988feae1b7de581a504f",
+              "projectiles": "57df2f3abeb4a9e9e3f86305a357da832a2ce71fcb511bedf937d5bca4d891dd",
+              "behavior": "75cd931a1aec5196be647bde4611fdacbcaaa7397e6f9fe7310eaff967f37a3a",
+              "contacts": "57df2f3abeb4a9e9e3f86305a357da832a2ce71fcb511bedf937d5bca4d891dd",
+              "rng": "a1cc7a56d8afe248eb57e95ce743ba47ec655c0d89eae372867453f4aa222c45",
+              "streams": "4a142c8a0f05187048fb32d80c0f172eecd72287a2758b47acc104c4185ab842",
+              "order": "0b03ecfab2fae973e4f09fc4df56ee29b82238887ef9cb3028e8f6f993895041",
+              "chunks": "4a651e16bc215e1a36eb0ccf36fcd9713e1407b500115bddc7c4d2aadf87cc0b",
+              "lifecycle": "574bfd84c573cfa994ce5ba4c343d0b562f180623863ef6803f112d2b8238ca9",
+              "mobPhysics": "14f55c76e6445f236abb422de3a77743530b3555e6dbf3a7ab93792f8587c399",
+              "dropPhysics": "3e4cee0fc157bbec95cd626e32587aebf8e14665e13e5e81a3fabc0b82e46dbd",
+              "mobs.villager": "aa2cef6affad154a67b859e88787ea3d06a2ab2d0d46b95778656fb98abad6bd",
+              "path.villager": "53252f4289f3810abad9a7eec901b47385f4625deac6265ef46376e9c8633f4c",
+              "behavior.villager": "9dffd11192635b0466802fc22238ddf6e4d8635ee2809f3032235d21244886d0",
+              "contacts.villager": "57df2f3abeb4a9e9e3f86305a357da832a2ce71fcb511bedf937d5bca4d891dd",
+              "mobs.cat": "2913b63da82ddac5a2fec6b36e5a7cad435f4c42c8a1021717e67ce2c7cd167c",
+              "path.cat": "f13453e3f1ca46a891e414ec84ebab6c8b31dcc3d725a70660ac3fb1ea5ea480",
+              "behavior.cat": "7a6b119db642f04eb48f139ac0573c87e88e7723287abea3f8f474dd219a3f42",
+              "contacts.cat": "57df2f3abeb4a9e9e3f86305a357da832a2ce71fcb511bedf937d5bca4d891dd",
+              "mobs.sheep": "05eaf4c024baf2783f75d4f4895bb09c69ba9b2eca94a075ca13cf3d173dc8c4",
+              "path.sheep": "8d88572cf705c0410c01243afe960d072a2f51d9d8c1cd1f0da05e3bcfb2ca6b",
+              "behavior.sheep": "706ea29a5e811e27cf75d9bb0eacbe9dd88008a182c21a5ed8f6a52f5cd09234",
+              "contacts.sheep": "57df2f3abeb4a9e9e3f86305a357da832a2ce71fcb511bedf937d5bca4d891dd",
+              "mobs.piglin": "57df2f3abeb4a9e9e3f86305a357da832a2ce71fcb511bedf937d5bca4d891dd",
+              "path.piglin": "57df2f3abeb4a9e9e3f86305a357da832a2ce71fcb511bedf937d5bca4d891dd",
+              "behavior.piglin": "7bb353c474a548388957657454365b2f6d655bd70fce8eb16527c20b0e72b5c7",
+              "contacts.piglin": "57df2f3abeb4a9e9e3f86305a357da832a2ce71fcb511bedf937d5bca4d891dd",
+              "pearl": "cc65380ac65566b25ec9adffd4ede93099def54e2b4a749ffb3e09e02c7b3724",
+              "lifecycle.villager": "57df2f3abeb4a9e9e3f86305a357da832a2ce71fcb511bedf937d5bca4d891dd",
+              "lifecycle.cat": "57df2f3abeb4a9e9e3f86305a357da832a2ce71fcb511bedf937d5bca4d891dd",
+              "lifecycle.sheep": "57df2f3abeb4a9e9e3f86305a357da832a2ce71fcb511bedf937d5bca4d891dd",
+              "lifecycle.piglin": "57df2f3abeb4a9e9e3f86305a357da832a2ce71fcb511bedf937d5bca4d891dd"
+            }
+          }
+        },
+        {
+          "run": "20261224-104102-550427-fixed-smooth1-smooth-C-2",
+          "group": "C",
+          "index": 2,
+          "reason": "error_java.lang.IllegalStateException: tas_wrong_screen",
+          "ticks": 4376,
+          "planned": 10770,
+          "passed": false,
+          "verified": true,
+          "singleSubmission": true,
+          "tapeSHA256": "666694fb81a1b3369f693b34fa6421d16046b17045aea62fb771f7aa188621d9",
+          "endDimension": "minecraft:overworld",
+          "milestones": {
+            "firstLog": 211,
+            "woodenPick": 827,
+            "sixOre": 1199,
+            "dualFurnace": 1666,
+            "sixIngots": 3516,
+            "ironTools": 3558
+          },
+          "rejectedPreStates": 1,
+          "firstInputMismatch": null,
+          "serverStart": 70,
+          "serverTick": 34,
+          "clientStart": 69,
+          "rejected": {
+            "state": {
+              "source": "client",
+              "world": "R3Lab",
+              "worldTime": 4445,
+              "dimension": "minecraft:overworld",
+              "mode": "SURVIVAL",
+              "feet": [
+                249.432097952825,
+                69.9375,
+                -219.84393768931116
+              ],
+              "eye": [
+                249.432097952825,
+                71.55750000476837,
+                -219.84393768931116
+              ],
+              "velocity": [
+                0.0,
+                -0.0784000015258789,
+                0.0
+              ],
+              "yaw": 116.59736,
+              "pitch": 38.90451,
+              "health": 20.0,
+              "food": 20,
+              "construction": [],
+              "hurt": 0,
+              "focused": true,
+              "screen": "",
+              "ground": true,
+              "collision": false,
+              "selected": 3,
+              "hand": "stone_axe",
+              "count": 1,
+              "inventory": [
+                [
+                  0,
+                  "cobblestone",
+                  2,
+                  0
+                ],
+                [
+                  1,
+                  "cobblestone",
+                  62,
+                  0
+                ],
+                [
+                  2,
+                  "crafting_table",
+                  1,
+                  0
+                ],
+                [
+                  3,
+                  "stone_axe",
+                  1,
+                  1
+                ],
+                [
+                  4,
+                  "bucket",
+                  1,
+                  0
+                ],
+                [
+                  5,
+                  "stone_pickaxe",
+                  1,
+                  91
+                ],
+                [
+                  6,
+                  "stick",
+                  1,
+                  0
+                ],
+                [
+                  7,
+                  "wooden_pickaxe",
+                  1,
+                  3
+                ],
+                [
+                  8,
+                  "spruce_planks",
+                  9,
+                  0
+                ],
+                [
+                  35,
+                  "iron_pickaxe",
+                  1,
+                  0
+                ]
+              ],
+              "eyes": 0,
+              "hit": {
+                "type": "BLOCK",
+                "point": [
+                  248.5,
+                  70.71633881729451,
+                  -220.3105430854653
+                ],
+                "pos": [
+                  248,
+                  70,
+                  -221
+                ],
+                "block": "cobblestone_stairs",
+                "face": "EAST"
+              },
+              "nearbyBlocks": [
+                [
+                  -2,
+                  -1,
+                  -2,
+                  "dirt"
+                ],
+                [
+                  -2,
+                  0,
+                  -2,
+                  "dirt"
+                ],
+                [
+                  -2,
+                  1,
+                  -2,
+                  "cobblestone"
+                ],
+                [
+                  -2,
+                  2,
+                  -2,
+                  "cobblestone"
+                ],
+                [
+                  -2,
+                  -1,
+                  -1,
+                  "dirt"
+                ],
+                [
+                  -2,
+                  0,
+                  -1,
+                  "dirt"
+                ],
+                [
+                  -2,
+                  1,
+                  -1,
+                  "cobblestone"
+                ],
+                [
+                  -2,
+                  2,
+                  -1,
+                  "oak_door"
+                ],
+                [
+                  -2,
+                  -1,
+                  0,
+                  "dirt"
+                ],
+                [
+                  -2,
+                  0,
+                  0,
+                  "dirt"
+                ],
+                [
+                  -2,
+                  1,
+                  0,
+                  "cobblestone"
+                ],
+                [
+                  -2,
+                  2,
+                  0,
+                  "oak_door"
+                ],
+                [
+                  -2,
+                  -1,
+                  1,
+                  "dirt"
+                ],
+                [
+                  -2,
+                  0,
+                  1,
+                  "dirt"
+                ],
+                [
+                  -2,
+                  1,
+                  1,
+                  "cobblestone"
+                ],
+                [
+                  -2,
+                  2,
+                  1,
+                  "cobblestone"
+                ],
+                [
+                  -2,
+                  -1,
+                  2,
+                  "dirt"
+                ],
+                [
+                  -2,
+                  0,
+                  2,
+                  "dirt"
+                ],
+                [
+                  -2,
+                  1,
+                  2,
+                  "oak_log"
+                ],
+                [
+                  -2,
+                  2,
+                  2,
+                  "oak_log"
+                ],
+                [
+                  -1,
+                  -1,
+                  -2,
+                  "dirt"
+                ],
+                [
+                  -1,
+                  0,
+                  -2,
+                  "dirt"
+                ],
+                [
+                  -1,
+                  1,
+                  -2,
+                  "cobblestone_stairs"
+                ],
+                [
+                  -1,
+                  -1,
+                  -1,
+                  "dirt"
+                ],
+                [
+                  -1,
+                  0,
+                  -1,
+                  "dirt"
+                ],
+                [
+                  -1,
+                  1,
+                  -1,
+                  "cobblestone_stairs"
+                ],
+                [
+                  -1,
+                  -1,
+                  0,
+                  "dirt"
+                ],
+                [
+                  -1,
+                  0,
+                  0,
+                  "dirt"
+                ],
+                [
+                  -1,
+                  1,
+                  0,
+                  "cobblestone_stairs"
+                ],
+                [
+                  -1,
+                  -1,
+                  1,
+                  "dirt"
+                ],
+                [
+                  -1,
+                  0,
+                  1,
+                  "dirt"
+                ],
+                [
+                  -1,
+                  1,
+                  1,
+                  "cobblestone_stairs"
+                ],
+                [
+                  -1,
+                  -1,
+                  2,
+                  "dirt"
+                ],
+                [
+                  -1,
+                  0,
+                  2,
+                  "grass_block"
+                ],
+                [
+                  0,
+                  -1,
+                  -2,
+                  "dirt"
+                ],
+                [
+                  0,
+                  0,
+                  -2,
+                  "grass_path"
+                ],
+                [
+                  0,
+                  -1,
+                  -1,
+                  "dirt"
+                ],
+                [
+                  0,
+                  0,
+                  -1,
+                  "grass_path"
+                ],
+                [
+                  0,
+                  -1,
+                  0,
+                  "dirt"
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  "grass_path"
+                ],
+                [
+                  0,
+                  -1,
+                  1,
+                  "dirt"
+                ],
+                [
+                  0,
+                  0,
+                  1,
+                  "grass_path"
+                ],
+                [
+                  0,
+                  -1,
+                  2,
+                  "dirt"
+                ],
+                [
+                  0,
+                  0,
+                  2,
+                  "grass_path"
+                ],
+                [
+                  1,
+                  -1,
+                  -2,
+                  "dirt"
+                ],
+                [
+                  1,
+                  0,
+                  -2,
+                  "grass_path"
+                ],
+                [
+                  1,
+                  -1,
+                  -1,
+                  "dirt"
+                ],
+                [
+                  1,
+                  0,
+                  -1,
+                  "grass_path"
+                ],
+                [
+                  1,
+                  -1,
+                  0,
+                  "dirt"
+                ],
+                [
+                  1,
+                  0,
+                  0,
+                  "grass_path"
+                ],
+                [
+                  1,
+                  -1,
+                  1,
+                  "dirt"
+                ],
+                [
+                  1,
+                  0,
+                  1,
+                  "grass_path"
+                ],
+                [
+                  1,
+                  -1,
+                  2,
+                  "dirt"
+                ],
+                [
+                  1,
+                  0,
+                  2,
+                  "grass_path"
+                ],
+                [
+                  2,
+                  -1,
+                  -2,
+                  "dirt"
+                ],
+                [
+                  2,
+                  0,
+                  -2,
+                  "grass_path"
+                ],
+                [
+                  2,
+                  -1,
+                  -1,
+                  "dirt"
+                ],
+                [
+                  2,
+                  0,
+                  -1,
+                  "grass_path"
+                ],
+                [
+                  2,
+                  -1,
+                  0,
+                  "dirt"
+                ],
+                [
+                  2,
+                  0,
+                  0,
+                  "grass_path"
+                ],
+                [
+                  2,
+                  -1,
+                  1,
+                  "dirt"
+                ],
+                [
+                  2,
+                  0,
+                  1,
+                  "grass_path"
+                ],
+                [
+                  2,
+                  -1,
+                  2,
+                  "dirt"
+                ],
+                [
+                  2,
+                  0,
+                  2,
+                  "grass_path"
+                ]
+              ],
+              "entities": [
+                {
+                  "id": 853,
+                  "type": "bat",
+                  "feet": [
+                    254.225830078125,
+                    60.505615234375,
+                    -219.25
+                  ],
+                  "velocity": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "health": 6.0,
+                  "baby": false,
+                  "main": "air",
+                  "off": "air"
+                },
+                {
+                  "id": 43,
+                  "type": "villager",
+                  "feet": [
+                    242.78515625,
+                    71.16853841145834,
+                    -209.27433268229169
+                  ],
+                  "velocity": [
+                    -0.039625,
+                    -0.075375,
+                    0.01275
+                  ],
+                  "health": 20.0,
+                  "baby": false,
+                  "main": "air",
+                  "off": "air"
+                },
+                {
+                  "id": 804,
+                  "type": "bat",
+                  "feet": [
+                    258.106689453125,
+                    61.031982421875,
+                    -223.149658203125
+                  ],
+                  "velocity": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "health": 6.0,
+                  "baby": false,
+                  "main": "air",
+                  "off": "air"
+                }
+              ],
+              "frames": 0,
+              "filled": 0,
+              "mask": 0,
+              "portal": 0,
+              "centerMask": 0,
+              "verticalCollision": true,
+              "sprinting": false,
+              "sneaking": false,
+              "water": false,
+              "breaking": false,
+              "held": [],
+              "cursor": [
+                "air",
+                0,
+                0
+              ],
+              "handler": "PlayerScreenHandler",
+              "syncId": 0,
+              "slotCount": 46,
+              "slots": [
+                [
+                  35,
+                  "iron_pickaxe",
+                  1,
+                  0
+                ],
+                [
+                  36,
+                  "cobblestone",
+                  2,
+                  0
+                ],
+                [
+                  37,
+                  "cobblestone",
+                  62,
+                  0
+                ],
+                [
+                  38,
+                  "crafting_table",
+                  1,
+                  0
+                ],
+                [
+                  39,
+                  "stone_axe",
+                  1,
+                  1
+                ],
+                [
+                  40,
+                  "bucket",
+                  1,
+                  0
+                ],
+                [
+                  41,
+                  "stone_pickaxe",
+                  1,
+                  91
+                ],
+                [
+                  42,
+                  "stick",
+                  1,
+                  0
+                ],
+                [
+                  43,
+                  "wooden_pickaxe",
+                  1,
+                  3
+                ],
+                [
+                  44,
+                  "spruce_planks",
+                  9,
+                  0
+                ]
+              ],
+              "t": 4376,
+              "ms": 65172,
+              "serverTick": 4410,
+              "serverTime": 4446,
+              "difficulty": "PEACEFUL",
+              "framesRecorded": 4377
+            },
+            "command": {
+              "t": 4376,
+              "ops": [
+                [
+                  "click_slot",
+                  1,
+                  0,
+                  "QUICK_MOVE"
+                ]
+              ]
+            },
+            "section": {
+              "t": 4376,
+              "length": 72,
+              "name": "C02-15-food"
+            }
+          },
+          "clientSHA256": {
+            "clock": "e960b8506d923243eb728f9ce1c3a25c92990e44071a421555a92af69c31d44b",
+            "worldTime": "33fdbe6845b0b74b2f357364681b95319396dd3215296d018dc98f0cee6d4ca4",
+            "mobs": "865191b362cb0752e031fc7ca743cdac2e42c05f05fc14093326444c41c4e9da",
+            "drops": "e701a2f09b7d6f230c782fdc8672d6b2b855018f875259526a8b1bb68d0f75ca",
+            "inventory": "8a7fdb6ee0ed3a11d15e3e75f9c2fb19f9eca4413567f4b56f19131702a38d09",
+            "hit": "c2da1cfc59341d52ab6999016dd83330daf6e49dee38feace39d51644d8d69e6",
+            "gameplayHit": "76443006d198684d589948196b321594191daf1c562600362efcaee24d1c3fa5",
+            "target": "14e33e17a575958885b7048879b3427268c88b017e97e67597f4150d2a9d1f77",
+            "motion": "99c4542e98658b27aa54bceb2f4739729636e40a2a10ca053d104e772ae73b3f",
+            "feet": "35058dc9f047e0ffc2f63b73c74b47ee7bb5614efe34fdd354d342ba222c438d",
+            "velocity": "119f41a680c944d149d6608b37a59622a465641adf70023c3ddd7da6bdc2a557",
+            "ground": "0ecce4c30eb857105aa904a84ee62301cded2dee5ff03b07f8ffd9e2152ef6a6",
+            "collision": "09d53a63b52369df080cdfa9b242ff336a021599ff9b919b7592d84fcada1f5d",
+            "screen": "e3501741a421a1be1edd125f9d6f8fe387cdcd3ac05286d5d260b369b246da48",
+            "container": "5f44826c6c3c2c0143c6029c3f8301e68793b6a425993c8b8889a4e57d577b99",
+            "dimension": "031fce8eaa957290474b72dd3320b6505b4cdff4ac92d612bd028584f7810a48",
+            "view": "ce0d9dca4ab1c69a0d98ce11ff7624d81c22c4c6724d99e680750c3b1cd0ac23",
+            "held": "14740146f49b87c1a85e540346e259a290836246f346f96d967c3b15b3ee9a18",
+            "hand": "b00a5510e343296693d955ada1fea6e87109ea97914fdd900969a78fe1307c15"
+          },
+          "statesSHA256": "9e5e75f66d39ec9b867d1ccfe34fc26790b0779d0e7df7adbf8018799aa76df1",
+          "inputsSHA256": "0256adc676fd9011eb06a3c417e47a3937679e32a38f24bdd159efd0e8b3dae8",
+          "server": {
+            "samples": 4377,
+            "species": {
+              "villager": {
+                "entities": [
+                  "6bb159ca-d50d-4f8d-9609-8944485c2729",
+                  "1f755048-0abf-4ac1-9724-d020a1f3c7c4",
+                  "584d5ca8-2274-4fbd-837d-7051bc24ecc6",
+                  "1aa8e694-4888-4917-a9c8-64a4c666e6c7"
+                ],
+                "samples": 1221,
+                "moved": 777,
+                "changedBehavior": 987,
+                "contactTicks": [],
+                "contacts": 0,
+                "pushVelocityChanged": 0,
+                "aiDisabled": 0,
+                "withPath": 726,
+                "sensorEvents": 525,
+                "withTarget": 0,
+                "first": 3851,
+                "last": 4376,
+                "firstBehaviorChange": {
+                  "t": 3853,
+                  "uuid": "6bb159ca-d50d-4f8d-9609-8944485c2729",
+                  "before": [
+                    "",
+                    [
+                      245,
+                      71,
+                      -208
+                    ],
+                    null,
+                    "work",
+                    [
+                      "RandomTask"
+                    ],
+                    [],
+                    false,
+                    269.84113,
+                    0.0
+                  ],
+                  "after": [
+                    "",
+                    [
+                      245,
+                      71,
+                      -208
+                    ],
+                    null,
+                    "work",
+                    [
+                      "RandomTask"
+                    ],
+                    [
+                      "NearestPlayersSensor",
+                      "GolemLastSeenSensor"
+                    ],
+                    false,
+                    269.84113,
+                    0.0
+                  ]
+                },
+                "firstMove": {
+                  "t": 3859,
+                  "before": [
+                    "villager",
+                    "6bb159ca-d50d-4f8d-9609-8944485c2729",
+                    [
+                      242.62337415419796,
+                      71.0,
+                      -208.30017030754428
+                    ],
+                    [
+                      0.0,
+                      -0.0784000015258789,
+                      0.0
+                    ],
+                    3892,
+                    true,
+                    20.0
+                  ],
+                  "after": [
+                    "villager",
+                    "6bb159ca-d50d-4f8d-9609-8944485c2729",
+                    [
+                      242.62326516499408,
+                      71.0,
+                      -208.33937015821078
+                    ],
+                    [
+                      -5.950811223553312e-05,
+                      -0.0784000015258789,
+                      -0.02140312094994493
+                    ],
+                    3893,
+                    true,
+                    20.0
+                  ]
+                }
+              },
+              "cat": {
+                "entities": [
+                  "08fb289b-e497-420b-9a9a-462ccfee2125"
+                ],
+                "samples": 221,
+                "moved": 179,
+                "changedBehavior": 171,
+                "contactTicks": [],
+                "contacts": 0,
+                "pushVelocityChanged": 0,
+                "aiDisabled": 0,
+                "withPath": 182,
+                "sensorEvents": 0,
+                "withTarget": 0,
+                "first": 4156,
+                "last": 4376,
+                "firstMove": {
+                  "t": 4171,
+                  "before": [
+                    "cat",
+                    "08fb289b-e497-420b-9a9a-462ccfee2125",
+                    [
+                      254.49629132560983,
+                      70.0,
+                      -204.20388967991605
+                    ],
+                    [
+                      -0.010528451293281465,
+                      -0.0784000015258789,
+                      -0.03785790074533734
+                    ],
+                    4204,
+                    true,
+                    10.0
+                  ],
+                  "after": [
+                    "cat",
+                    "08fb289b-e497-420b-9a9a-462ccfee2125",
+                    [
+                      254.48591981877803,
+                      70.0,
+                      -204.29819536845358
+                    ],
+                    [
+                      -0.016110124521639718,
+                      -0.0784000015258789,
+                      -0.08954016146235508
+                    ],
+                    4205,
+                    true,
+                    10.0
+                  ]
+                },
+                "firstBehaviorChange": {
+                  "t": 4171,
+                  "uuid": "08fb289b-e497-420b-9a9a-462ccfee2125",
+                  "before": [
+                    "",
+                    [
+                      254,
+                      70,
+                      -206
+                    ],
+                    null,
+                    "",
+                    [],
+                    [],
+                    false,
+                    180.4165,
+                    0.0
+                  ],
+                  "after": [
+                    "",
+                    [
+                      254,
+                      70,
+                      -209
+                    ],
+                    [
+                      [
+                        254,
+                        70,
+                        -209
+                      ],
+                      1,
+                      4,
+                      true
+                    ],
+                    "",
+                    [],
+                    [],
+                    false,
+                    180.16403,
+                    0.0
+                  ]
+                }
+              },
+              "sheep": {
+                "entities": [
+                  "8c389353-96b4-4ec8-9e4f-aad3f38b039c",
+                  "451c86c0-1c1b-4dd3-9f5a-6d8fdbb2dce5",
+                  "2c0a02fe-0bbc-4ce9-b999-3d6fca8265b0",
+                  "f2c83003-6561-4145-bfa5-d30b12b73831"
+                ],
+                "samples": 1569,
+                "moved": 465,
+                "changedBehavior": 397,
+                "contactTicks": [],
+                "contacts": 0,
+                "pushVelocityChanged": 0,
+                "aiDisabled": 0,
+                "withPath": 449,
+                "sensorEvents": 0,
+                "withTarget": 0,
+                "first": 2982,
+                "last": 3950,
+                "firstMove": {
+                  "t": 2983,
+                  "before": [
+                    "sheep",
+                    "8c389353-96b4-4ec8-9e4f-aad3f38b039c",
+                    [
+                      223.5761904863071,
+                      66.0,
+                      -161.57699318327118
+                    ],
+                    [
+                      -0.04405982421710087,
+                      -0.0784000015258789,
+                      0.044112762624270135
+                    ],
+                    3016,
+                    true,
+                    8.0
+                  ],
+                  "after": [
+                    "sheep",
+                    "8c389353-96b4-4ec8-9e4f-aad3f38b039c",
+                    [
+                      223.49548688935724,
+                      66.0,
+                      -161.49620853178337
+                    ],
+                    [
+                      -0.04406416905279483,
+                      -0.0784000015258789,
+                      0.04410842483566394
+                    ],
+                    3017,
+                    true,
+                    8.0
+                  ]
+                },
+                "firstBehaviorChange": {
+                  "t": 2983,
+                  "uuid": "8c389353-96b4-4ec8-9e4f-aad3f38b039c",
+                  "before": [
+                    "",
+                    [
+                      220,
+                      66,
+                      -158
+                    ],
+                    [
+                      [
+                        220,
+                        66,
+                        -158
+                      ],
+                      5,
+                      8,
+                      true
+                    ],
+                    "",
+                    [],
+                    [],
+                    false,
+                    44.977753,
+                    0.0
+                  ],
+                  "after": [
+                    "",
+                    [
+                      220,
+                      66,
+                      -158
+                    ],
+                    [
+                      [
+                        220,
+                        66,
+                        -158
+                      ],
+                      5,
+                      8,
+                      true
+                    ],
+                    "",
+                    [],
+                    [],
+                    false,
+                    44.978653,
+                    0.0
+                  ]
+                }
+              },
+              "piglin": {
+                "entities": [],
+                "samples": 0,
+                "moved": 0,
+                "changedBehavior": 0,
+                "contactTicks": [],
+                "contacts": 0,
+                "pushVelocityChanged": 0,
+                "aiDisabled": 0,
+                "withPath": 0,
+                "sensorEvents": 0,
+                "withTarget": 0
+              }
+            },
+            "start": {
+              "clock": [
+                34,
+                70
+              ],
+              "dimension": "minecraft:overworld",
+              "motion": [
+                [
+                  169.5,
+                  69.0,
+                  -138.5
+                ],
+                [
+                  0.0,
+                  -0.0784000015258789,
+                  0.0
+                ],
+                true,
+                0.0,
+                0.0,
+                20.0
+              ],
+              "mobs": [],
+              "drops": [],
+              "order": "jMd9gJWAleIryampByxOrq+9w/ZNBrccmfNqexkVOQM",
+              "chunks": "4Kdj/wx9hU7ex7ZFTxhA5j9eI8cptFnzHxxnhtbttjg",
+              "rng": {
+                "overworld": "e95fe094d6e07ff6:55559:0:eb33cb3b5b8ae97d/lcg=899649169",
+                "player": "84f021f5073ae073:5:0:6bc34f5030ca877/init=549f92df6b52301b:6:0:901cdfd3288f762c",
+                "the_end": "d8a4760b3d01ba7d:0:0:0/lcg=-396500259",
+                "the_nether": "15cad1b6bb882a8b:0:0:0/lcg=-292012862"
+              },
+              "streams": {
+                "minecraft:overworld/blockLoot": "5c7fffe2b83a9aca:2:0:301832f6504d",
+                "minecraft:overworld/chunks": "13394d311fe28728:68816:0:d56a14a8956a2a76",
+                "minecraft:overworld/drop": "c14df919efe80ffe:36:0:a62340f001b5ed73",
+                "minecraft:overworld/lcg": "22846baff2e08f0b:1:0:2028dd8602",
+                "minecraft:the_end/chunks": "246cb0cf7dfee382:0:0:0",
+                "minecraft:the_end/lcg": "90b56e938fe439b7:1:0:20e85de2dd",
+                "minecraft:the_nether/chunks": "b2a198c78ab95f8c:0:0:0",
+                "minecraft:the_nether/lcg": "f961500e388d10bb:1:0:20ee983cc2"
+              }
+            },
+            "sha256": "e508aa9ea3ee433daff33ecd56f2b4e90d5c3bd69462a535bc55fad1acf66219",
+            "fieldSHA256": {
+              "clock": "8c540462129a4284efce58cbcfa7f74fe78d11f646691e61a77bc898abd3229d",
+              "dimension": "0cf64e7f77aedf2600ae761d5a07a41bf9c44a438ad5208d4b1ce476e89b57e9",
+              "motion": "8d1a9210543d52ca714901015fe639de13ab96414b072c9e216aa128ff454e2f",
+              "inventory": "fd9c53802f2ffdde4d80279f601605a917a800d8cf7167bd78a5f7ff05552e2e",
+              "screen": "0379d8b5e5eab95a807eabac7676bab30f90f63b6b98e53eeb06f24a2b490f74",
+              "interactions": "57e2672608a7d1c235c72642415297d9b3ffd1192d6fabceff391a0ec38574ef",
+              "mobs": "16c8a5039123810a4c3a63c6152b4a74e5b4383127e8f9b0193576d0d9cb5b7b",
+              "drops": "4654fa2a111afa2e06d52a23b79b6eb8bd060d2645e8988feae1b7de581a504f",
+              "projectiles": "57df2f3abeb4a9e9e3f86305a357da832a2ce71fcb511bedf937d5bca4d891dd",
+              "behavior": "75cd931a1aec5196be647bde4611fdacbcaaa7397e6f9fe7310eaff967f37a3a",
+              "contacts": "57df2f3abeb4a9e9e3f86305a357da832a2ce71fcb511bedf937d5bca4d891dd",
+              "rng": "a1cc7a56d8afe248eb57e95ce743ba47ec655c0d89eae372867453f4aa222c45",
+              "streams": "4a142c8a0f05187048fb32d80c0f172eecd72287a2758b47acc104c4185ab842",
+              "order": "0b03ecfab2fae973e4f09fc4df56ee29b82238887ef9cb3028e8f6f993895041",
+              "chunks": "4a651e16bc215e1a36eb0ccf36fcd9713e1407b500115bddc7c4d2aadf87cc0b",
+              "lifecycle": "574bfd84c573cfa994ce5ba4c343d0b562f180623863ef6803f112d2b8238ca9",
+              "mobPhysics": "14f55c76e6445f236abb422de3a77743530b3555e6dbf3a7ab93792f8587c399",
+              "dropPhysics": "3e4cee0fc157bbec95cd626e32587aebf8e14665e13e5e81a3fabc0b82e46dbd",
+              "mobs.villager": "aa2cef6affad154a67b859e88787ea3d06a2ab2d0d46b95778656fb98abad6bd",
+              "path.villager": "53252f4289f3810abad9a7eec901b47385f4625deac6265ef46376e9c8633f4c",
+              "behavior.villager": "9dffd11192635b0466802fc22238ddf6e4d8635ee2809f3032235d21244886d0",
+              "contacts.villager": "57df2f3abeb4a9e9e3f86305a357da832a2ce71fcb511bedf937d5bca4d891dd",
+              "mobs.cat": "2913b63da82ddac5a2fec6b36e5a7cad435f4c42c8a1021717e67ce2c7cd167c",
+              "path.cat": "f13453e3f1ca46a891e414ec84ebab6c8b31dcc3d725a70660ac3fb1ea5ea480",
+              "behavior.cat": "7a6b119db642f04eb48f139ac0573c87e88e7723287abea3f8f474dd219a3f42",
+              "contacts.cat": "57df2f3abeb4a9e9e3f86305a357da832a2ce71fcb511bedf937d5bca4d891dd",
+              "mobs.sheep": "05eaf4c024baf2783f75d4f4895bb09c69ba9b2eca94a075ca13cf3d173dc8c4",
+              "path.sheep": "8d88572cf705c0410c01243afe960d072a2f51d9d8c1cd1f0da05e3bcfb2ca6b",
+              "behavior.sheep": "706ea29a5e811e27cf75d9bb0eacbe9dd88008a182c21a5ed8f6a52f5cd09234",
+              "contacts.sheep": "57df2f3abeb4a9e9e3f86305a357da832a2ce71fcb511bedf937d5bca4d891dd",
+              "mobs.piglin": "57df2f3abeb4a9e9e3f86305a357da832a2ce71fcb511bedf937d5bca4d891dd",
+              "path.piglin": "57df2f3abeb4a9e9e3f86305a357da832a2ce71fcb511bedf937d5bca4d891dd",
+              "behavior.piglin": "7bb353c474a548388957657454365b2f6d655bd70fce8eb16527c20b0e72b5c7",
+              "contacts.piglin": "57df2f3abeb4a9e9e3f86305a357da832a2ce71fcb511bedf937d5bca4d891dd",
+              "pearl": "cc65380ac65566b25ec9adffd4ede93099def54e2b4a749ffb3e09e02c7b3724",
+              "lifecycle.villager": "57df2f3abeb4a9e9e3f86305a357da832a2ce71fcb511bedf937d5bca4d891dd",
+              "lifecycle.cat": "57df2f3abeb4a9e9e3f86305a357da832a2ce71fcb511bedf937d5bca4d891dd",
+              "lifecycle.sheep": "57df2f3abeb4a9e9e3f86305a357da832a2ce71fcb511bedf937d5bca4d891dd",
+              "lifecycle.piglin": "57df2f3abeb4a9e9e3f86305a357da832a2ce71fcb511bedf937d5bca4d891dd"
+            }
+          },
+          "vsFirst": {
+            "reference": "20261224-103941-043275-fixed-smooth1-smooth-C-1",
+            "observed": "20261224-104102-550427-fixed-smooth1-smooth-C-2",
+            "referenceTicks": 4376,
+            "observedTicks": 4376,
+            "inputs": {
+              "commonTicks": 4376,
+              "firstDifference": null,
+              "equalPrefix": 4376,
+              "referenceSHA256": "0256adc676fd9011eb06a3c417e47a3937679e32a38f24bdd159efd0e8b3dae8",
+              "observedSHA256": "0256adc676fd9011eb06a3c417e47a3937679e32a38f24bdd159efd0e8b3dae8"
+            },
+            "client": {
+              "start": 0,
+              "samples": 4376,
+              "first": {},
+              "prefix": {
+                "clock": 4376,
+                "worldTime": 4376,
+                "mobs": 4376,
+                "drops": 4376,
+                "inventory": 4376,
+                "hit": 4376,
+                "gameplayHit": 4376,
+                "target": 4376,
+                "motion": 4376,
+                "feet": 4376,
+                "velocity": 4376,
+                "ground": 4376,
+                "collision": 4376,
+                "screen": 4376,
+                "container": 4376,
+                "dimension": 4376,
+                "view": 4376,
+                "held": 4376,
+                "hand": 4376
+              },
+              "different": {
+                "clock": 0,
+                "worldTime": 0,
+                "mobs": 0,
+                "drops": 0,
+                "inventory": 0,
+                "hit": 0,
+                "gameplayHit": 0,
+                "target": 0,
+                "motion": 0,
+                "feet": 0,
+                "velocity": 0,
+                "ground": 0,
+                "collision": 0,
+                "screen": 0,
+                "container": 0,
+                "dimension": 0,
+                "view": 0,
+                "held": 0,
+                "hand": 0
+              },
+              "last": {},
+              "motionEpisodes": []
+            },
+            "server": {
+              "start": 0,
+              "samples": 4377,
+              "first": {},
+              "prefix": {
+                "clock": 4377,
+                "dimension": 4377,
+                "motion": 4377,
+                "inventory": 4377,
+                "screen": 4377,
+                "interactions": 4377,
+                "mobs": 4377,
+                "drops": 4377,
+                "projectiles": 4377,
+                "behavior": 4377,
+                "contacts": 4377,
+                "rng": 4377,
+                "streams": 4377,
+                "order": 4377,
+                "chunks": 4377,
+                "lifecycle": 4377,
+                "mobPhysics": 4377,
+                "dropPhysics": 4377,
+                "mobs.villager": 4377,
+                "path.villager": 4377,
+                "behavior.villager": 4377,
+                "contacts.villager": 4377,
+                "mobs.cat": 4377,
+                "path.cat": 4377,
+                "behavior.cat": 4377,
+                "contacts.cat": 4377,
+                "mobs.sheep": 4377,
+                "path.sheep": 4377,
+                "behavior.sheep": 4377,
+                "contacts.sheep": 4377,
+                "mobs.piglin": 4377,
+                "path.piglin": 4377,
+                "behavior.piglin": 4377,
+                "contacts.piglin": 4377,
+                "pearl": 4377,
+                "lifecycle.villager": 4377,
+                "lifecycle.cat": 4377,
+                "lifecycle.sheep": 4377,
+                "lifecycle.piglin": 4377
+              },
+              "different": {
+                "clock": 0,
+                "dimension": 0,
+                "motion": 0,
+                "inventory": 0,
+                "screen": 0,
+                "interactions": 0,
+                "mobs": 0,
+                "drops": 0,
+                "projectiles": 0,
+                "behavior": 0,
+                "contacts": 0,
+                "rng": 0,
+                "streams": 0,
+                "order": 0,
+                "chunks": 0,
+                "lifecycle": 0,
+                "mobPhysics": 0,
+                "dropPhysics": 0,
+                "mobs.villager": 0,
+                "path.villager": 0,
+                "behavior.villager": 0,
+                "contacts.villager": 0,
+                "mobs.cat": 0,
+                "path.cat": 0,
+                "behavior.cat": 0,
+                "contacts.cat": 0,
+                "mobs.sheep": 0,
+                "path.sheep": 0,
+                "behavior.sheep": 0,
+                "contacts.sheep": 0,
+                "mobs.piglin": 0,
+                "path.piglin": 0,
+                "behavior.piglin": 0,
+                "contacts.piglin": 0,
+                "pearl": 0,
+                "lifecycle.villager": 0,
+                "lifecycle.cat": 0,
+                "lifecycle.sheep": 0,
+                "lifecycle.piglin": 0
+              },
+              "last": {},
+              "speciesTicks": {
+                "villager": {
+                  "reference": 526,
+                  "observed": 526,
+                  "both": 526
+                },
+                "cat": {
+                  "reference": 221,
+                  "observed": 221,
+                  "both": 221
+                },
+                "sheep": {
+                  "reference": 653,
+                  "observed": 653,
+                  "both": 653
+                },
+                "piglin": {
+                  "reference": 0,
+                  "observed": 0,
+                  "both": 0
+                }
+              }
+            },
+            "warmup": {
+              "start": -34,
+              "samples": 34,
+              "first": {},
+              "prefix": {
+                "clock": 34,
+                "dimension": 34,
+                "motion": 34,
+                "inventory": 34,
+                "screen": 34,
+                "interactions": 34,
+                "mobs": 34,
+                "drops": 34,
+                "projectiles": 34,
+                "behavior": 34,
+                "contacts": 34,
+                "rng": 34,
+                "streams": 34,
+                "order": 34,
+                "chunks": 34,
+                "lifecycle": 34,
+                "mobPhysics": 34,
+                "dropPhysics": 34,
+                "mobs.villager": 34,
+                "path.villager": 34,
+                "behavior.villager": 34,
+                "contacts.villager": 34,
+                "mobs.cat": 34,
+                "path.cat": 34,
+                "behavior.cat": 34,
+                "contacts.cat": 34,
+                "mobs.sheep": 34,
+                "path.sheep": 34,
+                "behavior.sheep": 34,
+                "contacts.sheep": 34,
+                "mobs.piglin": 34,
+                "path.piglin": 34,
+                "behavior.piglin": 34,
+                "contacts.piglin": 34,
+                "pearl": 34,
+                "lifecycle.villager": 34,
+                "lifecycle.cat": 34,
+                "lifecycle.sheep": 34,
+                "lifecycle.piglin": 34
+              },
+              "different": {
+                "clock": 0,
+                "dimension": 0,
+                "motion": 0,
+                "inventory": 0,
+                "screen": 0,
+                "interactions": 0,
+                "mobs": 0,
+                "drops": 0,
+                "projectiles": 0,
+                "behavior": 0,
+                "contacts": 0,
+                "rng": 0,
+                "streams": 0,
+                "order": 0,
+                "chunks": 0,
+                "lifecycle": 0,
+                "mobPhysics": 0,
+                "dropPhysics": 0,
+                "mobs.villager": 0,
+                "path.villager": 0,
+                "behavior.villager": 0,
+                "contacts.villager": 0,
+                "mobs.cat": 0,
+                "path.cat": 0,
+                "behavior.cat": 0,
+                "contacts.cat": 0,
+                "mobs.sheep": 0,
+                "path.sheep": 0,
+                "behavior.sheep": 0,
+                "contacts.sheep": 0,
+                "mobs.piglin": 0,
+                "path.piglin": 0,
+                "behavior.piglin": 0,
+                "contacts.piglin": 0,
+                "pearl": 0,
+                "lifecycle.villager": 0,
+                "lifecycle.cat": 0,
+                "lifecycle.sheep": 0,
+                "lifecycle.piglin": 0
+              },
+              "last": {},
+              "speciesTicks": {
+                "villager": {
+                  "reference": 0,
+                  "observed": 0,
+                  "both": 0
+                },
+                "cat": {
+                  "reference": 0,
+                  "observed": 0,
+                  "both": 0
+                },
+                "sheep": {
+                  "reference": 0,
+                  "observed": 0,
+                  "both": 0
+                },
+                "piglin": {
+                  "reference": 0,
+                  "observed": 0,
+                  "both": 0
+                }
+              }
+            },
+            "arrival": {
+              "server": {
+                "start": 0,
+                "samples": 4377,
+                "first": {},
+                "last": {},
+                "prefix": {
+                  "callbackOrder": 4377
+                },
+                "different": {
+                  "callbackOrder": 0
+                },
+                "orderOnly": 0
+              },
+              "warmup": {
+                "start": -34,
+                "samples": 34,
+                "first": {
+                  "callbackOrder": {
+                    "t": -34,
+                    "reference": [
+                      [
+                        "load",
+                        "overworld",
+                        "sheep",
+                        "2c0a02fe-0bbc-4ce9-b999-3d6fca8265b0",
+                        1
+                      ],
+                      [
+                        "load",
+                        "overworld",
+                        "sheep",
+                        "f2c83003-6561-4145-bfa5-d30b12b73831",
+                        1
+                      ],
+                      [
+                        "load",
+                        "overworld",
+                        "sheep",
+                        "451c86c0-1c1b-4dd3-9f5a-6d8fdbb2dce5",
+                        1
+                      ]
+                    ],
+                    "observed": [
+                      [
+                        "load",
+                        "overworld",
+                        "donkey",
+                        "34f9787f-516f-4abe-a0d6-66458e266dde",
+                        1
+                      ],
+                      [
+                        "load",
+                        "overworld",
+                        "donkey",
+                        "f320504f-d080-4ec5-b175-9450813ea91d",
+                        1
+                      ],
+                      [
+                        "load",
+                        "overworld",
+                        "donkey",
+                        "e707924b-0930-4255-aac4-a1a4af300b44",
+                        1
+                      ]
+                    ],
+                    "firstIndex": 4,
+                    "sizes": [
+                      168,
+                      168
+                    ]
+                  }
+                },
+                "last": {
+                  "callbackOrder": -34
+                },
+                "prefix": {
+                  "callbackOrder": 0
+                },
+                "different": {
+                  "callbackOrder": 1
+                },
+                "orderOnly": 1
+              }
+            }
+          }
+        }
+      ],
+      "totals": {
+        "attempts": 2,
+        "passed": 0,
+        "reached": {
+          "beds": 0,
+          "water": 0,
+          "C04": 0,
+          "nether": 0,
+          "east": 0,
+          "westCage": 0,
+          "C37": 0,
+          "assisted": 0,
+          "throwInput": 0,
+          "thrown": 0,
+          "landed": 0,
+          "returned": 0,
+          "end": 0
+        }
+      }
+    }
+  }
+}

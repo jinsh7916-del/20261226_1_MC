@@ -1,0 +1,37 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>R3 · 原速复核</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;background:#10161e;color:#e6edf4;font:16px/1.6 "Microsoft Yahei",sans-serif;
+max-width:1700px;padding:3vw}main{display:grid;grid-template-columns:minmax(0,1fr) 355px;gap:24px}
+header{color:#6edbc4;letter-spacing:.05em;font-weight:bold}video{width:100%;background:black;aspect-ratio:16/9;display:block}
+button{border:1px solid #35485d;border-radius:5px;color:inherit;background:#1b2736;padding:9px;cursor:pointer;font:inherit}
+aside button{width:100%;text-align:left;font-size:14px;margin:2px 0}button:hover,button:focus{border-color:#6edbc4}
+small,p{color:#a8b7cb}small{float:right}b,output{font:16px Consolas,monospace;color:#6edbc4}
+aside{overflow:auto;max-height:78vh;padding-right:10px}summary{cursor:pointer;color:#ffbc83;padding:6px}
+nav{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:15px}output{margin-left:auto}
+@media(max-width:950px){main{display:block}aside{max-height:none}}
+</style>
+<header>MINECRAFT　/　R3　　原速复核　·　pit</header>
+<h2>连续播放与逐帧定位</h2>
+<main><section>
+<video id="film" src="../../line/branch.mp4" controls preload="metadata"></video>
+<nav><button id="start">从头原速播放</button><button id="back">前一帧</button><button id="next">后一帧</button>
+<button id="resume">继续原速播放</button><output id="position"></output></nav>
+<p>原文件共 296 帧，20 帧/秒。选取接点或标记，可从前 1 秒原速回看。逐帧按钮会暂停播放器。显示帧号按视频时间估算，精确数据见 frames.csv。</p>
+<p>标记供人眼复核。游戏内光照、粒子、交互、切屏和诗文开场也可能触发。这里没有改动原片。</p>
+</section>
+<aside><details open><summary>续段首个展示帧及诗文</summary><button data-frame="57"><b>00:02.85</b> bench <small>#57</small></button><button data-frame="183"><b>00:09.15</b> pit <small>#183</small></button></details>
+<details open><summary>需要复看的窗口</summary><button data-frame="58"><b>00:02.90</b> 视角平稳时画面变化 <small>#58</small></button><button data-frame="183"><b>00:09.15</b> 视角平稳时画面变化 <small>#183</small></button></details></aside></main>
+<script>
+const v=document.querySelector('video'), pos=document.querySelector('output'), last=296-1;
+function cursor(){return Math.round(Math.min(last,Math.floor(v.currentTime*20+.001)))}
+function seek(i){v.currentTime=(Math.min(last,Math.max(0,i))+.05)/20}
+function play(i){if(i!==undefined)v.currentTime=Math.max(0,i/20);v.playbackRate=1;v.play()}
+document.querySelector('#start').onclick=()=>play(0);
+document.querySelector('#back').onclick=()=>{v.pause();seek(cursor()-1)};
+document.querySelector('#next').onclick=()=>{v.pause();seek(cursor()+1)};
+document.querySelector('#resume').onclick=()=>play();
+document.querySelectorAll('button[data-frame]').forEach(b=>b.onclick=()=>play(Number(b.dataset.frame)-20));
+function draw(){pos.value='#'+cursor()+'   '+v.currentTime.toFixed(2)+' s';requestAnimationFrame(draw)}draw();
+</script></html>

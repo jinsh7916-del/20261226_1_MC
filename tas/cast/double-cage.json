@@ -1,0 +1,2964 @@
+{
+  "label": "Development only, original R3 C04 fixture, peaceful",
+  "source": "20261223-233328-705783-cast2",
+  "sections": [
+    {
+      "t": 0,
+      "name": "pour",
+      "length": 235
+    },
+    {
+      "t": 235,
+      "name": "c04",
+      "length": 33
+    },
+    {
+      "t": 268,
+      "name": "enter",
+      "length": 110
+    },
+    {
+      "t": 378,
+      "name": "descend",
+      "length": 45
+    },
+    {
+      "t": 423,
+      "name": "dig-east",
+      "length": 50
+    },
+    {
+      "t": 473,
+      "name": "dig-to-pillar-x",
+      "length": 420
+    },
+    {
+      "t": 893,
+      "name": "roof",
+      "length": 70
+    },
+    {
+      "t": 963,
+      "name": "skirt-lava",
+      "length": 115
+    },
+    {
+      "t": 1078,
+      "name": "fortress-pillar",
+      "length": 136
+    },
+    {
+      "t": 1214,
+      "name": "roof-turn",
+      "length": 51
+    },
+    {
+      "t": 1265,
+      "name": "roof-sprint-jumps",
+      "length": 221
+    },
+    {
+      "t": 1486,
+      "name": "roof-post",
+      "length": 68
+    },
+    {
+      "t": 1554,
+      "name": "first-trigger",
+      "length": 39
+    },
+    {
+      "t": 1593,
+      "name": "ledge-jump",
+      "length": 17
+    },
+    {
+      "t": 1610,
+      "name": "east-bridge",
+      "length": 83
+    },
+    {
+      "t": 1693,
+      "name": "east-landing",
+      "length": 21
+    },
+    {
+      "t": 1714,
+      "name": "above-east-stairs",
+      "length": 42
+    },
+    {
+      "t": 1756,
+      "name": "east-cage",
+      "length": 34
+    },
+    {
+      "t": 1790,
+      "name": "east-step",
+      "length": 25
+    },
+    {
+      "t": 1815,
+      "name": "east-confirm",
+      "length": 15
+    },
+    {
+      "t": 1830,
+      "name": "descend-westbound",
+      "length": 46
+    },
+    {
+      "t": 1876,
+      "name": "west-turn",
+      "length": 77
+    },
+    {
+      "t": 1953,
+      "name": "west-causeway",
+      "length": 206
+    },
+    {
+      "t": 2159,
+      "name": "west-cage",
+      "length": 40
+    },
+    {
+      "t": 2199,
+      "name": "west-confirm",
+      "length": 16
+    },
+    {
+      "t": 2215,
+      "name": "west-pillar",
+      "length": 242
+    },
+    {
+      "t": 2457,
+      "name": "high-ascent",
+      "length": 84
+    },
+    {
+      "t": 2541,
+      "name": "high-diagonal",
+      "length": 116
+    },
+    {
+      "t": 2657,
+      "name": "high-turn",
+      "length": 102
+    },
+    {
+      "t": 2759,
+      "name": "basalt-entry",
+      "length": 133
+    },
+    {
+      "t": 2892,
+      "name": "basalt-wall",
+      "length": 47
+    },
+    {
+      "t": 2939,
+      "name": "basalt-step",
+      "length": 25
+    },
+    {
+      "t": 2964,
+      "name": "basalt-lip",
+      "length": 17
+    },
+    {
+      "t": 2981,
+      "name": "bastion-bridge",
+      "length": 173
+    },
+    {
+      "t": 3154,
+      "name": "bastion-corner",
+      "length": 47
+    },
+    {
+      "t": 3201,
+      "name": "bastion-wall",
+      "length": 37
+    },
+    {
+      "t": 3238,
+      "name": "bastion-base",
+      "length": 17
+    },
+    {
+      "t": 3255,
+      "name": "bastion-door",
+      "length": 34
+    },
+    {
+      "t": 3289,
+      "name": "c37-hall",
+      "length": 27
+    },
+    {
+      "t": 3316,
+      "name": "c37",
+      "length": 24
+    }
+  ],
+  "length": 3340,
+  "commands": [
+    {
+      "t": 0,
+      "ops": [
+        [
+          "tap",
+          "key.hotbar.8"
+        ]
+      ]
+    },
+    {
+      "t": 1,
+      "look": [
+        180.0,
+        -49.370796
+      ]
+    },
+    {
+      "t": 2,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 24,
+      "look": [
+        114.227745,
+        61.972595
+      ]
+    },
+    {
+      "t": 25,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 27,
+      "look": [
+        163.61046,
+        11.483904
+      ]
+    },
+    {
+      "t": 28,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 31,
+      "look": [
+        245.77226,
+        61.972595
+      ]
+    },
+    {
+      "t": 32,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 34,
+      "look": [
+        152.65013,
+        2.1048923
+      ]
+    },
+    {
+      "t": 35,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 37,
+      "look": [
+        61.18921,
+        61.012882
+      ]
+    },
+    {
+      "t": 38,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 40,
+      "look": [
+        152.65013,
+        -15.084372
+      ]
+    },
+    {
+      "t": 41,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 43,
+      "look": [
+        298.8108,
+        61.012882
+      ]
+    },
+    {
+      "t": 44,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 46,
+      "look": [
+        207.34985,
+        -29.93377
+      ]
+    },
+    {
+      "t": 47,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 49,
+      "look": [
+        334.53665,
+        60.553154
+      ]
+    },
+    {
+      "t": 50,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 52,
+      "look": [
+        189.78241,
+        -32.572475
+      ]
+    },
+    {
+      "t": 53,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 55,
+      "look": [
+        180.0,
+        -49.19565
+      ]
+    },
+    {
+      "t": 56,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 83,
+      "ops": [
+        [
+          "tap",
+          "key.hotbar.9"
+        ]
+      ]
+    },
+    {
+      "t": 84,
+      "look": [
+        180.0,
+        30.51823
+      ]
+    },
+    {
+      "t": 85,
+      "ops": [
+        [
+          "hold",
+          "key.attack",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 96,
+      "ops": [
+        [
+          "hold",
+          "key.attack",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 101,
+      "ops": [
+        [
+          "tap",
+          "key.hotbar.4"
+        ]
+      ]
+    },
+    {
+      "t": 102,
+      "look": [
+        180.0,
+        29.18863
+      ]
+    },
+    {
+      "t": 233,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 235,
+      "look": [
+        180.0,
+        20.0
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.jump",
+          true
+        ],
+        [
+          "hold",
+          "key.forward",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 236,
+      "ops": [
+        [
+          "hold",
+          "key.jump",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 248,
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 256,
+      "look": [
+        180.0,
+        13.0
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 260,
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 378,
+      "look": [
+        -90,
+        17
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 387,
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 395,
+      "look": [
+        -90,
+        90
+      ],
+      "ops": [
+        [
+          "tap",
+          "key.hotbar.9"
+        ]
+      ]
+    },
+    {
+      "t": 396,
+      "ops": [
+        [
+          "hold",
+          "key.attack",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 415,
+      "ops": [
+        [
+          "hold",
+          "key.attack",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 423,
+      "look": [
+        -90,
+        74
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 424,
+      "ops": [
+        [
+          "hold",
+          "key.attack",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 427,
+      "look": [
+        -90,
+        0
+      ]
+    },
+    {
+      "t": 435,
+      "look": [
+        -90,
+        74
+      ]
+    },
+    {
+      "t": 443,
+      "look": [
+        -90,
+        0
+      ]
+    },
+    {
+      "t": 451,
+      "look": [
+        -90,
+        74
+      ]
+    },
+    {
+      "t": 459,
+      "look": [
+        -90,
+        0
+      ]
+    },
+    {
+      "t": 468,
+      "ops": [
+        [
+          "hold",
+          "key.attack",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 472,
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 473,
+      "look": [
+        -90,
+        74
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 474,
+      "ops": [
+        [
+          "hold",
+          "key.attack",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 479,
+      "look": [
+        -90,
+        0
+      ]
+    },
+    {
+      "t": 487,
+      "look": [
+        -90,
+        74
+      ]
+    },
+    {
+      "t": 495,
+      "look": [
+        -90,
+        0
+      ]
+    },
+    {
+      "t": 503,
+      "look": [
+        -90,
+        74
+      ]
+    },
+    {
+      "t": 511,
+      "look": [
+        -90,
+        0
+      ]
+    },
+    {
+      "t": 519,
+      "look": [
+        -90,
+        74
+      ]
+    },
+    {
+      "t": 527,
+      "look": [
+        -90,
+        0
+      ]
+    },
+    {
+      "t": 535,
+      "look": [
+        -90,
+        74
+      ]
+    },
+    {
+      "t": 543,
+      "look": [
+        -90,
+        0
+      ]
+    },
+    {
+      "t": 551,
+      "look": [
+        -90,
+        74
+      ]
+    },
+    {
+      "t": 559,
+      "look": [
+        -90,
+        0
+      ]
+    },
+    {
+      "t": 567,
+      "look": [
+        -90,
+        74
+      ]
+    },
+    {
+      "t": 575,
+      "look": [
+        -90,
+        0
+      ]
+    },
+    {
+      "t": 583,
+      "look": [
+        -90,
+        74
+      ]
+    },
+    {
+      "t": 591,
+      "look": [
+        -90,
+        0
+      ]
+    },
+    {
+      "t": 599,
+      "look": [
+        -90,
+        74
+      ]
+    },
+    {
+      "t": 607,
+      "look": [
+        -90,
+        0
+      ]
+    },
+    {
+      "t": 615,
+      "look": [
+        -90,
+        74
+      ]
+    },
+    {
+      "t": 623,
+      "look": [
+        -90,
+        0
+      ]
+    },
+    {
+      "t": 631,
+      "look": [
+        -90,
+        74
+      ]
+    },
+    {
+      "t": 639,
+      "look": [
+        -90,
+        0
+      ]
+    },
+    {
+      "t": 647,
+      "look": [
+        -90,
+        74
+      ]
+    },
+    {
+      "t": 655,
+      "look": [
+        -90,
+        0
+      ]
+    },
+    {
+      "t": 663,
+      "look": [
+        -90,
+        74
+      ]
+    },
+    {
+      "t": 671,
+      "look": [
+        -90,
+        0
+      ]
+    },
+    {
+      "t": 679,
+      "look": [
+        -90,
+        74
+      ]
+    },
+    {
+      "t": 687,
+      "look": [
+        -90,
+        0
+      ]
+    },
+    {
+      "t": 695,
+      "look": [
+        -90,
+        74
+      ]
+    },
+    {
+      "t": 703,
+      "look": [
+        -90,
+        0
+      ]
+    },
+    {
+      "t": 711,
+      "look": [
+        -90,
+        74
+      ]
+    },
+    {
+      "t": 719,
+      "look": [
+        -90,
+        0
+      ]
+    },
+    {
+      "t": 727,
+      "look": [
+        -90,
+        74
+      ]
+    },
+    {
+      "t": 735,
+      "look": [
+        -90,
+        0
+      ]
+    },
+    {
+      "t": 743,
+      "look": [
+        -90,
+        74
+      ]
+    },
+    {
+      "t": 751,
+      "look": [
+        -90,
+        0
+      ]
+    },
+    {
+      "t": 759,
+      "look": [
+        -90,
+        74
+      ]
+    },
+    {
+      "t": 767,
+      "look": [
+        -90,
+        0
+      ]
+    },
+    {
+      "t": 775,
+      "look": [
+        -90,
+        74
+      ]
+    },
+    {
+      "t": 783,
+      "look": [
+        -90,
+        0
+      ]
+    },
+    {
+      "t": 791,
+      "look": [
+        -90,
+        74
+      ]
+    },
+    {
+      "t": 799,
+      "look": [
+        -90,
+        0
+      ]
+    },
+    {
+      "t": 807,
+      "look": [
+        -90,
+        74
+      ]
+    },
+    {
+      "t": 815,
+      "look": [
+        -90,
+        0
+      ]
+    },
+    {
+      "t": 823,
+      "look": [
+        -90,
+        74
+      ]
+    },
+    {
+      "t": 831,
+      "look": [
+        -90,
+        0
+      ]
+    },
+    {
+      "t": 839,
+      "look": [
+        -90,
+        74
+      ]
+    },
+    {
+      "t": 847,
+      "look": [
+        -90,
+        0
+      ]
+    },
+    {
+      "t": 855,
+      "look": [
+        -90,
+        74
+      ]
+    },
+    {
+      "t": 863,
+      "look": [
+        -90,
+        0
+      ]
+    },
+    {
+      "t": 871,
+      "look": [
+        -90,
+        74
+      ]
+    },
+    {
+      "t": 879,
+      "look": [
+        -90,
+        0
+      ]
+    },
+    {
+      "t": 888,
+      "ops": [
+        [
+          "hold",
+          "key.attack",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 892,
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 893,
+      "look": [
+        0,
+        -90
+      ]
+    },
+    {
+      "t": 894,
+      "ops": [
+        [
+          "hold",
+          "key.attack",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 909,
+      "ops": [
+        [
+          "hold",
+          "key.attack",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 912,
+      "look": [
+        90,
+        17
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 913,
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 921,
+      "look": [
+        0,
+        90
+      ],
+      "ops": [
+        [
+          "tap",
+          "key.hotbar.2"
+        ],
+        [
+          "hold",
+          "key.jump",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 925,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 935,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 945,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 955,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 959,
+      "ops": [
+        [
+          "hold",
+          "key.jump",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 963,
+      "look": [
+        -7.8,
+        14
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          true
+        ],
+        [
+          "hold",
+          "key.sprint",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 1043,
+      "look": [
+        16.5,
+        24
+      ]
+    },
+    {
+      "t": 1069,
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          false
+        ],
+        [
+          "hold",
+          "key.sprint",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 1078,
+      "look": [
+        0,
+        17
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 1081,
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 1089,
+      "look": [
+        0,
+        90
+      ],
+      "ops": [
+        [
+          "tap",
+          "key.hotbar.2"
+        ],
+        [
+          "hold",
+          "key.jump",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 1093,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 1103,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 1113,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 1123,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 1133,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 1143,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 1153,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 1163,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 1173,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 1183,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 1193,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 1197,
+      "ops": [
+        [
+          "hold",
+          "key.jump",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 1201,
+      "look": [
+        0,
+        17
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 1206,
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 1214,
+      "look": [
+        -90,
+        17
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          true
+        ],
+        [
+          "hold",
+          "key.sprint",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 1257,
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          false
+        ],
+        [
+          "hold",
+          "key.sprint",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 1265,
+      "look": [
+        0,
+        17
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          true
+        ],
+        [
+          "hold",
+          "key.sprint",
+          true
+        ],
+        [
+          "hold",
+          "key.jump",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 1470,
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          false
+        ],
+        [
+          "hold",
+          "key.sprint",
+          false
+        ],
+        [
+          "hold",
+          "key.jump",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 1486,
+      "look": [
+        -90,
+        17
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 1491,
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 1504,
+      "look": [
+        0,
+        17
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          true
+        ],
+        [
+          "hold",
+          "key.sprint",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 1546,
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          false
+        ],
+        [
+          "hold",
+          "key.sprint",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 1554,
+      "look": [
+        90,
+        17
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          true
+        ],
+        [
+          "hold",
+          "key.sprint",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 1585,
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          false
+        ],
+        [
+          "hold",
+          "key.sprint",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 1593,
+      "look": [
+        90,
+        17
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          true
+        ],
+        [
+          "hold",
+          "key.jump",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 1599,
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          false
+        ],
+        [
+          "hold",
+          "key.jump",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 1610,
+      "look": [
+        -90,
+        81
+      ],
+      "ops": [
+        [
+          "tap",
+          "key.hotbar.2"
+        ],
+        [
+          "hold",
+          "key.sneak",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 1612,
+      "ops": [
+        [
+          "hold",
+          "key.back",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 1631,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 1649,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 1667,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 1685,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 1687,
+      "ops": [
+        [
+          "hold",
+          "key.back",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 1691,
+      "ops": [
+        [
+          "hold",
+          "key.sneak",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 1693,
+      "look": [
+        90,
+        17
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          true
+        ],
+        [
+          "hold",
+          "key.jump",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 1700,
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          false
+        ],
+        [
+          "hold",
+          "key.jump",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 1714,
+      "look": [
+        167.12499844038754,
+        17
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 1724,
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 1734,
+      "look": [
+        90,
+        17
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          true
+        ],
+        [
+          "hold",
+          "key.sprint",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 1748,
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          false
+        ],
+        [
+          "hold",
+          "key.sprint",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 1756,
+      "look": [
+        180,
+        17
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          true
+        ],
+        [
+          "hold",
+          "key.sprint",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 1778,
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          false
+        ],
+        [
+          "hold",
+          "key.sprint",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 1790,
+      "look": [
+        180,
+        16
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          true
+        ],
+        [
+          "hold",
+          "key.jump",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 1792,
+      "ops": [
+        [
+          "hold",
+          "key.jump",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 1805,
+      "look": [
+        -90,
+        45
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 1815,
+      "look": [
+        180,
+        15
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 1819,
+      "look": [
+        -90,
+        45
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 1830,
+      "look": [
+        0,
+        17
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 1868,
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 1876,
+      "look": [
+        75,
+        10
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          true
+        ],
+        [
+          "hold",
+          "key.sprint",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 1902,
+      "look": [
+        0,
+        10
+      ]
+    },
+    {
+      "t": 1943,
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          false
+        ],
+        [
+          "hold",
+          "key.sprint",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 1953,
+      "look": [
+        90,
+        17
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          true
+        ],
+        [
+          "hold",
+          "key.sprint",
+          true
+        ],
+        [
+          "hold",
+          "key.jump",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 2149,
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          false
+        ],
+        [
+          "hold",
+          "key.sprint",
+          false
+        ],
+        [
+          "hold",
+          "key.jump",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 2159,
+      "look": [
+        90,
+        14
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          true
+        ],
+        [
+          "hold",
+          "key.jump",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 2177,
+      "ops": [
+        [
+          "hold",
+          "key.jump",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 2189,
+      "look": [
+        0,
+        37
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 2199,
+      "look": [
+        -90,
+        22
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 2204,
+      "look": [
+        0,
+        47
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 2215,
+      "look": [
+        0,
+        90
+      ],
+      "ops": [
+        [
+          "tap",
+          "key.hotbar.2"
+        ],
+        [
+          "hold",
+          "key.jump",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 2219,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 2229,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 2239,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 2249,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 2259,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 2269,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 2279,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 2289,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 2299,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 2309,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 2319,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 2329,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 2339,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 2349,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 2359,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 2369,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 2379,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 2389,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 2399,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 2409,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 2419,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 2429,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 2439,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 2449,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 2453,
+      "ops": [
+        [
+          "hold",
+          "key.jump",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 2457,
+      "look": [
+        90,
+        17
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          true
+        ],
+        [
+          "hold",
+          "key.sprint",
+          true
+        ],
+        [
+          "hold",
+          "key.jump",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 2527,
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          false
+        ],
+        [
+          "hold",
+          "key.sprint",
+          false
+        ],
+        [
+          "hold",
+          "key.jump",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 2541,
+      "look": [
+        90,
+        16
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          true
+        ],
+        [
+          "hold",
+          "key.sprint",
+          true
+        ],
+        [
+          "hold",
+          "key.jump",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 2552,
+      "look": [
+        130,
+        15
+      ]
+    },
+    {
+      "t": 2640,
+      "ops": [
+        [
+          "hold",
+          "key.jump",
+          false
+        ],
+        [
+          "hold",
+          "key.forward",
+          false
+        ],
+        [
+          "hold",
+          "key.sprint",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 2657,
+      "look": [
+        117,
+        17
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          true
+        ],
+        [
+          "hold",
+          "key.sprint",
+          true
+        ],
+        [
+          "hold",
+          "key.jump",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 2745,
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          false
+        ],
+        [
+          "hold",
+          "key.sprint",
+          false
+        ],
+        [
+          "hold",
+          "key.jump",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 2759,
+      "look": [
+        86,
+        17
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          true
+        ],
+        [
+          "hold",
+          "key.sprint",
+          true
+        ],
+        [
+          "hold",
+          "key.jump",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 2874,
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          false
+        ],
+        [
+          "hold",
+          "key.sprint",
+          false
+        ],
+        [
+          "hold",
+          "key.jump",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 2892,
+      "look": [
+        90,
+        17
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          true
+        ],
+        [
+          "hold",
+          "key.sprint",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 2931,
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          false
+        ],
+        [
+          "hold",
+          "key.sprint",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 2939,
+      "look": [
+        90,
+        16
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          true
+        ],
+        [
+          "hold",
+          "key.jump",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 2941,
+      "ops": [
+        [
+          "hold",
+          "key.jump",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 2954,
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 2964,
+      "look": [
+        90,
+        17
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          true
+        ],
+        [
+          "hold",
+          "key.jump",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 2970,
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          false
+        ],
+        [
+          "hold",
+          "key.jump",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 2981,
+      "look": [
+        -90,
+        81
+      ],
+      "ops": [
+        [
+          "tap",
+          "key.hotbar.2"
+        ],
+        [
+          "hold",
+          "key.sneak",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 2983,
+      "ops": [
+        [
+          "hold",
+          "key.back",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 3002,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 3020,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 3038,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 3056,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 3074,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 3092,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 3110,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 3128,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 3146,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 3148,
+      "ops": [
+        [
+          "hold",
+          "key.back",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 3152,
+      "ops": [
+        [
+          "hold",
+          "key.sneak",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 3154,
+      "look": [
+        0,
+        81
+      ],
+      "ops": [
+        [
+          "tap",
+          "key.hotbar.2"
+        ],
+        [
+          "hold",
+          "key.sneak",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 3156,
+      "ops": [
+        [
+          "hold",
+          "key.back",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 3175,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 3193,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 3195,
+      "ops": [
+        [
+          "hold",
+          "key.back",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 3199,
+      "ops": [
+        [
+          "hold",
+          "key.sneak",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 3201,
+      "look": [
+        90,
+        0
+      ],
+      "ops": [
+        [
+          "tap",
+          "key.hotbar.9"
+        ]
+      ]
+    },
+    {
+      "t": 3202,
+      "ops": [
+        [
+          "hold",
+          "key.attack",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 3216,
+      "look": [
+        90,
+        63
+      ]
+    },
+    {
+      "t": 3229,
+      "ops": [
+        [
+          "hold",
+          "key.attack",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 3238,
+      "look": [
+        90,
+        63
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.attack",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 3251,
+      "look": [
+        90,
+        15
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.attack",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 3255,
+      "look": [
+        90,
+        17
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 3264,
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 3272,
+      "look": [
+        180,
+        17
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 3281,
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 3289,
+      "look": [
+        90,
+        17
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 3308,
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 3316,
+      "look": [
+        67,
+        23
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 3327,
+      "look": [
+        0,
+        51
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          false
+        ]
+      ]
+    }
+  ]
+}

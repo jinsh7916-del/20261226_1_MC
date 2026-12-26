@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "r3.mixin",
+  "compatibilityLevel": "JAVA_11",
+  "client": ["ClientHooks", "LineCamera", "LineProjection", "LocalSkin", "TasMouse", "TasKeyboard", "TasServer", "TasRate",
+    "FixedChannel", "FixedChunks", "FixedNavigation", "FixedSwimNavigation", "TraceStorage", "TraceWorld", "TracePush", "TraceSensor", "TraceAction",
+    "RngWorld", "RngEntityType", "RngEntity", "RngSpawn", "RngLiving", "RngSensor", "RngBrain",
+    "RngWeighted", "RngIndoors", "RngBlock", "RngLoot", "RngScatter", "RngChunks", "RngProjectile",
+    "RngRegion", "RngVillager", "FixedSquid", "FixedItemPhase", "FixedOrb", "FixedFurnace", "FixedSchedule"],
+  "injectors": {"defaultRequire": 1}
+}

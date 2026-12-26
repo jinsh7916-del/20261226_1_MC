@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>R3 · Stage 1.5 实机回放 · Minecraft 1.16.1</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--ink:#e7f2f0;--light:#a5b9b6;--line:#294040;--mint:#82e3bb;--amber:#ffd18a}
+body{margin:0;background:#0d171a;color:var(--ink);font:15px/1.55 "Microsoft YaHei UI",system-ui,sans-serif}
+main{max-width:1500px;margin:auto;padding:24px 4vw 48px}
+header,.flex{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{border-bottom:1px solid var(--line);padding-bottom:18px}
+h1,h2,p{margin:0}h1{font-size:25px}h2{font-size:22px;line-height:1.35}
+a{color:var(--mint);text-decoration:underline;text-underline-offset:4px}a:hover{color:white}
+small,#caseid,footer{color:var(--light);font:13px/1.55 Consolas,monospace;overflow-wrap:anywhere}
+.grid{display:grid;grid-template-columns:minmax(238px,27%) minmax(0,1fr);gap:30px;margin-top:22px}
+aside{min-width:0}button,select{font:inherit;color:inherit;cursor:pointer;border:1px solid var(--line);border-radius:5px;background:#15252a;padding:7px 12px}
+button:hover,select:hover{background:#214046}button:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid white}
+#runs{overflow:auto;max-height:calc(100vh - 200px);border-top:1px solid var(--line);margin-top:14px}
+#runs button{display:block;padding:12px 10px;text-align:left;width:100%;border:none;border-bottom:1px solid var(--line);border-radius:0;background:transparent}
+#runs button:hover{background:#14282e}#runs [aria-current=true]{background:#203c3e;border-left:3px solid var(--mint)}
+#runs small{display:block;margin-top:2px}.pass{color:var(--mint)}.fail{color:var(--amber)}
+b{font-weight:600}.status{font-size:13px}video{width:100%;max-height:58vh;display:block;margin:14px 0 12px;background:#070d0f;aspect-ratio:16/9;border-radius:6px}
+#events{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0 20px}#events button{padding:4px 9px;font-size:13px}
+#events button.eye{font-family:Consolas,monospace;color:var(--mint)}
+#metrics{display:flex;flex-wrap:wrap;gap:14px 32px;padding:16px 0;border-block:1px solid var(--line)}
+#metrics small{display:block}#metrics b{font:600 17px/1.5 Consolas,monospace}
+nav{display:flex;gap:10px 20px;flex-wrap:wrap;margin-top:14px;font-size:14px}
+footer{margin-top:24px}#reason{margin:8px 0 0;color:var(--light);overflow-wrap:anywhere}
+@media(max-width:780px){main{padding:14px}.grid{display:flex;flex-direction:column;gap:18px}aside{order:2}#runs{max-height:420px}h1{font-size:21px}h2{font-size:19px}}
+#comparison{padding:14px 0;border-bottom:1px solid var(--line)}
+summary{cursor:pointer;color:var(--mint);font-weight:600}
+#comparison .flex{margin:15px 0 6px}
+#comparison .bar{display:grid;grid-template-columns:5em minmax(40px,1fr) 7em;align-items:center;gap:10px;margin:7px 0}
+.bar b{text-align:right;font:600 16px Consolas,monospace}
+.bar i{height:10px;background:var(--mint);border-radius:0 3px 3px 0}
+.bar:nth-child(even) i{background:var(--amber)}
+#pairs{display:flex;flex-wrap:wrap;gap:8px;padding-top:10px}#pairs button{font-size:13px}
+#pairs [aria-current=true]{border-color:var(--mint)}
+</style></head>
+<body><main>
+<header><div><h1>R3 · Stage 1.5 实机回放</h1><small>JAVA 1.16.1　/　1764513580　/　单人测试副本</small></div>
+<div><a href="../../R3-STAGE1.5.md">验收报告</a>　<a href="checks.json">复核数据</a>　<a href="timings.csv">路线计时</a></div></header>
+<details id="comparison"><summary>对照低 A 与 A′ 的分段用时</summary>
+<div class="flex"><label>对照区间　<select id="interval"><option value="total">起测至稳定开门</option><option value="before">确认落地至点燃</option><option value="cross">点燃至主世界</option><option value="after">主世界至开门</option></select></label><small id="compareNote"></small></div>
+<div id="bands"></div><div id="pairs"></div>
+</details>
+<div class="grid">
+<aside><div class="flex"><b id="count"></b>
+<select id="filter" aria-label="筛选实验"><option value="all">全部实验</option><option value="final">固定构建</option><option value="route">连续路线</option><option value="fault">保护动作</option><option value="pass">通过</option><option value="fail">未通过</option><option value="eyes">开门成功</option></select></div>
+<div id="runs"></div></aside>
+<section>
+<div class="flex"><h2 id="title"></h2><span id="caseid"></span></div>
+<video id="video" controls preload="metadata" playsinline></video>
+<small>点击事件跳转至操作前约 0.2 秒。录像为游戏窗口原画面，无音轨。</small>
+<div id="events"></div>
+<div id="metrics"></div>
+<p id="reason"></p><nav id="links"></nav>
+</section></div>
+<footer>各段起点和预置物资不同。用时是单次实测的墙钟时间，含末尾状态确认。失败记录也保留在列表中。</footer>
+</main>
+<script>
+const runs=/*RUN_DATA*/;
+const $=id=>document.getElementById(id);
+const titles={'west-f8':'F8 窗口急停',low:'低 A · 连续路线',prime:'A′ · 连续路线',surplus:'14 珠与分堆', 'low-normal':'低 A · 普通难度','west-shift':'第 5 眼后移动纠偏','west-resume':'中断后接续','west-hit':'箭击出界停手','west-hit-row':'沿框受击恢复','west-delay':'延迟读取确认','west-missing':'缺失确认停手','west-menu':'意外背包界面','west-focus':'窗口失焦','west-stop':'第 5 眼后急停','west-split':'分堆与余眼',west:'西排填眼',north:'北排填眼','west-walk':'西廊进场','north-walk':'北侧楼梯进场','west-deflect':'西排偏转恢复','north-deflect':'北排偏转恢复','west-normal':'西排普通难度','west-drift':'站位偏移保护',A_prime:'A′ 回程',A_low:'低 A 回程',B:'B 回程与 C17','B-craft':'B 取珠、合眼与回程',C04:'C04 单桶五浇','C04-three':'C04 三浇与补顶',walk:'短走与停稳',wall:'遇墙停止',stop:'移动中急停',observe:'只读采集',combat:'单只僵尸',bridge:'三格短桥',barter:'单只猪灵交易',pearl:'跨湖投珠','pearl-control':'跨湖投珠对照'};
+const labels={throw:'投珠',ignite:'使用打火石',injury:'受击',restored:'回正',correct:'偏移',withhold_ack:'延迟',pickup:'入包',lost_focus:'失焦',start:'开始',lit:'点火成功',destination:'穿门',looted:'取珠',crafted:'合眼完成',fill_start:'选槽',deflect:'偏转',reaim:'重瞄',cast:'浇筑',landed:'落点',gold_accepted:'接金',finish:'结束'};
+const make=(tag,msg,cls)=>{let e=document.createElement(tag);e.textContent=msg;e.className=cls||'';return e};
+const duration=x=>(x/1000).toFixed(3)+' s';
+let selected;
+function compare(){
+ const group=runs.filter(x=>x.series==='final'&&['low','prime'].includes(x.case));
+ if(!group.length){$('comparison').hidden=true;return}
+ const hash=(group.find(x=>x.id===selected)||group.at(-1)).modSHA256;
+ const all=group.filter(x=>x.modSHA256===hash);
+ $('compareNote').textContent='和平难度 · 仅计通过样本的中位数 · '+hash.slice(0,12);
+ function value(row){
+  if(!row.accepted)return null;
+  let a=row.audit.elapsedMs;
+  return {total:row.result.durationMs,before:a.lit-a.landed,cross:a.destination-a.lit,after:a.active-a.destination}[$('interval').value]
+ }
+ let groups=['low','prime'].map(k=>{
+  let sample=all.filter(x=>x.case===k),ok=sample.filter(x=>x.accepted).map(value).sort((a,b)=>a-b);
+  let n=ok.length;
+  return {label:(k==='low'?'低 A':'A′')+' '+n+'/'+sample.length,mid:n?(ok[Math.floor((n-1)/2)]+ok[Math.floor(n/2)])/2:0}
+ });
+ let max=Math.max(1,...groups.map(g=>g.mid));
+ $('bands').replaceChildren();$('pairs').replaceChildren();
+ for(let g of groups){
+  let bar=make('div','','bar'),i=make('i','');
+  i.style.width=(g.mid/max*100)+'%';bar.append(make('span',g.label),i,make('b',g.mid?duration(g.mid):'—'));
+  $('bands').append(bar)
+ }
+ for(let row of all){
+  let button=make('button',(row.case==='low'?'低 A ':'A′ ')+(row.accepted?duration(value(row)):'未通过'));
+  button.setAttribute('aria-current',row.id===selected);button.title=row.id;
+  button.onclick=()=>{show(row);location.hash=row.id};
+  $('pairs').append(button)
+ }
+}
+$('interval').onchange=compare;
+function show(r){
+ if(!r)return;
+ selected=r.id;compare();
+ let {result:z,audit:a,video:v}=r;
+ $('title').textContent=titles[r.case]||r.case;
+ $('caseid').textContent=r.id+'　·　'+(r.series==='final'?'固定构建':'开发')+'　·　'+r.modSHA256.slice(0,12)+'　·　'+(r.difficulty==='normal'?'普通':'和平');
+ let base='./'+encodeURIComponent(r.id)+'/';
+ $('video').poster=base+'after.png';$('video').src=base+'window.mp4';
+ $('events').replaceChildren();
+ let events=r.events.slice();
+ if(a.elapsedMs)events.push({event:'首块',t:v.startInVideoMs+a.elapsedMs.firstPlacement},{event:'封顶',t:v.startInVideoMs+a.elapsedMs.frameComplete});
+ for(let e of events.sort((a,b)=>a.t-b.t)){
+  let b=make('button',e.event==='use'?'眼 '+e.step:labels[e.event]||e.event,e.event==='use'?'eye':'');
+  b.title=duration(e.t);b.onclick=()=>{$('video').currentTime=Math.max(0,e.t/1000-.2);$('video').play().catch(()=>{})};
+  $('events').append(b)
+ }
+ $('metrics').replaceChildren();
+ function metric(k,x){let d=make('div','');d.append(make('small',k),make('b',x));$('metrics').append(d)}
+ metric('测量用时',duration(z.durationMs));metric('客户端刻',z.ticks);
+ if(a.elapsedMs){metric('封顶',duration(a.elapsedMs.frameComplete));metric('点火',duration(a.elapsedMs.lit));metric('激活',duration(a.elapsedMs.active));metric('搭建用圆石',a.supports);metric('剩余珍珠',a.saved_ender_pearl)}
+ if(a.stopped)metric('停止前用眼',a.uses);
+ if(a.confirms){metric('使用 / 确认',a.uses+' / '+a.confirms);metric('存档门面',a.savedPortal+' 格');metric('填眼用时',duration(a.fillMs))}
+ if(a.anchor)metric('目标门格',a.anchor.join(', '));
+ if(a.pours)metric('浇筑 / 补顶',a.pours+' / '+a.placedTops);
+ metric('解码帧数',v.decoded);
+ $('reason').textContent=(r.accepted?(z.success?'通过':'保护动作通过'):'未通过')+'　'+(r.issue||z.reason)+(r.accepted!==r.originalAccepted?'　·　已重新判定':'')+'　·　脚位 '+z.feet.map(x=>x.toFixed(3)).join(', ');
+ $('links').replaceChildren();
+ for(let [label,file] of Object.entries({'录像':'window.mp4','结果截图':'after.png','实验配置':'plan.json','运行信息':'run.json','动作日志':'events.jsonl','逐刻状态':'states.jsonl','帧时间':'frames.csv','视频校验':'video.json',...(r.hasAudit?{'运行时复核':'audit.json'}:{})})){
+  let l=make('a',label);l.href=base+file;$('links').append(l)
+ }
+ for(let b of $('runs').children)b.setAttribute('aria-current',b.dataset.run===selected)
+}
+function list(){
+ let filter=$('filter').value;
+ let rows=runs.slice().reverse().filter(r=>filter==='all'||filter==='final'&&r.series==='final'||filter==='route'&&r.series==='final'&&['low','prime','surplus','low-normal'].includes(r.case)||filter==='fault'&&r.accepted&&!r.result.success||filter==='pass'&&r.accepted||filter==='fail'&&!r.accepted||filter==='eyes'&&r.audit.savedPortal===9);
+ $('runs').replaceChildren();$('count').textContent=rows.length+' 次实验';
+ for(let r of rows){
+  let b=make('button',''),head=make('div','','flex'),time=r.id.split('-')[1];
+  b.dataset.run=r.id;
+  let label=r.accepted?(r.result.success?'通过':'安全停止'):'未通过';
+  head.append(make('b',titles[r.case]||r.case),make('span',label,'status '+(r.accepted?'pass':'fail')));
+  b.append(head,make('small',(r.series==='final'?'固定构建':'开发')+' · '+time.match(/../g).join(':')+' · '+duration(r.result.durationMs)));
+  b.onclick=()=>{show(r);location.hash=r.id};$('runs').append(b)
+ }
+ let target=rows.find(r=>r.id===location.hash.slice(1))||rows.find(r=>r.series==='final'&&r.case==='low'&&r.accepted)||rows.find(r=>r.case==='west'&&r.accepted)||rows[0];
+ show(target)
+}
+$('filter').onchange=list;list();
+window.addEventListener('hashchange',()=>{let r=runs.find(r=>r.id===location.hash.slice(1));if(r&&selected!==r.id)show(r)});
+</script></body></html>

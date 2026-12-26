@@ -1,0 +1,11 @@
+{
+  "version": "1.16.1",
+  "status": "vanilla_reference_only",
+  "source": "https://github.com/misode/mcmeta/blob/1.16.1-data/data/minecraft/loot_tables/gameplay/piglin_bartering.json",
+  "asset": "data/minecraft/loot_tables/gameplay/piglin_bartering.json",
+  "item": "minecraft:ender_pearl",
+  "weight": 20,
+  "total_weight": 423,
+  "min_count": 4,
+  "max_count": 8
+}

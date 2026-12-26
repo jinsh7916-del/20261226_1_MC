@@ -1,0 +1,63 @@
+{
+  "length": 33,
+  "commands": [
+    {
+      "t": 0,
+      "look": [
+        180.0,
+        20.0
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 1,
+      "ops": [
+        [
+          "hold",
+          "key.jump",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 13,
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 21,
+      "look": [
+        180.0,
+        13.0
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 25,
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          false
+        ]
+      ]
+    }
+  ]
+}

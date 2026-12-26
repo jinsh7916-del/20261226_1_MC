@@ -1,0 +1,321 @@
+{
+  "batch": "20261224-102556-136896-locked1",
+  "tape": "main",
+  "formal": true,
+  "freezeSHA256": "c76c038236a76374325a97414b199279cda556c12154544e305c780e3bf49764",
+  "summarySHA256": "9d4648d77b2940e3c68f64036059ec36f8824175914f3ccb317c0eaa91853488",
+  "checks": {
+    "sourceGuards": true,
+    "closed": true,
+    "freeze": true,
+    "originals": true,
+    "submitted": true,
+    "tape": true,
+    "settings": true,
+    "scripts": true,
+    "order": true,
+    "uniqueRuns": true,
+    "uniqueJVMs": true
+  },
+  "staticSourceChecks": {
+    "defaultReplay": true,
+    "optIn": true,
+    "defaultOff": true,
+    "restoreOnly": true,
+    "takeover": true,
+    "random": true
+  },
+  "videoMethod": "Original verify_run decode counts, MP4 SHA-256 and frames.csv checked offline",
+  "evidencePassed": true,
+  "routeWins": 1,
+  "trials": [
+    {
+      "run": "20261224-102556-770293-fixed-locked1-main-C-1",
+      "group": "C",
+      "pid": 35176,
+      "ticks": 4450,
+      "routePassed": false,
+      "reason": "error_java.lang.IllegalStateException: tas_wrong_screen",
+      "checks": {
+        "row": true,
+        "paths": true,
+        "hashes": true,
+        "instance": true,
+        "mode": true,
+        "t0": true,
+        "verification": true,
+        "onePlay": true,
+        "journal": true,
+        "C37": true,
+        "server": true,
+        "savedWorld": true,
+        "video": true
+      },
+      "fileCount": 18,
+      "t0": [
+        34,
+        70
+      ],
+      "rejectedPreStates": 1,
+      "supplyAt": null,
+      "verifiedFrames": 4451,
+      "evidencePassed": true
+    },
+    {
+      "run": "20261224-102720-624023-fixed-locked1-main-C-2",
+      "group": "C",
+      "pid": 30464,
+      "ticks": 4450,
+      "routePassed": false,
+      "reason": "error_java.lang.IllegalStateException: tas_wrong_screen",
+      "checks": {
+        "row": true,
+        "paths": true,
+        "hashes": true,
+        "instance": true,
+        "mode": true,
+        "t0": true,
+        "verification": true,
+        "onePlay": true,
+        "journal": true,
+        "C37": true,
+        "server": true,
+        "savedWorld": true,
+        "video": true
+      },
+      "fileCount": 18,
+      "t0": [
+        34,
+        70
+      ],
+      "rejectedPreStates": 1,
+      "supplyAt": null,
+      "verifiedFrames": 4451,
+      "evidencePassed": true
+    },
+    {
+      "run": "20261224-102844-865343-fixed-locked1-main-C-3",
+      "group": "C",
+      "pid": 26864,
+      "ticks": 4450,
+      "routePassed": false,
+      "reason": "error_java.lang.IllegalStateException: tas_wrong_screen",
+      "checks": {
+        "row": true,
+        "paths": true,
+        "hashes": true,
+        "instance": true,
+        "mode": true,
+        "t0": true,
+        "verification": true,
+        "onePlay": true,
+        "journal": true,
+        "C37": true,
+        "server": true,
+        "savedWorld": true,
+        "video": true
+      },
+      "fileCount": 18,
+      "t0": [
+        34,
+        70
+      ],
+      "rejectedPreStates": 1,
+      "supplyAt": null,
+      "verifiedFrames": 4451,
+      "evidencePassed": true
+    },
+    {
+      "run": "20261224-103006-169239-fixed-locked1-main-C-4",
+      "group": "C",
+      "pid": 27220,
+      "ticks": 4450,
+      "routePassed": false,
+      "reason": "error_java.lang.IllegalStateException: tas_wrong_screen",
+      "checks": {
+        "row": true,
+        "paths": true,
+        "hashes": true,
+        "instance": true,
+        "mode": true,
+        "t0": true,
+        "verification": true,
+        "onePlay": true,
+        "journal": true,
+        "C37": true,
+        "server": true,
+        "savedWorld": true,
+        "video": true
+      },
+      "fileCount": 18,
+      "t0": [
+        34,
+        70
+      ],
+      "rejectedPreStates": 1,
+      "supplyAt": null,
+      "verifiedFrames": 4451,
+      "evidencePassed": true
+    },
+    {
+      "run": "20261224-103125-619055-fixed-locked1-main-C-5",
+      "group": "C",
+      "pid": 15508,
+      "ticks": 4450,
+      "routePassed": false,
+      "reason": "error_java.lang.IllegalStateException: tas_wrong_screen",
+      "checks": {
+        "row": true,
+        "paths": true,
+        "hashes": true,
+        "instance": true,
+        "mode": true,
+        "t0": true,
+        "verification": true,
+        "onePlay": true,
+        "journal": true,
+        "C37": true,
+        "server": true,
+        "savedWorld": true,
+        "video": true
+      },
+      "fileCount": 18,
+      "t0": [
+        34,
+        70
+      ],
+      "rejectedPreStates": 1,
+      "supplyAt": null,
+      "verifiedFrames": 4451,
+      "evidencePassed": true
+    },
+    {
+      "run": "20261224-103247-156800-fixed-locked1-main-A-1",
+      "group": "A",
+      "pid": 9896,
+      "ticks": 10884,
+      "routePassed": true,
+      "reason": "stop",
+      "checks": {
+        "row": true,
+        "paths": true,
+        "hashes": true,
+        "instance": true,
+        "mode": true,
+        "t0": true,
+        "verification": true,
+        "onePlay": true,
+        "journal": true,
+        "C37": true,
+        "server": true,
+        "savedWorld": true,
+        "video": true
+      },
+      "fileCount": 19,
+      "t0": [
+        29,
+        65
+      ],
+      "rejectedPreStates": 0,
+      "supplyAt": 10149,
+      "verifiedFrames": 10885,
+      "evidencePassed": true
+    },
+    {
+      "run": "20261224-103509-232885-fixed-locked1-main-A-2",
+      "group": "A",
+      "pid": 30752,
+      "ticks": 10321,
+      "routePassed": false,
+      "reason": "error_java.io.IOException: singleplayer_survival_guard",
+      "checks": {
+        "row": true,
+        "paths": true,
+        "hashes": true,
+        "instance": true,
+        "mode": true,
+        "t0": true,
+        "verification": true,
+        "onePlay": true,
+        "journal": true,
+        "C37": true,
+        "server": true,
+        "savedWorld": true,
+        "video": true
+      },
+      "fileCount": 19,
+      "t0": [
+        29,
+        65
+      ],
+      "rejectedPreStates": 0,
+      "supplyAt": 10149,
+      "verifiedFrames": 10322,
+      "evidencePassed": true
+    },
+    {
+      "run": "20261224-103725-859538-fixed-locked1-main-B-1",
+      "group": "B",
+      "pid": 25496,
+      "ticks": 1644,
+      "routePassed": false,
+      "reason": "error_java.lang.IllegalStateException: tas_wrong_screen",
+      "checks": {
+        "row": true,
+        "paths": true,
+        "hashes": true,
+        "instance": true,
+        "mode": true,
+        "t0": true,
+        "verification": true,
+        "onePlay": true,
+        "journal": true,
+        "C37": true,
+        "server": true,
+        "savedWorld": true,
+        "video": true
+      },
+      "fileCount": 18,
+      "t0": [
+        34,
+        70
+      ],
+      "rejectedPreStates": 1,
+      "supplyAt": null,
+      "verifiedFrames": 1645,
+      "evidencePassed": true
+    },
+    {
+      "run": "20261224-103806-034215-fixed-locked1-main-B-2",
+      "group": "B",
+      "pid": 15000,
+      "ticks": 5725,
+      "routePassed": false,
+      "reason": "error_java.lang.IllegalStateException: tas_wrong_screen",
+      "checks": {
+        "row": true,
+        "paths": true,
+        "hashes": true,
+        "instance": true,
+        "mode": true,
+        "t0": true,
+        "verification": true,
+        "onePlay": true,
+        "journal": true,
+        "C37": true,
+        "server": true,
+        "savedWorld": true,
+        "video": true
+      },
+      "fileCount": 18,
+      "t0": [
+        34,
+        70
+      ],
+      "rejectedPreStates": 1,
+      "supplyAt": null,
+      "verifiedFrames": 5726,
+      "evidencePassed": true
+    }
+  ]
+}

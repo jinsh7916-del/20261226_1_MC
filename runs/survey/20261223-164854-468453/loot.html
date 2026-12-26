@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Survey · 副本开箱清单</title>
+<style>
+*{box-sizing:border-box}
+body{margin:auto;max-width:1160px;padding:32px 22px 80px;background:#f4f6f3;color:#1b3033;font:16px/1.65 "Segoe UI","Microsoft YaHei",sans-serif}
+nav,.bar,.stats{display:flex;align-items:center;flex-wrap:wrap;gap:12px 20px}
+nav{justify-content:space-between;font-weight:600;font-size:14px}
+h1{margin:28px 0 8px;font-size:clamp(26px,4vw,36px);line-height:1.3}
+a{color:#036353;text-underline-offset:4px}
+p,small{color:#445f61}p{max-width:950px;margin:10px 0}
+.stats{margin:22px 0;padding:16px 22px;background:#0a5247;border-radius:12px;color:#e7faf4;gap:12px 30px}
+.stats strong{color:white;font-size:25px;margin-right:6px;font-variant-numeric:tabular-nums}
+.bar{padding-bottom:16px;gap:10px}
+input,select,button{font:inherit;color:#173e39;background:white;border:1px solid #a3b8b3;border-radius:6px;padding:8px 12px;max-width:100%}
+input{flex:1;min-width:220px}button{cursor:pointer}
+table{width:100%;text-align:left;border-collapse:collapse;background:white}
+th{padding:14px 12px;color:#496362;font-size:14px;position:sticky;top:0;background:#ddebe6}
+td{border-bottom:1px solid #dde5e3;padding:15px 12px;vertical-align:top}
+tr{scroll-margin-top:70px}tr:hover,tr:target{background:#fbf8eb}
+td:first-child{min-width:121px;font-weight:600}
+td:nth-child(2){min-width:119px}
+td:nth-child(3){min-width:163px}
+code{font:15px/1.6 Consolas,monospace}
+small{display:block;font-weight:400;font-size:13px}
+td span{display:inline-block;font-size:14px;margin:0 4px 5px 0;background:#edf4f1;color:#1d4b44;padding:2px 7px;border-radius:4px}
+#status{font-size:14px;font-weight:600;color:#085a4c}
+@media(max-width:760px){body{padding:18px 12px}thead{display:none}td{display:block;border:none;padding:3px 10px}td:first-child{padding-top:13px}
+tr{display:block;border-bottom:2px solid #dbe6e1;padding:6px}td small{display:inline-block;margin-left:10px}td:last-child{padding-bottom:14px}}
+[hidden]{display:none!important}
+</style></head><body>
+<nav><a href="survey.html">← 回到勘测地图</a><a href="loot.json">逐格物品与原始附魔数据</a></nav>
+<h1>副本开箱清单</h1>
+<p>Java 1.16.1　·　种子 1764513580　·　点击编号查看开箱截图，坐标按 X、Y、Z 排列。</p>
+<div class="stats"><div><strong>43</strong>次有效开箱</div><div><strong>36</strong>单箱</div><div><strong>1</strong>双箱</div><div><strong>6</strong>运输矿车</div></div>
+<p>原档 Survey 保留未结算的战利品表。以下物资来自关闭后复制的测试世界，按游戏内实际开箱并保存后的物品栏统计。双箱 C37 合并左右两格。矿车为实体补查，未加入地图的方块数。</p>
+<p>副本 A 对应 C01–C20，副本 B 对应 C21–C37，副本 C 对应 M01–M06。原档尚未领取这些物资。<a href="evidence/portal_lit.png">查看副本 B 修门点火实拍</a></p>
+<div class="bar"><input type="search" aria-label="搜索物品或坐标" id="q" placeholder="搜索物品、附魔、英文 ID 或坐标"><select id="group" aria-label="筛选战利品来源"><option value="">全部来源</option></select><button id="reset">清除筛选</button><output aria-live="polite" id="status"></output></div>
+<table><thead><tr><th>编号与截图</th><th>来源</th><th>原档坐标</th><th>副本实测物品</th></tr></thead><tbody>
+<tr id="c01" data-group="平原村屋" data-ids="minecraft:potato minecraft:apple minecraft:emerald minecraft:oak_sapling minecraft:bread">
+    <td><a href="evidence/chests/c01.png" target="_blank" rel="noopener">C01 ↗</a><small>lab-A · 单箱</small></td>
+    <td>平原村屋<small>主世界</small></td><td><code>227 65 -247</code></td>
+    <td><span title="minecraft:potato">马铃薯 <b>×16</b></span><span title="minecraft:apple">苹果 <b>×4</b></span><span title="minecraft:emerald">绿宝石 <b>×4</b></span><span title="minecraft:oak_sapling">橡树树苗 <b>×3</b></span><span title="minecraft:bread">面包 <b>×1</b></span><small></small></td></tr>
+<tr id="c02" data-group="平原村屋" data-ids="minecraft:apple minecraft:bread minecraft:oak_sapling minecraft:potato">
+    <td><a href="evidence/chests/c02.png" target="_blank" rel="noopener">C02 ↗</a><small>lab-A · 单箱</small></td>
+    <td>平原村屋<small>主世界</small></td><td><code>244 71 -222</code></td>
+    <td><span title="minecraft:apple">苹果 <b>×8</b></span><span title="minecraft:bread">面包 <b>×7</b></span><span title="minecraft:oak_sapling">橡树树苗 <b>×4</b></span><span title="minecraft:potato">马铃薯 <b>×3</b></span><small></small></td></tr>
+<tr id="c03" data-group="平原村屋" data-ids="minecraft:potato minecraft:bread minecraft:apple">
+    <td><a href="evidence/chests/c03.png" target="_blank" rel="noopener">C03 ↗</a><small>lab-A · 单箱</small></td>
+    <td>平原村屋<small>主世界</small></td><td><code>328 74 -223</code></td>
+    <td><span title="minecraft:potato">马铃薯 <b>×11</b></span><span title="minecraft:bread">面包 <b>×6</b></span><span title="minecraft:apple">苹果 <b>×1</b></span><small></small></td></tr>
+<tr id="c04" data-group="废弃传送门" data-ids="minecraft:gold_nugget minecraft:iron_nugget minecraft:flint minecraft:obsidian minecraft:fire_charge">
+    <td><a href="evidence/chests/c04.png" target="_blank" rel="noopener">C04 ↗</a><small>lab-A · 单箱</small></td>
+    <td>废弃传送门<small>主世界</small></td><td><code>165 51 -321</code></td>
+    <td><span title="minecraft:gold_nugget">金粒 <b>×14</b></span><span title="minecraft:iron_nugget">铁粒 <b>×11</b></span><span title="minecraft:flint">燧石 <b>×4</b></span><span title="minecraft:obsidian">黑曜石 <b>×2</b></span><span title="minecraft:fire_charge">火焰弹 <b>×1</b></span><small></small></td></tr>
+<tr id="c05" data-group="地牢" data-ids="minecraft:string minecraft:wheat minecraft:rotten_flesh minecraft:music_disc_13 minecraft:iron_horse_armor minecraft:redstone minecraft:bucket">
+    <td><a href="evidence/chests/c05.png" target="_blank" rel="noopener">C05 ↗</a><small>lab-A · 单箱</small></td>
+    <td>地牢<small>主世界</small></td><td><code>146 28 -186</code></td>
+    <td><span title="minecraft:string">线 <b>×13</b></span><span title="minecraft:wheat">小麦 <b>×3</b></span><span title="minecraft:rotten_flesh">腐肉 <b>×3</b></span><span title="minecraft:music_disc_13">音乐唱片 · 13 <b>×2</b></span><span title="minecraft:iron_horse_armor">铁马铠 <b>×1</b></span><span title="minecraft:redstone">红石粉 <b>×1</b></span><span title="minecraft:bucket">桶 <b>×1</b></span><small></small></td></tr>
+<tr id="c06" data-group="地牢" data-ids="minecraft:bone minecraft:gunpowder minecraft:pumpkin_seeds minecraft:saddle minecraft:music_disc_cat">
+    <td><a href="evidence/chests/c06.png" target="_blank" rel="noopener">C06 ↗</a><small>lab-A · 单箱</small></td>
+    <td>地牢<small>主世界</small></td><td><code>148 28 -182</code></td>
+    <td><span title="minecraft:bone">骨头 <b>×8</b></span><span title="minecraft:gunpowder">火药 <b>×5</b></span><span title="minecraft:pumpkin_seeds">南瓜种子 <b>×2</b></span><span title="minecraft:saddle">鞍 <b>×1</b></span><span title="minecraft:music_disc_cat">音乐唱片 · cat <b>×1</b></span><small></small></td></tr>
+<tr id="c07" data-group="地牢" data-ids="minecraft:gunpowder minecraft:string minecraft:redstone minecraft:wheat minecraft:music_disc_cat minecraft:bread minecraft:music_disc_13">
+    <td><a href="evidence/chests/c07.png" target="_blank" rel="noopener">C07 ↗</a><small>lab-A · 单箱</small></td>
+    <td>地牢<small>主世界</small></td><td><code>227 17 -187</code></td>
+    <td><span title="minecraft:gunpowder">火药 <b>×9</b></span><span title="minecraft:string">线 <b>×7</b></span><span title="minecraft:redstone">红石粉 <b>×3</b></span><span title="minecraft:wheat">小麦 <b>×2</b></span><span title="minecraft:music_disc_cat">音乐唱片 · cat <b>×1</b></span><span title="minecraft:bread">面包 <b>×1</b></span><span title="minecraft:music_disc_13">音乐唱片 · 13 <b>×1</b></span><small></small></td></tr>
+<tr id="c08" data-group="地牢" data-ids="minecraft:bone minecraft:coal minecraft:redstone minecraft:bread minecraft:rotten_flesh minecraft:iron_horse_armor minecraft:string">
+    <td><a href="evidence/chests/c08.png" target="_blank" rel="noopener">C08 ↗</a><small>lab-A · 单箱</small></td>
+    <td>地牢<small>主世界</small></td><td><code>224 17 -184</code></td>
+    <td><span title="minecraft:bone">骨头 <b>×8</b></span><span title="minecraft:coal">煤炭 <b>×4</b></span><span title="minecraft:redstone">红石粉 <b>×2</b></span><span title="minecraft:bread">面包 <b>×1</b></span><span title="minecraft:rotten_flesh">腐肉 <b>×1</b></span><span title="minecraft:iron_horse_armor">铁马铠 <b>×1</b></span><span title="minecraft:string">线 <b>×1</b></span><small></small></td></tr>
+<tr id="c09" data-group="地牢" data-ids="minecraft:string minecraft:melon_seeds minecraft:rotten_flesh minecraft:enchanted_book minecraft:bone">
+    <td><a href="evidence/chests/c09.png" target="_blank" rel="noopener">C09 ↗</a><small>lab-A · 单箱</small></td>
+    <td>地牢<small>主世界</small></td><td><code>268 35 -169</code></td>
+    <td><span title="minecraft:string">线 <b>×8</b></span><span title="minecraft:melon_seeds">西瓜种子 <b>×6</b></span><span title="minecraft:rotten_flesh">腐肉 <b>×4</b></span><span title="minecraft:enchanted_book">附魔书 <b>×1</b></span><span title="minecraft:bone">骨头 <b>×1</b></span><small>附魔书（冲击 1）</small></td></tr>
+<tr id="c10" data-group="地牢" data-ids="minecraft:string minecraft:rotten_flesh minecraft:wheat minecraft:gold_ingot minecraft:bone minecraft:coal minecraft:iron_ingot minecraft:iron_horse_armor minecraft:golden_apple">
+    <td><a href="evidence/chests/c10.png" target="_blank" rel="noopener">C10 ↗</a><small>lab-A · 单箱</small></td>
+    <td>地牢<small>主世界</small></td><td><code>-1220 49 608</code></td>
+    <td><span title="minecraft:string">线 <b>×8</b></span><span title="minecraft:rotten_flesh">腐肉 <b>×5</b></span><span title="minecraft:wheat">小麦 <b>×4</b></span><span title="minecraft:gold_ingot">金锭 <b>×4</b></span><span title="minecraft:bone">骨头 <b>×4</b></span><span title="minecraft:coal">煤炭 <b>×4</b></span><span title="minecraft:iron_ingot">铁锭 <b>×3</b></span><span title="minecraft:iron_horse_armor">铁马铠 <b>×1</b></span><span title="minecraft:golden_apple">金苹果 <b>×1</b></span><small></small></td></tr>
+<tr id="c11" data-group="地牢" data-ids="minecraft:string minecraft:music_disc_13 minecraft:bread minecraft:diamond_horse_armor">
+    <td><a href="evidence/chests/c11.png" target="_blank" rel="noopener">C11 ↗</a><small>lab-A · 单箱</small></td>
+    <td>地牢<small>主世界</small></td><td><code>-1356 60 659</code></td>
+    <td><span title="minecraft:string">线 <b>×16</b></span><span title="minecraft:music_disc_13">音乐唱片 · 13 <b>×2</b></span><span title="minecraft:bread">面包 <b>×1</b></span><span title="minecraft:diamond_horse_armor">钻石马铠 <b>×1</b></span><small></small></td></tr>
+<tr id="c12" data-group="地牢" data-ids="minecraft:rotten_flesh minecraft:coal minecraft:iron_ingot minecraft:bone minecraft:pumpkin_seeds minecraft:gunpowder minecraft:enchanted_book minecraft:golden_horse_armor">
+    <td><a href="evidence/chests/c12.png" target="_blank" rel="noopener">C12 ↗</a><small>lab-A · 单箱</small></td>
+    <td>地牢<small>主世界</small></td><td><code>-1265 17 761</code></td>
+    <td><span title="minecraft:rotten_flesh">腐肉 <b>×5</b></span><span title="minecraft:coal">煤炭 <b>×4</b></span><span title="minecraft:iron_ingot">铁锭 <b>×4</b></span><span title="minecraft:bone">骨头 <b>×4</b></span><span title="minecraft:pumpkin_seeds">南瓜种子 <b>×3</b></span><span title="minecraft:gunpowder">火药 <b>×3</b></span><span title="minecraft:enchanted_book">附魔书 <b>×1</b></span><span title="minecraft:golden_horse_armor">金马铠 <b>×1</b></span><small>附魔书（忠诚 3）</small></td></tr>
+<tr id="c13" data-group="地牢" data-ids="minecraft:bone minecraft:string minecraft:beetroot_seeds minecraft:music_disc_13 minecraft:bread minecraft:wheat minecraft:golden_horse_armor">
+    <td><a href="evidence/chests/c13.png" target="_blank" rel="noopener">C13 ↗</a><small>lab-A · 单箱</small></td>
+    <td>地牢<small>主世界</small></td><td><code>-1262 17 761</code></td>
+    <td><span title="minecraft:bone">骨头 <b>×6</b></span><span title="minecraft:string">线 <b>×4</b></span><span title="minecraft:beetroot_seeds">甜菜种子 <b>×3</b></span><span title="minecraft:music_disc_13">音乐唱片 · 13 <b>×1</b></span><span title="minecraft:bread">面包 <b>×1</b></span><span title="minecraft:wheat">小麦 <b>×1</b></span><span title="minecraft:golden_horse_armor">金马铠 <b>×1</b></span><small></small></td></tr>
+<tr id="c14" data-group="地牢" data-ids="minecraft:gunpowder minecraft:rotten_flesh minecraft:redstone minecraft:pumpkin_seeds minecraft:gold_ingot minecraft:iron_ingot minecraft:name_tag minecraft:golden_apple">
+    <td><a href="evidence/chests/c14.png" target="_blank" rel="noopener">C14 ↗</a><small>lab-A · 单箱</small></td>
+    <td>地牢<small>主世界</small></td><td><code>-1369 27 794</code></td>
+    <td><span title="minecraft:gunpowder">火药 <b>×7</b></span><span title="minecraft:rotten_flesh">腐肉 <b>×5</b></span><span title="minecraft:redstone">红石粉 <b>×4</b></span><span title="minecraft:pumpkin_seeds">南瓜种子 <b>×3</b></span><span title="minecraft:gold_ingot">金锭 <b>×3</b></span><span title="minecraft:iron_ingot">铁锭 <b>×3</b></span><span title="minecraft:name_tag">命名牌 <b>×1</b></span><span title="minecraft:golden_apple">金苹果 <b>×1</b></span><small></small></td></tr>
+<tr id="c15" data-group="地牢" data-ids="minecraft:gunpowder minecraft:string minecraft:music_disc_cat minecraft:iron_ingot minecraft:golden_horse_armor">
+    <td><a href="evidence/chests/c15.png" target="_blank" rel="noopener">C15 ↗</a><small>lab-A · 单箱</small></td>
+    <td>地牢<small>主世界</small></td><td><code>-1369 27 795</code></td>
+    <td><span title="minecraft:gunpowder">火药 <b>×9</b></span><span title="minecraft:string">线 <b>×3</b></span><span title="minecraft:music_disc_cat">音乐唱片 · cat <b>×2</b></span><span title="minecraft:iron_ingot">铁锭 <b>×1</b></span><span title="minecraft:golden_horse_armor">金马铠 <b>×1</b></span><small></small></td></tr>
+<tr id="c16" data-group="要塞走廊" data-ids="minecraft:iron_ingot minecraft:iron_chestplate">
+    <td><a href="evidence/chests/c16.png" target="_blank" rel="noopener">C16 ↗</a><small>lab-A · 单箱</small></td>
+    <td>要塞走廊<small>主世界</small></td><td><code>-1291 38 674</code></td>
+    <td><span title="minecraft:iron_ingot">铁锭 <b>×4</b></span><span title="minecraft:iron_chestplate">铁胸甲 <b>×1</b></span><small></small></td></tr>
+<tr id="c17" data-group="要塞走廊" data-ids="minecraft:apple minecraft:ender_pearl minecraft:golden_apple">
+    <td><a href="evidence/chests/c17.png" target="_blank" rel="noopener">C17 ↗</a><small>lab-A · 单箱</small></td>
+    <td>要塞走廊<small>主世界</small></td><td><code>-1308 38 702</code></td>
+    <td><span title="minecraft:apple">苹果 <b>×3</b></span><span title="minecraft:ender_pearl">末影珍珠 <b>×1</b></span><span title="minecraft:golden_apple">金苹果 <b>×1</b></span><small></small></td></tr>
+<tr id="c18" data-group="要塞走廊" data-ids="minecraft:apple minecraft:iron_horse_armor">
+    <td><a href="evidence/chests/c18.png" target="_blank" rel="noopener">C18 ↗</a><small>lab-A · 单箱</small></td>
+    <td>要塞走廊<small>主世界</small></td><td><code>-1357 38 714</code></td>
+    <td><span title="minecraft:apple">苹果 <b>×6</b></span><span title="minecraft:iron_horse_armor">铁马铠 <b>×1</b></span><small></small></td></tr>
+<tr id="c19" data-group="要塞走廊" data-ids="minecraft:golden_apple minecraft:apple">
+    <td><a href="evidence/chests/c19.png" target="_blank" rel="noopener">C19 ↗</a><small>lab-A · 单箱</small></td>
+    <td>要塞走廊<small>主世界</small></td><td><code>-1332 38 707</code></td>
+    <td><span title="minecraft:golden_apple">金苹果 <b>×2</b></span><span title="minecraft:apple">苹果 <b>×2</b></span><small></small></td></tr>
+<tr id="c20" data-group="要塞图书馆" data-ids="minecraft:paper minecraft:book minecraft:enchanted_book">
+    <td><a href="evidence/chests/c20.png" target="_blank" rel="noopener">C20 ↗</a><small>lab-A · 单箱</small></td>
+    <td>要塞图书馆<small>主世界</small></td><td><code>-1299 44 719</code></td>
+    <td><span title="minecraft:paper">纸 <b>×25</b></span><span title="minecraft:book">书 <b>×5</b></span><span title="minecraft:enchanted_book">附魔书 <b>×2</b></span><small>附魔书（水下呼吸 3） / 附魔书（击退 2）</small></td></tr>
+<tr id="c21" data-group="要塞图书馆" data-ids="minecraft:paper minecraft:book minecraft:enchanted_book">
+    <td><a href="evidence/chests/c21.png" target="_blank" rel="noopener">C21 ↗</a><small>lab-B · 单箱</small></td>
+    <td>要塞图书馆<small>主世界</small></td><td><code>-1281 39 710</code></td>
+    <td><span title="minecraft:paper">纸 <b>×12</b></span><span title="minecraft:book">书 <b>×10</b></span><span title="minecraft:enchanted_book">附魔书 <b>×3</b></span><small>附魔书（火焰保护 3） / 附魔书（力量 4、保护 3、穿透 4、锋利 3） / 附魔书（穿透 3、冲击 1）</small></td></tr>
+<tr id="c22" data-group="要塞图书馆" data-ids="minecraft:paper minecraft:book minecraft:enchanted_book">
+    <td><a href="evidence/chests/c22.png" target="_blank" rel="noopener">C22 ↗</a><small>lab-B · 单箱</small></td>
+    <td>要塞图书馆<small>主世界</small></td><td><code>-1285 44 719</code></td>
+    <td><span title="minecraft:paper">纸 <b>×10</b></span><span title="minecraft:book">书 <b>×6</b></span><span title="minecraft:enchanted_book">附魔书 <b>×1</b></span><small>附魔书（激流 3）</small></td></tr>
+<tr id="c23" data-group="要塞图书馆" data-ids="minecraft:paper minecraft:book">
+    <td><a href="evidence/chests/c23.png" target="_blank" rel="noopener">C23 ↗</a><small>lab-B · 单箱</small></td>
+    <td>要塞图书馆<small>主世界</small></td><td><code>-1308 39 723</code></td>
+    <td><span title="minecraft:paper">纸 <b>×6</b></span><span title="minecraft:book">书 <b>×1</b></span><small></small></td></tr>
+<tr id="c24" data-group="雪屋" data-ids="minecraft:apple minecraft:rotten_flesh minecraft:golden_apple">
+    <td><a href="evidence/chests/c24.png" target="_blank" rel="noopener">C24 ↗</a><small>lab-B · 单箱</small></td>
+    <td>雪屋<small>主世界</small></td><td><code>-1343 37 740</code></td>
+    <td><span title="minecraft:apple">苹果 <b>×5</b></span><span title="minecraft:rotten_flesh">腐肉 <b>×1</b></span><span title="minecraft:golden_apple">金苹果 <b>×1</b></span><small></small></td></tr>
+<tr id="c25" data-group="下界要塞" data-ids="minecraft:iron_horse_armor minecraft:gold_ingot">
+    <td><a href="evidence/chests/c25.png" target="_blank" rel="noopener">C25 ↗</a><small>lab-B · 单箱</small></td>
+    <td>下界要塞<small>下界</small></td><td><code>123 65 113</code></td>
+    <td><span title="minecraft:iron_horse_armor">铁马铠 <b>×1</b></span><span title="minecraft:gold_ingot">金锭 <b>×1</b></span><small></small></td></tr>
+<tr id="c26" data-group="下界要塞" data-ids="minecraft:gold_ingot minecraft:iron_ingot minecraft:golden_chestplate minecraft:diamond">
+    <td><a href="evidence/chests/c26.png" target="_blank" rel="noopener">C26 ↗</a><small>lab-B · 单箱</small></td>
+    <td>下界要塞<small>下界</small></td><td><code>108 58 138</code></td>
+    <td><span title="minecraft:gold_ingot">金锭 <b>×3</b></span><span title="minecraft:iron_ingot">铁锭 <b>×2</b></span><span title="minecraft:golden_chestplate">金胸甲 <b>×1</b></span><span title="minecraft:diamond">钻石 <b>×1</b></span><small></small></td></tr>
+<tr id="c27" data-group="下界要塞" data-ids="minecraft:gold_ingot minecraft:saddle minecraft:golden_horse_armor minecraft:iron_horse_armor">
+    <td><a href="evidence/chests/c27.png" target="_blank" rel="noopener">C27 ↗</a><small>lab-B · 单箱</small></td>
+    <td>下界要塞<small>下界</small></td><td><code>158 73 143</code></td>
+    <td><span title="minecraft:gold_ingot">金锭 <b>×2</b></span><span title="minecraft:saddle">鞍 <b>×1</b></span><span title="minecraft:golden_horse_armor">金马铠 <b>×1</b></span><span title="minecraft:iron_horse_armor">铁马铠 <b>×1</b></span><small></small></td></tr>
+<tr id="c28" data-group="下界要塞" data-ids="minecraft:nether_wart minecraft:golden_chestplate minecraft:flint_and_steel">
+    <td><a href="evidence/chests/c28.png" target="_blank" rel="noopener">C28 ↗</a><small>lab-B · 单箱</small></td>
+    <td>下界要塞<small>下界</small></td><td><code>130 58 148</code></td>
+    <td><span title="minecraft:nether_wart">下界疣 <b>×7</b></span><span title="minecraft:golden_chestplate">金胸甲 <b>×1</b></span><span title="minecraft:flint_and_steel">打火石 <b>×1</b></span><small></small></td></tr>
+<tr id="c29" data-group="下界要塞" data-ids="minecraft:nether_wart minecraft:saddle minecraft:iron_ingot">
+    <td><a href="evidence/chests/c29.png" target="_blank" rel="noopener">C29 ↗</a><small>lab-B · 单箱</small></td>
+    <td>下界要塞<small>下界</small></td><td><code>78 59 168</code></td>
+    <td><span title="minecraft:nether_wart">下界疣 <b>×7</b></span><span title="minecraft:saddle">鞍 <b>×2</b></span><span title="minecraft:iron_ingot">铁锭 <b>×2</b></span><small></small></td></tr>
+<tr id="c30" data-group="堡垒宝藏箱" data-ids="minecraft:iron_nugget minecraft:gilded_blackstone minecraft:gold_block minecraft:crying_obsidian minecraft:diamond_sword">
+    <td><a href="evidence/chests/c30.png" target="_blank" rel="noopener">C30 ↗</a><small>lab-B · 单箱</small></td>
+    <td>堡垒宝藏箱<small>下界</small></td><td><code>-178 36 12</code></td>
+    <td><span title="minecraft:iron_nugget">铁粒 <b>×15</b></span><span title="minecraft:gilded_blackstone">镶金黑石 <b>×5</b></span><span title="minecraft:gold_block">金块 <b>×2</b></span><span title="minecraft:crying_obsidian">哭泣的黑曜石 <b>×2</b></span><span title="minecraft:diamond_sword">钻石剑 <b>×1</b></span><small>钻石剑（击退 2）</small></td></tr>
+<tr id="c31" data-group="堡垒其他箱" data-ids="minecraft:arrow minecraft:iron_nugget minecraft:bone_block minecraft:golden_boots minecraft:music_disc_pigstep">
+    <td><a href="evidence/chests/c31.png" target="_blank" rel="noopener">C31 ↗</a><small>lab-B · 单箱</small></td>
+    <td>堡垒其他箱<small>下界</small></td><td><code>-169 38 0</code></td>
+    <td><span title="minecraft:arrow">箭 <b>×9</b></span><span title="minecraft:iron_nugget">铁粒 <b>×8</b></span><span title="minecraft:bone_block">骨块 <b>×4</b></span><span title="minecraft:golden_boots">金靴子 <b>×2</b></span><span title="minecraft:music_disc_pigstep">音乐唱片 · pigstep <b>×1</b></span><small>金靴子（灵魂疾行 1） / 金靴子（灵魂疾行 1）</small></td></tr>
+<tr id="c32" data-group="堡垒其他箱" data-ids="minecraft:arrow minecraft:chain minecraft:gold_nugget minecraft:crying_obsidian minecraft:gold_block minecraft:gilded_blackstone minecraft:golden_chestplate">
+    <td><a href="evidence/chests/c32.png" target="_blank" rel="noopener">C32 ↗</a><small>lab-B · 单箱</small></td>
+    <td>堡垒其他箱<small>下界</small></td><td><code>-188 38 27</code></td>
+    <td><span title="minecraft:arrow">箭 <b>×14</b></span><span title="minecraft:chain">锁链 <b>×3</b></span><span title="minecraft:gold_nugget">金粒 <b>×2</b></span><span title="minecraft:crying_obsidian">哭泣的黑曜石 <b>×1</b></span><span title="minecraft:gold_block">金块 <b>×1</b></span><span title="minecraft:gilded_blackstone">镶金黑石 <b>×1</b></span><span title="minecraft:golden_chestplate">金胸甲 <b>×1</b></span><small></small></td></tr>
+<tr id="c33" data-group="堡垒其他箱" data-ids="minecraft:gold_nugget minecraft:arrow minecraft:magma_cream minecraft:crying_obsidian minecraft:golden_boots minecraft:golden_leggings">
+    <td><a href="evidence/chests/c33.png" target="_blank" rel="noopener">C33 ↗</a><small>lab-B · 单箱</small></td>
+    <td>堡垒其他箱<small>下界</small></td><td><code>-177 82 55</code></td>
+    <td><span title="minecraft:gold_nugget">金粒 <b>×8</b></span><span title="minecraft:arrow">箭 <b>×5</b></span><span title="minecraft:magma_cream">岩浆膏 <b>×3</b></span><span title="minecraft:crying_obsidian">哭泣的黑曜石 <b>×1</b></span><span title="minecraft:golden_boots">金靴子 <b>×1</b></span><span title="minecraft:golden_leggings">金护腿 <b>×1</b></span><small></small></td></tr>
+<tr id="c34" data-group="堡垒其他箱" data-ids="minecraft:arrow minecraft:chain minecraft:bone_block minecraft:golden_chestplate minecraft:golden_boots">
+    <td><a href="evidence/chests/c34.png" target="_blank" rel="noopener">C34 ↗</a><small>lab-B · 单箱</small></td>
+    <td>堡垒其他箱<small>下界</small></td><td><code>-179 82 57</code></td>
+    <td><span title="minecraft:arrow">箭 <b>×12</b></span><span title="minecraft:chain">锁链 <b>×6</b></span><span title="minecraft:bone_block">骨块 <b>×3</b></span><span title="minecraft:golden_chestplate">金胸甲 <b>×1</b></span><span title="minecraft:golden_boots">金靴子 <b>×1</b></span><small>金靴子（灵魂疾行 2）</small></td></tr>
+<tr id="c35" data-group="堡垒其他箱" data-ids="minecraft:bone_block minecraft:iron_nugget minecraft:crying_obsidian minecraft:iron_ingot minecraft:golden_sword minecraft:netherite_scrap">
+    <td><a href="evidence/chests/c35.png" target="_blank" rel="noopener">C35 ↗</a><small>lab-B · 单箱</small></td>
+    <td>堡垒其他箱<small>下界</small></td><td><code>-189 59 0</code></td>
+    <td><span title="minecraft:bone_block">骨块 <b>×6</b></span><span title="minecraft:iron_nugget">铁粒 <b>×5</b></span><span title="minecraft:crying_obsidian">哭泣的黑曜石 <b>×2</b></span><span title="minecraft:iron_ingot">铁锭 <b>×1</b></span><span title="minecraft:golden_sword">金剑 <b>×1</b></span><span title="minecraft:netherite_scrap">下界合金碎片 <b>×1</b></span><small></small></td></tr>
+<tr id="c36" data-group="堡垒其他箱" data-ids="minecraft:iron_nugget minecraft:obsidian minecraft:string minecraft:golden_sword">
+    <td><a href="evidence/chests/c36.png" target="_blank" rel="noopener">C36 ↗</a><small>lab-B · 单箱</small></td>
+    <td>堡垒其他箱<small>下界</small></td><td><code>-192 59 24</code></td>
+    <td><span title="minecraft:iron_nugget">铁粒 <b>×8</b></span><span title="minecraft:obsidian">黑曜石 <b>×6</b></span><span title="minecraft:string">线 <b>×6</b></span><span title="minecraft:golden_sword">金剑 <b>×1</b></span><small></small></td></tr>
+<tr id="c37" data-group="堡垒其他箱" data-ids="minecraft:arrow minecraft:magma_cream minecraft:crying_obsidian minecraft:obsidian minecraft:string minecraft:spectral_arrow minecraft:bone_block minecraft:iron_nugget minecraft:gold_nugget minecraft:gold_ingot minecraft:gilded_blackstone minecraft:golden_sword">
+    <td><a href="evidence/chests/c37.png" target="_blank" rel="noopener">C37 ↗</a><small>lab-B · 双箱</small></td>
+    <td>堡垒其他箱<small>下界</small></td><td><code>-165 82 59<br>-164 82 59</code></td>
+    <td><span title="minecraft:arrow">箭 <b>×10</b></span><span title="minecraft:magma_cream">岩浆膏 <b>×6</b></span><span title="minecraft:crying_obsidian">哭泣的黑曜石 <b>×5</b></span><span title="minecraft:obsidian">黑曜石 <b>×5</b></span><span title="minecraft:string">线 <b>×5</b></span><span title="minecraft:spectral_arrow">光灵箭 <b>×5</b></span><span title="minecraft:bone_block">骨块 <b>×4</b></span><span title="minecraft:iron_nugget">铁粒 <b>×4</b></span><span title="minecraft:gold_nugget">金粒 <b>×4</b></span><span title="minecraft:gold_ingot">金锭 <b>×2</b></span><span title="minecraft:gilded_blackstone">镶金黑石 <b>×1</b></span><span title="minecraft:golden_sword">金剑 <b>×1</b></span><small></small></td></tr>
+<tr id="m01" data-group="矿井运输矿车" data-ids="minecraft:torch minecraft:coal minecraft:rail minecraft:activator_rail minecraft:pumpkin_seeds minecraft:name_tag">
+    <td><a href="evidence/chests/m01.png" target="_blank" rel="noopener">M01 ↗</a><small>lab-C · 矿车</small></td>
+    <td>矿井运输矿车<small>主世界</small></td><td><code>139.5 29.0625 -179.5</code></td>
+    <td><span title="minecraft:torch">火把 <b>×7</b></span><span title="minecraft:coal">煤炭 <b>×5</b></span><span title="minecraft:rail">铁轨 <b>×4</b></span><span title="minecraft:activator_rail">激活铁轨 <b>×3</b></span><span title="minecraft:pumpkin_seeds">南瓜种子 <b>×3</b></span><span title="minecraft:name_tag">命名牌 <b>×1</b></span><small></small></td></tr>
+<tr id="m02" data-group="矿井运输矿车" data-ids="minecraft:rail minecraft:pumpkin_seeds minecraft:coal minecraft:bread minecraft:powered_rail minecraft:enchanted_book">
+    <td><a href="evidence/chests/m02.png" target="_blank" rel="noopener">M02 ↗</a><small>lab-C · 矿车</small></td>
+    <td>矿井运输矿车<small>主世界</small></td><td><code>136.5 30.0625 -129.5</code></td>
+    <td><span title="minecraft:rail">铁轨 <b>×9</b></span><span title="minecraft:pumpkin_seeds">南瓜种子 <b>×6</b></span><span title="minecraft:coal">煤炭 <b>×4</b></span><span title="minecraft:bread">面包 <b>×3</b></span><span title="minecraft:powered_rail">动力铁轨 <b>×3</b></span><span title="minecraft:enchanted_book">附魔书 <b>×1</b></span><small>附魔书（亡灵杀手 3）</small></td></tr>
+<tr id="m03" data-group="矿井运输矿车" data-ids="minecraft:torch minecraft:rail minecraft:lapis_lazuli minecraft:beetroot_seeds minecraft:powered_rail minecraft:gold_ingot minecraft:bread minecraft:golden_apple">
+    <td><a href="evidence/chests/m03.png" target="_blank" rel="noopener">M03 ↗</a><small>lab-C · 矿车</small></td>
+    <td>矿井运输矿车<small>主世界</small></td><td><code>-1245.5 13.0625 607.5</code></td>
+    <td><span title="minecraft:torch">火把 <b>×11</b></span><span title="minecraft:rail">铁轨 <b>×8</b></span><span title="minecraft:lapis_lazuli">青金石 <b>×5</b></span><span title="minecraft:beetroot_seeds">甜菜种子 <b>×3</b></span><span title="minecraft:powered_rail">动力铁轨 <b>×2</b></span><span title="minecraft:gold_ingot">金锭 <b>×2</b></span><span title="minecraft:bread">面包 <b>×1</b></span><span title="minecraft:golden_apple">金苹果 <b>×1</b></span><small></small></td></tr>
+<tr id="m04" data-group="矿井运输矿车" data-ids="minecraft:torch minecraft:rail minecraft:beetroot_seeds minecraft:gold_ingot minecraft:pumpkin_seeds">
+    <td><a href="evidence/chests/m04.png" target="_blank" rel="noopener">M04 ↗</a><small>lab-C · 矿车</small></td>
+    <td>矿井运输矿车<small>主世界</small></td><td><code>-1314.5 16.0625 758.5</code></td>
+    <td><span title="minecraft:torch">火把 <b>×15</b></span><span title="minecraft:rail">铁轨 <b>×13</b></span><span title="minecraft:beetroot_seeds">甜菜种子 <b>×2</b></span><span title="minecraft:gold_ingot">金锭 <b>×2</b></span><span title="minecraft:pumpkin_seeds">南瓜种子 <b>×2</b></span><small></small></td></tr>
+<tr id="m05" data-group="矿井运输矿车" data-ids="minecraft:torch minecraft:coal minecraft:melon_seeds minecraft:bread minecraft:detector_rail minecraft:powered_rail minecraft:name_tag">
+    <td><a href="evidence/chests/m05.png" target="_blank" rel="noopener">M05 ↗</a><small>lab-C · 矿车</small></td>
+    <td>矿井运输矿车<small>主世界</small></td><td><code>-1273.5 17.0625 781.5</code></td>
+    <td><span title="minecraft:torch">火把 <b>×5</b></span><span title="minecraft:coal">煤炭 <b>×4</b></span><span title="minecraft:melon_seeds">西瓜种子 <b>×4</b></span><span title="minecraft:bread">面包 <b>×3</b></span><span title="minecraft:detector_rail">探测铁轨 <b>×2</b></span><span title="minecraft:powered_rail">动力铁轨 <b>×1</b></span><span title="minecraft:name_tag">命名牌 <b>×1</b></span><small></small></td></tr>
+<tr id="m06" data-group="矿井运输矿车" data-ids="minecraft:rail minecraft:bread minecraft:diamond minecraft:activator_rail minecraft:detector_rail minecraft:iron_ingot minecraft:name_tag">
+    <td><a href="evidence/chests/m06.png" target="_blank" rel="noopener">M06 ↗</a><small>lab-C · 矿车</small></td>
+    <td>矿井运输矿车<small>主世界</small></td><td><code>-1317.5 22.0625 799.5</code></td>
+    <td><span title="minecraft:rail">铁轨 <b>×4</b></span><span title="minecraft:bread">面包 <b>×3</b></span><span title="minecraft:diamond">钻石 <b>×2</b></span><span title="minecraft:activator_rail">激活铁轨 <b>×2</b></span><span title="minecraft:detector_rail">探测铁轨 <b>×2</b></span><span title="minecraft:iron_ingot">铁锭 <b>×2</b></span><span title="minecraft:name_tag">命名牌 <b>×1</b></span><small></small></td></tr>
+</tbody></table>
+<script>
+const rows=[...document.querySelectorAll('tbody tr')], q=document.querySelector('#q'), group=document.querySelector('#group');
+for (const s of new Set(rows.map(r=>r.dataset.group))) group.add(new Option(s,s));
+function update(){
+ const term=q.value.trim().toLowerCase();let count=0;
+ for (const r of rows){
+  r.hidden=!!((group.value&&r.dataset.group!==group.value)||!(r.textContent+' '+r.dataset.ids).toLowerCase().includes(term));
+  if(!r.hidden) count++;
+ }
+ document.querySelector('#status').textContent='显示 '+count+' / '+rows.length;
+}
+q.oninput=group.onchange=update;
+document.querySelector('#reset').onclick=()=>{q.value=group.value='';update()};
+update();
+</script></body></html>

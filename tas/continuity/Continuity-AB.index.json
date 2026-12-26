@@ -1,0 +1,234 @@
+{
+  "cameraExperiments": {
+    "portalRaw": "20261226-164027-640702-line-portal",
+    "portalEarly": "20261226-164104-573054-line-portal",
+    "surfaceRaw": "20261226-164146-505270-line-surface",
+    "surfaceRestored": "20261226-164204-489726-line-surface",
+    "portalCheckpoint": "20261226-164222-729441-line-lab-portal"
+  },
+  "reference": "D:\\1_MC_Spdrun\\tas\\line\\R3-First-Clear.mp4",
+  "referenceSHA256": "af0cb40f3ad442fbd57488c42a1f6d47e2cf9773644297b8da3f5da276b86364",
+  "chapters": [
+    {
+      "title": "末地门框",
+      "checkpoint": "portal",
+      "rate": 1,
+      "parentFrames": [
+        22299,
+        22330
+      ],
+      "experiments": [
+        "portalRaw",
+        "portalEarly"
+      ],
+      "localFrames": [
+        1,
+        9
+      ],
+      "firstOutput": 0,
+      "at": "00:00.00",
+      "stopOutput": 39
+    },
+    {
+      "title": "末地门框",
+      "checkpoint": "portal",
+      "rate": 0.1,
+      "parentFrames": [
+        22328,
+        22330
+      ],
+      "experiments": [
+        "portalRaw",
+        "portalEarly"
+      ],
+      "localFrames": [
+        1,
+        9
+      ],
+      "firstOutput": 39,
+      "at": "00:01.95",
+      "stopOutput": 139
+    },
+    {
+      "title": "草坡与树林",
+      "checkpoint": "surface",
+      "rate": 1,
+      "parentFrames": [
+        3837,
+        3868
+      ],
+      "experiments": [
+        "surfaceRaw",
+        "surfaceRestored"
+      ],
+      "localFrames": [
+        1,
+        60
+      ],
+      "firstOutput": 139,
+      "at": "00:06.95",
+      "stopOutput": 229
+    },
+    {
+      "title": "草坡与树林",
+      "checkpoint": "surface",
+      "rate": 0.1,
+      "parentFrames": [
+        3866,
+        3868
+      ],
+      "experiments": [
+        "surfaceRaw",
+        "surfaceRestored"
+      ],
+      "localFrames": [
+        1,
+        9
+      ],
+      "firstOutput": 229,
+      "at": "00:11.45",
+      "stopOutput": 329
+    },
+    {
+      "title": "主世界上坡",
+      "rate": 1,
+      "oldFrames": [
+        5188,
+        5268
+      ],
+      "newFrames": [
+        5181,
+        5261
+      ],
+      "oldFeet": [
+        210.30000001192093,
+        65.0,
+        -257.0502987882867
+      ],
+      "newFeet": [
+        209.61714563554756,
+        64.7531999805212,
+        -252.6531219345322
+      ],
+      "firstOutput": 329,
+      "at": "00:16.45",
+      "stopOutput": 409
+    },
+    {
+      "title": "沿岸转弯",
+      "rate": 1,
+      "oldFrames": [
+        5462,
+        5542
+      ],
+      "newFrames": [
+        5428,
+        5508
+      ],
+      "oldFeet": [
+        170.30000001192093,
+        63.0,
+        -318.16831179473314
+      ],
+      "newFeet": [
+        171.06687579698342,
+        63.1212968405392,
+        -319.0694844781103
+      ],
+      "firstOutput": 409,
+      "at": "00:20.45",
+      "stopOutput": 489
+    },
+    {
+      "title": "下界通道",
+      "rate": 1,
+      "oldFrames": [
+        9594,
+        9674
+      ],
+      "newFrames": [
+        9476,
+        9556
+      ],
+      "oldFeet": [
+        47.15716953823443,
+        53.0,
+        70.30000001192093
+      ],
+      "newFeet": [
+        45.55858085665663,
+        50.0,
+        74.53645264493986
+      ],
+      "firstOutput": 489,
+      "at": "00:24.45",
+      "stopOutput": 569
+    },
+    {
+      "title": "下界低顶",
+      "rate": 1,
+      "oldFrames": [
+        13878,
+        13998
+      ],
+      "newFrames": [
+        13062,
+        13182
+      ],
+      "oldFeet": [
+        38.30000001192093,
+        50.0,
+        71.54930578546369
+      ],
+      "newFeet": [
+        38.57231549348921,
+        50.0,
+        71.5580342711807
+      ],
+      "firstOutput": 569,
+      "at": "00:28.45",
+      "stopOutput": 689
+    },
+    {
+      "title": "要塞回程",
+      "rate": 1,
+      "oldFrames": [
+        24185,
+        24265
+      ],
+      "newFrames": [
+        18485,
+        18565
+      ],
+      "oldFeet": [
+        -1323.699999988079,
+        37.0,
+        731.4598458854744
+      ],
+      "newFeet": [
+        -1323.6986601129274,
+        37.0,
+        731.5373435140931
+      ],
+      "firstOutput": 689,
+      "at": "00:34.45",
+      "stopOutput": 769
+    }
+  ],
+  "notes": [
+    "Intervals are half open. Both 800x450 pictures retain the full original frame.",
+    "Camera chapters use the same parent and restore from local frame 1. Slow chapters repeat each frame 10 times.",
+    "Motion chapters run at native 20 fps. Counts reset at the start of each window."
+  ],
+  "node": "v2-final",
+  "revision": "tas\\continuity\\R3-Continuity.mp4",
+  "revisionSHA256": "ad986e239ef74e2544a59dedf0cd147ea6b1ae229e48d23880a030a968fb76ad",
+  "frames": 769,
+  "fps": 20,
+  "seconds": 38.45,
+  "size": [
+    1728,
+    972
+  ],
+  "sha256": "91651910569091239f6729282c3db5d52928b321252824d71dddc88c0063ecd0"
+}

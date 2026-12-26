@@ -1,0 +1,110 @@
+{
+  "states": {
+    "full": 718
+  },
+  "full_by_dimension": {
+    "0": 428,
+    "-1": 290
+  },
+  "resources": {
+    "other_spawner": 13,
+    "chest": 38,
+    "hay_block": 84,
+    "obsidian": 397,
+    "lava_source": 229,
+    "bed": 15,
+    "gold_block": 28,
+    "crying_obsidian": 4,
+    "blaze_spawner": 2,
+    "frame_empty": 12
+  },
+  "incomplete": [],
+  "targets": 718,
+  "full_percent": 100,
+  "unique_hits": 822,
+  "coverage": {
+    "0": {
+      "expected": 428,
+      "full": 428,
+      "percent": 100
+    },
+    "-1": {
+      "expected": 290,
+      "full": 290,
+      "percent": 100
+    }
+  },
+  "data_version": 2567,
+  "batches": 18,
+  "incomplete_count": 0,
+  "forced_after_exit": {
+    "0": 0,
+    "-1": 0
+  },
+  "zones": {
+    "spawn": {
+      "label": "出生点附近",
+      "cells": 49,
+      "resources": {
+        "other_spawner": 3,
+        "chest": 4,
+        "hay_block": 26,
+        "obsidian": 1,
+        "lava_source": 1
+      }
+    },
+    "village": {
+      "label": "平原村庄",
+      "cells": 121,
+      "resources": {
+        "lava_source": 1,
+        "bed": 14,
+        "chest": 6,
+        "hay_block": 84,
+        "obsidian": 152,
+        "other_spawner": 2
+      }
+    },
+    "portal": {
+      "label": "废弃传送门",
+      "cells": 49,
+      "resources": {
+        "obsidian": 135,
+        "gold_block": 3,
+        "lava_source": 22,
+        "chest": 1,
+        "crying_obsidian": 4
+      }
+    },
+    "fortress": {
+      "label": "下界要塞",
+      "cells": 169,
+      "resources": {
+        "blaze_spawner": 2,
+        "chest": 5
+      }
+    },
+    "bastion": {
+      "label": "猪灵堡垒",
+      "cells": 121,
+      "resources": {
+        "gold_block": 25,
+        "chest": 9,
+        "other_spawner": 1
+      }
+    },
+    "stronghold": {
+      "label": "主世界要塞",
+      "cells": 225,
+      "resources": {
+        "obsidian": 110,
+        "lava_source": 206,
+        "chest": 15,
+        "other_spawner": 8,
+        "frame_empty": 12,
+        "bed": 1
+      }
+    }
+  },
+  "unsettled_chest_blocks": 38
+}

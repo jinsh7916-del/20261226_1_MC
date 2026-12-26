@@ -1,0 +1,3 @@
+{"event":"ready","seed":1764513580,"case":"C04"}
+{"event":"portal","origin":[167.50000,51.00000,-319.50000],"placed":5,"calls":81,"destination":"nether","feet":[20.50000,50.00000,-38.50000],"lowest_min":[20,50,-39],"axis":"z","portal_blocks":6}
+{"event":"pass"}

@@ -1,0 +1,2831 @@
+{
+  "node": "v2-final",
+  "checkpointSHA256": "2e46c8274563e0d7b13f5196c80c6d3ad882c066fbaf87933a530583e3672b88",
+  "checkpointTick": 20562,
+  "creditsTick": 20542,
+  "joins": [
+    {
+      "t": 5843,
+      "time": "04:52.15",
+      "parent": "v2-c04",
+      "run": "20261226-165019-243209-line-v2-c04",
+      "clientDelta": 0.0,
+      "serverDelta": 0.0
+    },
+    {
+      "t": 7253,
+      "time": "06:02.65",
+      "parent": "v2-nether",
+      "run": "20261226-165143-747590-line-v2-nether",
+      "clientDelta": 0.0,
+      "serverDelta": 0.0
+    },
+    {
+      "t": 8529,
+      "time": "07:06.45",
+      "parent": "v2-approach",
+      "run": "20261226-165627-709432-line-v2-approach",
+      "clientDelta": 0.0,
+      "serverDelta": 0.0
+    },
+    {
+      "t": 8663,
+      "time": "07:13.15",
+      "parent": "v2-stairs",
+      "run": "20261226-165832-108678-line-v2-stairs",
+      "clientDelta": 0.0,
+      "serverDelta": 0.0
+    },
+    {
+      "t": 8860,
+      "time": "07:23.00",
+      "parent": "v2-gap",
+      "run": "20261226-165920-785112-line-v2-gap",
+      "clientDelta": 0.0,
+      "serverDelta": 0.0
+    },
+    {
+      "t": 9998,
+      "time": "08:19.90",
+      "parent": "v2-slit",
+      "run": "20261226-170312-899783-line-v2-slit",
+      "clientDelta": 0.0,
+      "serverDelta": 0.0
+    },
+    {
+      "t": 10392,
+      "time": "08:39.60",
+      "parent": "v2-cell",
+      "run": "20261226-170500-338262-line-v2-cell",
+      "clientDelta": 0.0,
+      "serverDelta": 0.0
+    },
+    {
+      "t": 10650,
+      "time": "08:52.50",
+      "parent": "v2-rod1",
+      "run": "20261226-170802-966555-line-v2-rod1",
+      "clientDelta": 0.0,
+      "serverDelta": 0.0
+    },
+    {
+      "t": 10875,
+      "time": "09:03.75",
+      "parent": "v2-boots",
+      "run": "20261226-171014-383266-line-v2-boots",
+      "clientDelta": 0.0,
+      "serverDelta": 0.0
+    },
+    {
+      "t": 11100,
+      "time": "09:15.00",
+      "parent": "v2-roll",
+      "run": "20261226-171101-002632-line-v2-roll",
+      "clientDelta": 0.0,
+      "serverDelta": 0.0
+    },
+    {
+      "t": 11488,
+      "time": "09:34.40",
+      "parent": "v2-next",
+      "run": "20261226-171242-351976-line-v2-next",
+      "clientDelta": 0.0,
+      "serverDelta": 0.0
+    },
+    {
+      "t": 11776,
+      "time": "09:48.80",
+      "parent": "v2-hit3",
+      "run": "20261226-171411-621150-line-v2-hit3",
+      "clientDelta": 0.0,
+      "serverDelta": 0.0
+    },
+    {
+      "t": 11944,
+      "time": "09:57.20",
+      "parent": "v2-rod3",
+      "run": "20261226-171637-307568-line-v2-rod3",
+      "clientDelta": 0.0,
+      "serverDelta": 0.0
+    },
+    {
+      "t": 12160,
+      "time": "10:08.00",
+      "parent": "v2-rod4",
+      "run": "20261226-171750-978384-line-v2-rod4",
+      "clientDelta": 0.0,
+      "serverDelta": 0.0
+    },
+    {
+      "t": 12284,
+      "time": "10:14.20",
+      "parent": "v2-hit5",
+      "run": "20261226-171855-784387-line-v2-hit5",
+      "clientDelta": 0.0,
+      "serverDelta": 0.0
+    },
+    {
+      "t": 12324,
+      "time": "10:16.20",
+      "parent": "v2-rod5",
+      "run": "20261226-171936-116168-line-v2-rod5",
+      "clientDelta": 0.0,
+      "serverDelta": 0.0
+    },
+    {
+      "t": 12412,
+      "time": "10:20.60",
+      "parent": "v2-floor",
+      "run": "20261226-172124-927980-line-v2-floor",
+      "clientDelta": 0.0,
+      "serverDelta": 0.0
+    },
+    {
+      "t": 12467,
+      "time": "10:23.35",
+      "parent": "v2-cut6",
+      "run": "20261226-172219-111503-line-v2-cut6",
+      "clientDelta": 0.0,
+      "serverDelta": 0.0
+    },
+    {
+      "t": 12614,
+      "time": "10:30.70",
+      "parent": "v2-rod6",
+      "run": "20261226-172424-841011-line-v2-rod6",
+      "clientDelta": 0.0,
+      "serverDelta": 0.0
+    },
+    {
+      "t": 13180,
+      "time": "10:59.00",
+      "parent": "v2-west",
+      "run": "20261226-172531-896666-line-v2-west",
+      "clientDelta": 0.0,
+      "serverDelta": 0.0
+    },
+    {
+      "t": 13938,
+      "time": "11:36.90",
+      "parent": "v2-ridge",
+      "run": "20261226-172710-379193-line-v2-ridge",
+      "clientDelta": 0.0,
+      "serverDelta": 0.0
+    },
+    {
+      "t": 15128,
+      "time": "12:36.40",
+      "parent": "v2-open1",
+      "run": "20261226-172942-403574-line-v2-open1",
+      "clientDelta": 0.0,
+      "serverDelta": 0.0
+    },
+    {
+      "t": 15241,
+      "time": "12:42.05",
+      "parent": "v2-open2",
+      "run": "20261226-173055-499821-line-v2-open2",
+      "clientDelta": 0.0,
+      "serverDelta": 0.0
+    },
+    {
+      "t": 15523,
+      "time": "12:56.15",
+      "parent": "v2-bid2",
+      "run": "20261226-173311-512153-line-v2-bid2",
+      "clientDelta": 0.0,
+      "serverDelta": 0.0
+    },
+    {
+      "t": 15944,
+      "time": "13:17.20",
+      "parent": "v2-bid4",
+      "run": "20261226-173731-428464-line-v2-bid4",
+      "clientDelta": 0.0,
+      "serverDelta": 0.0
+    },
+    {
+      "t": 16084,
+      "time": "13:24.20",
+      "parent": "v2-bid6",
+      "run": "20261226-173808-383161-line-v2-bid6",
+      "clientDelta": 0.0,
+      "serverDelta": 0.0
+    },
+    {
+      "t": 18587,
+      "time": "15:29.35",
+      "parent": "v2-six",
+      "run": "20261226-175632-565519-line-v2-six",
+      "clientDelta": 0.0,
+      "serverDelta": 0.0
+    }
+  ],
+  "alarms": [],
+  "requests": {
+    "inclusive": 923,
+    "inclusiveWaypoints": 16,
+    "accepted": 895,
+    "explicitMode": 666,
+    "explicitTicks": 20313
+  },
+  "waypoints": [
+    {
+      "start": 7855,
+      "stop": 7868,
+      "mode": "auto",
+      "target": [
+        51.49,
+        -38.4967
+      ],
+      "before": 0.79,
+      "after": 0.0013,
+      "closest": 0.0013,
+      "progress": 0.7887
+    },
+    {
+      "start": 8184,
+      "stop": 8405,
+      "mode": "auto",
+      "target": [
+        64.7,
+        65.6
+      ],
+      "before": 73.9801,
+      "after": 0.2892,
+      "closest": 0.1687,
+      "progress": 73.6909
+    },
+    {
+      "start": 12739,
+      "stop": 12761,
+      "mode": "auto",
+      "target": [
+        42.45,
+        71.55
+      ],
+      "before": 4.2503,
+      "after": 0.0523,
+      "closest": 0.0523,
+      "progress": 4.1979
+    },
+    {
+      "start": 12948,
+      "stop": 12969,
+      "mode": "auto",
+      "target": [
+        38.55,
+        71.55
+      ],
+      "before": 3.946,
+      "after": 0.0237,
+      "closest": 0.0237,
+      "progress": 3.9223
+    },
+    {
+      "start": 13156,
+      "stop": 13180,
+      "mode": "auto",
+      "target": [
+        34.3,
+        71.55
+      ],
+      "before": 4.2723,
+      "after": 0.0086,
+      "closest": 0.0086,
+      "progress": 4.2637
+    },
+    {
+      "start": 13287,
+      "stop": 13365,
+      "mode": "auto",
+      "target": [
+        -40.6,
+        71.55
+      ],
+      "before": 74.9,
+      "after": 48.6319,
+      "closest": 48.6319,
+      "progress": 26.2681
+    },
+    {
+      "start": 13399,
+      "stop": 13500,
+      "mode": "auto",
+      "target": [
+        -40.6,
+        71.55
+      ],
+      "before": 36.5748,
+      "after": 3.7184,
+      "closest": 3.7184,
+      "progress": 32.8563
+    },
+    {
+      "start": 13500,
+      "stop": 13523,
+      "mode": "auto",
+      "target": [
+        -40.641,
+        71.554
+      ],
+      "before": 3.7596,
+      "after": 0.0005,
+      "closest": 0.0005,
+      "progress": 3.7591
+    },
+    {
+      "start": 13772,
+      "stop": 13938,
+      "mode": "auto",
+      "target": [
+        -69.84,
+        71.55
+      ],
+      "before": 29.1989,
+      "after": 1.4943,
+      "closest": 0.0044,
+      "progress": 27.7046
+    },
+    {
+      "start": 13940,
+      "stop": 14175,
+      "mode": "auto",
+      "target": [
+        -132,
+        61.48
+      ],
+      "before": 63.0106,
+      "after": 2.8225,
+      "closest": 0.2375,
+      "progress": 60.1881
+    },
+    {
+      "start": 16443,
+      "stop": 16472,
+      "mode": "auto",
+      "target": [
+        -162.193,
+        58.701
+      ],
+      "before": 5.457,
+      "after": 0.3522,
+      "closest": 0.3522,
+      "progress": 5.1048
+    },
+    {
+      "start": 17291,
+      "stop": 17328,
+      "mode": "auto",
+      "target": [
+        -1327.98,
+        733.33
+      ],
+      "before": 7.726,
+      "after": 0.3514,
+      "closest": 0.3514,
+      "progress": 7.3746
+    },
+    {
+      "start": 18471,
+      "stop": 18528,
+      "mode": "auto",
+      "target": [
+        -1323.7,
+        731.46
+      ],
+      "before": 14.2579,
+      "after": 0.0773,
+      "closest": 0.0773,
+      "progress": 14.1805
+    },
+    {
+      "start": 18669,
+      "stop": 18807,
+      "mode": "auto",
+      "target": [
+        2.18,
+        -3.47
+      ],
+      "before": 55.5875,
+      "after": 15.7164,
+      "closest": 15.7164,
+      "progress": 39.8711
+    },
+    {
+      "start": 20497,
+      "stop": 20527,
+      "mode": "auto",
+      "target": [
+        -4.5,
+        -1.7
+      ],
+      "before": 6.8557,
+      "after": 0.1314,
+      "closest": 0.1314,
+      "progress": 6.7243
+    }
+  ],
+  "collisions": [
+    {
+      "start": 1537,
+      "stop": 1538,
+      "time": "01:16.85",
+      "ticks": 1,
+      "seconds": 0.05,
+      "mode": "auto",
+      "dimension": "overworld",
+      "feet": [
+        183.3,
+        60.0,
+        -144.4543
+      ],
+      "pathXZ": 0.155273,
+      "netXZ": 0.155273,
+      "deltaY": 0.0
+    },
+    {
+      "start": 1715,
+      "stop": 1716,
+      "time": "01:25.75",
+      "ticks": 1,
+      "seconds": 0.05,
+      "mode": "auto",
+      "dimension": "overworld",
+      "feet": [
+        179.3,
+        60.0,
+        -144.4543
+      ],
+      "pathXZ": 0.128191,
+      "netXZ": 0.128191,
+      "deltaY": 0.0
+    },
+    {
+      "start": 1761,
+      "stop": 1762,
+      "time": "01:28.05",
+      "ticks": 1,
+      "seconds": 0.05,
+      "mode": "auto",
+      "dimension": "overworld",
+      "feet": [
+        189.7,
+        60.0,
+        -144.4543
+      ],
+      "pathXZ": 0.074043,
+      "netXZ": 0.074043,
+      "deltaY": 0.0
+    },
+    {
+      "start": 2107,
+      "stop": 2108,
+      "time": "01:45.35",
+      "ticks": 1,
+      "seconds": 0.05,
+      "mode": "auto",
+      "dimension": "overworld",
+      "feet": [
+        189.7,
+        60.0,
+        -147.7
+      ],
+      "pathXZ": 0.215506,
+      "netXZ": 0.215506,
+      "deltaY": 0.0
+    },
+    {
+      "start": 2278,
+      "stop": 2279,
+      "time": "01:53.90",
+      "ticks": 1,
+      "seconds": 0.05,
+      "mode": "auto",
+      "dimension": "overworld",
+      "feet": [
+        189.7,
+        60.0,
+        -150.7
+      ],
+      "pathXZ": 0.250263,
+      "netXZ": 0.250263,
+      "deltaY": 0.0
+    },
+    {
+      "start": 2450,
+      "stop": 2451,
+      "time": "02:02.50",
+      "ticks": 1,
+      "seconds": 0.05,
+      "mode": "auto",
+      "dimension": "overworld",
+      "feet": [
+        189.7,
+        60.0,
+        -153.7
+      ],
+      "pathXZ": 0.250263,
+      "netXZ": 0.250263,
+      "deltaY": 0.0
+    },
+    {
+      "start": 2622,
+      "stop": 2623,
+      "time": "02:11.10",
+      "ticks": 1,
+      "seconds": 0.05,
+      "mode": "auto",
+      "dimension": "overworld",
+      "feet": [
+        189.7,
+        60.0,
+        -156.7
+      ],
+      "pathXZ": 0.250263,
+      "netXZ": 0.250263,
+      "deltaY": 0.0
+    },
+    {
+      "start": 2802,
+      "stop": 2803,
+      "time": "02:20.10",
+      "ticks": 1,
+      "seconds": 0.05,
+      "mode": "auto",
+      "dimension": "overworld",
+      "feet": [
+        193.7,
+        60.0,
+        -156.7
+      ],
+      "pathXZ": 0.128191,
+      "netXZ": 0.128191,
+      "deltaY": 0.0
+    },
+    {
+      "start": 2978,
+      "stop": 2979,
+      "time": "02:28.90",
+      "ticks": 1,
+      "seconds": 0.05,
+      "mode": "auto",
+      "dimension": "overworld",
+      "feet": [
+        197.7,
+        60.0,
+        -156.7
+      ],
+      "pathXZ": 0.128191,
+      "netXZ": 0.128191,
+      "deltaY": 0.0
+    },
+    {
+      "start": 3154,
+      "stop": 3155,
+      "time": "02:37.70",
+      "ticks": 1,
+      "seconds": 0.05,
+      "mode": "auto",
+      "dimension": "overworld",
+      "feet": [
+        201.7,
+        60.0,
+        -156.7
+      ],
+      "pathXZ": 0.128191,
+      "netXZ": 0.128191,
+      "deltaY": 0.0
+    },
+    {
+      "start": 3330,
+      "stop": 3331,
+      "time": "02:46.50",
+      "ticks": 1,
+      "seconds": 0.05,
+      "mode": "auto",
+      "dimension": "overworld",
+      "feet": [
+        205.7,
+        60.0,
+        -156.7
+      ],
+      "pathXZ": 0.128191,
+      "netXZ": 0.128191,
+      "deltaY": 0.0
+    },
+    {
+      "start": 3506,
+      "stop": 3507,
+      "time": "02:55.30",
+      "ticks": 1,
+      "seconds": 0.05,
+      "mode": "auto",
+      "dimension": "overworld",
+      "feet": [
+        209.7,
+        60.0,
+        -156.7
+      ],
+      "pathXZ": 0.128191,
+      "netXZ": 0.128191,
+      "deltaY": 0.0
+    },
+    {
+      "start": 3587,
+      "stop": 3588,
+      "time": "02:59.35",
+      "ticks": 1,
+      "seconds": 0.05,
+      "mode": "auto",
+      "dimension": "overworld",
+      "feet": [
+        189.3,
+        60.0,
+        -156.7
+      ],
+      "pathXZ": 0.252455,
+      "netXZ": 0.252455,
+      "deltaY": 0.0
+    },
+    {
+      "start": 3641,
+      "stop": 3642,
+      "time": "03:02.05",
+      "ticks": 1,
+      "seconds": 0.05,
+      "mode": "auto",
+      "dimension": "overworld",
+      "feet": [
+        189.3,
+        60.0,
+        -144.3
+      ],
+      "pathXZ": 0.109726,
+      "netXZ": 0.109726,
+      "deltaY": 0.0
+    },
+    {
+      "start": 3967,
+      "stop": 3968,
+      "time": "03:18.35",
+      "ticks": 1,
+      "seconds": 0.05,
+      "mode": "auto",
+      "dimension": "overworld",
+      "feet": [
+        213.3622,
+        67.7532,
+        -166.7
+      ],
+      "pathXZ": 0.334243,
+      "netXZ": 0.334243,
+      "deltaY": 0.3332
+    },
+    {
+      "start": 4033,
+      "stop": 4035,
+      "time": "03:21.65",
+      "ticks": 2,
+      "seconds": 0.1,
+      "mode": "auto",
+      "dimension": "overworld",
+      "feet": [
+        223.5,
+        69.42,
+        -184.7
+      ],
+      "pathXZ": 0.457095,
+      "netXZ": 0.414604,
+      "deltaY": 0.7532
+    },
+    {
+      "start": 4270,
+      "stop": 4272,
+      "time": "03:33.50",
+      "ticks": 2,
+      "seconds": 0.1,
+      "mode": "auto",
+      "dimension": "overworld",
+      "feet": [
+        227.3931,
+        68.42,
+        -216.7
+      ],
+      "pathXZ": 0.196793,
+      "netXZ": 0.180694,
+      "deltaY": 0.7532
+    },
+    {
+      "start": 4376,
+      "stop": 4382,
+      "time": "03:38.80",
+      "ticks": 6,
+      "seconds": 0.3,
+      "mode": "auto",
+      "dimension": "overworld",
+      "feet": [
+        237.7,
+        68.7342,
+        -214.9172
+      ],
+      "pathXZ": 0.31506,
+      "netXZ": 0.288107,
+      "deltaY": -0.208724
+    },
+    {
+      "start": 4390,
+      "stop": 4392,
+      "time": "03:39.50",
+      "ticks": 2,
+      "seconds": 0.1,
+      "mode": "auto",
+      "dimension": "overworld",
+      "feet": [
+        238.7,
+        69.42,
+        -214.8431
+      ],
+      "pathXZ": 0.221546,
+      "netXZ": 0.216421,
+      "deltaY": 0.7532
+    },
+    {
+      "start": 4506,
+      "stop": 4509,
+      "time": "03:45.30",
+      "ticks": 3,
+      "seconds": 0.15,
+      "mode": "auto",
+      "dimension": "overworld",
+      "feet": [
+        245.6301,
+        70.0,
+        -216.7
+      ],
+      "pathXZ": 0.153563,
+      "netXZ": 0.153563,
+      "deltaY": 0.698307
+    },
+    {
+      "start": 4517,
+      "stop": 4519,
+      "time": "03:45.85",
+      "ticks": 2,
+      "seconds": 0.1,
+      "mode": "auto",
+      "dimension": "overworld",
+      "feet": [
+        245.6301,
+        71.2,
+        -217.7
+      ],
+      "pathXZ": 0.171349,
+      "netXZ": 0.171349,
+      "deltaY": 0.1216
+    },
+    {
+      "start": 4635,
+      "stop": 4638,
+      "time": "03:51.75",
+      "ticks": 3,
+      "seconds": 0.15,
+      "mode": "auto",
+      "dimension": "overworld",
+      "feet": [
+        245.6301,
+        71.0,
+        -222.1375
+      ],
+      "pathXZ": 0.121391,
+      "netXZ": 0.121391,
+      "deltaY": 0.0
+    },
+    {
+      "start": 4696,
+      "stop": 4697,
+      "time": "03:54.80",
+      "ticks": 1,
+      "seconds": 0.05,
+      "mode": "auto",
+      "dimension": "overworld",
+      "feet": [
+        245.6301,
+        68.9375,
+        -229.7
+      ],
+      "pathXZ": 0.052701,
+      "netXZ": 0.052701,
+      "deltaY": 0.0
+    },
+    {
+      "start": 4837,
+      "stop": 4842,
+      "time": "04:01.85",
+      "ticks": 5,
+      "seconds": 0.25,
+      "mode": "auto",
+      "dimension": "overworld",
+      "feet": [
+        245.6301,
+        69.1213,
+        -229.7
+      ],
+      "pathXZ": 0.153068,
+      "netXZ": 0.153068,
+      "deltaY": 0.443635
+    },
+    {
+      "start": 5127,
+      "stop": 5131,
+      "time": "04:16.35",
+      "ticks": 4,
+      "seconds": 0.2,
+      "mode": "auto",
+      "dimension": "overworld",
+      "feet": [
+        224.3,
+        65.0,
+        -245.3814
+      ],
+      "pathXZ": 0.24131,
+      "netXZ": 0.24131,
+      "deltaY": 0.0
+    },
+    {
+      "start": 5560,
+      "stop": 5562,
+      "time": "04:38.00",
+      "ticks": 2,
+      "seconds": 0.1,
+      "mode": "auto",
+      "dimension": "overworld",
+      "feet": [
+        170.3,
+        63.42,
+        -319.8633
+      ],
+      "pathXZ": 0.022947,
+      "netXZ": 0.022947,
+      "deltaY": 0.7532
+    },
+    {
+      "start": 7344,
+      "stop": 7348,
+      "time": "06:07.20",
+      "ticks": 4,
+      "seconds": 0.2,
+      "mode": "auto",
+      "dimension": "the_nether",
+      "feet": [
+        24.7,
+        47.0,
+        -38.4967
+      ],
+      "pathXZ": 0.0,
+      "netXZ": 0.0,
+      "deltaY": 0.0
+    },
+    {
+      "start": 7349,
+      "stop": 7350,
+      "time": "06:07.45",
+      "ticks": 1,
+      "seconds": 0.05,
+      "mode": "auto",
+      "dimension": "the_nether",
+      "feet": [
+        24.7,
+        47.0,
+        -38.4967
+      ],
+      "pathXZ": 0.0,
+      "netXZ": 0.0,
+      "deltaY": 0.0
+    },
+    {
+      "start": 7770,
+      "stop": 7773,
+      "time": "06:28.50",
+      "ticks": 3,
+      "seconds": 0.15,
+      "mode": "auto",
+      "dimension": "the_nether",
+      "feet": [
+        50.7,
+        47.0,
+        -38.4967
+      ],
+      "pathXZ": 0.0,
+      "netXZ": 0.0,
+      "deltaY": 0.0
+    },
+    {
+      "start": 9060,
+      "stop": 9066,
+      "time": "07:33.00",
+      "ticks": 6,
+      "seconds": 0.3,
+      "mode": "auto",
+      "dimension": "the_nether",
+      "feet": [
+        51.3,
+        50.0,
+        77.964
+      ],
+      "pathXZ": 0.207841,
+      "netXZ": 0.161949,
+      "deltaY": 0.0
+    },
+    {
+      "start": 9097,
+      "stop": 9098,
+      "time": "07:34.85",
+      "ticks": 1,
+      "seconds": 0.05,
+      "mode": "auto",
+      "dimension": "the_nether",
+      "feet": [
+        50.3,
+        50.0,
+        77.5692
+      ],
+      "pathXZ": 0.157638,
+      "netXZ": 0.157638,
+      "deltaY": 0.0
+    },
+    {
+      "start": 10217,
+      "stop": 10219,
+      "time": "08:30.85",
+      "ticks": 2,
+      "seconds": 0.1,
+      "mode": "auto",
+      "dimension": "the_nether",
+      "feet": [
+        46.5591,
+        53.0,
+        71.7
+      ],
+      "pathXZ": 0.129808,
+      "netXZ": 0.118439,
+      "deltaY": 0.0
+    },
+    {
+      "start": 13797,
+      "stop": 13799,
+      "time": "11:29.85",
+      "ticks": 2,
+      "seconds": 0.1,
+      "mode": "auto",
+      "dimension": "the_nether",
+      "feet": [
+        -47.7,
+        76.42,
+        71.5544
+      ],
+      "pathXZ": 0.145946,
+      "netXZ": 0.145946,
+      "deltaY": 0.7532
+    },
+    {
+      "start": 13807,
+      "stop": 13809,
+      "time": "11:30.35",
+      "ticks": 2,
+      "seconds": 0.1,
+      "mode": "auto",
+      "dimension": "the_nether",
+      "feet": [
+        -50.7,
+        77.42,
+        71.5544
+      ],
+      "pathXZ": 0.470095,
+      "netXZ": 0.470095,
+      "deltaY": 0.7532
+    },
+    {
+      "start": 13812,
+      "stop": 13819,
+      "time": "11:30.60",
+      "ticks": 7,
+      "seconds": 0.35,
+      "mode": "auto",
+      "dimension": "the_nether",
+      "feet": [
+        -51.7,
+        78.2522,
+        71.5544
+      ],
+      "pathXZ": 0.078299,
+      "netXZ": 0.078299,
+      "deltaY": 0.504013
+    },
+    {
+      "start": 13827,
+      "stop": 13829,
+      "time": "11:31.35",
+      "ticks": 2,
+      "seconds": 0.1,
+      "mode": "auto",
+      "dimension": "the_nether",
+      "feet": [
+        -53.7,
+        79.42,
+        71.5544
+      ],
+      "pathXZ": 0.252802,
+      "netXZ": 0.252802,
+      "deltaY": 0.7532
+    },
+    {
+      "start": 13832,
+      "stop": 13839,
+      "time": "11:31.60",
+      "ticks": 7,
+      "seconds": 0.35,
+      "mode": "auto",
+      "dimension": "the_nether",
+      "feet": [
+        -54.7,
+        80.2522,
+        71.5544
+      ],
+      "pathXZ": 0.129342,
+      "netXZ": 0.129342,
+      "deltaY": 0.504013
+    },
+    {
+      "start": 13880,
+      "stop": 13883,
+      "time": "11:34.00",
+      "ticks": 3,
+      "seconds": 0.15,
+      "mode": "auto",
+      "dimension": "the_nether",
+      "feet": [
+        -67.7,
+        82.0,
+        71.5544
+      ],
+      "pathXZ": 0.156479,
+      "netXZ": 0.156479,
+      "deltaY": 0.631903
+    },
+    {
+      "start": 14088,
+      "stop": 14093,
+      "time": "11:44.40",
+      "ticks": 5,
+      "seconds": 0.25,
+      "mode": "auto",
+      "dimension": "the_nether",
+      "feet": [
+        -112.7,
+        84.4952,
+        59.7372
+      ],
+      "pathXZ": 0.230182,
+      "netXZ": 0.179016,
+      "deltaY": -0.043536
+    },
+    {
+      "start": 14214,
+      "stop": 14215,
+      "time": "11:50.70",
+      "ticks": 1,
+      "seconds": 0.05,
+      "mode": "auto",
+      "dimension": "the_nether",
+      "feet": [
+        -144.7,
+        81.0,
+        61.4768
+      ],
+      "pathXZ": 0.11741,
+      "netXZ": 0.11741,
+      "deltaY": 0.0
+    },
+    {
+      "start": 14223,
+      "stop": 14225,
+      "time": "11:51.15",
+      "ticks": 2,
+      "seconds": 0.1,
+      "mode": "auto",
+      "dimension": "the_nether",
+      "feet": [
+        -144.7,
+        81.42,
+        61.4768
+      ],
+      "pathXZ": 0.0,
+      "netXZ": 0.0,
+      "deltaY": 0.7532
+    },
+    {
+      "start": 14237,
+      "stop": 14238,
+      "time": "11:51.85",
+      "ticks": 1,
+      "seconds": 0.05,
+      "mode": "auto",
+      "dimension": "the_nether",
+      "feet": [
+        -146.7,
+        82.0,
+        61.4768
+      ],
+      "pathXZ": 0.077377,
+      "netXZ": 0.077377,
+      "deltaY": 0.0
+    },
+    {
+      "start": 14248,
+      "stop": 14250,
+      "time": "11:52.40",
+      "ticks": 2,
+      "seconds": 0.1,
+      "mode": "auto",
+      "dimension": "the_nether",
+      "feet": [
+        -146.7,
+        82.42,
+        61.4768
+      ],
+      "pathXZ": 0.0,
+      "netXZ": 0.0,
+      "deltaY": 0.7532
+    },
+    {
+      "start": 14631,
+      "stop": 14633,
+      "time": "12:11.55",
+      "ticks": 2,
+      "seconds": 0.1,
+      "mode": "auto",
+      "dimension": "the_nether",
+      "feet": [
+        -161.7,
+        81.42,
+        59.421
+      ],
+      "pathXZ": 0.152452,
+      "netXZ": 0.152452,
+      "deltaY": 0.7532
+    },
+    {
+      "start": 16829,
+      "stop": 16831,
+      "time": "14:01.45",
+      "ticks": 2,
+      "seconds": 0.1,
+      "mode": "auto",
+      "dimension": "the_nether",
+      "feet": [
+        -166.7,
+        82.0,
+        61.7
+      ],
+      "pathXZ": 0.146827,
+      "netXZ": 0.146827,
+      "deltaY": 0.0
+    },
+    {
+      "start": 17317,
+      "stop": 17318,
+      "time": "14:25.85",
+      "ticks": 1,
+      "seconds": 0.05,
+      "mode": "auto",
+      "dimension": "overworld",
+      "feet": [
+        -1328.7175,
+        31.0,
+        732.7
+      ],
+      "pathXZ": 0.23634,
+      "netXZ": 0.23634,
+      "deltaY": 0.0
+    },
+    {
+      "start": 18775,
+      "stop": 18778,
+      "time": "15:38.75",
+      "ticks": 3,
+      "seconds": 0.15,
+      "mode": "auto",
+      "dimension": "the_end",
+      "feet": [
+        21.3,
+        59.0,
+        -8.2916
+      ],
+      "pathXZ": 0.276516,
+      "netXZ": 0.242185,
+      "deltaY": 0.7532
+    },
+    {
+      "start": 18808,
+      "stop": 18810,
+      "time": "15:40.40",
+      "ticks": 2,
+      "seconds": 0.1,
+      "mode": "auto",
+      "dimension": "the_end",
+      "feet": [
+        17.3,
+        61.42,
+        -7.6683
+      ],
+      "pathXZ": 0.146554,
+      "netXZ": 0.146554,
+      "deltaY": 0.7532
+    },
+    {
+      "start": 18929,
+      "stop": 18930,
+      "time": "15:46.45",
+      "ticks": 1,
+      "seconds": 0.05,
+      "mode": "auto",
+      "dimension": "the_end",
+      "feet": [
+        -0.7,
+        60.4074,
+        -0.9013
+      ],
+      "pathXZ": 0.156729,
+      "netXZ": 0.156729,
+      "deltaY": -0.447498
+    },
+    {
+      "start": 19010,
+      "stop": 19011,
+      "time": "15:50.50",
+      "ticks": 1,
+      "seconds": 0.05,
+      "mode": "auto",
+      "dimension": "the_end",
+      "feet": [
+        -4.7,
+        61.7532,
+        0.4364
+      ],
+      "pathXZ": 0.066378,
+      "netXZ": 0.066378,
+      "deltaY": 0.3332
+    }
+  ],
+  "blocked": [
+    {
+      "start": 4271,
+      "stop": 4272,
+      "time": "03:33.55",
+      "ticks": 1,
+      "seconds": 0.05,
+      "mode": "auto",
+      "dimension": "overworld",
+      "feet": [
+        227.4156,
+        68.7532,
+        -216.7
+      ],
+      "pathXZ": 0.022526,
+      "netXZ": 0.022526,
+      "deltaY": 0.3332
+    },
+    {
+      "start": 4377,
+      "stop": 4382,
+      "time": "03:38.85",
+      "ticks": 5,
+      "seconds": 0.25,
+      "mode": "auto",
+      "dimension": "overworld",
+      "feet": [
+        237.7,
+        68.4327,
+        -214.911
+      ],
+      "pathXZ": 0.029064,
+      "netXZ": 0.029064,
+      "deltaY": 0.018964
+    },
+    {
+      "start": 4391,
+      "stop": 4392,
+      "time": "03:39.55",
+      "ticks": 1,
+      "seconds": 0.05,
+      "mode": "auto",
+      "dimension": "overworld",
+      "feet": [
+        238.7,
+        69.7532,
+        -214.8377
+      ],
+      "pathXZ": 0.005422,
+      "netXZ": 0.005422,
+      "deltaY": 0.3332
+    },
+    {
+      "start": 4507,
+      "stop": 4509,
+      "time": "03:45.35",
+      "ticks": 2,
+      "seconds": 0.1,
+      "mode": "auto",
+      "dimension": "overworld",
+      "feet": [
+        245.6301,
+        70.42,
+        -216.7
+      ],
+      "pathXZ": 0.0,
+      "netXZ": 0.0,
+      "deltaY": 0.7532
+    },
+    {
+      "start": 4518,
+      "stop": 4519,
+      "time": "03:45.90",
+      "ticks": 1,
+      "seconds": 0.05,
+      "mode": "auto",
+      "dimension": "overworld",
+      "feet": [
+        245.6301,
+        71.1216,
+        -217.7
+      ],
+      "pathXZ": 0.0,
+      "netXZ": 0.0,
+      "deltaY": -0.0784
+    },
+    {
+      "start": 4636,
+      "stop": 4638,
+      "time": "03:51.80",
+      "ticks": 2,
+      "seconds": 0.1,
+      "mode": "auto",
+      "dimension": "overworld",
+      "feet": [
+        245.6301,
+        71.0,
+        -222.1375
+      ],
+      "pathXZ": 0.0,
+      "netXZ": 0.0,
+      "deltaY": 0.0
+    },
+    {
+      "start": 4696,
+      "stop": 4697,
+      "time": "03:54.80",
+      "ticks": 1,
+      "seconds": 0.05,
+      "mode": "auto",
+      "dimension": "overworld",
+      "feet": [
+        245.6301,
+        68.9375,
+        -229.7
+      ],
+      "pathXZ": 0.052701,
+      "netXZ": 0.052701,
+      "deltaY": 0.0
+    },
+    {
+      "start": 4838,
+      "stop": 4842,
+      "time": "04:01.90",
+      "ticks": 4,
+      "seconds": 0.2,
+      "mode": "auto",
+      "dimension": "overworld",
+      "feet": [
+        245.6301,
+        68.9375,
+        -229.7
+      ],
+      "pathXZ": 0.0,
+      "netXZ": 0.0,
+      "deltaY": 0.817539
+    },
+    {
+      "start": 5128,
+      "stop": 5131,
+      "time": "04:16.40",
+      "ticks": 3,
+      "seconds": 0.15,
+      "mode": "auto",
+      "dimension": "overworld",
+      "feet": [
+        224.3,
+        65.0,
+        -245.3814
+      ],
+      "pathXZ": 0.0,
+      "netXZ": 0.0,
+      "deltaY": 0.0
+    },
+    {
+      "start": 5560,
+      "stop": 5562,
+      "time": "04:38.00",
+      "ticks": 2,
+      "seconds": 0.1,
+      "mode": "auto",
+      "dimension": "overworld",
+      "feet": [
+        170.3,
+        63.42,
+        -319.8633
+      ],
+      "pathXZ": 0.022947,
+      "netXZ": 0.022947,
+      "deltaY": 0.7532
+    },
+    {
+      "start": 7344,
+      "stop": 7348,
+      "time": "06:07.20",
+      "ticks": 4,
+      "seconds": 0.2,
+      "mode": "auto",
+      "dimension": "the_nether",
+      "feet": [
+        24.7,
+        47.0,
+        -38.4967
+      ],
+      "pathXZ": 0.0,
+      "netXZ": 0.0,
+      "deltaY": 0.0
+    },
+    {
+      "start": 7349,
+      "stop": 7350,
+      "time": "06:07.45",
+      "ticks": 1,
+      "seconds": 0.05,
+      "mode": "auto",
+      "dimension": "the_nether",
+      "feet": [
+        24.7,
+        47.0,
+        -38.4967
+      ],
+      "pathXZ": 0.0,
+      "netXZ": 0.0,
+      "deltaY": 0.0
+    },
+    {
+      "start": 7770,
+      "stop": 7773,
+      "time": "06:28.50",
+      "ticks": 3,
+      "seconds": 0.15,
+      "mode": "auto",
+      "dimension": "the_nether",
+      "feet": [
+        50.7,
+        47.0,
+        -38.4967
+      ],
+      "pathXZ": 0.0,
+      "netXZ": 0.0,
+      "deltaY": 0.0
+    },
+    {
+      "start": 9061,
+      "stop": 9066,
+      "time": "07:33.05",
+      "ticks": 5,
+      "seconds": 0.25,
+      "mode": "auto",
+      "dimension": "the_nether",
+      "feet": [
+        51.3,
+        50.0,
+        77.9425
+      ],
+      "pathXZ": 0.110496,
+      "netXZ": 0.110496,
+      "deltaY": 0.0
+    },
+    {
+      "start": 10218,
+      "stop": 10219,
+      "time": "08:30.90",
+      "ticks": 1,
+      "seconds": 0.05,
+      "mode": "auto",
+      "dimension": "the_nether",
+      "feet": [
+        46.6119,
+        53.0,
+        71.7
+      ],
+      "pathXZ": 0.052809,
+      "netXZ": 0.052809,
+      "deltaY": 0.0
+    },
+    {
+      "start": 13798,
+      "stop": 13799,
+      "time": "11:29.90",
+      "ticks": 1,
+      "seconds": 0.05,
+      "mode": "auto",
+      "dimension": "the_nether",
+      "feet": [
+        -47.7,
+        76.7532,
+        71.5544
+      ],
+      "pathXZ": 0.0,
+      "netXZ": 0.0,
+      "deltaY": 0.3332
+    },
+    {
+      "start": 13808,
+      "stop": 13809,
+      "time": "11:30.40",
+      "ticks": 1,
+      "seconds": 0.05,
+      "mode": "auto",
+      "dimension": "the_nether",
+      "feet": [
+        -50.7,
+        77.7532,
+        71.5544
+      ],
+      "pathXZ": 0.0,
+      "netXZ": 0.0,
+      "deltaY": 0.3332
+    },
+    {
+      "start": 13813,
+      "stop": 13819,
+      "time": "11:30.65",
+      "ticks": 6,
+      "seconds": 0.3,
+      "mode": "auto",
+      "dimension": "the_nether",
+      "feet": [
+        -51.7,
+        78.1768,
+        71.5544
+      ],
+      "pathXZ": 0.0,
+      "netXZ": 0.0,
+      "deltaY": 0.500997
+    },
+    {
+      "start": 13828,
+      "stop": 13829,
+      "time": "11:31.40",
+      "ticks": 1,
+      "seconds": 0.05,
+      "mode": "auto",
+      "dimension": "the_nether",
+      "feet": [
+        -53.7,
+        79.7532,
+        71.5544
+      ],
+      "pathXZ": 0.0,
+      "netXZ": 0.0,
+      "deltaY": 0.3332
+    },
+    {
+      "start": 13833,
+      "stop": 13839,
+      "time": "11:31.65",
+      "ticks": 6,
+      "seconds": 0.3,
+      "mode": "auto",
+      "dimension": "the_nether",
+      "feet": [
+        -54.7,
+        80.1768,
+        71.5544
+      ],
+      "pathXZ": 0.0,
+      "netXZ": 0.0,
+      "deltaY": 0.500997
+    },
+    {
+      "start": 13881,
+      "stop": 13883,
+      "time": "11:34.05",
+      "ticks": 2,
+      "seconds": 0.1,
+      "mode": "auto",
+      "dimension": "the_nether",
+      "feet": [
+        -67.7,
+        82.42,
+        71.5544
+      ],
+      "pathXZ": 0.0,
+      "netXZ": 0.0,
+      "deltaY": 0.7532
+    },
+    {
+      "start": 14089,
+      "stop": 14093,
+      "time": "11:44.45",
+      "ticks": 4,
+      "seconds": 0.2,
+      "mode": "auto",
+      "dimension": "the_nether",
+      "feet": [
+        -112.7,
+        84.1213,
+        59.7592
+      ],
+      "pathXZ": 0.085516,
+      "netXZ": 0.085516,
+      "deltaY": 0.257999
+    },
+    {
+      "start": 14223,
+      "stop": 14225,
+      "time": "11:51.15",
+      "ticks": 2,
+      "seconds": 0.1,
+      "mode": "auto",
+      "dimension": "the_nether",
+      "feet": [
+        -144.7,
+        81.42,
+        61.4768
+      ],
+      "pathXZ": 0.0,
+      "netXZ": 0.0,
+      "deltaY": 0.7532
+    },
+    {
+      "start": 14248,
+      "stop": 14250,
+      "time": "11:52.40",
+      "ticks": 2,
+      "seconds": 0.1,
+      "mode": "auto",
+      "dimension": "the_nether",
+      "feet": [
+        -146.7,
+        82.42,
+        61.4768
+      ],
+      "pathXZ": 0.0,
+      "netXZ": 0.0,
+      "deltaY": 0.7532
+    },
+    {
+      "start": 16830,
+      "stop": 16831,
+      "time": "14:01.50",
+      "ticks": 1,
+      "seconds": 0.05,
+      "mode": "auto",
+      "dimension": "the_nether",
+      "feet": [
+        -166.7,
+        82.0,
+        61.7
+      ],
+      "pathXZ": 0.0,
+      "netXZ": 0.0,
+      "deltaY": 0.0
+    },
+    {
+      "start": 18776,
+      "stop": 18778,
+      "time": "15:38.80",
+      "ticks": 2,
+      "seconds": 0.1,
+      "mode": "auto",
+      "dimension": "the_end",
+      "feet": [
+        21.3,
+        59.42,
+        -8.263
+      ],
+      "pathXZ": 0.04593,
+      "netXZ": 0.04593,
+      "deltaY": 0.7532
+    }
+  ],
+  "rolling8of10": [],
+  "largeSteps": [
+    {
+      "t": 7188,
+      "time": "05:59.40",
+      "before": [
+        167.5915,
+        51.0,
+        -319.6108
+      ],
+      "after": [
+        20.5,
+        50.0,
+        -38.4085
+      ],
+      "fromDim": "overworld",
+      "toDim": "the_nether",
+      "d3": 317.350977,
+      "xz": 317.349401,
+      "kind": "dimension"
+    },
+    {
+      "t": 16998,
+      "time": "14:09.90",
+      "before": [
+        -164.007,
+        82.0,
+        62.117
+      ],
+      "after": [
+        -164.1452,
+        41.237,
+        90.3376
+      ],
+      "fromDim": "the_nether",
+      "toDim": "the_nether",
+      "d3": 49.578669,
+      "xz": 28.220975,
+      "kind": "afterPearlUse",
+      "input": 16966
+    },
+    {
+      "t": 17283,
+      "time": "14:24.15",
+      "before": [
+        -166.4422,
+        43.0,
+        90.6303
+      ],
+      "after": [
+        -1335.5,
+        31.0,
+        731.5578
+      ],
+      "fromDim": "the_nether",
+      "toDim": "overworld",
+      "d3": 1333.277209,
+      "xz": 1333.223205,
+      "kind": "dimension"
+    },
+    {
+      "t": 18594,
+      "time": "15:29.70",
+      "before": [
+        -1323.882,
+        33.9216,
+        732.2673
+      ],
+      "after": [
+        100.0,
+        49.0,
+        0.0
+      ],
+      "fromDim": "overworld",
+      "toDim": "the_end",
+      "d3": 1601.212856,
+      "xz": 1601.141859,
+      "kind": "dimension"
+    },
+    {
+      "t": 18664,
+      "time": "15:33.20",
+      "before": [
+        99.9326,
+        49.0,
+        0.0
+      ],
+      "after": [
+        57.1916,
+        58.3681,
+        -11.4512
+      ],
+      "fromDim": "the_end",
+      "toDim": "the_end",
+      "d3": 45.229293,
+      "xz": 44.248473,
+      "kind": "afterPearlUse",
+      "input": 18611
+    },
+    {
+      "t": 20542,
+      "time": "17:07.10",
+      "before": [
+        -1.3927,
+        60.9216,
+        -0.1002
+      ],
+      "after": [
+        173.5,
+        68.0,
+        -136.5
+      ],
+      "fromDim": "the_end",
+      "toDim": "overworld",
+      "d3": 221.906463,
+      "xz": 221.793541,
+      "kind": "dimension"
+    }
+  ],
+  "stationary": [
+    {
+      "start": 6344,
+      "stop": 6494,
+      "time": "05:17.20",
+      "ticks": 150,
+      "seconds": 7.5,
+      "mode": "auto",
+      "dimension": "overworld",
+      "feet": [
+        167.5075,
+        51.0,
+        -316.5872
+      ],
+      "hand": "iron_pickaxe",
+      "context": "nearWater",
+      "health": [
+        20.0,
+        20.0
+      ],
+      "water": [
+        24,
+        1
+      ],
+      "blazes": [
+        0,
+        0,
+        0
+      ],
+      "adultPiglins": [
+        0,
+        0
+      ],
+      "piglinsHoldingGold": [
+        0,
+        0
+      ]
+    },
+    {
+      "start": 7113,
+      "stop": 7188,
+      "time": "05:55.65",
+      "ticks": 75,
+      "seconds": 3.75,
+      "mode": "auto",
+      "dimension": "overworld",
+      "feet": [
+        167.5915,
+        51.0,
+        -319.6108
+      ],
+      "hand": "air",
+      "context": "other",
+      "health": [
+        20.0,
+        20.0
+      ],
+      "water": [
+        0,
+        0
+      ],
+      "blazes": [
+        0,
+        0,
+        0
+      ],
+      "adultPiglins": [
+        0,
+        0
+      ],
+      "piglinsHoldingGold": [
+        0,
+        0
+      ]
+    },
+    {
+      "start": 12164,
+      "stop": 12235,
+      "time": "10:08.20",
+      "ticks": 71,
+      "seconds": 3.55,
+      "mode": "auto",
+      "dimension": "the_nether",
+      "feet": [
+        48.4834,
+        53.0,
+        68.6825
+      ],
+      "hand": "stone_axe",
+      "context": "nearBlaze",
+      "health": [
+        10.239,
+        11.239
+      ],
+      "water": [
+        0,
+        0
+      ],
+      "blazes": [
+        10,
+        12,
+        12
+      ],
+      "adultPiglins": [
+        0,
+        0
+      ],
+      "piglinsHoldingGold": [
+        0,
+        0
+      ],
+      "lastHealthChange": 12176,
+      "stableTailSeconds": 2.9
+    },
+    {
+      "start": 14777,
+      "stop": 14850,
+      "time": "12:18.85",
+      "ticks": 73,
+      "seconds": 3.65,
+      "mode": "trade",
+      "dimension": "the_nether",
+      "feet": [
+        -168.4635,
+        83.0,
+        57.5972
+      ],
+      "hand": "gold_ingot",
+      "context": "holdingGold",
+      "health": [
+        13.745,
+        13.745
+      ],
+      "water": [
+        0,
+        0
+      ],
+      "blazes": [
+        0,
+        0,
+        0
+      ],
+      "adultPiglins": [
+        4,
+        4
+      ],
+      "piglinsHoldingGold": [
+        2,
+        1
+      ]
+    },
+    {
+      "start": 14906,
+      "stop": 15015,
+      "time": "12:25.30",
+      "ticks": 109,
+      "seconds": 5.45,
+      "mode": "trade",
+      "dimension": "the_nether",
+      "feet": [
+        -168.4635,
+        83.0,
+        57.5972
+      ],
+      "hand": "gold_ingot",
+      "context": "holdingGold",
+      "health": [
+        13.745,
+        13.745
+      ],
+      "water": [
+        0,
+        0
+      ],
+      "blazes": [
+        0,
+        0,
+        0
+      ],
+      "adultPiglins": [
+        5,
+        6
+      ],
+      "piglinsHoldingGold": [
+        2,
+        0
+      ]
+    },
+    {
+      "start": 15033,
+      "stop": 15145,
+      "time": "12:31.65",
+      "ticks": 112,
+      "seconds": 5.6,
+      "mode": "trade",
+      "dimension": "the_nether",
+      "feet": [
+        -167.3708,
+        83.0,
+        56.9174
+      ],
+      "hand": "gold_ingot",
+      "context": "afterGoldUse",
+      "health": [
+        13.745,
+        13.745
+      ],
+      "water": [
+        0,
+        0
+      ],
+      "blazes": [
+        0,
+        0,
+        0
+      ],
+      "adultPiglins": [
+        6,
+        6
+      ],
+      "piglinsHoldingGold": [
+        2,
+        1
+      ]
+    },
+    {
+      "start": 15172,
+      "stop": 15306,
+      "time": "12:38.60",
+      "ticks": 134,
+      "seconds": 6.7,
+      "mode": "trade",
+      "dimension": "the_nether",
+      "feet": [
+        -167.4278,
+        83.0,
+        57.1598
+      ],
+      "hand": "gold_ingot",
+      "context": "afterGoldUse",
+      "health": [
+        13.745,
+        13.745
+      ],
+      "water": [
+        0,
+        0
+      ],
+      "blazes": [
+        0,
+        0,
+        0
+      ],
+      "adultPiglins": [
+        6,
+        6
+      ],
+      "piglinsHoldingGold": [
+        2,
+        0
+      ]
+    },
+    {
+      "start": 15314,
+      "stop": 15448,
+      "time": "12:45.70",
+      "ticks": 134,
+      "seconds": 6.7,
+      "mode": "trade",
+      "dimension": "the_nether",
+      "feet": [
+        -167.4278,
+        83.0,
+        57.1598
+      ],
+      "hand": "gold_ingot",
+      "context": "afterGoldUse",
+      "health": [
+        13.745,
+        13.745
+      ],
+      "water": [
+        0,
+        0
+      ],
+      "blazes": [
+        0,
+        0,
+        0
+      ],
+      "adultPiglins": [
+        6,
+        6
+      ],
+      "piglinsHoldingGold": [
+        2,
+        0
+      ]
+    },
+    {
+      "start": 15454,
+      "stop": 15588,
+      "time": "12:52.70",
+      "ticks": 134,
+      "seconds": 6.7,
+      "mode": "trade",
+      "dimension": "the_nether",
+      "feet": [
+        -167.4278,
+        83.0,
+        57.1598
+      ],
+      "hand": "gold_ingot",
+      "context": "afterGoldUse",
+      "health": [
+        13.745,
+        13.745
+      ],
+      "water": [
+        0,
+        0
+      ],
+      "blazes": [
+        0,
+        0,
+        0
+      ],
+      "adultPiglins": [
+        6,
+        6
+      ],
+      "piglinsHoldingGold": [
+        2,
+        0
+      ]
+    },
+    {
+      "start": 15594,
+      "stop": 15727,
+      "time": "12:59.70",
+      "ticks": 133,
+      "seconds": 6.65,
+      "mode": "combat",
+      "dimension": "the_nether",
+      "feet": [
+        -167.4278,
+        83.0,
+        57.1598
+      ],
+      "hand": "gold_ingot",
+      "context": "holdingGold",
+      "health": [
+        13.745,
+        13.745
+      ],
+      "water": [
+        0,
+        0
+      ],
+      "blazes": [
+        0,
+        0,
+        0
+      ],
+      "adultPiglins": [
+        6,
+        6
+      ],
+      "piglinsHoldingGold": [
+        1,
+        0
+      ]
+    },
+    {
+      "start": 15735,
+      "stop": 15869,
+      "time": "13:06.75",
+      "ticks": 134,
+      "seconds": 6.7,
+      "mode": "trade",
+      "dimension": "the_nether",
+      "feet": [
+        -167.4278,
+        83.0,
+        57.1598
+      ],
+      "hand": "gold_ingot",
+      "context": "afterGoldUse",
+      "health": [
+        13.745,
+        13.745
+      ],
+      "water": [
+        0,
+        0
+      ],
+      "blazes": [
+        0,
+        0,
+        0
+      ],
+      "adultPiglins": [
+        6,
+        6
+      ],
+      "piglinsHoldingGold": [
+        2,
+        0
+      ]
+    },
+    {
+      "start": 15875,
+      "stop": 16009,
+      "time": "13:13.75",
+      "ticks": 134,
+      "seconds": 6.7,
+      "mode": "trade",
+      "dimension": "the_nether",
+      "feet": [
+        -167.4278,
+        83.0,
+        57.1598
+      ],
+      "hand": "gold_ingot",
+      "context": "afterGoldUse",
+      "health": [
+        13.745,
+        13.745
+      ],
+      "water": [
+        0,
+        0
+      ],
+      "blazes": [
+        0,
+        0,
+        0
+      ],
+      "adultPiglins": [
+        6,
+        6
+      ],
+      "piglinsHoldingGold": [
+        2,
+        0
+      ]
+    },
+    {
+      "start": 16015,
+      "stop": 16149,
+      "time": "13:20.75",
+      "ticks": 134,
+      "seconds": 6.7,
+      "mode": "trade",
+      "dimension": "the_nether",
+      "feet": [
+        -167.4278,
+        83.0,
+        57.1598
+      ],
+      "hand": "gold_ingot",
+      "context": "afterGoldUse",
+      "health": [
+        13.745,
+        13.745
+      ],
+      "water": [
+        0,
+        0
+      ],
+      "blazes": [
+        0,
+        0,
+        0
+      ],
+      "adultPiglins": [
+        6,
+        5
+      ],
+      "piglinsHoldingGold": [
+        2,
+        0
+      ]
+    },
+    {
+      "start": 16167,
+      "stop": 16221,
+      "time": "13:28.35",
+      "ticks": 54,
+      "seconds": 2.7,
+      "mode": "trade",
+      "dimension": "the_nether",
+      "feet": [
+        -167.4278,
+        83.0,
+        57.1598
+      ],
+      "hand": "gold_ingot",
+      "context": "holdingGold",
+      "health": [
+        13.745,
+        13.745
+      ],
+      "water": [
+        0,
+        0
+      ],
+      "blazes": [
+        0,
+        0,
+        0
+      ],
+      "adultPiglins": [
+        5,
+        5
+      ],
+      "piglinsHoldingGold": [
+        2,
+        2
+      ]
+    },
+    {
+      "start": 16306,
+      "stop": 16444,
+      "time": "13:35.30",
+      "ticks": 138,
+      "seconds": 6.9,
+      "mode": "trade",
+      "dimension": "the_nether",
+      "feet": [
+        -167.4278,
+        83.0,
+        57.1598
+      ],
+      "hand": "gold_ingot",
+      "context": "afterGoldUse",
+      "health": [
+        15.179,
+        17.079
+      ],
+      "water": [
+        0,
+        0
+      ],
+      "blazes": [
+        0,
+        0,
+        0
+      ],
+      "adultPiglins": [
+        6,
+        7
+      ],
+      "piglinsHoldingGold": [
+        2,
+        0
+      ],
+      "lastHealthChange": 16384,
+      "stableTailSeconds": 2.95
+    },
+    {
+      "start": 17204,
+      "stop": 17283,
+      "time": "14:20.20",
+      "ticks": 79,
+      "seconds": 3.95,
+      "mode": "auto",
+      "dimension": "the_nether",
+      "feet": [
+        -166.4422,
+        43.0,
+        90.6303
+      ],
+      "hand": "flint_and_steel",
+      "context": "other",
+      "health": [
+        14.079,
+        14.079
+      ],
+      "water": [
+        0,
+        0
+      ],
+      "blazes": [
+        0,
+        0,
+        0
+      ],
+      "adultPiglins": [
+        0,
+        0
+      ],
+      "piglinsHoldingGold": [
+        0,
+        0
+      ]
+    },
+    {
+      "start": 18613,
+      "stop": 18664,
+      "time": "15:30.65",
+      "ticks": 51,
+      "seconds": 2.55,
+      "mode": "auto",
+      "dimension": "the_end",
+      "feet": [
+        99.9326,
+        49.0,
+        0.0
+      ],
+      "hand": "ender_pearl",
+      "context": "inEnd",
+      "health": [
+        13.099,
+        13.099
+      ],
+      "water": [
+        0,
+        0
+      ],
+      "blazes": [
+        0,
+        0,
+        0
+      ],
+      "adultPiglins": [
+        0,
+        0
+      ],
+      "piglinsHoldingGold": [
+        0,
+        0
+      ],
+      "dragonPhase": [
+        0,
+        0
+      ]
+    },
+    {
+      "start": 19132,
+      "stop": 19461,
+      "time": "15:56.60",
+      "ticks": 329,
+      "seconds": 16.45,
+      "mode": "auto",
+      "dimension": "the_end",
+      "feet": [
+        -5.6813,
+        58.0,
+        0.4364
+      ],
+      "hand": "nether_bricks",
+      "context": "inEnd",
+      "health": [
+        8.099,
+        8.099
+      ],
+      "water": [
+        0,
+        0
+      ],
+      "blazes": [
+        0,
+        0,
+        0
+      ],
+      "adultPiglins": [
+        0,
+        0
+      ],
+      "piglinsHoldingGold": [
+        0,
+        0
+      ],
+      "dragonPhase": [
+        0,
+        2
+      ]
+    },
+    {
+      "start": 19583,
+      "stop": 19779,
+      "time": "16:19.15",
+      "ticks": 196,
+      "seconds": 9.8,
+      "mode": "combat",
+      "dimension": "the_end",
+      "feet": [
+        -1.0794,
+        60.0,
+        0.4374
+      ],
+      "hand": "nether_bricks",
+      "context": "inEnd",
+      "health": [
+        8.099,
+        8.099
+      ],
+      "water": [
+        0,
+        0
+      ],
+      "blazes": [
+        0,
+        0,
+        0
+      ],
+      "adultPiglins": [
+        0,
+        0
+      ],
+      "piglinsHoldingGold": [
+        0,
+        0
+      ],
+      "dragonPhase": [
+        2,
+        3
+      ]
+    },
+    {
+      "start": 19815,
+      "stop": 20045,
+      "time": "16:30.75",
+      "ticks": 230,
+      "seconds": 11.5,
+      "mode": "combat",
+      "dimension": "the_end",
+      "feet": [
+        -1.0794,
+        60.0,
+        0.4374
+      ],
+      "hand": "stone_axe",
+      "context": "inEnd",
+      "health": [
+        9.099,
+        14.099
+      ],
+      "water": [
+        0,
+        0
+      ],
+      "blazes": [
+        0,
+        0,
+        0
+      ],
+      "adultPiglins": [
+        0,
+        0
+      ],
+      "piglinsHoldingGold": [
+        0,
+        0
+      ],
+      "lastHealthChange": 19971,
+      "stableTailSeconds": 3.65,
+      "dragonPhase": [
+        3,
+        3
+      ]
+    },
+    {
+      "start": 20080,
+      "stop": 20137,
+      "time": "16:44.00",
+      "ticks": 57,
+      "seconds": 2.85,
+      "mode": "combat",
+      "dimension": "the_end",
+      "feet": [
+        -1.0794,
+        60.0,
+        0.4374
+      ],
+      "hand": "air",
+      "context": "inEnd",
+      "health": [
+        15.099,
+        16.099
+      ],
+      "water": [
+        0,
+        0
+      ],
+      "blazes": [
+        0,
+        0,
+        0
+      ],
+      "adultPiglins": [
+        0,
+        0
+      ],
+      "piglinsHoldingGold": [
+        0,
+        0
+      ],
+      "lastHealthChange": 20131,
+      "stableTailSeconds": 0.25,
+      "dragonPhase": [
+        3,
+        3
+      ]
+    },
+    {
+      "start": 20141,
+      "stop": 20199,
+      "time": "16:47.05",
+      "ticks": 58,
+      "seconds": 2.9,
+      "mode": "combat",
+      "dimension": "the_end",
+      "feet": [
+        -1.0794,
+        60.0,
+        0.4374
+      ],
+      "hand": "air",
+      "context": "inEnd",
+      "health": [
+        16.099,
+        16.099
+      ],
+      "water": [
+        0,
+        0
+      ],
+      "blazes": [
+        0,
+        0,
+        0
+      ],
+      "adultPiglins": [
+        0,
+        0
+      ],
+      "piglinsHoldingGold": [
+        0,
+        0
+      ],
+      "dragonPhase": [
+        3,
+        3
+      ]
+    },
+    {
+      "start": 20203,
+      "stop": 20260,
+      "time": "16:50.15",
+      "ticks": 57,
+      "seconds": 2.85,
+      "mode": "combat",
+      "dimension": "the_end",
+      "feet": [
+        -1.0794,
+        60.0,
+        0.4374
+      ],
+      "hand": "air",
+      "context": "inEnd",
+      "health": [
+        16.099,
+        17.099
+      ],
+      "water": [
+        0,
+        0
+      ],
+      "blazes": [
+        0,
+        0,
+        0
+      ],
+      "adultPiglins": [
+        0,
+        0
+      ],
+      "piglinsHoldingGold": [
+        0,
+        0
+      ],
+      "lastHealthChange": 20211,
+      "stableTailSeconds": 2.4,
+      "dragonPhase": [
+        3,
+        3
+      ]
+    }
+  ],
+  "summary": {
+    "ticks": 20542,
+    "seconds": 1027.1,
+    "time": "17:07.10",
+    "joins": 27,
+    "credits": true,
+    "modes": {
+      "auto": 15840,
+      "align": 330,
+      "combat": 2219,
+      "mine": 495,
+      "trade": 1658
+    },
+    "movementTicks": 3782,
+    "movingModes": {
+      "auto": 3522,
+      "combat": 44,
+      "align": 216
+    },
+    "requests": {
+      "inclusive": 923,
+      "inclusiveWaypoints": 16,
+      "accepted": 895,
+      "explicitMode": 666,
+      "explicitTicks": 20313
+    },
+    "combatPercent": 10.802,
+    "waypointRequests": 15,
+    "waypointTicks": 1195,
+    "waypointMovementTicks": 1011,
+    "collisions": {
+      "count": 50,
+      "ticks": 110,
+      "seconds": 5.5,
+      "longestTicks": 7,
+      "longestSeconds": 0.35
+    },
+    "blocked": {
+      "count": 26,
+      "ticks": 64,
+      "seconds": 3.2,
+      "longestTicks": 6,
+      "longestSeconds": 0.3
+    },
+    "preNetherCollisions": {
+      "count": 26,
+      "ticks": 47,
+      "seconds": 2.35,
+      "longestTicks": 6,
+      "longestSeconds": 0.3
+    },
+    "preNetherBlocked": {
+      "count": 10,
+      "ticks": 22,
+      "seconds": 1.1,
+      "longestTicks": 5,
+      "longestSeconds": 0.25
+    },
+    "rolling8of10": [],
+    "observedAlarms": 0,
+    "stationary": {
+      "count": 23,
+      "ticks": 2776,
+      "seconds": 138.8,
+      "longestTicks": 329,
+      "longestSeconds": 16.45
+    },
+    "stationaryPercent": 13.514,
+    "holdingGold": {
+      "count": 12,
+      "ticks": 1423,
+      "seconds": 71.15,
+      "longestTicks": 138,
+      "longestSeconds": 6.9
+    },
+    "afterGoldUse": {
+      "count": 8,
+      "ticks": 1054,
+      "seconds": 52.7,
+      "longestTicks": 138,
+      "longestSeconds": 6.9
+    },
+    "largeSteps": {
+      "dimension": 4,
+      "afterPearlUse": 2
+    },
+    "maxOrdinaryXZ": 0.620214
+  },
+  "notes": [
+    "Frame t follows input t-1. Ranges are [start,stop). 20 fps through the first credits tick.",
+    "The final tick uses the logged pre-input state after Esc for dimension comparison. No post-credits inputs.",
+    "Movement requires a direction and excludes water, screens, breaking, held attack/use. Blocked = collision and XZ <0.055.",
+    "Idle >=40 ticks requires no new command, held keys, screen, water or breaking, d3 <0.001 and angle sum <0.01.",
+    "Contexts and pearl-use correlations are observations. They do not prove wasted time, causes, camera stability or completion.",
+    "Inclusive request counts include t at each prefix end. Accepted counts and mode ticks use actual played spans."
+  ]
+}

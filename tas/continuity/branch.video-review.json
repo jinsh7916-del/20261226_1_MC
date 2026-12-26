@@ -1,0 +1,177 @@
+{
+  "summary": {
+    "node": "pit",
+    "frames": 296,
+    "fps": 20,
+    "time": "00:14.80",
+    "worldFrames": 296,
+    "poemFrames": 0,
+    "timeBase": [
+      1,
+      10240
+    ],
+    "ptsVerified": true,
+    "inputsVerified": true,
+    "sourceHashesVerified": true,
+    "peakMAE": 0.266204,
+    "peakFrame": 187,
+    "meanMAE": 0.128301,
+    "offsetWarnings": [],
+    "alignmentPassed": true,
+    "reviewFrames": 5,
+    "reviewWindows": 2,
+    "frozen": []
+  },
+  "video": "branch.mp4",
+  "sha256": "76eea58c1126b3cdf5fc5d74296489e20a0fcf8fbe1583c61a2e1de6f11e7e42",
+  "indexSHA256": "70782fcb8029ce6d3b260f0124935685c1ca16521f9563ee9ac44590d0dcb3da",
+  "inputsSHA256": "4001bbd621e120ad8a9f86d7c5bc0b999b12e0726bf729d84ce08086b95ccf3e",
+  "intervals": [
+    {
+      "node": "logs",
+      "run": "20261226-143524-085213-line-birth",
+      "first": 0,
+      "limit": 57,
+      "local": [
+        620,
+        677
+      ],
+      "mean": 0.127569,
+      "maximum": 0.184799
+    },
+    {
+      "node": "bench",
+      "run": "20261226-143651-452859-line-logs",
+      "first": 57,
+      "limit": 183,
+      "local": [
+        1,
+        127
+      ],
+      "mean": 0.124492,
+      "maximum": 0.257137
+    },
+    {
+      "node": "pit",
+      "run": "20261226-143815-263422-line-bench",
+      "first": 183,
+      "limit": 296,
+      "local": [
+        1,
+        114
+      ],
+      "mean": 0.132919,
+      "maximum": 0.266204
+    }
+  ],
+  "firstFrames": [
+    {
+      "frame": 57,
+      "time": "00:02.85",
+      "source": "bench",
+      "local": 1,
+      "mae": 0.090085,
+      "scene": 72.105,
+      "context": "look",
+      "nextContext": "stable",
+      "reason": null
+    },
+    {
+      "frame": 183,
+      "time": "00:09.15",
+      "source": "pit",
+      "local": 1,
+      "mae": 0.204861,
+      "scene": 43.754,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    }
+  ],
+  "review": [
+    {
+      "frame": 58,
+      "time": "00:02.90",
+      "source": "bench",
+      "local": 2,
+      "mae": 0.087384,
+      "scene": 19.553,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 59,
+      "time": "00:02.95",
+      "source": "bench",
+      "local": 3,
+      "mae": 0.104938,
+      "scene": 18.693,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 60,
+      "time": "00:03.00",
+      "source": "bench",
+      "local": 4,
+      "mae": 0.112461,
+      "scene": 18.713,
+      "context": "stable",
+      "nextContext": "screen",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 183,
+      "time": "00:09.15",
+      "source": "pit",
+      "local": 1,
+      "mae": 0.204861,
+      "scene": 43.754,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 184,
+      "time": "00:09.20",
+      "source": "pit",
+      "local": 2,
+      "mae": 0.142554,
+      "scene": 32.389,
+      "context": "stable",
+      "nextContext": "look",
+      "reason": "stableScene"
+    }
+  ],
+  "windows": [
+    {
+      "first": 58,
+      "last": 60,
+      "peak": 58,
+      "reason": "stableScene"
+    },
+    {
+      "first": 183,
+      "last": 184,
+      "peak": 183,
+      "reason": "stableScene"
+    }
+  ],
+  "evidence": [
+    "branch.video-review/frames.csv",
+    "branch.video-review/watch.html",
+    "branch.video-review/check-01.jpg"
+  ],
+  "notes": [
+    "Full stream including any credits, consecutive native timestamps, no skipping or output resampling.",
+    "FFmpeg area grayscale 96x54 mean absolute errors on a 0..255 scale. Each raw frame is compared to its expected output slot.",
+    "Check MAE above 1 or a neighbor better by more than 0.25. Identical static frames cannot identify a one-tick offset.",
+    "Upper scene crop avoids most of hand and HUD. Stable excludes screens, dimension changes, look or action input, >0.2 degree turn, >0.025 movement and >1 degree measured FOV change.",
+    "Stable-scene change >14, blink if both changes >6 and >1.75 times the bracket change. Frozen intervals use at least 40 identical gray frames.",
+    "Each review window shows one peak. Same-reason markers up to four frames apart are grouped. Window last is inclusive.",
+    "Review candidates include in-game lighting, particles, effects and input changes. Alignment is distinct from visual continuity.",
+    "Frame numbers and clocks refer to output slots. This is a decoded inspection, not a claim of real-time viewing."
+  ]
+}

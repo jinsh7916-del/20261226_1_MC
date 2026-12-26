@@ -1,0 +1,4745 @@
+{
+  "cases": {
+    "portalRaw": {
+      "run": "20261226-164027-640702-line-portal",
+      "parent": "portal",
+      "parentRun": "20261226-151942-137039-line-o5",
+      "mod": "f26b96f3faa56f270463267deef98a0ed01841ed50931ac3dbab7edad6dfe31a",
+      "raw": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-164027-640702-line-portal\\window.mp4",
+      "parentEnd": {
+        "global": 22329,
+        "t": 3771,
+        "serverTime": 22399,
+        "serverTick": 3771,
+        "framesRecorded": 3772,
+        "worldTime": 22398,
+        "dimension": "minecraft:overworld",
+        "feet": [
+          -1326.4804269607935,
+          34.0,
+          733.4273401101237
+        ],
+        "serverFeet": [
+          -1326.4804269607935,
+          34.0,
+          733.4273401101237
+        ],
+        "yaw": -87.91554,
+        "pitch": 46.92509,
+        "eye": [
+          -1326.4804269607935,
+          35.62000000476837,
+          733.4273401101237
+        ],
+        "velocity": [
+          0.0,
+          -0.0784000015258789,
+          0.0
+        ],
+        "ground": true,
+        "serverGround": true,
+        "held": [],
+        "sprinting": false,
+        "sneaking": false,
+        "water": false,
+        "hand": "crafting_table",
+        "selected": 8,
+        "serverSelected": 8,
+        "screen": "",
+        "serverHealth": 16.953335,
+        "camera": null,
+        "before": {
+          "t": 3770
+        },
+        "after": null
+      },
+      "restoredDelta": {
+        "client": 0.0,
+        "server": 0.0,
+        "rotation": 0.0,
+        "age": 0,
+        "changedVelocity": true,
+        "changedGround": true
+      },
+      "first": [
+        {
+          "global": 22329,
+          "t": 0,
+          "serverTime": 22399,
+          "serverTick": 0,
+          "framesRecorded": 1,
+          "worldTime": 22399,
+          "dimension": "minecraft:overworld",
+          "feet": [
+            -1326.4804269607935,
+            34.0,
+            733.4273401101237
+          ],
+          "serverFeet": [
+            -1326.4804269607935,
+            34.0,
+            733.4273401101237
+          ],
+          "yaw": -87.91554,
+          "pitch": 46.92509,
+          "eye": [
+            -1326.4804269607935,
+            35.62000000476837,
+            733.4273401101237
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ground": false,
+          "serverGround": false,
+          "held": [],
+          "sprinting": false,
+          "sneaking": false,
+          "water": false,
+          "hand": "crafting_table",
+          "selected": 8,
+          "serverSelected": 8,
+          "screen": "",
+          "serverHealth": 16.953335,
+          "camera": {
+            "frame": 0,
+            "global": 22329,
+            "origin": "vanilla",
+            "pos": [
+              -1326.4804269607935,
+              34.0,
+              733.4273401101237
+            ],
+            "yaw": -87.91554,
+            "pitch": 46.92509,
+            "eyePrev": 0.0,
+            "eye": 0.0,
+            "eyeTarget": 1.62,
+            "fovPrev": 0.0,
+            "fov": 0.0,
+            "fovTarget": 1.0,
+            "degrees": 0.0,
+            "delta": 0.41999936,
+            "fovOption": 70.0
+          },
+          "before": null,
+          "after": {
+            "t": 0
+          }
+        },
+        {
+          "global": 22330,
+          "t": 1,
+          "serverTime": 22400,
+          "serverTick": 1,
+          "framesRecorded": 2,
+          "worldTime": 22400,
+          "dimension": "minecraft:overworld",
+          "feet": [
+            -1326.4804269607935,
+            34.0,
+            733.4273401101237
+          ],
+          "serverFeet": [
+            -1326.4804269607935,
+            34.0,
+            733.4273401101237
+          ],
+          "yaw": -87.91554,
+          "pitch": 46.92509,
+          "eye": [
+            -1326.4804269607935,
+            35.62000000476837,
+            733.4273401101237
+          ],
+          "velocity": [
+            0.0,
+            -0.0784000015258789,
+            0.0
+          ],
+          "ground": false,
+          "serverGround": true,
+          "held": [],
+          "sprinting": false,
+          "sneaking": false,
+          "water": false,
+          "hand": "crafting_table",
+          "selected": 8,
+          "serverSelected": 8,
+          "screen": "",
+          "serverHealth": 16.953335,
+          "camera": {
+            "frame": 1,
+            "global": 22330,
+            "origin": "vanilla",
+            "pos": [
+              -1326.4804269607935,
+              34.810000002384186,
+              733.4273401101237
+            ],
+            "yaw": -87.91554,
+            "pitch": 46.92509,
+            "eyePrev": 0.0,
+            "eye": 0.81,
+            "eyeTarget": 1.62,
+            "fovPrev": 0.0,
+            "fov": 0.5,
+            "fovTarget": 1.0,
+            "degrees": 35.0,
+            "delta": 1.0,
+            "fovOption": 70.0
+          },
+          "before": {
+            "t": 0
+          },
+          "after": {
+            "t": 1
+          }
+        },
+        {
+          "global": 22331,
+          "t": 2,
+          "serverTime": 22401,
+          "serverTick": 2,
+          "framesRecorded": 3,
+          "worldTime": 22401,
+          "dimension": "minecraft:overworld",
+          "feet": [
+            -1326.4804269607935,
+            34.0,
+            733.4273401101237
+          ],
+          "serverFeet": [
+            -1326.4804269607935,
+            34.0,
+            733.4273401101237
+          ],
+          "yaw": -87.91554,
+          "pitch": 46.92509,
+          "eye": [
+            -1326.4804269607935,
+            35.62000000476837,
+            733.4273401101237
+          ],
+          "velocity": [
+            0.0,
+            -0.0784000015258789,
+            0.0
+          ],
+          "ground": true,
+          "serverGround": true,
+          "held": [],
+          "sprinting": false,
+          "sneaking": false,
+          "water": false,
+          "hand": "crafting_table",
+          "selected": 8,
+          "serverSelected": 8,
+          "screen": "",
+          "serverHealth": 16.953335,
+          "camera": {
+            "frame": 2,
+            "global": 22331,
+            "origin": "vanilla",
+            "pos": [
+              -1326.4804269607935,
+              35.2150000333786,
+              733.4273401101237
+            ],
+            "yaw": -87.91554,
+            "pitch": 46.92509,
+            "eyePrev": 0.81,
+            "eye": 1.215,
+            "eyeTarget": 1.62,
+            "fovPrev": 0.5,
+            "fov": 0.75,
+            "fovTarget": 1.0,
+            "degrees": 52.5,
+            "delta": 1.0,
+            "fovOption": 70.0
+          },
+          "before": {
+            "t": 1
+          },
+          "after": {
+            "t": 2
+          }
+        },
+        {
+          "global": 22332,
+          "t": 3,
+          "serverTime": 22402,
+          "serverTick": 3,
+          "framesRecorded": 4,
+          "worldTime": 22402,
+          "dimension": "minecraft:overworld",
+          "feet": [
+            -1326.4804269607935,
+            34.0,
+            733.4273401101237
+          ],
+          "serverFeet": [
+            -1326.4804269607935,
+            34.0,
+            733.4273401101237
+          ],
+          "yaw": -87.91554,
+          "pitch": 46.92509,
+          "eye": [
+            -1326.4804269607935,
+            35.62000000476837,
+            733.4273401101237
+          ],
+          "velocity": [
+            0.0,
+            -0.0784000015258789,
+            0.0
+          ],
+          "ground": true,
+          "serverGround": true,
+          "held": [],
+          "sprinting": false,
+          "sneaking": false,
+          "water": false,
+          "hand": "crafting_table",
+          "selected": 8,
+          "serverSelected": 8,
+          "screen": "",
+          "serverHealth": 16.953335,
+          "camera": {
+            "frame": 3,
+            "global": 22332,
+            "origin": "vanilla",
+            "pos": [
+              -1326.4804269607935,
+              35.417500019073486,
+              733.4273401101237
+            ],
+            "yaw": -87.91554,
+            "pitch": 46.92509,
+            "eyePrev": 1.215,
+            "eye": 1.4175,
+            "eyeTarget": 1.62,
+            "fovPrev": 0.75,
+            "fov": 0.875,
+            "fovTarget": 1.0,
+            "degrees": 61.25,
+            "delta": 1.0,
+            "fovOption": 70.0
+          },
+          "before": {
+            "t": 2
+          },
+          "after": {
+            "t": 3
+          }
+        },
+        {
+          "global": 22333,
+          "t": 4,
+          "serverTime": 22403,
+          "serverTick": 4,
+          "framesRecorded": 5,
+          "worldTime": 22403,
+          "dimension": "minecraft:overworld",
+          "feet": [
+            -1326.4804269607935,
+            34.0,
+            733.4273401101237
+          ],
+          "serverFeet": [
+            -1326.4804269607935,
+            34.0,
+            733.4273401101237
+          ],
+          "yaw": -87.91554,
+          "pitch": 46.92509,
+          "eye": [
+            -1326.4804269607935,
+            35.62000000476837,
+            733.4273401101237
+          ],
+          "velocity": [
+            0.0,
+            -0.0784000015258789,
+            0.0
+          ],
+          "ground": true,
+          "serverGround": true,
+          "held": [],
+          "sprinting": false,
+          "sneaking": false,
+          "water": false,
+          "hand": "crafting_table",
+          "selected": 8,
+          "serverSelected": 8,
+          "screen": "",
+          "serverHealth": 16.953335,
+          "camera": {
+            "frame": 4,
+            "global": 22333,
+            "origin": "vanilla",
+            "pos": [
+              -1326.4804269607935,
+              35.518749952316284,
+              733.4273401101237
+            ],
+            "yaw": -87.91554,
+            "pitch": 46.92509,
+            "eyePrev": 1.4175,
+            "eye": 1.51875,
+            "eyeTarget": 1.62,
+            "fovPrev": 0.875,
+            "fov": 0.9375,
+            "fovTarget": 1.0,
+            "degrees": 65.625,
+            "delta": 1.0,
+            "fovOption": 70.0
+          },
+          "before": {
+            "t": 3
+          },
+          "after": {
+            "t": 4
+          }
+        },
+        {
+          "global": 22334,
+          "t": 5,
+          "serverTime": 22404,
+          "serverTick": 5,
+          "framesRecorded": 6,
+          "worldTime": 22404,
+          "dimension": "minecraft:overworld",
+          "feet": [
+            -1326.4804269607935,
+            34.0,
+            733.4273401101237
+          ],
+          "serverFeet": [
+            -1326.4804269607935,
+            34.0,
+            733.4273401101237
+          ],
+          "yaw": -87.91554,
+          "pitch": 46.92509,
+          "eye": [
+            -1326.4804269607935,
+            35.62000000476837,
+            733.4273401101237
+          ],
+          "velocity": [
+            0.0,
+            -0.0784000015258789,
+            0.0
+          ],
+          "ground": true,
+          "serverGround": true,
+          "held": [],
+          "sprinting": false,
+          "sneaking": false,
+          "water": false,
+          "hand": "crafting_table",
+          "selected": 8,
+          "serverSelected": 8,
+          "screen": "",
+          "serverHealth": 16.953335,
+          "camera": {
+            "frame": 5,
+            "global": 22334,
+            "origin": "vanilla",
+            "pos": [
+              -1326.4804269607935,
+              35.56937503814697,
+              733.4273401101237
+            ],
+            "yaw": -87.91554,
+            "pitch": 46.92509,
+            "eyePrev": 1.51875,
+            "eye": 1.569375,
+            "eyeTarget": 1.62,
+            "fovPrev": 0.9375,
+            "fov": 0.96875,
+            "fovTarget": 1.0,
+            "degrees": 67.8125,
+            "delta": 1.0,
+            "fovOption": 70.0
+          },
+          "before": {
+            "t": 4
+          },
+          "after": {
+            "t": 5
+          }
+        },
+        {
+          "global": 22335,
+          "t": 6,
+          "serverTime": 22405,
+          "serverTick": 6,
+          "framesRecorded": 7,
+          "worldTime": 22405,
+          "dimension": "minecraft:overworld",
+          "feet": [
+            -1326.4804269607935,
+            34.0,
+            733.4273401101237
+          ],
+          "serverFeet": [
+            -1326.4804269607935,
+            34.0,
+            733.4273401101237
+          ],
+          "yaw": -87.91554,
+          "pitch": 46.92509,
+          "eye": [
+            -1326.4804269607935,
+            35.62000000476837,
+            733.4273401101237
+          ],
+          "velocity": [
+            0.0,
+            -0.0784000015258789,
+            0.0
+          ],
+          "ground": true,
+          "serverGround": true,
+          "held": [],
+          "sprinting": false,
+          "sneaking": false,
+          "water": false,
+          "hand": "crafting_table",
+          "selected": 8,
+          "serverSelected": 8,
+          "screen": "",
+          "serverHealth": 16.953335,
+          "camera": {
+            "frame": 6,
+            "global": 22335,
+            "origin": "vanilla",
+            "pos": [
+              -1326.4804269607935,
+              35.59468746185303,
+              733.4273401101237
+            ],
+            "yaw": -87.91554,
+            "pitch": 46.92509,
+            "eyePrev": 1.569375,
+            "eye": 1.5946875,
+            "eyeTarget": 1.62,
+            "fovPrev": 0.96875,
+            "fov": 0.984375,
+            "fovTarget": 1.0,
+            "degrees": 68.90625,
+            "delta": 1.0,
+            "fovOption": 70.0
+          },
+          "before": {
+            "t": 5
+          },
+          "after": {
+            "t": 6
+          }
+        },
+        {
+          "global": 22336,
+          "t": 7,
+          "serverTime": 22406,
+          "serverTick": 7,
+          "framesRecorded": 8,
+          "worldTime": 22406,
+          "dimension": "minecraft:overworld",
+          "feet": [
+            -1326.4804269607935,
+            34.0,
+            733.4273401101237
+          ],
+          "serverFeet": [
+            -1326.4804269607935,
+            34.0,
+            733.4273401101237
+          ],
+          "yaw": -87.91554,
+          "pitch": 46.92509,
+          "eye": [
+            -1326.4804269607935,
+            35.62000000476837,
+            733.4273401101237
+          ],
+          "velocity": [
+            0.0,
+            -0.0784000015258789,
+            0.0
+          ],
+          "ground": true,
+          "serverGround": true,
+          "held": [],
+          "sprinting": false,
+          "sneaking": false,
+          "water": false,
+          "hand": "crafting_table",
+          "selected": 8,
+          "serverSelected": 8,
+          "screen": "",
+          "serverHealth": 16.953335,
+          "camera": {
+            "frame": 7,
+            "global": 22336,
+            "origin": "vanilla",
+            "pos": [
+              -1326.4804269607935,
+              35.607343673706055,
+              733.4273401101237
+            ],
+            "yaw": -87.91554,
+            "pitch": 46.92509,
+            "eyePrev": 1.5946875,
+            "eye": 1.6073437,
+            "eyeTarget": 1.62,
+            "fovPrev": 0.984375,
+            "fov": 0.9921875,
+            "fovTarget": 1.0,
+            "degrees": 69.453125,
+            "delta": 1.0,
+            "fovOption": 70.0
+          },
+          "before": {
+            "t": 6
+          },
+          "after": {
+            "t": 7
+          }
+        },
+        {
+          "global": 22337,
+          "t": 8,
+          "serverTime": 22407,
+          "serverTick": 8,
+          "framesRecorded": 9,
+          "worldTime": 22407,
+          "dimension": "minecraft:overworld",
+          "feet": [
+            -1326.4804269607935,
+            34.0,
+            733.4273401101237
+          ],
+          "serverFeet": [
+            -1326.4804269607935,
+            34.0,
+            733.4273401101237
+          ],
+          "yaw": -87.91554,
+          "pitch": 46.92509,
+          "eye": [
+            -1326.4804269607935,
+            35.62000000476837,
+            733.4273401101237
+          ],
+          "velocity": [
+            0.0,
+            -0.0784000015258789,
+            0.0
+          ],
+          "ground": true,
+          "serverGround": true,
+          "held": [],
+          "sprinting": false,
+          "sneaking": false,
+          "water": false,
+          "hand": "crafting_table",
+          "selected": 8,
+          "serverSelected": 8,
+          "screen": "",
+          "serverHealth": 16.953335,
+          "camera": {
+            "frame": 8,
+            "global": 22337,
+            "origin": "vanilla",
+            "pos": [
+              -1326.4804269607935,
+              35.61367177963257,
+              733.4273401101237
+            ],
+            "yaw": -87.91554,
+            "pitch": 46.92509,
+            "eyePrev": 1.6073437,
+            "eye": 1.6136718,
+            "eyeTarget": 1.62,
+            "fovPrev": 0.9921875,
+            "fov": 0.99609375,
+            "fovTarget": 1.0,
+            "degrees": 69.7265625,
+            "delta": 1.0,
+            "fovOption": 70.0
+          },
+          "before": {
+            "t": 7
+          },
+          "after": null
+        }
+      ],
+      "last": {
+        "global": 22337,
+        "t": 8,
+        "serverTime": 22407,
+        "serverTick": 8,
+        "framesRecorded": 9,
+        "worldTime": 22407,
+        "dimension": "minecraft:overworld",
+        "feet": [
+          -1326.4804269607935,
+          34.0,
+          733.4273401101237
+        ],
+        "serverFeet": [
+          -1326.4804269607935,
+          34.0,
+          733.4273401101237
+        ],
+        "yaw": -87.91554,
+        "pitch": 46.92509,
+        "eye": [
+          -1326.4804269607935,
+          35.62000000476837,
+          733.4273401101237
+        ],
+        "velocity": [
+          0.0,
+          -0.0784000015258789,
+          0.0
+        ],
+        "ground": true,
+        "serverGround": true,
+        "held": [],
+        "sprinting": false,
+        "sneaking": false,
+        "water": false,
+        "hand": "crafting_table",
+        "selected": 8,
+        "serverSelected": 8,
+        "screen": "",
+        "serverHealth": 16.953335,
+        "camera": {
+          "frame": 8,
+          "global": 22337,
+          "origin": "vanilla",
+          "pos": [
+            -1326.4804269607935,
+            35.61367177963257,
+            733.4273401101237
+          ],
+          "yaw": -87.91554,
+          "pitch": 46.92509,
+          "eyePrev": 1.6073437,
+          "eye": 1.6136718,
+          "eyeTarget": 1.62,
+          "fovPrev": 0.9921875,
+          "fov": 0.99609375,
+          "fovTarget": 1.0,
+          "degrees": 69.7265625,
+          "delta": 1.0,
+          "fovOption": 70.0
+        },
+        "before": {
+          "t": 7
+        },
+        "after": null
+      },
+      "fovDegrees": [
+        0.0,
+        35.0,
+        52.5,
+        61.25,
+        65.625,
+        67.8125,
+        68.90625,
+        69.453125,
+        69.7265625
+      ],
+      "eyeHeights": [
+        0.0,
+        0.81,
+        1.215,
+        1.4175,
+        1.51875,
+        1.569375,
+        1.5946875,
+        1.6073437,
+        1.6136718
+      ],
+      "first8MaxFeetDelta": 0.0,
+      "maxFovDegrees": 69.7265625
+    },
+    "portalEarly": {
+      "run": "20261226-164104-573054-line-portal",
+      "parent": "portal",
+      "parentRun": "20261226-151942-137039-line-o5",
+      "mod": "f26b96f3faa56f270463267deef98a0ed01841ed50931ac3dbab7edad6dfe31a",
+      "raw": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-164104-573054-line-portal\\window.mp4",
+      "parentEnd": {
+        "global": 22329,
+        "t": 3771,
+        "serverTime": 22399,
+        "serverTick": 3771,
+        "framesRecorded": 3772,
+        "worldTime": 22398,
+        "dimension": "minecraft:overworld",
+        "feet": [
+          -1326.4804269607935,
+          34.0,
+          733.4273401101237
+        ],
+        "serverFeet": [
+          -1326.4804269607935,
+          34.0,
+          733.4273401101237
+        ],
+        "yaw": -87.91554,
+        "pitch": 46.92509,
+        "eye": [
+          -1326.4804269607935,
+          35.62000000476837,
+          733.4273401101237
+        ],
+        "velocity": [
+          0.0,
+          -0.0784000015258789,
+          0.0
+        ],
+        "ground": true,
+        "serverGround": true,
+        "held": [],
+        "sprinting": false,
+        "sneaking": false,
+        "water": false,
+        "hand": "crafting_table",
+        "selected": 8,
+        "serverSelected": 8,
+        "screen": "",
+        "serverHealth": 16.953335,
+        "camera": null,
+        "before": {
+          "t": 3770
+        },
+        "after": null
+      },
+      "restoredDelta": {
+        "client": 0.0,
+        "server": 0.0,
+        "rotation": 0.0,
+        "age": 0,
+        "changedVelocity": true,
+        "changedGround": true
+      },
+      "first": [
+        {
+          "global": 22329,
+          "t": 0,
+          "serverTime": 22399,
+          "serverTick": 0,
+          "framesRecorded": 1,
+          "worldTime": 22399,
+          "dimension": "minecraft:overworld",
+          "feet": [
+            -1326.4804269607935,
+            34.0,
+            733.4273401101237
+          ],
+          "serverFeet": [
+            -1326.4804269607935,
+            34.0,
+            733.4273401101237
+          ],
+          "yaw": -87.91554,
+          "pitch": 46.92509,
+          "eye": [
+            -1326.4804269607935,
+            35.62000000476837,
+            733.4273401101237
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ground": false,
+          "serverGround": false,
+          "held": [],
+          "sprinting": false,
+          "sneaking": false,
+          "water": false,
+          "hand": "crafting_table",
+          "selected": 8,
+          "serverSelected": 8,
+          "screen": "",
+          "serverHealth": 16.953335,
+          "camera": {
+            "frame": 0,
+            "global": 22329,
+            "origin": "vanilla",
+            "pos": [
+              -1326.4804269607935,
+              34.0,
+              733.4273401101237
+            ],
+            "yaw": -87.91554,
+            "pitch": 46.92509,
+            "eyePrev": 0.0,
+            "eye": 0.0,
+            "eyeTarget": 1.62,
+            "fovPrev": 0.0,
+            "fov": 0.0,
+            "fovTarget": 1.0,
+            "degrees": 0.0,
+            "delta": 0.43999767,
+            "fovOption": 70.0
+          },
+          "before": null,
+          "after": {
+            "t": 0
+          }
+        },
+        {
+          "global": 22330,
+          "t": 1,
+          "serverTime": 22400,
+          "serverTick": 1,
+          "framesRecorded": 2,
+          "worldTime": 22400,
+          "dimension": "minecraft:overworld",
+          "feet": [
+            -1326.4804269607935,
+            34.0,
+            733.4273401101237
+          ],
+          "serverFeet": [
+            -1326.4804269607935,
+            34.0,
+            733.4273401101237
+          ],
+          "yaw": -87.91554,
+          "pitch": 46.92509,
+          "eye": [
+            -1326.4804269607935,
+            35.62000000476837,
+            733.4273401101237
+          ],
+          "velocity": [
+            0.0,
+            -0.0784000015258789,
+            0.0
+          ],
+          "ground": false,
+          "serverGround": true,
+          "held": [],
+          "sprinting": false,
+          "sneaking": false,
+          "water": false,
+          "hand": "crafting_table",
+          "selected": 8,
+          "serverSelected": 8,
+          "screen": "",
+          "serverHealth": 16.953335,
+          "camera": {
+            "frame": 1,
+            "global": 22330,
+            "origin": "standing",
+            "pos": [
+              -1326.4804269607935,
+              35.62000000476837,
+              733.4273401101237
+            ],
+            "yaw": -87.91554,
+            "pitch": 46.92509,
+            "eyePrev": 1.62,
+            "eye": 1.62,
+            "eyeTarget": 1.62,
+            "fovPrev": 1.0,
+            "fov": 1.0,
+            "fovTarget": 1.0,
+            "degrees": 70.0,
+            "delta": 1.0,
+            "fovOption": 70.0
+          },
+          "before": {
+            "t": 0
+          },
+          "after": {
+            "t": 1
+          }
+        },
+        {
+          "global": 22331,
+          "t": 2,
+          "serverTime": 22401,
+          "serverTick": 2,
+          "framesRecorded": 3,
+          "worldTime": 22401,
+          "dimension": "minecraft:overworld",
+          "feet": [
+            -1326.4804269607935,
+            34.0,
+            733.4273401101237
+          ],
+          "serverFeet": [
+            -1326.4804269607935,
+            34.0,
+            733.4273401101237
+          ],
+          "yaw": -87.91554,
+          "pitch": 46.92509,
+          "eye": [
+            -1326.4804269607935,
+            35.62000000476837,
+            733.4273401101237
+          ],
+          "velocity": [
+            0.0,
+            -0.0784000015258789,
+            0.0
+          ],
+          "ground": true,
+          "serverGround": true,
+          "held": [],
+          "sprinting": false,
+          "sneaking": false,
+          "water": false,
+          "hand": "crafting_table",
+          "selected": 8,
+          "serverSelected": 8,
+          "screen": "",
+          "serverHealth": 16.953335,
+          "camera": {
+            "frame": 2,
+            "global": 22331,
+            "origin": "standing",
+            "pos": [
+              -1326.4804269607935,
+              35.62000000476837,
+              733.4273401101237
+            ],
+            "yaw": -87.91554,
+            "pitch": 46.92509,
+            "eyePrev": 1.62,
+            "eye": 1.62,
+            "eyeTarget": 1.62,
+            "fovPrev": 1.0,
+            "fov": 1.0,
+            "fovTarget": 1.0,
+            "degrees": 70.0,
+            "delta": 1.0,
+            "fovOption": 70.0
+          },
+          "before": {
+            "t": 1
+          },
+          "after": {
+            "t": 2
+          }
+        },
+        {
+          "global": 22332,
+          "t": 3,
+          "serverTime": 22402,
+          "serverTick": 3,
+          "framesRecorded": 4,
+          "worldTime": 22402,
+          "dimension": "minecraft:overworld",
+          "feet": [
+            -1326.4804269607935,
+            34.0,
+            733.4273401101237
+          ],
+          "serverFeet": [
+            -1326.4804269607935,
+            34.0,
+            733.4273401101237
+          ],
+          "yaw": -87.91554,
+          "pitch": 46.92509,
+          "eye": [
+            -1326.4804269607935,
+            35.62000000476837,
+            733.4273401101237
+          ],
+          "velocity": [
+            0.0,
+            -0.0784000015258789,
+            0.0
+          ],
+          "ground": true,
+          "serverGround": true,
+          "held": [],
+          "sprinting": false,
+          "sneaking": false,
+          "water": false,
+          "hand": "crafting_table",
+          "selected": 8,
+          "serverSelected": 8,
+          "screen": "",
+          "serverHealth": 16.953335,
+          "camera": {
+            "frame": 3,
+            "global": 22332,
+            "origin": "standing",
+            "pos": [
+              -1326.4804269607935,
+              35.62000000476837,
+              733.4273401101237
+            ],
+            "yaw": -87.91554,
+            "pitch": 46.92509,
+            "eyePrev": 1.62,
+            "eye": 1.62,
+            "eyeTarget": 1.62,
+            "fovPrev": 1.0,
+            "fov": 1.0,
+            "fovTarget": 1.0,
+            "degrees": 70.0,
+            "delta": 1.0,
+            "fovOption": 70.0
+          },
+          "before": {
+            "t": 2
+          },
+          "after": {
+            "t": 3
+          }
+        },
+        {
+          "global": 22333,
+          "t": 4,
+          "serverTime": 22403,
+          "serverTick": 4,
+          "framesRecorded": 5,
+          "worldTime": 22403,
+          "dimension": "minecraft:overworld",
+          "feet": [
+            -1326.4804269607935,
+            34.0,
+            733.4273401101237
+          ],
+          "serverFeet": [
+            -1326.4804269607935,
+            34.0,
+            733.4273401101237
+          ],
+          "yaw": -87.91554,
+          "pitch": 46.92509,
+          "eye": [
+            -1326.4804269607935,
+            35.62000000476837,
+            733.4273401101237
+          ],
+          "velocity": [
+            0.0,
+            -0.0784000015258789,
+            0.0
+          ],
+          "ground": true,
+          "serverGround": true,
+          "held": [],
+          "sprinting": false,
+          "sneaking": false,
+          "water": false,
+          "hand": "crafting_table",
+          "selected": 8,
+          "serverSelected": 8,
+          "screen": "",
+          "serverHealth": 16.953335,
+          "camera": {
+            "frame": 4,
+            "global": 22333,
+            "origin": "standing",
+            "pos": [
+              -1326.4804269607935,
+              35.62000000476837,
+              733.4273401101237
+            ],
+            "yaw": -87.91554,
+            "pitch": 46.92509,
+            "eyePrev": 1.62,
+            "eye": 1.62,
+            "eyeTarget": 1.62,
+            "fovPrev": 1.0,
+            "fov": 1.0,
+            "fovTarget": 1.0,
+            "degrees": 70.0,
+            "delta": 1.0,
+            "fovOption": 70.0
+          },
+          "before": {
+            "t": 3
+          },
+          "after": {
+            "t": 4
+          }
+        },
+        {
+          "global": 22334,
+          "t": 5,
+          "serverTime": 22404,
+          "serverTick": 5,
+          "framesRecorded": 6,
+          "worldTime": 22404,
+          "dimension": "minecraft:overworld",
+          "feet": [
+            -1326.4804269607935,
+            34.0,
+            733.4273401101237
+          ],
+          "serverFeet": [
+            -1326.4804269607935,
+            34.0,
+            733.4273401101237
+          ],
+          "yaw": -87.91554,
+          "pitch": 46.92509,
+          "eye": [
+            -1326.4804269607935,
+            35.62000000476837,
+            733.4273401101237
+          ],
+          "velocity": [
+            0.0,
+            -0.0784000015258789,
+            0.0
+          ],
+          "ground": true,
+          "serverGround": true,
+          "held": [],
+          "sprinting": false,
+          "sneaking": false,
+          "water": false,
+          "hand": "crafting_table",
+          "selected": 8,
+          "serverSelected": 8,
+          "screen": "",
+          "serverHealth": 16.953335,
+          "camera": {
+            "frame": 5,
+            "global": 22334,
+            "origin": "standing",
+            "pos": [
+              -1326.4804269607935,
+              35.62000000476837,
+              733.4273401101237
+            ],
+            "yaw": -87.91554,
+            "pitch": 46.92509,
+            "eyePrev": 1.62,
+            "eye": 1.62,
+            "eyeTarget": 1.62,
+            "fovPrev": 1.0,
+            "fov": 1.0,
+            "fovTarget": 1.0,
+            "degrees": 70.0,
+            "delta": 1.0,
+            "fovOption": 70.0
+          },
+          "before": {
+            "t": 4
+          },
+          "after": {
+            "t": 5
+          }
+        },
+        {
+          "global": 22335,
+          "t": 6,
+          "serverTime": 22405,
+          "serverTick": 6,
+          "framesRecorded": 7,
+          "worldTime": 22405,
+          "dimension": "minecraft:overworld",
+          "feet": [
+            -1326.4804269607935,
+            34.0,
+            733.4273401101237
+          ],
+          "serverFeet": [
+            -1326.4804269607935,
+            34.0,
+            733.4273401101237
+          ],
+          "yaw": -87.91554,
+          "pitch": 46.92509,
+          "eye": [
+            -1326.4804269607935,
+            35.62000000476837,
+            733.4273401101237
+          ],
+          "velocity": [
+            0.0,
+            -0.0784000015258789,
+            0.0
+          ],
+          "ground": true,
+          "serverGround": true,
+          "held": [],
+          "sprinting": false,
+          "sneaking": false,
+          "water": false,
+          "hand": "crafting_table",
+          "selected": 8,
+          "serverSelected": 8,
+          "screen": "",
+          "serverHealth": 16.953335,
+          "camera": {
+            "frame": 6,
+            "global": 22335,
+            "origin": "standing",
+            "pos": [
+              -1326.4804269607935,
+              35.62000000476837,
+              733.4273401101237
+            ],
+            "yaw": -87.91554,
+            "pitch": 46.92509,
+            "eyePrev": 1.62,
+            "eye": 1.62,
+            "eyeTarget": 1.62,
+            "fovPrev": 1.0,
+            "fov": 1.0,
+            "fovTarget": 1.0,
+            "degrees": 70.0,
+            "delta": 1.0,
+            "fovOption": 70.0
+          },
+          "before": {
+            "t": 5
+          },
+          "after": {
+            "t": 6
+          }
+        },
+        {
+          "global": 22336,
+          "t": 7,
+          "serverTime": 22406,
+          "serverTick": 7,
+          "framesRecorded": 8,
+          "worldTime": 22406,
+          "dimension": "minecraft:overworld",
+          "feet": [
+            -1326.4804269607935,
+            34.0,
+            733.4273401101237
+          ],
+          "serverFeet": [
+            -1326.4804269607935,
+            34.0,
+            733.4273401101237
+          ],
+          "yaw": -87.91554,
+          "pitch": 46.92509,
+          "eye": [
+            -1326.4804269607935,
+            35.62000000476837,
+            733.4273401101237
+          ],
+          "velocity": [
+            0.0,
+            -0.0784000015258789,
+            0.0
+          ],
+          "ground": true,
+          "serverGround": true,
+          "held": [],
+          "sprinting": false,
+          "sneaking": false,
+          "water": false,
+          "hand": "crafting_table",
+          "selected": 8,
+          "serverSelected": 8,
+          "screen": "",
+          "serverHealth": 16.953335,
+          "camera": {
+            "frame": 7,
+            "global": 22336,
+            "origin": "standing",
+            "pos": [
+              -1326.4804269607935,
+              35.62000000476837,
+              733.4273401101237
+            ],
+            "yaw": -87.91554,
+            "pitch": 46.92509,
+            "eyePrev": 1.62,
+            "eye": 1.62,
+            "eyeTarget": 1.62,
+            "fovPrev": 1.0,
+            "fov": 1.0,
+            "fovTarget": 1.0,
+            "degrees": 70.0,
+            "delta": 1.0,
+            "fovOption": 70.0
+          },
+          "before": {
+            "t": 6
+          },
+          "after": {
+            "t": 7
+          }
+        },
+        {
+          "global": 22337,
+          "t": 8,
+          "serverTime": 22407,
+          "serverTick": 8,
+          "framesRecorded": 9,
+          "worldTime": 22407,
+          "dimension": "minecraft:overworld",
+          "feet": [
+            -1326.4804269607935,
+            34.0,
+            733.4273401101237
+          ],
+          "serverFeet": [
+            -1326.4804269607935,
+            34.0,
+            733.4273401101237
+          ],
+          "yaw": -87.91554,
+          "pitch": 46.92509,
+          "eye": [
+            -1326.4804269607935,
+            35.62000000476837,
+            733.4273401101237
+          ],
+          "velocity": [
+            0.0,
+            -0.0784000015258789,
+            0.0
+          ],
+          "ground": true,
+          "serverGround": true,
+          "held": [],
+          "sprinting": false,
+          "sneaking": false,
+          "water": false,
+          "hand": "crafting_table",
+          "selected": 8,
+          "serverSelected": 8,
+          "screen": "",
+          "serverHealth": 16.953335,
+          "camera": {
+            "frame": 8,
+            "global": 22337,
+            "origin": "standing",
+            "pos": [
+              -1326.4804269607935,
+              35.62000000476837,
+              733.4273401101237
+            ],
+            "yaw": -87.91554,
+            "pitch": 46.92509,
+            "eyePrev": 1.62,
+            "eye": 1.62,
+            "eyeTarget": 1.62,
+            "fovPrev": 1.0,
+            "fov": 1.0,
+            "fovTarget": 1.0,
+            "degrees": 70.0,
+            "delta": 1.0,
+            "fovOption": 70.0
+          },
+          "before": {
+            "t": 7
+          },
+          "after": {
+            "t": 8,
+            "ops": [
+              [
+                "tap",
+                "key.hotbar.2"
+              ],
+              [
+                "hold",
+                "key.forward",
+                true
+              ]
+            ],
+            "look": [
+              180,
+              12
+            ]
+          }
+        }
+      ],
+      "last": {
+        "global": 22382,
+        "t": 53,
+        "serverTime": 22452,
+        "serverTick": 53,
+        "framesRecorded": 54,
+        "worldTime": 22451,
+        "dimension": "minecraft:overworld",
+        "feet": [
+          -1326.4804269607935,
+          34.0,
+          731.6591012770334
+        ],
+        "serverFeet": [
+          -1326.4804269607935,
+          34.024424088213685,
+          731.6591012770334
+        ],
+        "yaw": 90.0,
+        "pitch": 90.0,
+        "eye": [
+          -1326.4804269607935,
+          35.62000000476837,
+          731.6591012770334
+        ],
+        "velocity": [
+          0.0,
+          -0.0784000015258789,
+          0.0
+        ],
+        "ground": true,
+        "serverGround": true,
+        "held": [],
+        "sprinting": false,
+        "sneaking": false,
+        "water": false,
+        "hand": "nether_bricks",
+        "selected": 7,
+        "serverSelected": 7,
+        "screen": "",
+        "serverHealth": 16.953335,
+        "camera": {
+          "frame": 53,
+          "global": 22382,
+          "origin": "standing",
+          "pos": [
+            -1326.4804269607935,
+            35.62000000476837,
+            731.6591012770334
+          ],
+          "yaw": 90.0,
+          "pitch": 90.0,
+          "eyePrev": 1.62,
+          "eye": 1.62,
+          "eyeTarget": 1.62,
+          "fovPrev": 1.0,
+          "fov": 1.0,
+          "fovTarget": 1.0,
+          "degrees": 70.0,
+          "delta": 1.0,
+          "fovOption": 70.0
+        },
+        "before": {
+          "t": 52
+        },
+        "after": null
+      },
+      "fovDegrees": [
+        0.0,
+        70.0,
+        70.0,
+        70.0,
+        70.0,
+        70.0,
+        70.0,
+        70.0,
+        70.0
+      ],
+      "eyeHeights": [
+        0.0,
+        1.62,
+        1.62,
+        1.62,
+        1.62,
+        1.62,
+        1.62,
+        1.62,
+        1.62
+      ],
+      "first8MaxFeetDelta": 0.0,
+      "maxFovDegrees": 70.0
+    },
+    "surfaceRaw": {
+      "run": "20261226-164146-505270-line-surface",
+      "parent": "surface",
+      "parentRun": "20261226-144002-076515-line-iron",
+      "mod": "1e1d9c1beb4ccf7ecbc154d5903ee2f399eff0e5cf4136cc24c7559c788936c3",
+      "raw": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-164146-505270-line-surface\\window.mp4",
+      "parentEnd": {
+        "global": 3867,
+        "t": 140,
+        "serverTime": 3937,
+        "serverTick": 140,
+        "framesRecorded": 141,
+        "worldTime": 3936,
+        "dimension": "minecraft:overworld",
+        "feet": [
+          189.30000001192093,
+          67.0,
+          -144.30000001192093
+        ],
+        "serverFeet": [
+          189.30000001192093,
+          67.0,
+          -144.30000001192093
+        ],
+        "yaw": -154.0,
+        "pitch": 12.0,
+        "eye": [
+          189.30000001192093,
+          68.62000000476837,
+          -144.30000001192093
+        ],
+        "velocity": [
+          0.0,
+          -0.0784000015258789,
+          0.0
+        ],
+        "ground": true,
+        "serverGround": true,
+        "held": [],
+        "sprinting": false,
+        "sneaking": false,
+        "water": false,
+        "hand": "stone_axe",
+        "selected": 3,
+        "serverSelected": 3,
+        "screen": "",
+        "serverHealth": 20.0,
+        "camera": null,
+        "before": {
+          "t": 139
+        },
+        "after": null
+      },
+      "restoredDelta": {
+        "client": 0.0,
+        "server": 0.0,
+        "rotation": 0.0,
+        "age": 0,
+        "changedVelocity": true,
+        "changedGround": true
+      },
+      "first": [
+        {
+          "global": 3867,
+          "t": 0,
+          "serverTime": 3937,
+          "serverTick": 0,
+          "framesRecorded": 1,
+          "worldTime": 3937,
+          "dimension": "minecraft:overworld",
+          "feet": [
+            189.30000001192093,
+            67.0,
+            -144.30000001192093
+          ],
+          "serverFeet": [
+            189.30000001192093,
+            67.0,
+            -144.30000001192093
+          ],
+          "yaw": -154.0,
+          "pitch": 12.0,
+          "eye": [
+            189.30000001192093,
+            68.62000000476837,
+            -144.30000001192093
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ground": false,
+          "serverGround": false,
+          "held": [],
+          "sprinting": false,
+          "sneaking": false,
+          "water": false,
+          "hand": "stone_axe",
+          "selected": 3,
+          "serverSelected": 3,
+          "screen": "",
+          "serverHealth": 20.0,
+          "camera": {
+            "frame": 0,
+            "global": 3867,
+            "origin": "vanilla",
+            "pos": [
+              189.30000001192093,
+              67.0,
+              -144.30000001192093
+            ],
+            "yaw": -154.0,
+            "pitch": 12.0,
+            "eyePrev": 0.0,
+            "eye": 0.0,
+            "eyeTarget": 1.62,
+            "fovPrev": 0.0,
+            "fov": 0.0,
+            "fovTarget": 1.0,
+            "degrees": 0.0,
+            "delta": 1.0,
+            "fovOption": 70.0
+          },
+          "before": null,
+          "after": {
+            "t": 0
+          }
+        },
+        {
+          "global": 3868,
+          "t": 1,
+          "serverTime": 3938,
+          "serverTick": 1,
+          "framesRecorded": 2,
+          "worldTime": 3938,
+          "dimension": "minecraft:overworld",
+          "feet": [
+            189.30000001192093,
+            67.0,
+            -144.30000001192093
+          ],
+          "serverFeet": [
+            189.30000001192093,
+            67.0,
+            -144.30000001192093
+          ],
+          "yaw": -154.0,
+          "pitch": 12.0,
+          "eye": [
+            189.30000001192093,
+            68.62000000476837,
+            -144.30000001192093
+          ],
+          "velocity": [
+            0.0,
+            -0.0784000015258789,
+            0.0
+          ],
+          "ground": false,
+          "serverGround": true,
+          "held": [],
+          "sprinting": false,
+          "sneaking": false,
+          "water": false,
+          "hand": "stone_axe",
+          "selected": 3,
+          "serverSelected": 3,
+          "screen": "",
+          "serverHealth": 20.0,
+          "camera": {
+            "frame": 1,
+            "global": 3868,
+            "origin": "vanilla",
+            "pos": [
+              189.30000001192093,
+              67.81000000238419,
+              -144.30000001192093
+            ],
+            "yaw": -154.0,
+            "pitch": 12.0,
+            "eyePrev": 0.0,
+            "eye": 0.81,
+            "eyeTarget": 1.62,
+            "fovPrev": 0.0,
+            "fov": 0.5,
+            "fovTarget": 1.0,
+            "degrees": 35.0,
+            "delta": 1.0,
+            "fovOption": 70.0
+          },
+          "before": {
+            "t": 0
+          },
+          "after": {
+            "t": 1
+          }
+        },
+        {
+          "global": 3869,
+          "t": 2,
+          "serverTime": 3939,
+          "serverTick": 2,
+          "framesRecorded": 3,
+          "worldTime": 3939,
+          "dimension": "minecraft:overworld",
+          "feet": [
+            189.30000001192093,
+            67.0,
+            -144.30000001192093
+          ],
+          "serverFeet": [
+            189.30000001192093,
+            67.0,
+            -144.30000001192093
+          ],
+          "yaw": -154.0,
+          "pitch": 12.0,
+          "eye": [
+            189.30000001192093,
+            68.62000000476837,
+            -144.30000001192093
+          ],
+          "velocity": [
+            0.0,
+            -0.0784000015258789,
+            0.0
+          ],
+          "ground": true,
+          "serverGround": true,
+          "held": [],
+          "sprinting": false,
+          "sneaking": false,
+          "water": false,
+          "hand": "stone_axe",
+          "selected": 3,
+          "serverSelected": 3,
+          "screen": "",
+          "serverHealth": 20.0,
+          "camera": {
+            "frame": 2,
+            "global": 3869,
+            "origin": "vanilla",
+            "pos": [
+              189.30000001192093,
+              68.2150000333786,
+              -144.30000001192093
+            ],
+            "yaw": -154.0,
+            "pitch": 12.0,
+            "eyePrev": 0.81,
+            "eye": 1.215,
+            "eyeTarget": 1.62,
+            "fovPrev": 0.5,
+            "fov": 0.75,
+            "fovTarget": 1.0,
+            "degrees": 52.5,
+            "delta": 1.0,
+            "fovOption": 70.0
+          },
+          "before": {
+            "t": 1
+          },
+          "after": {
+            "t": 2
+          }
+        },
+        {
+          "global": 3870,
+          "t": 3,
+          "serverTime": 3940,
+          "serverTick": 3,
+          "framesRecorded": 4,
+          "worldTime": 3940,
+          "dimension": "minecraft:overworld",
+          "feet": [
+            189.30000001192093,
+            67.0,
+            -144.30000001192093
+          ],
+          "serverFeet": [
+            189.30000001192093,
+            67.0,
+            -144.30000001192093
+          ],
+          "yaw": -154.0,
+          "pitch": 12.0,
+          "eye": [
+            189.30000001192093,
+            68.62000000476837,
+            -144.30000001192093
+          ],
+          "velocity": [
+            0.0,
+            -0.0784000015258789,
+            0.0
+          ],
+          "ground": true,
+          "serverGround": true,
+          "held": [],
+          "sprinting": false,
+          "sneaking": false,
+          "water": false,
+          "hand": "stone_axe",
+          "selected": 3,
+          "serverSelected": 3,
+          "screen": "",
+          "serverHealth": 20.0,
+          "camera": {
+            "frame": 3,
+            "global": 3870,
+            "origin": "vanilla",
+            "pos": [
+              189.30000001192093,
+              68.41750001907349,
+              -144.30000001192093
+            ],
+            "yaw": -154.0,
+            "pitch": 12.0,
+            "eyePrev": 1.215,
+            "eye": 1.4175,
+            "eyeTarget": 1.62,
+            "fovPrev": 0.75,
+            "fov": 0.875,
+            "fovTarget": 1.0,
+            "degrees": 61.25,
+            "delta": 1.0,
+            "fovOption": 70.0
+          },
+          "before": {
+            "t": 2
+          },
+          "after": {
+            "t": 3
+          }
+        },
+        {
+          "global": 3871,
+          "t": 4,
+          "serverTime": 3941,
+          "serverTick": 4,
+          "framesRecorded": 5,
+          "worldTime": 3941,
+          "dimension": "minecraft:overworld",
+          "feet": [
+            189.30000001192093,
+            67.0,
+            -144.30000001192093
+          ],
+          "serverFeet": [
+            189.30000001192093,
+            67.0,
+            -144.30000001192093
+          ],
+          "yaw": -154.0,
+          "pitch": 12.0,
+          "eye": [
+            189.30000001192093,
+            68.62000000476837,
+            -144.30000001192093
+          ],
+          "velocity": [
+            0.0,
+            -0.0784000015258789,
+            0.0
+          ],
+          "ground": true,
+          "serverGround": true,
+          "held": [],
+          "sprinting": false,
+          "sneaking": false,
+          "water": false,
+          "hand": "stone_axe",
+          "selected": 3,
+          "serverSelected": 3,
+          "screen": "",
+          "serverHealth": 20.0,
+          "camera": {
+            "frame": 4,
+            "global": 3871,
+            "origin": "vanilla",
+            "pos": [
+              189.30000001192093,
+              68.51874995231628,
+              -144.30000001192093
+            ],
+            "yaw": -154.0,
+            "pitch": 12.0,
+            "eyePrev": 1.4175,
+            "eye": 1.51875,
+            "eyeTarget": 1.62,
+            "fovPrev": 0.875,
+            "fov": 0.9375,
+            "fovTarget": 1.0,
+            "degrees": 65.625,
+            "delta": 1.0,
+            "fovOption": 70.0
+          },
+          "before": {
+            "t": 3
+          },
+          "after": {
+            "t": 4
+          }
+        },
+        {
+          "global": 3872,
+          "t": 5,
+          "serverTime": 3942,
+          "serverTick": 5,
+          "framesRecorded": 6,
+          "worldTime": 3942,
+          "dimension": "minecraft:overworld",
+          "feet": [
+            189.30000001192093,
+            67.0,
+            -144.30000001192093
+          ],
+          "serverFeet": [
+            189.30000001192093,
+            67.0,
+            -144.30000001192093
+          ],
+          "yaw": -154.0,
+          "pitch": 12.0,
+          "eye": [
+            189.30000001192093,
+            68.62000000476837,
+            -144.30000001192093
+          ],
+          "velocity": [
+            0.0,
+            -0.0784000015258789,
+            0.0
+          ],
+          "ground": true,
+          "serverGround": true,
+          "held": [],
+          "sprinting": false,
+          "sneaking": false,
+          "water": false,
+          "hand": "stone_axe",
+          "selected": 3,
+          "serverSelected": 3,
+          "screen": "",
+          "serverHealth": 20.0,
+          "camera": {
+            "frame": 5,
+            "global": 3872,
+            "origin": "vanilla",
+            "pos": [
+              189.30000001192093,
+              68.56937503814697,
+              -144.30000001192093
+            ],
+            "yaw": -154.0,
+            "pitch": 12.0,
+            "eyePrev": 1.51875,
+            "eye": 1.569375,
+            "eyeTarget": 1.62,
+            "fovPrev": 0.9375,
+            "fov": 0.96875,
+            "fovTarget": 1.0,
+            "degrees": 67.8125,
+            "delta": 1.0,
+            "fovOption": 70.0
+          },
+          "before": {
+            "t": 4
+          },
+          "after": {
+            "t": 5
+          }
+        },
+        {
+          "global": 3873,
+          "t": 6,
+          "serverTime": 3943,
+          "serverTick": 6,
+          "framesRecorded": 7,
+          "worldTime": 3943,
+          "dimension": "minecraft:overworld",
+          "feet": [
+            189.30000001192093,
+            67.0,
+            -144.30000001192093
+          ],
+          "serverFeet": [
+            189.30000001192093,
+            67.0,
+            -144.30000001192093
+          ],
+          "yaw": -154.0,
+          "pitch": 12.0,
+          "eye": [
+            189.30000001192093,
+            68.62000000476837,
+            -144.30000001192093
+          ],
+          "velocity": [
+            0.0,
+            -0.0784000015258789,
+            0.0
+          ],
+          "ground": true,
+          "serverGround": true,
+          "held": [],
+          "sprinting": false,
+          "sneaking": false,
+          "water": false,
+          "hand": "stone_axe",
+          "selected": 3,
+          "serverSelected": 3,
+          "screen": "",
+          "serverHealth": 20.0,
+          "camera": {
+            "frame": 6,
+            "global": 3873,
+            "origin": "vanilla",
+            "pos": [
+              189.30000001192093,
+              68.59468746185303,
+              -144.30000001192093
+            ],
+            "yaw": -154.0,
+            "pitch": 12.0,
+            "eyePrev": 1.569375,
+            "eye": 1.5946875,
+            "eyeTarget": 1.62,
+            "fovPrev": 0.96875,
+            "fov": 0.984375,
+            "fovTarget": 1.0,
+            "degrees": 68.90625,
+            "delta": 1.0,
+            "fovOption": 70.0
+          },
+          "before": {
+            "t": 5
+          },
+          "after": {
+            "t": 6
+          }
+        },
+        {
+          "global": 3874,
+          "t": 7,
+          "serverTime": 3944,
+          "serverTick": 7,
+          "framesRecorded": 8,
+          "worldTime": 3944,
+          "dimension": "minecraft:overworld",
+          "feet": [
+            189.30000001192093,
+            67.0,
+            -144.30000001192093
+          ],
+          "serverFeet": [
+            189.30000001192093,
+            67.0,
+            -144.30000001192093
+          ],
+          "yaw": -154.0,
+          "pitch": 12.0,
+          "eye": [
+            189.30000001192093,
+            68.62000000476837,
+            -144.30000001192093
+          ],
+          "velocity": [
+            0.0,
+            -0.0784000015258789,
+            0.0
+          ],
+          "ground": true,
+          "serverGround": true,
+          "held": [],
+          "sprinting": false,
+          "sneaking": false,
+          "water": false,
+          "hand": "stone_axe",
+          "selected": 3,
+          "serverSelected": 3,
+          "screen": "",
+          "serverHealth": 20.0,
+          "camera": {
+            "frame": 7,
+            "global": 3874,
+            "origin": "vanilla",
+            "pos": [
+              189.30000001192093,
+              68.60734367370605,
+              -144.30000001192093
+            ],
+            "yaw": -154.0,
+            "pitch": 12.0,
+            "eyePrev": 1.5946875,
+            "eye": 1.6073437,
+            "eyeTarget": 1.62,
+            "fovPrev": 0.984375,
+            "fov": 0.9921875,
+            "fovTarget": 1.0,
+            "degrees": 69.453125,
+            "delta": 1.0,
+            "fovOption": 70.0
+          },
+          "before": {
+            "t": 6
+          },
+          "after": {
+            "t": 7
+          }
+        },
+        {
+          "global": 3875,
+          "t": 8,
+          "serverTime": 3945,
+          "serverTick": 8,
+          "framesRecorded": 9,
+          "worldTime": 3945,
+          "dimension": "minecraft:overworld",
+          "feet": [
+            189.30000001192093,
+            67.0,
+            -144.30000001192093
+          ],
+          "serverFeet": [
+            189.30000001192093,
+            67.0,
+            -144.30000001192093
+          ],
+          "yaw": -154.0,
+          "pitch": 12.0,
+          "eye": [
+            189.30000001192093,
+            68.62000000476837,
+            -144.30000001192093
+          ],
+          "velocity": [
+            0.0,
+            -0.0784000015258789,
+            0.0
+          ],
+          "ground": true,
+          "serverGround": true,
+          "held": [],
+          "sprinting": false,
+          "sneaking": false,
+          "water": false,
+          "hand": "stone_axe",
+          "selected": 3,
+          "serverSelected": 3,
+          "screen": "",
+          "serverHealth": 20.0,
+          "camera": {
+            "frame": 8,
+            "global": 3875,
+            "origin": "vanilla",
+            "pos": [
+              189.30000001192093,
+              68.61367177963257,
+              -144.30000001192093
+            ],
+            "yaw": -154.0,
+            "pitch": 12.0,
+            "eyePrev": 1.6073437,
+            "eye": 1.6136718,
+            "eyeTarget": 1.62,
+            "fovPrev": 0.9921875,
+            "fov": 0.99609375,
+            "fovTarget": 1.0,
+            "degrees": 69.7265625,
+            "delta": 1.0,
+            "fovOption": 70.0
+          },
+          "before": {
+            "t": 7
+          },
+          "after": {
+            "t": 8,
+            "look": [
+              -133.00443868346403,
+              12
+            ],
+            "ops": [
+              [
+                "hold",
+                "key.forward",
+                true
+              ],
+              [
+                "hold",
+                "key.sprint",
+                true
+              ],
+              [
+                "hold",
+                "key.jump",
+                true
+              ]
+            ]
+          }
+        }
+      ],
+      "last": {
+        "global": 3926,
+        "t": 59,
+        "serverTime": 3996,
+        "serverTick": 59,
+        "framesRecorded": 60,
+        "worldTime": 3995,
+        "dimension": "minecraft:overworld",
+        "feet": [
+          201.3949204912423,
+          66.41999998688698,
+          -155.57888780642722
+        ],
+        "serverFeet": [
+          201.3949204912423,
+          66.41999998688698,
+          -155.57888780642722
+        ],
+        "yaw": -133.00444,
+        "pitch": 12.0,
+        "eye": [
+          201.3949204912423,
+          68.03999999165535,
+          -155.57888780642722
+        ],
+        "velocity": [
+          0.2221902849885441,
+          0.33319999363422365,
+          -0.20719932022379003
+        ],
+        "ground": false,
+        "serverGround": false,
+        "held": [],
+        "sprinting": true,
+        "sneaking": false,
+        "water": false,
+        "hand": "stone_axe",
+        "selected": 3,
+        "serverSelected": 3,
+        "screen": "",
+        "serverHealth": 20.0,
+        "camera": {
+          "frame": 59,
+          "global": 3926,
+          "origin": "vanilla",
+          "pos": [
+            201.3949204912423,
+            68.03999987244606,
+            -155.57888780642722
+          ],
+          "yaw": -133.00444,
+          "pitch": 12.0,
+          "eyePrev": 1.6199999,
+          "eye": 1.6199999,
+          "eyeTarget": 1.62,
+          "fovPrev": 1.1499999,
+          "fov": 1.1499999,
+          "fovTarget": 1.15,
+          "degrees": 80.49998998641968,
+          "delta": 1.0,
+          "fovOption": 70.0
+        },
+        "before": {
+          "t": 58
+        },
+        "after": null
+      },
+      "fovDegrees": [
+        0.0,
+        35.0,
+        52.5,
+        61.25,
+        65.625,
+        67.8125,
+        68.90625,
+        69.453125,
+        69.7265625
+      ],
+      "eyeHeights": [
+        0.0,
+        0.81,
+        1.215,
+        1.4175,
+        1.51875,
+        1.569375,
+        1.5946875,
+        1.6073437,
+        1.6136718
+      ],
+      "first8MaxFeetDelta": 0.0,
+      "maxFovDegrees": 80.49998998641968
+    },
+    "surfaceRestored": {
+      "run": "20261226-164204-489726-line-surface",
+      "parent": "surface",
+      "parentRun": "20261226-144002-076515-line-iron",
+      "mod": "1e1d9c1beb4ccf7ecbc154d5903ee2f399eff0e5cf4136cc24c7559c788936c3",
+      "raw": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-164204-489726-line-surface\\window.mp4",
+      "parentEnd": {
+        "global": 3867,
+        "t": 140,
+        "serverTime": 3937,
+        "serverTick": 140,
+        "framesRecorded": 141,
+        "worldTime": 3936,
+        "dimension": "minecraft:overworld",
+        "feet": [
+          189.30000001192093,
+          67.0,
+          -144.30000001192093
+        ],
+        "serverFeet": [
+          189.30000001192093,
+          67.0,
+          -144.30000001192093
+        ],
+        "yaw": -154.0,
+        "pitch": 12.0,
+        "eye": [
+          189.30000001192093,
+          68.62000000476837,
+          -144.30000001192093
+        ],
+        "velocity": [
+          0.0,
+          -0.0784000015258789,
+          0.0
+        ],
+        "ground": true,
+        "serverGround": true,
+        "held": [],
+        "sprinting": false,
+        "sneaking": false,
+        "water": false,
+        "hand": "stone_axe",
+        "selected": 3,
+        "serverSelected": 3,
+        "screen": "",
+        "serverHealth": 20.0,
+        "camera": null,
+        "before": {
+          "t": 139
+        },
+        "after": null
+      },
+      "restoredDelta": {
+        "client": 0.0,
+        "server": 0.0,
+        "rotation": 0.0,
+        "age": 0,
+        "changedVelocity": true,
+        "changedGround": true
+      },
+      "first": [
+        {
+          "global": 3867,
+          "t": 0,
+          "serverTime": 3937,
+          "serverTick": 0,
+          "framesRecorded": 1,
+          "worldTime": 3937,
+          "dimension": "minecraft:overworld",
+          "feet": [
+            189.30000001192093,
+            67.0,
+            -144.30000001192093
+          ],
+          "serverFeet": [
+            189.30000001192093,
+            67.0,
+            -144.30000001192093
+          ],
+          "yaw": -154.0,
+          "pitch": 12.0,
+          "eye": [
+            189.30000001192093,
+            68.62000000476837,
+            -144.30000001192093
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ground": false,
+          "serverGround": false,
+          "held": [],
+          "sprinting": false,
+          "sneaking": false,
+          "water": false,
+          "hand": "stone_axe",
+          "selected": 3,
+          "serverSelected": 3,
+          "screen": "",
+          "serverHealth": 20.0,
+          "camera": {
+            "frame": 0,
+            "global": 3867,
+            "origin": "standing",
+            "pos": [
+              189.30000001192093,
+              68.62000000476837,
+              -144.30000001192093
+            ],
+            "yaw": -154.0,
+            "pitch": 12.0,
+            "eyePrev": 1.62,
+            "eye": 1.62,
+            "eyeTarget": 1.62,
+            "fovPrev": 1.0,
+            "fov": 1.0,
+            "fovTarget": 1.0,
+            "degrees": 70.0,
+            "delta": 1.0,
+            "fovOption": 70.0
+          },
+          "before": null,
+          "after": {
+            "t": 0
+          }
+        },
+        {
+          "global": 3868,
+          "t": 1,
+          "serverTime": 3938,
+          "serverTick": 1,
+          "framesRecorded": 2,
+          "worldTime": 3938,
+          "dimension": "minecraft:overworld",
+          "feet": [
+            189.30000001192093,
+            67.0,
+            -144.30000001192093
+          ],
+          "serverFeet": [
+            189.30000001192093,
+            67.0,
+            -144.30000001192093
+          ],
+          "yaw": -154.0,
+          "pitch": 12.0,
+          "eye": [
+            189.30000001192093,
+            68.62000000476837,
+            -144.30000001192093
+          ],
+          "velocity": [
+            0.0,
+            -0.0784000015258789,
+            0.0
+          ],
+          "ground": false,
+          "serverGround": true,
+          "held": [],
+          "sprinting": false,
+          "sneaking": false,
+          "water": false,
+          "hand": "stone_axe",
+          "selected": 3,
+          "serverSelected": 3,
+          "screen": "",
+          "serverHealth": 20.0,
+          "camera": {
+            "frame": 1,
+            "global": 3868,
+            "origin": "standing",
+            "pos": [
+              189.30000001192093,
+              68.62000000476837,
+              -144.30000001192093
+            ],
+            "yaw": -154.0,
+            "pitch": 12.0,
+            "eyePrev": 1.62,
+            "eye": 1.62,
+            "eyeTarget": 1.62,
+            "fovPrev": 1.0,
+            "fov": 1.0,
+            "fovTarget": 1.0,
+            "degrees": 70.0,
+            "delta": 1.0,
+            "fovOption": 70.0
+          },
+          "before": {
+            "t": 0
+          },
+          "after": {
+            "t": 1
+          }
+        },
+        {
+          "global": 3869,
+          "t": 2,
+          "serverTime": 3939,
+          "serverTick": 2,
+          "framesRecorded": 3,
+          "worldTime": 3939,
+          "dimension": "minecraft:overworld",
+          "feet": [
+            189.30000001192093,
+            67.0,
+            -144.30000001192093
+          ],
+          "serverFeet": [
+            189.30000001192093,
+            67.0,
+            -144.30000001192093
+          ],
+          "yaw": -154.0,
+          "pitch": 12.0,
+          "eye": [
+            189.30000001192093,
+            68.62000000476837,
+            -144.30000001192093
+          ],
+          "velocity": [
+            0.0,
+            -0.0784000015258789,
+            0.0
+          ],
+          "ground": true,
+          "serverGround": true,
+          "held": [],
+          "sprinting": false,
+          "sneaking": false,
+          "water": false,
+          "hand": "stone_axe",
+          "selected": 3,
+          "serverSelected": 3,
+          "screen": "",
+          "serverHealth": 20.0,
+          "camera": {
+            "frame": 2,
+            "global": 3869,
+            "origin": "standing",
+            "pos": [
+              189.30000001192093,
+              68.62000000476837,
+              -144.30000001192093
+            ],
+            "yaw": -154.0,
+            "pitch": 12.0,
+            "eyePrev": 1.62,
+            "eye": 1.62,
+            "eyeTarget": 1.62,
+            "fovPrev": 1.0,
+            "fov": 1.0,
+            "fovTarget": 1.0,
+            "degrees": 70.0,
+            "delta": 1.0,
+            "fovOption": 70.0
+          },
+          "before": {
+            "t": 1
+          },
+          "after": {
+            "t": 2
+          }
+        },
+        {
+          "global": 3870,
+          "t": 3,
+          "serverTime": 3940,
+          "serverTick": 3,
+          "framesRecorded": 4,
+          "worldTime": 3940,
+          "dimension": "minecraft:overworld",
+          "feet": [
+            189.30000001192093,
+            67.0,
+            -144.30000001192093
+          ],
+          "serverFeet": [
+            189.30000001192093,
+            67.0,
+            -144.30000001192093
+          ],
+          "yaw": -154.0,
+          "pitch": 12.0,
+          "eye": [
+            189.30000001192093,
+            68.62000000476837,
+            -144.30000001192093
+          ],
+          "velocity": [
+            0.0,
+            -0.0784000015258789,
+            0.0
+          ],
+          "ground": true,
+          "serverGround": true,
+          "held": [],
+          "sprinting": false,
+          "sneaking": false,
+          "water": false,
+          "hand": "stone_axe",
+          "selected": 3,
+          "serverSelected": 3,
+          "screen": "",
+          "serverHealth": 20.0,
+          "camera": {
+            "frame": 3,
+            "global": 3870,
+            "origin": "standing",
+            "pos": [
+              189.30000001192093,
+              68.62000000476837,
+              -144.30000001192093
+            ],
+            "yaw": -154.0,
+            "pitch": 12.0,
+            "eyePrev": 1.62,
+            "eye": 1.62,
+            "eyeTarget": 1.62,
+            "fovPrev": 1.0,
+            "fov": 1.0,
+            "fovTarget": 1.0,
+            "degrees": 70.0,
+            "delta": 1.0,
+            "fovOption": 70.0
+          },
+          "before": {
+            "t": 2
+          },
+          "after": {
+            "t": 3
+          }
+        },
+        {
+          "global": 3871,
+          "t": 4,
+          "serverTime": 3941,
+          "serverTick": 4,
+          "framesRecorded": 5,
+          "worldTime": 3941,
+          "dimension": "minecraft:overworld",
+          "feet": [
+            189.30000001192093,
+            67.0,
+            -144.30000001192093
+          ],
+          "serverFeet": [
+            189.30000001192093,
+            67.0,
+            -144.30000001192093
+          ],
+          "yaw": -154.0,
+          "pitch": 12.0,
+          "eye": [
+            189.30000001192093,
+            68.62000000476837,
+            -144.30000001192093
+          ],
+          "velocity": [
+            0.0,
+            -0.0784000015258789,
+            0.0
+          ],
+          "ground": true,
+          "serverGround": true,
+          "held": [],
+          "sprinting": false,
+          "sneaking": false,
+          "water": false,
+          "hand": "stone_axe",
+          "selected": 3,
+          "serverSelected": 3,
+          "screen": "",
+          "serverHealth": 20.0,
+          "camera": {
+            "frame": 4,
+            "global": 3871,
+            "origin": "standing",
+            "pos": [
+              189.30000001192093,
+              68.62000000476837,
+              -144.30000001192093
+            ],
+            "yaw": -154.0,
+            "pitch": 12.0,
+            "eyePrev": 1.62,
+            "eye": 1.62,
+            "eyeTarget": 1.62,
+            "fovPrev": 1.0,
+            "fov": 1.0,
+            "fovTarget": 1.0,
+            "degrees": 70.0,
+            "delta": 1.0,
+            "fovOption": 70.0
+          },
+          "before": {
+            "t": 3
+          },
+          "after": {
+            "t": 4
+          }
+        },
+        {
+          "global": 3872,
+          "t": 5,
+          "serverTime": 3942,
+          "serverTick": 5,
+          "framesRecorded": 6,
+          "worldTime": 3942,
+          "dimension": "minecraft:overworld",
+          "feet": [
+            189.30000001192093,
+            67.0,
+            -144.30000001192093
+          ],
+          "serverFeet": [
+            189.30000001192093,
+            67.0,
+            -144.30000001192093
+          ],
+          "yaw": -154.0,
+          "pitch": 12.0,
+          "eye": [
+            189.30000001192093,
+            68.62000000476837,
+            -144.30000001192093
+          ],
+          "velocity": [
+            0.0,
+            -0.0784000015258789,
+            0.0
+          ],
+          "ground": true,
+          "serverGround": true,
+          "held": [],
+          "sprinting": false,
+          "sneaking": false,
+          "water": false,
+          "hand": "stone_axe",
+          "selected": 3,
+          "serverSelected": 3,
+          "screen": "",
+          "serverHealth": 20.0,
+          "camera": {
+            "frame": 5,
+            "global": 3872,
+            "origin": "standing",
+            "pos": [
+              189.30000001192093,
+              68.62000000476837,
+              -144.30000001192093
+            ],
+            "yaw": -154.0,
+            "pitch": 12.0,
+            "eyePrev": 1.62,
+            "eye": 1.62,
+            "eyeTarget": 1.62,
+            "fovPrev": 1.0,
+            "fov": 1.0,
+            "fovTarget": 1.0,
+            "degrees": 70.0,
+            "delta": 1.0,
+            "fovOption": 70.0
+          },
+          "before": {
+            "t": 4
+          },
+          "after": {
+            "t": 5
+          }
+        },
+        {
+          "global": 3873,
+          "t": 6,
+          "serverTime": 3943,
+          "serverTick": 6,
+          "framesRecorded": 7,
+          "worldTime": 3943,
+          "dimension": "minecraft:overworld",
+          "feet": [
+            189.30000001192093,
+            67.0,
+            -144.30000001192093
+          ],
+          "serverFeet": [
+            189.30000001192093,
+            67.0,
+            -144.30000001192093
+          ],
+          "yaw": -154.0,
+          "pitch": 12.0,
+          "eye": [
+            189.30000001192093,
+            68.62000000476837,
+            -144.30000001192093
+          ],
+          "velocity": [
+            0.0,
+            -0.0784000015258789,
+            0.0
+          ],
+          "ground": true,
+          "serverGround": true,
+          "held": [],
+          "sprinting": false,
+          "sneaking": false,
+          "water": false,
+          "hand": "stone_axe",
+          "selected": 3,
+          "serverSelected": 3,
+          "screen": "",
+          "serverHealth": 20.0,
+          "camera": {
+            "frame": 6,
+            "global": 3873,
+            "origin": "standing",
+            "pos": [
+              189.30000001192093,
+              68.62000000476837,
+              -144.30000001192093
+            ],
+            "yaw": -154.0,
+            "pitch": 12.0,
+            "eyePrev": 1.62,
+            "eye": 1.62,
+            "eyeTarget": 1.62,
+            "fovPrev": 1.0,
+            "fov": 1.0,
+            "fovTarget": 1.0,
+            "degrees": 70.0,
+            "delta": 1.0,
+            "fovOption": 70.0
+          },
+          "before": {
+            "t": 5
+          },
+          "after": {
+            "t": 6
+          }
+        },
+        {
+          "global": 3874,
+          "t": 7,
+          "serverTime": 3944,
+          "serverTick": 7,
+          "framesRecorded": 8,
+          "worldTime": 3944,
+          "dimension": "minecraft:overworld",
+          "feet": [
+            189.30000001192093,
+            67.0,
+            -144.30000001192093
+          ],
+          "serverFeet": [
+            189.30000001192093,
+            67.0,
+            -144.30000001192093
+          ],
+          "yaw": -154.0,
+          "pitch": 12.0,
+          "eye": [
+            189.30000001192093,
+            68.62000000476837,
+            -144.30000001192093
+          ],
+          "velocity": [
+            0.0,
+            -0.0784000015258789,
+            0.0
+          ],
+          "ground": true,
+          "serverGround": true,
+          "held": [],
+          "sprinting": false,
+          "sneaking": false,
+          "water": false,
+          "hand": "stone_axe",
+          "selected": 3,
+          "serverSelected": 3,
+          "screen": "",
+          "serverHealth": 20.0,
+          "camera": {
+            "frame": 7,
+            "global": 3874,
+            "origin": "standing",
+            "pos": [
+              189.30000001192093,
+              68.62000000476837,
+              -144.30000001192093
+            ],
+            "yaw": -154.0,
+            "pitch": 12.0,
+            "eyePrev": 1.62,
+            "eye": 1.62,
+            "eyeTarget": 1.62,
+            "fovPrev": 1.0,
+            "fov": 1.0,
+            "fovTarget": 1.0,
+            "degrees": 70.0,
+            "delta": 1.0,
+            "fovOption": 70.0
+          },
+          "before": {
+            "t": 6
+          },
+          "after": {
+            "t": 7
+          }
+        },
+        {
+          "global": 3875,
+          "t": 8,
+          "serverTime": 3945,
+          "serverTick": 8,
+          "framesRecorded": 9,
+          "worldTime": 3945,
+          "dimension": "minecraft:overworld",
+          "feet": [
+            189.30000001192093,
+            67.0,
+            -144.30000001192093
+          ],
+          "serverFeet": [
+            189.30000001192093,
+            67.0,
+            -144.30000001192093
+          ],
+          "yaw": -154.0,
+          "pitch": 12.0,
+          "eye": [
+            189.30000001192093,
+            68.62000000476837,
+            -144.30000001192093
+          ],
+          "velocity": [
+            0.0,
+            -0.0784000015258789,
+            0.0
+          ],
+          "ground": true,
+          "serverGround": true,
+          "held": [],
+          "sprinting": false,
+          "sneaking": false,
+          "water": false,
+          "hand": "stone_axe",
+          "selected": 3,
+          "serverSelected": 3,
+          "screen": "",
+          "serverHealth": 20.0,
+          "camera": {
+            "frame": 8,
+            "global": 3875,
+            "origin": "standing",
+            "pos": [
+              189.30000001192093,
+              68.62000000476837,
+              -144.30000001192093
+            ],
+            "yaw": -154.0,
+            "pitch": 12.0,
+            "eyePrev": 1.62,
+            "eye": 1.62,
+            "eyeTarget": 1.62,
+            "fovPrev": 1.0,
+            "fov": 1.0,
+            "fovTarget": 1.0,
+            "degrees": 70.0,
+            "delta": 1.0,
+            "fovOption": 70.0
+          },
+          "before": {
+            "t": 7
+          },
+          "after": {
+            "t": 8,
+            "look": [
+              -133.00443868346403,
+              12
+            ],
+            "ops": [
+              [
+                "hold",
+                "key.forward",
+                true
+              ],
+              [
+                "hold",
+                "key.sprint",
+                true
+              ],
+              [
+                "hold",
+                "key.jump",
+                true
+              ]
+            ]
+          }
+        }
+      ],
+      "last": {
+        "global": 3926,
+        "t": 59,
+        "serverTime": 3996,
+        "serverTick": 59,
+        "framesRecorded": 60,
+        "worldTime": 3995,
+        "dimension": "minecraft:overworld",
+        "feet": [
+          201.3949204912423,
+          66.41999998688698,
+          -155.57888780642722
+        ],
+        "serverFeet": [
+          201.3949204912423,
+          66.41999998688698,
+          -155.57888780642722
+        ],
+        "yaw": -133.00444,
+        "pitch": 12.0,
+        "eye": [
+          201.3949204912423,
+          68.03999999165535,
+          -155.57888780642722
+        ],
+        "velocity": [
+          0.2221902849885441,
+          0.33319999363422365,
+          -0.20719932022379003
+        ],
+        "ground": false,
+        "serverGround": false,
+        "held": [],
+        "sprinting": true,
+        "sneaking": false,
+        "water": false,
+        "hand": "stone_axe",
+        "selected": 3,
+        "serverSelected": 3,
+        "screen": "",
+        "serverHealth": 20.0,
+        "camera": {
+          "frame": 59,
+          "global": 3926,
+          "origin": "standing",
+          "pos": [
+            201.3949204912423,
+            68.03999999165535,
+            -155.57888780642722
+          ],
+          "yaw": -133.00444,
+          "pitch": 12.0,
+          "eyePrev": 1.62,
+          "eye": 1.62,
+          "eyeTarget": 1.62,
+          "fovPrev": 1.1499999,
+          "fov": 1.1499999,
+          "fovTarget": 1.15,
+          "degrees": 80.49998998641968,
+          "delta": 1.0,
+          "fovOption": 70.0
+        },
+        "before": {
+          "t": 58
+        },
+        "after": null
+      },
+      "fovDegrees": [
+        70.0,
+        70.0,
+        70.0,
+        70.0,
+        70.0,
+        70.0,
+        70.0,
+        70.0,
+        70.0
+      ],
+      "eyeHeights": [
+        1.62,
+        1.62,
+        1.62,
+        1.62,
+        1.62,
+        1.62,
+        1.62,
+        1.62,
+        1.62
+      ],
+      "first8MaxFeetDelta": 0.0,
+      "maxFovDegrees": 80.49998998641968
+    },
+    "portalCheckpoint": {
+      "run": "20261226-164222-729441-line-lab-portal",
+      "parent": "lab-portal",
+      "parentRun": "20261226-164104-573054-line-portal",
+      "mod": "1e1d9c1beb4ccf7ecbc154d5903ee2f399eff0e5cf4136cc24c7559c788936c3",
+      "raw": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-164222-729441-line-lab-portal\\window.mp4",
+      "parentEnd": {
+        "global": 22337,
+        "t": 8,
+        "serverTime": 22407,
+        "serverTick": 8,
+        "framesRecorded": 9,
+        "worldTime": 22407,
+        "dimension": "minecraft:overworld",
+        "feet": [
+          -1326.4804269607935,
+          34.0,
+          733.4273401101237
+        ],
+        "serverFeet": [
+          -1326.4804269607935,
+          34.0,
+          733.4273401101237
+        ],
+        "yaw": -87.91554,
+        "pitch": 46.92509,
+        "eye": [
+          -1326.4804269607935,
+          35.62000000476837,
+          733.4273401101237
+        ],
+        "velocity": [
+          0.0,
+          -0.0784000015258789,
+          0.0
+        ],
+        "ground": true,
+        "serverGround": true,
+        "held": [],
+        "sprinting": false,
+        "sneaking": false,
+        "water": false,
+        "hand": "crafting_table",
+        "selected": 8,
+        "serverSelected": 8,
+        "screen": "",
+        "serverHealth": 16.953335,
+        "camera": {
+          "frame": 8,
+          "global": 22337,
+          "origin": "standing",
+          "pos": [
+            -1326.4804269607935,
+            35.62000000476837,
+            733.4273401101237
+          ],
+          "yaw": -87.91554,
+          "pitch": 46.92509,
+          "eyePrev": 1.62,
+          "eye": 1.62,
+          "eyeTarget": 1.62,
+          "fovPrev": 1.0,
+          "fov": 1.0,
+          "fovTarget": 1.0,
+          "degrees": 70.0,
+          "delta": 1.0,
+          "fovOption": 70.0
+        },
+        "before": {
+          "t": 7
+        },
+        "after": null
+      },
+      "restoredDelta": {
+        "client": 0.0,
+        "server": 0.0,
+        "rotation": 0.0,
+        "age": 0,
+        "changedVelocity": true,
+        "changedGround": true,
+        "camera": 0.0,
+        "lens": {
+          "fovPrev": 0.0,
+          "fov": 0.0,
+          "eyePrev": 0.0,
+          "eye": 0.0
+        },
+        "degrees": 0.0,
+        "cameraRotation": 0.0
+      },
+      "first": [
+        {
+          "global": 22337,
+          "t": 0,
+          "serverTime": 22407,
+          "serverTick": 0,
+          "framesRecorded": 1,
+          "worldTime": 22407,
+          "dimension": "minecraft:overworld",
+          "feet": [
+            -1326.4804269607935,
+            34.0,
+            733.4273401101237
+          ],
+          "serverFeet": [
+            -1326.4804269607935,
+            34.0,
+            733.4273401101237
+          ],
+          "yaw": -87.91554,
+          "pitch": 46.92509,
+          "eye": [
+            -1326.4804269607935,
+            35.62000000476837,
+            733.4273401101237
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ground": false,
+          "serverGround": false,
+          "held": [],
+          "sprinting": false,
+          "sneaking": false,
+          "water": false,
+          "hand": "crafting_table",
+          "selected": 8,
+          "serverSelected": 8,
+          "screen": "",
+          "serverHealth": 16.953335,
+          "camera": {
+            "frame": 0,
+            "global": 22337,
+            "origin": "checkpoint",
+            "pos": [
+              -1326.4804269607935,
+              35.62000000476837,
+              733.4273401101237
+            ],
+            "yaw": -87.91554,
+            "pitch": 46.92509,
+            "eyePrev": 1.62,
+            "eye": 1.62,
+            "eyeTarget": 1.62,
+            "fovPrev": 1.0,
+            "fov": 1.0,
+            "fovTarget": 1.0,
+            "degrees": 70.0,
+            "delta": 1.0,
+            "fovOption": 70.0
+          },
+          "before": null,
+          "after": {
+            "t": 0
+          }
+        },
+        {
+          "global": 22338,
+          "t": 1,
+          "serverTime": 22408,
+          "serverTick": 1,
+          "framesRecorded": 2,
+          "worldTime": 22408,
+          "dimension": "minecraft:overworld",
+          "feet": [
+            -1326.4804269607935,
+            34.0,
+            733.4273401101237
+          ],
+          "serverFeet": [
+            -1326.4804269607935,
+            34.0,
+            733.4273401101237
+          ],
+          "yaw": -87.91554,
+          "pitch": 46.92509,
+          "eye": [
+            -1326.4804269607935,
+            35.62000000476837,
+            733.4273401101237
+          ],
+          "velocity": [
+            0.0,
+            -0.0784000015258789,
+            0.0
+          ],
+          "ground": false,
+          "serverGround": true,
+          "held": [],
+          "sprinting": false,
+          "sneaking": false,
+          "water": false,
+          "hand": "crafting_table",
+          "selected": 8,
+          "serverSelected": 8,
+          "screen": "",
+          "serverHealth": 16.953335,
+          "camera": {
+            "frame": 1,
+            "global": 22338,
+            "origin": "checkpoint",
+            "pos": [
+              -1326.4804269607935,
+              35.62000000476837,
+              733.4273401101237
+            ],
+            "yaw": -87.91554,
+            "pitch": 46.92509,
+            "eyePrev": 1.62,
+            "eye": 1.62,
+            "eyeTarget": 1.62,
+            "fovPrev": 1.0,
+            "fov": 1.0,
+            "fovTarget": 1.0,
+            "degrees": 70.0,
+            "delta": 1.0,
+            "fovOption": 70.0
+          },
+          "before": {
+            "t": 0
+          },
+          "after": {
+            "t": 1
+          }
+        },
+        {
+          "global": 22339,
+          "t": 2,
+          "serverTime": 22409,
+          "serverTick": 2,
+          "framesRecorded": 3,
+          "worldTime": 22409,
+          "dimension": "minecraft:overworld",
+          "feet": [
+            -1326.4804269607935,
+            34.0,
+            733.4273401101237
+          ],
+          "serverFeet": [
+            -1326.4804269607935,
+            34.0,
+            733.4273401101237
+          ],
+          "yaw": -87.91554,
+          "pitch": 46.92509,
+          "eye": [
+            -1326.4804269607935,
+            35.62000000476837,
+            733.4273401101237
+          ],
+          "velocity": [
+            0.0,
+            -0.0784000015258789,
+            0.0
+          ],
+          "ground": true,
+          "serverGround": true,
+          "held": [],
+          "sprinting": false,
+          "sneaking": false,
+          "water": false,
+          "hand": "crafting_table",
+          "selected": 8,
+          "serverSelected": 8,
+          "screen": "",
+          "serverHealth": 16.953335,
+          "camera": {
+            "frame": 2,
+            "global": 22339,
+            "origin": "checkpoint",
+            "pos": [
+              -1326.4804269607935,
+              35.62000000476837,
+              733.4273401101237
+            ],
+            "yaw": -87.91554,
+            "pitch": 46.92509,
+            "eyePrev": 1.62,
+            "eye": 1.62,
+            "eyeTarget": 1.62,
+            "fovPrev": 1.0,
+            "fov": 1.0,
+            "fovTarget": 1.0,
+            "degrees": 70.0,
+            "delta": 1.0,
+            "fovOption": 70.0
+          },
+          "before": {
+            "t": 1
+          },
+          "after": {
+            "t": 2
+          }
+        },
+        {
+          "global": 22340,
+          "t": 3,
+          "serverTime": 22410,
+          "serverTick": 3,
+          "framesRecorded": 4,
+          "worldTime": 22410,
+          "dimension": "minecraft:overworld",
+          "feet": [
+            -1326.4804269607935,
+            34.0,
+            733.4273401101237
+          ],
+          "serverFeet": [
+            -1326.4804269607935,
+            34.0,
+            733.4273401101237
+          ],
+          "yaw": -87.91554,
+          "pitch": 46.92509,
+          "eye": [
+            -1326.4804269607935,
+            35.62000000476837,
+            733.4273401101237
+          ],
+          "velocity": [
+            0.0,
+            -0.0784000015258789,
+            0.0
+          ],
+          "ground": true,
+          "serverGround": true,
+          "held": [],
+          "sprinting": false,
+          "sneaking": false,
+          "water": false,
+          "hand": "crafting_table",
+          "selected": 8,
+          "serverSelected": 8,
+          "screen": "",
+          "serverHealth": 16.953335,
+          "camera": {
+            "frame": 3,
+            "global": 22340,
+            "origin": "checkpoint",
+            "pos": [
+              -1326.4804269607935,
+              35.62000000476837,
+              733.4273401101237
+            ],
+            "yaw": -87.91554,
+            "pitch": 46.92509,
+            "eyePrev": 1.62,
+            "eye": 1.62,
+            "eyeTarget": 1.62,
+            "fovPrev": 1.0,
+            "fov": 1.0,
+            "fovTarget": 1.0,
+            "degrees": 70.0,
+            "delta": 1.0,
+            "fovOption": 70.0
+          },
+          "before": {
+            "t": 2
+          },
+          "after": {
+            "t": 3
+          }
+        },
+        {
+          "global": 22341,
+          "t": 4,
+          "serverTime": 22411,
+          "serverTick": 4,
+          "framesRecorded": 5,
+          "worldTime": 22411,
+          "dimension": "minecraft:overworld",
+          "feet": [
+            -1326.4804269607935,
+            34.0,
+            733.4273401101237
+          ],
+          "serverFeet": [
+            -1326.4804269607935,
+            34.0,
+            733.4273401101237
+          ],
+          "yaw": -87.91554,
+          "pitch": 46.92509,
+          "eye": [
+            -1326.4804269607935,
+            35.62000000476837,
+            733.4273401101237
+          ],
+          "velocity": [
+            0.0,
+            -0.0784000015258789,
+            0.0
+          ],
+          "ground": true,
+          "serverGround": true,
+          "held": [],
+          "sprinting": false,
+          "sneaking": false,
+          "water": false,
+          "hand": "crafting_table",
+          "selected": 8,
+          "serverSelected": 8,
+          "screen": "",
+          "serverHealth": 16.953335,
+          "camera": {
+            "frame": 4,
+            "global": 22341,
+            "origin": "checkpoint",
+            "pos": [
+              -1326.4804269607935,
+              35.62000000476837,
+              733.4273401101237
+            ],
+            "yaw": -87.91554,
+            "pitch": 46.92509,
+            "eyePrev": 1.62,
+            "eye": 1.62,
+            "eyeTarget": 1.62,
+            "fovPrev": 1.0,
+            "fov": 1.0,
+            "fovTarget": 1.0,
+            "degrees": 70.0,
+            "delta": 1.0,
+            "fovOption": 70.0
+          },
+          "before": {
+            "t": 3
+          },
+          "after": {
+            "t": 4
+          }
+        },
+        {
+          "global": 22342,
+          "t": 5,
+          "serverTime": 22412,
+          "serverTick": 5,
+          "framesRecorded": 6,
+          "worldTime": 22412,
+          "dimension": "minecraft:overworld",
+          "feet": [
+            -1326.4804269607935,
+            34.0,
+            733.4273401101237
+          ],
+          "serverFeet": [
+            -1326.4804269607935,
+            34.0,
+            733.4273401101237
+          ],
+          "yaw": -87.91554,
+          "pitch": 46.92509,
+          "eye": [
+            -1326.4804269607935,
+            35.62000000476837,
+            733.4273401101237
+          ],
+          "velocity": [
+            0.0,
+            -0.0784000015258789,
+            0.0
+          ],
+          "ground": true,
+          "serverGround": true,
+          "held": [],
+          "sprinting": false,
+          "sneaking": false,
+          "water": false,
+          "hand": "crafting_table",
+          "selected": 8,
+          "serverSelected": 8,
+          "screen": "",
+          "serverHealth": 16.953335,
+          "camera": {
+            "frame": 5,
+            "global": 22342,
+            "origin": "checkpoint",
+            "pos": [
+              -1326.4804269607935,
+              35.62000000476837,
+              733.4273401101237
+            ],
+            "yaw": -87.91554,
+            "pitch": 46.92509,
+            "eyePrev": 1.62,
+            "eye": 1.62,
+            "eyeTarget": 1.62,
+            "fovPrev": 1.0,
+            "fov": 1.0,
+            "fovTarget": 1.0,
+            "degrees": 70.0,
+            "delta": 1.0,
+            "fovOption": 70.0
+          },
+          "before": {
+            "t": 4
+          },
+          "after": {
+            "t": 5
+          }
+        },
+        {
+          "global": 22343,
+          "t": 6,
+          "serverTime": 22413,
+          "serverTick": 6,
+          "framesRecorded": 7,
+          "worldTime": 22413,
+          "dimension": "minecraft:overworld",
+          "feet": [
+            -1326.4804269607935,
+            34.0,
+            733.4273401101237
+          ],
+          "serverFeet": [
+            -1326.4804269607935,
+            34.0,
+            733.4273401101237
+          ],
+          "yaw": -87.91554,
+          "pitch": 46.92509,
+          "eye": [
+            -1326.4804269607935,
+            35.62000000476837,
+            733.4273401101237
+          ],
+          "velocity": [
+            0.0,
+            -0.0784000015258789,
+            0.0
+          ],
+          "ground": true,
+          "serverGround": true,
+          "held": [],
+          "sprinting": false,
+          "sneaking": false,
+          "water": false,
+          "hand": "crafting_table",
+          "selected": 8,
+          "serverSelected": 8,
+          "screen": "",
+          "serverHealth": 16.953335,
+          "camera": {
+            "frame": 6,
+            "global": 22343,
+            "origin": "checkpoint",
+            "pos": [
+              -1326.4804269607935,
+              35.62000000476837,
+              733.4273401101237
+            ],
+            "yaw": -87.91554,
+            "pitch": 46.92509,
+            "eyePrev": 1.62,
+            "eye": 1.62,
+            "eyeTarget": 1.62,
+            "fovPrev": 1.0,
+            "fov": 1.0,
+            "fovTarget": 1.0,
+            "degrees": 70.0,
+            "delta": 1.0,
+            "fovOption": 70.0
+          },
+          "before": {
+            "t": 5
+          },
+          "after": {
+            "t": 6
+          }
+        },
+        {
+          "global": 22344,
+          "t": 7,
+          "serverTime": 22414,
+          "serverTick": 7,
+          "framesRecorded": 8,
+          "worldTime": 22414,
+          "dimension": "minecraft:overworld",
+          "feet": [
+            -1326.4804269607935,
+            34.0,
+            733.4273401101237
+          ],
+          "serverFeet": [
+            -1326.4804269607935,
+            34.0,
+            733.4273401101237
+          ],
+          "yaw": -87.91554,
+          "pitch": 46.92509,
+          "eye": [
+            -1326.4804269607935,
+            35.62000000476837,
+            733.4273401101237
+          ],
+          "velocity": [
+            0.0,
+            -0.0784000015258789,
+            0.0
+          ],
+          "ground": true,
+          "serverGround": true,
+          "held": [],
+          "sprinting": false,
+          "sneaking": false,
+          "water": false,
+          "hand": "crafting_table",
+          "selected": 8,
+          "serverSelected": 8,
+          "screen": "",
+          "serverHealth": 16.953335,
+          "camera": {
+            "frame": 7,
+            "global": 22344,
+            "origin": "checkpoint",
+            "pos": [
+              -1326.4804269607935,
+              35.62000000476837,
+              733.4273401101237
+            ],
+            "yaw": -87.91554,
+            "pitch": 46.92509,
+            "eyePrev": 1.62,
+            "eye": 1.62,
+            "eyeTarget": 1.62,
+            "fovPrev": 1.0,
+            "fov": 1.0,
+            "fovTarget": 1.0,
+            "degrees": 70.0,
+            "delta": 1.0,
+            "fovOption": 70.0
+          },
+          "before": {
+            "t": 6
+          },
+          "after": {
+            "t": 7
+          }
+        },
+        {
+          "global": 22345,
+          "t": 8,
+          "serverTime": 22415,
+          "serverTick": 8,
+          "framesRecorded": 9,
+          "worldTime": 22415,
+          "dimension": "minecraft:overworld",
+          "feet": [
+            -1326.4804269607935,
+            34.0,
+            733.4273401101237
+          ],
+          "serverFeet": [
+            -1326.4804269607935,
+            34.0,
+            733.4273401101237
+          ],
+          "yaw": -87.91554,
+          "pitch": 46.92509,
+          "eye": [
+            -1326.4804269607935,
+            35.62000000476837,
+            733.4273401101237
+          ],
+          "velocity": [
+            0.0,
+            -0.0784000015258789,
+            0.0
+          ],
+          "ground": true,
+          "serverGround": true,
+          "held": [],
+          "sprinting": false,
+          "sneaking": false,
+          "water": false,
+          "hand": "crafting_table",
+          "selected": 8,
+          "serverSelected": 8,
+          "screen": "",
+          "serverHealth": 16.953335,
+          "camera": {
+            "frame": 8,
+            "global": 22345,
+            "origin": "checkpoint",
+            "pos": [
+              -1326.4804269607935,
+              35.62000000476837,
+              733.4273401101237
+            ],
+            "yaw": -87.91554,
+            "pitch": 46.92509,
+            "eyePrev": 1.62,
+            "eye": 1.62,
+            "eyeTarget": 1.62,
+            "fovPrev": 1.0,
+            "fov": 1.0,
+            "fovTarget": 1.0,
+            "degrees": 70.0,
+            "delta": 1.0,
+            "fovOption": 70.0
+          },
+          "before": {
+            "t": 7
+          },
+          "after": {
+            "t": 8,
+            "ops": [
+              [
+                "tap",
+                "key.hotbar.2"
+              ],
+              [
+                "hold",
+                "key.forward",
+                true
+              ]
+            ],
+            "look": [
+              180,
+              12
+            ]
+          }
+        }
+      ],
+      "last": {
+        "global": 22390,
+        "t": 53,
+        "serverTime": 22460,
+        "serverTick": 53,
+        "framesRecorded": 54,
+        "worldTime": 22459,
+        "dimension": "minecraft:overworld",
+        "feet": [
+          -1326.4804269607935,
+          34.0,
+          731.6591012770334
+        ],
+        "serverFeet": [
+          -1326.4804269607935,
+          34.024424088213685,
+          731.6591012770334
+        ],
+        "yaw": 90.0,
+        "pitch": 90.0,
+        "eye": [
+          -1326.4804269607935,
+          35.62000000476837,
+          731.6591012770334
+        ],
+        "velocity": [
+          0.0,
+          -0.0784000015258789,
+          0.0
+        ],
+        "ground": true,
+        "serverGround": true,
+        "held": [],
+        "sprinting": false,
+        "sneaking": false,
+        "water": false,
+        "hand": "nether_bricks",
+        "selected": 7,
+        "serverSelected": 7,
+        "screen": "",
+        "serverHealth": 16.953335,
+        "camera": {
+          "frame": 53,
+          "global": 22390,
+          "origin": "checkpoint",
+          "pos": [
+            -1326.4804269607935,
+            35.62000000476837,
+            731.6591012770334
+          ],
+          "yaw": 90.0,
+          "pitch": 90.0,
+          "eyePrev": 1.62,
+          "eye": 1.62,
+          "eyeTarget": 1.62,
+          "fovPrev": 1.0,
+          "fov": 1.0,
+          "fovTarget": 1.0,
+          "degrees": 70.0,
+          "delta": 1.0,
+          "fovOption": 70.0
+        },
+        "before": {
+          "t": 52
+        },
+        "after": null
+      },
+      "fovDegrees": [
+        70.0,
+        70.0,
+        70.0,
+        70.0,
+        70.0,
+        70.0,
+        70.0,
+        70.0,
+        70.0
+      ],
+      "eyeHeights": [
+        1.62,
+        1.62,
+        1.62,
+        1.62,
+        1.62,
+        1.62,
+        1.62,
+        1.62,
+        1.62
+      ],
+      "first8MaxFeetDelta": 0.0,
+      "maxFovDegrees": 70.0
+    }
+  },
+  "pairs": [
+    {
+      "a": "portalRaw",
+      "b": "portalEarly",
+      "frames": 9,
+      "inputs": 8,
+      "worldTimeOffset": 0,
+      "checks": {
+        "dimension": true,
+        "feet": true,
+        "serverFeet": true,
+        "velocity": true,
+        "yaw": true,
+        "pitch": true,
+        "ground": true,
+        "serverGround": true,
+        "held": true,
+        "serverInv": true,
+        "serverSelected": true,
+        "serverHealth": true,
+        "serverFood": true,
+        "serverTick": true,
+        "inputs": true,
+        "ageOffsetConstant": true
+      },
+      "allMatch": true,
+      "mismatchFrames": {}
+    },
+    {
+      "a": "surfaceRaw",
+      "b": "surfaceRestored",
+      "frames": 60,
+      "inputs": 59,
+      "worldTimeOffset": 0,
+      "checks": {
+        "dimension": true,
+        "feet": true,
+        "serverFeet": true,
+        "velocity": true,
+        "yaw": true,
+        "pitch": true,
+        "ground": true,
+        "serverGround": true,
+        "held": true,
+        "serverInv": true,
+        "serverSelected": true,
+        "serverHealth": true,
+        "serverFood": true,
+        "serverTick": true,
+        "inputs": true,
+        "ageOffsetConstant": true
+      },
+      "allMatch": true,
+      "mismatchFrames": {}
+    },
+    {
+      "a": "portalEarly",
+      "b": "portalCheckpoint",
+      "frames": 54,
+      "inputs": 53,
+      "worldTimeOffset": 8,
+      "checks": {
+        "dimension": true,
+        "feet": true,
+        "serverFeet": true,
+        "velocity": true,
+        "yaw": true,
+        "pitch": true,
+        "ground": true,
+        "serverGround": true,
+        "held": true,
+        "serverInv": true,
+        "serverSelected": false,
+        "serverHealth": true,
+        "serverFood": true,
+        "serverTick": true,
+        "inputs": true,
+        "ageOffsetConstant": true
+      },
+      "allMatch": false,
+      "mismatchFrames": {
+        "serverSelected": [
+          9
+        ]
+      }
+    }
+  ],
+  "labContinuous": [
+    {
+      "global": 22337,
+      "t": 8,
+      "serverTime": 22407,
+      "serverTick": 8,
+      "framesRecorded": 9,
+      "worldTime": 22407,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        -1326.4804269607935,
+        34.0,
+        733.4273401101237
+      ],
+      "serverFeet": [
+        -1326.4804269607935,
+        34.0,
+        733.4273401101237
+      ],
+      "yaw": -87.91554,
+      "pitch": 46.92509,
+      "eye": [
+        -1326.4804269607935,
+        35.62000000476837,
+        733.4273401101237
+      ],
+      "velocity": [
+        0.0,
+        -0.0784000015258789,
+        0.0
+      ],
+      "ground": true,
+      "serverGround": true,
+      "held": [],
+      "sprinting": false,
+      "sneaking": false,
+      "water": false,
+      "hand": "crafting_table",
+      "selected": 8,
+      "serverSelected": 8,
+      "screen": "",
+      "serverHealth": 16.953335,
+      "camera": {
+        "frame": 8,
+        "global": 22337,
+        "origin": "standing",
+        "pos": [
+          -1326.4804269607935,
+          35.62000000476837,
+          733.4273401101237
+        ],
+        "yaw": -87.91554,
+        "pitch": 46.92509,
+        "eyePrev": 1.62,
+        "eye": 1.62,
+        "eyeTarget": 1.62,
+        "fovPrev": 1.0,
+        "fov": 1.0,
+        "fovTarget": 1.0,
+        "degrees": 70.0,
+        "delta": 1.0,
+        "fovOption": 70.0
+      },
+      "before": {
+        "t": 7
+      },
+      "after": {
+        "t": 8,
+        "ops": [
+          [
+            "tap",
+            "key.hotbar.2"
+          ],
+          [
+            "hold",
+            "key.forward",
+            true
+          ]
+        ],
+        "look": [
+          180,
+          12
+        ]
+      }
+    },
+    {
+      "global": 22338,
+      "t": 9,
+      "serverTime": 22408,
+      "serverTick": 9,
+      "framesRecorded": 10,
+      "worldTime": 22408,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        -1326.4804269607935,
+        34.0,
+        733.329340106756
+      ],
+      "serverFeet": [
+        -1326.4804269607935,
+        34.0,
+        733.329340106756
+      ],
+      "yaw": 180.0,
+      "pitch": 12.0,
+      "eye": [
+        -1326.4804269607935,
+        35.62000000476837,
+        733.329340106756
+      ],
+      "velocity": [
+        0.0,
+        -0.0784000015258789,
+        -0.053508008053839436
+      ],
+      "ground": true,
+      "serverGround": true,
+      "held": [
+        "key.forward"
+      ],
+      "sprinting": false,
+      "sneaking": false,
+      "water": false,
+      "hand": "iron_pickaxe",
+      "selected": 1,
+      "serverSelected": 1,
+      "screen": "",
+      "serverHealth": 16.953335,
+      "camera": {
+        "frame": 9,
+        "global": 22338,
+        "origin": "standing",
+        "pos": [
+          -1326.4804269607935,
+          35.62000000476837,
+          733.329340106756
+        ],
+        "yaw": 180.0,
+        "pitch": 12.0,
+        "eyePrev": 1.62,
+        "eye": 1.62,
+        "eyeTarget": 1.62,
+        "fovPrev": 1.0,
+        "fov": 1.0,
+        "fovTarget": 1.0,
+        "degrees": 70.0,
+        "delta": 1.0,
+        "fovOption": 70.0
+      },
+      "before": {
+        "t": 8,
+        "ops": [
+          [
+            "tap",
+            "key.hotbar.2"
+          ],
+          [
+            "hold",
+            "key.forward",
+            true
+          ]
+        ],
+        "look": [
+          180,
+          12
+        ]
+      },
+      "after": {
+        "t": 9
+      }
+    },
+    {
+      "global": 22339,
+      "t": 10,
+      "serverTime": 22409,
+      "serverTick": 10,
+      "framesRecorded": 11,
+      "worldTime": 22409,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        -1326.4804269607935,
+        34.0,
+        733.1778320953346
+      ],
+      "serverFeet": [
+        -1326.4804269607935,
+        34.0,
+        733.1778320953346
+      ],
+      "yaw": 180.0,
+      "pitch": 12.0,
+      "eye": [
+        -1326.4804269607935,
+        35.62000000476837,
+        733.1778320953346
+      ],
+      "velocity": [
+        0.0,
+        -0.0784000015258789,
+        -0.08272338384467842
+      ],
+      "ground": true,
+      "serverGround": true,
+      "held": [
+        "key.forward"
+      ],
+      "sprinting": false,
+      "sneaking": false,
+      "water": false,
+      "hand": "iron_pickaxe",
+      "selected": 1,
+      "serverSelected": 1,
+      "screen": "",
+      "serverHealth": 16.953335,
+      "camera": {
+        "frame": 10,
+        "global": 22339,
+        "origin": "standing",
+        "pos": [
+          -1326.4804269607935,
+          35.62000000476837,
+          733.1778320953346
+        ],
+        "yaw": 180.0,
+        "pitch": 12.0,
+        "eyePrev": 1.62,
+        "eye": 1.62,
+        "eyeTarget": 1.62,
+        "fovPrev": 1.0,
+        "fov": 1.0,
+        "fovTarget": 1.0,
+        "degrees": 70.0,
+        "delta": 1.0,
+        "fovOption": 70.0
+      },
+      "before": {
+        "t": 9
+      },
+      "after": {
+        "t": 10
+      }
+    },
+    {
+      "global": 22340,
+      "t": 11,
+      "serverTime": 22410,
+      "serverTick": 11,
+      "framesRecorded": 12,
+      "worldTime": 22410,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        -1326.4804269607935,
+        34.0,
+        732.9971087081223
+      ],
+      "serverFeet": [
+        -1326.4804269607935,
+        34.0,
+        732.9971087081223
+      ],
+      "yaw": 180.0,
+      "pitch": 12.0,
+      "eye": [
+        -1326.4804269607935,
+        35.62000000476837,
+        732.9971087081223
+      ],
+      "velocity": [
+        0.0,
+        -0.0784000015258789,
+        -0.09867498087929642
+      ],
+      "ground": true,
+      "serverGround": true,
+      "held": [
+        "key.forward"
+      ],
+      "sprinting": false,
+      "sneaking": false,
+      "water": false,
+      "hand": "iron_pickaxe",
+      "selected": 1,
+      "serverSelected": 1,
+      "screen": "",
+      "serverHealth": 16.953335,
+      "camera": {
+        "frame": 11,
+        "global": 22340,
+        "origin": "standing",
+        "pos": [
+          -1326.4804269607935,
+          35.62000000476837,
+          732.9971087081223
+        ],
+        "yaw": 180.0,
+        "pitch": 12.0,
+        "eyePrev": 1.62,
+        "eye": 1.62,
+        "eyeTarget": 1.62,
+        "fovPrev": 1.0,
+        "fov": 1.0,
+        "fovTarget": 1.0,
+        "degrees": 70.0,
+        "delta": 1.0,
+        "fovOption": 70.0
+      },
+      "before": {
+        "t": 10
+      },
+      "after": {
+        "t": 11
+      }
+    },
+    {
+      "global": 22341,
+      "t": 12,
+      "serverTime": 22411,
+      "serverTick": 12,
+      "framesRecorded": 13,
+      "worldTime": 22411,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        -1326.4804269607935,
+        34.0,
+        732.8004337238752
+      ],
+      "serverFeet": [
+        -1326.4804269607935,
+        34.0,
+        732.8004337238752
+      ],
+      "yaw": 180.0,
+      "pitch": 12.0,
+      "eye": [
+        -1326.4804269607935,
+        35.62000000476837,
+        732.8004337238752
+      ],
+      "velocity": [
+        0.0,
+        -0.0784000015258789,
+        -0.10738455387183765
+      ],
+      "ground": true,
+      "serverGround": true,
+      "held": [
+        "key.forward"
+      ],
+      "sprinting": false,
+      "sneaking": false,
+      "water": false,
+      "hand": "iron_pickaxe",
+      "selected": 1,
+      "serverSelected": 1,
+      "screen": "",
+      "serverHealth": 16.953335,
+      "camera": {
+        "frame": 12,
+        "global": 22341,
+        "origin": "standing",
+        "pos": [
+          -1326.4804269607935,
+          35.62000000476837,
+          732.8004337238752
+        ],
+        "yaw": 180.0,
+        "pitch": 12.0,
+        "eyePrev": 1.62,
+        "eye": 1.62,
+        "eyeTarget": 1.62,
+        "fovPrev": 1.0,
+        "fov": 1.0,
+        "fovTarget": 1.0,
+        "degrees": 70.0,
+        "delta": 1.0,
+        "fovOption": 70.0
+      },
+      "before": {
+        "t": 11
+      },
+      "after": {
+        "t": 12
+      }
+    },
+    {
+      "global": 22342,
+      "t": 13,
+      "serverTime": 22412,
+      "serverTick": 13,
+      "framesRecorded": 14,
+      "worldTime": 22412,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        -1326.4804269607935,
+        34.0,
+        732.5950491666357
+      ],
+      "serverFeet": [
+        -1326.4804269607935,
+        34.0,
+        732.5950491666357
+      ],
+      "yaw": 180.0,
+      "pitch": 12.0,
+      "eye": [
+        -1326.4804269607935,
+        35.62000000476837,
+        732.5950491666357
+      ],
+      "velocity": [
+        0.0,
+        -0.0784000015258789,
+        -0.11213998127812054
+      ],
+      "ground": true,
+      "serverGround": true,
+      "held": [
+        "key.forward"
+      ],
+      "sprinting": false,
+      "sneaking": false,
+      "water": false,
+      "hand": "iron_pickaxe",
+      "selected": 1,
+      "serverSelected": 1,
+      "screen": "",
+      "serverHealth": 16.953335,
+      "camera": {
+        "frame": 13,
+        "global": 22342,
+        "origin": "standing",
+        "pos": [
+          -1326.4804269607935,
+          35.62000000476837,
+          732.5950491666357
+        ],
+        "yaw": 180.0,
+        "pitch": 12.0,
+        "eyePrev": 1.62,
+        "eye": 1.62,
+        "eyeTarget": 1.62,
+        "fovPrev": 1.0,
+        "fov": 1.0,
+        "fovTarget": 1.0,
+        "degrees": 70.0,
+        "delta": 1.0,
+        "fovOption": 70.0
+      },
+      "before": {
+        "t": 12
+      },
+      "after": {
+        "t": 13
+      }
+    },
+    {
+      "global": 22343,
+      "t": 14,
+      "serverTime": 22413,
+      "serverTick": 14,
+      "framesRecorded": 15,
+      "worldTime": 22413,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        -1326.4804269607935,
+        34.0,
+        732.3849091819899
+      ],
+      "serverFeet": [
+        -1326.4804269607935,
+        34.0,
+        732.3849091819899
+      ],
+      "yaw": 180.0,
+      "pitch": 12.0,
+      "eye": [
+        -1326.4804269607935,
+        35.62000000476837,
+        732.3849091819899
+      ],
+      "velocity": [
+        0.0,
+        -0.0784000015258789,
+        -0.11473644494353707
+      ],
+      "ground": true,
+      "serverGround": true,
+      "held": [
+        "key.forward"
+      ],
+      "sprinting": false,
+      "sneaking": false,
+      "water": false,
+      "hand": "iron_pickaxe",
+      "selected": 1,
+      "serverSelected": 1,
+      "screen": "",
+      "serverHealth": 16.953335,
+      "camera": {
+        "frame": 14,
+        "global": 22343,
+        "origin": "standing",
+        "pos": [
+          -1326.4804269607935,
+          35.62000000476837,
+          732.3849091819899
+        ],
+        "yaw": 180.0,
+        "pitch": 12.0,
+        "eyePrev": 1.62,
+        "eye": 1.62,
+        "eyeTarget": 1.62,
+        "fovPrev": 1.0,
+        "fov": 1.0,
+        "fovTarget": 1.0,
+        "degrees": 70.0,
+        "delta": 1.0,
+        "fovOption": 70.0
+      },
+      "before": {
+        "t": 13
+      },
+      "after": {
+        "t": 14
+      }
+    },
+    {
+      "global": 22344,
+      "t": 15,
+      "serverTime": 22414,
+      "serverTick": 15,
+      "framesRecorded": 16,
+      "worldTime": 22414,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        -1326.4804269607935,
+        34.0,
+        732.1721727336787
+      ],
+      "serverFeet": [
+        -1326.4804269607935,
+        34.0,
+        732.1721727336787
+      ],
+      "yaw": 180.0,
+      "pitch": 12.0,
+      "eye": [
+        -1326.4804269607935,
+        35.62000000476837,
+        732.1721727336787
+      ],
+      "velocity": [
+        0.0,
+        -0.0784000015258789,
+        -0.11615411426952052
+      ],
+      "ground": true,
+      "serverGround": true,
+      "held": [
+        "key.forward"
+      ],
+      "sprinting": false,
+      "sneaking": false,
+      "water": false,
+      "hand": "iron_pickaxe",
+      "selected": 1,
+      "serverSelected": 1,
+      "screen": "",
+      "serverHealth": 16.953335,
+      "camera": {
+        "frame": 15,
+        "global": 22344,
+        "origin": "standing",
+        "pos": [
+          -1326.4804269607935,
+          35.62000000476837,
+          732.1721727336787
+        ],
+        "yaw": 180.0,
+        "pitch": 12.0,
+        "eyePrev": 1.62,
+        "eye": 1.62,
+        "eyeTarget": 1.62,
+        "fovPrev": 1.0,
+        "fov": 1.0,
+        "fovTarget": 1.0,
+        "degrees": 70.0,
+        "delta": 1.0,
+        "fovOption": 70.0
+      },
+      "before": {
+        "t": 14
+      },
+      "after": {
+        "t": 15
+      }
+    },
+    {
+      "global": 22345,
+      "t": 16,
+      "serverTime": 22415,
+      "serverTick": 16,
+      "framesRecorded": 17,
+      "worldTime": 22415,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        -1326.4804269607935,
+        34.0,
+        731.9580186160415
+      ],
+      "serverFeet": [
+        -1326.4804269607935,
+        34.0,
+        731.9580186160415
+      ],
+      "yaw": 180.0,
+      "pitch": 12.0,
+      "eye": [
+        -1326.4804269607935,
+        35.62000000476837,
+        731.9580186160415
+      ],
+      "velocity": [
+        0.0,
+        -0.0784000015258789,
+        -0.11692816181141515
+      ],
+      "ground": true,
+      "serverGround": true,
+      "held": [
+        "key.forward"
+      ],
+      "sprinting": false,
+      "sneaking": false,
+      "water": false,
+      "hand": "iron_pickaxe",
+      "selected": 1,
+      "serverSelected": 1,
+      "screen": "",
+      "serverHealth": 16.953335,
+      "camera": {
+        "frame": 16,
+        "global": 22345,
+        "origin": "standing",
+        "pos": [
+          -1326.4804269607935,
+          35.62000000476837,
+          731.9580186160415
+        ],
+        "yaw": 180.0,
+        "pitch": 12.0,
+        "eyePrev": 1.62,
+        "eye": 1.62,
+        "eyeTarget": 1.62,
+        "fovPrev": 1.0,
+        "fov": 1.0,
+        "fovTarget": 1.0,
+        "degrees": 70.0,
+        "delta": 1.0,
+        "fovOption": 70.0
+      },
+      "before": {
+        "t": 15
+      },
+      "after": {
+        "t": 16,
+        "ops": [
+          [
+            "hold",
+            "key.forward",
+            false
+          ]
+        ]
+      }
+    }
+  ],
+  "notes": [
+    "First arrays contain local 0 (overlapping restore) followed by frames 1..8.",
+    "before is the executed input producing the frame. after is the next input.",
+    "Old checkpoints have no camera telemetry. Player eye is not a rendered camera.",
+    "portalEarly still captured invalid frame 0. Frames 1..8 were fixed.",
+    "portalCheckpoint starts eight world ticks later. The same local inputs were repeated.",
+    "labContinuous starts at the saved lab-portal frame. Its following movement begins immediately.",
+    "The reloaded lab run has eight recorded idle inputs before this movement."
+  ]
+}

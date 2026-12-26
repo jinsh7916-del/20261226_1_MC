@@ -1,0 +1,106 @@
+{
+  "cameraExperiments": {
+    "portalRaw": "20261226-164027-640702-line-portal",
+    "portalEarly": "20261226-164104-573054-line-portal",
+    "surfaceRaw": "20261226-164146-505270-line-surface",
+    "surfaceRestored": "20261226-164204-489726-line-surface",
+    "portalCheckpoint": "20261226-164222-729441-line-lab-portal"
+  },
+  "reference": "D:\\1_MC_Spdrun\\tas\\line\\R3-First-Clear.mp4",
+  "referenceSHA256": "af0cb40f3ad442fbd57488c42a1f6d47e2cf9773644297b8da3f5da276b86364",
+  "chapters": [
+    {
+      "title": "末地门框",
+      "checkpoint": "portal",
+      "rate": 1,
+      "parentFrames": [
+        22299,
+        22330
+      ],
+      "experiments": [
+        "portalRaw",
+        "portalEarly"
+      ],
+      "localFrames": [
+        1,
+        9
+      ],
+      "firstOutput": 0,
+      "at": "00:00.00",
+      "stopOutput": 39
+    },
+    {
+      "title": "末地门框",
+      "checkpoint": "portal",
+      "rate": 0.1,
+      "parentFrames": [
+        22328,
+        22330
+      ],
+      "experiments": [
+        "portalRaw",
+        "portalEarly"
+      ],
+      "localFrames": [
+        1,
+        9
+      ],
+      "firstOutput": 39,
+      "at": "00:01.95",
+      "stopOutput": 139
+    },
+    {
+      "title": "草坡与树林",
+      "checkpoint": "surface",
+      "rate": 1,
+      "parentFrames": [
+        3837,
+        3868
+      ],
+      "experiments": [
+        "surfaceRaw",
+        "surfaceRestored"
+      ],
+      "localFrames": [
+        1,
+        60
+      ],
+      "firstOutput": 139,
+      "at": "00:06.95",
+      "stopOutput": 229
+    },
+    {
+      "title": "草坡与树林",
+      "checkpoint": "surface",
+      "rate": 0.1,
+      "parentFrames": [
+        3866,
+        3868
+      ],
+      "experiments": [
+        "surfaceRaw",
+        "surfaceRestored"
+      ],
+      "localFrames": [
+        1,
+        9
+      ],
+      "firstOutput": 229,
+      "at": "00:11.45",
+      "stopOutput": 329
+    }
+  ],
+  "notes": [
+    "Intervals are half open. Both 800x450 pictures retain the full original frame.",
+    "Camera chapters use the same parent and restore from local frame 1. Slow chapters repeat each frame 10 times.",
+    "Motion chapters run at native 20 fps. Counts reset at each 80-frame window."
+  ],
+  "frames": 329,
+  "fps": 20,
+  "seconds": 16.45,
+  "size": [
+    1728,
+    972
+  ],
+  "sha256": "dfdcb57c3363e52f9985a5dcbae075554822a0393b3a913e599353f6a5816fcb"
+}

@@ -1,0 +1,73 @@
+{
+  "title": "同局回档 TAS",
+  "start": 8521,
+  "end": 10840,
+  "decoded": 2320,
+  "fps": 20,
+  "durationMs": 116000,
+  "width": 800,
+  "height": 450,
+  "ranges": "Each pair is [first, limit). Output frame i shows global tick start+i. The parent contributes the shared frame at each save.",
+  "segments": [
+    {
+      "node": "approach",
+      "run": "20261226-144043-300636-line-surface",
+      "start": 3867,
+      "stop": 8521,
+      "frames": [
+        4654,
+        4655
+      ],
+      "outputFrames": [
+        0,
+        1
+      ],
+      "inputs": [
+        4654,
+        4654
+      ],
+      "outputInputs": [
+        0,
+        0
+      ],
+      "firstFrameMs": 0,
+      "raw": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-144043-300636-line-surface\\window.mp4",
+      "rawSHA256": "b9da0ef3504c0efd3ecbf95f1e252ba87c9d42bcb28fad0d34116c04a7eb9030",
+      "journal": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-144043-300636-line-surface\\inputs.jsonl",
+      "journalSHA256": "a486935f9d41cbb9507deab14fbf4e86b136e8a36d57e2a99a24012be46b13b1",
+      "frameIndex": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-144043-300636-line-surface\\frames.csv"
+    },
+    {
+      "node": "rod1",
+      "run": "20261226-144944-643845-line-approach",
+      "start": 8521,
+      "stop": 10840,
+      "frames": [
+        1,
+        2320
+      ],
+      "outputFrames": [
+        1,
+        2320
+      ],
+      "inputs": [
+        0,
+        2319
+      ],
+      "outputInputs": [
+        0,
+        2319
+      ],
+      "firstFrameMs": 50,
+      "raw": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-144944-643845-line-approach\\window.mp4",
+      "rawSHA256": "9d8761995156849133f49fb701b8e9757859dc93b5d27e11f42807dfab9ae9f8",
+      "journal": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-144944-643845-line-approach\\inputs.jsonl",
+      "journalSHA256": "26ff528d1344018365c70496aef659f30a26917c59a0f3fd0061246b586839b3",
+      "frameIndex": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-144944-643845-line-approach\\frames.csv"
+    }
+  ],
+  "video": "under-cage.mp4",
+  "sha256": "3b9ee1d9a096a65597f870329efdda8f6cf62410e0de3540e7d283968bf85900",
+  "inputs": "under-cage.inputs.json",
+  "inputsSHA256": "c6d111365ff495668ac0658db75240fc29aebedea6a31ab66eabb9a15ae0cb05"
+}

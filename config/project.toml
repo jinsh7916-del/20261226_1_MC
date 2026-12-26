@@ -1,0 +1,11 @@
+# 所有相对路径都基于本文件上一级的项目根目录。
+[game]
+version = "1.16.1"
+profile = "Speedrun 1.16.1"
+directory = "game/1.16.1"
+
+[paths]
+tools = "tools"
+cache = "cache"
+data = "data"
+runs = "runs"

@@ -1,0 +1,3590 @@
+{
+  "summary": {
+    "node": "clear",
+    "frames": 27215,
+    "fps": 20,
+    "time": "22:40.75",
+    "worldFrames": 26615,
+    "poemFrames": 600,
+    "timeBase": [
+      1,
+      10240
+    ],
+    "ptsVerified": true,
+    "inputsVerified": true,
+    "sourceHashesVerified": true,
+    "peakMAE": 0.445409,
+    "peakFrame": 23723,
+    "meanMAE": 0.109467,
+    "offsetWarnings": [],
+    "alignmentPassed": true,
+    "reviewFrames": 231,
+    "reviewWindows": 95,
+    "frozen": [
+      [
+        25460,
+        25510
+      ],
+      [
+        25513,
+        25563
+      ]
+    ]
+  },
+  "video": "R3-First-Clear.mp4",
+  "sha256": "af0cb40f3ad442fbd57488c42a1f6d47e2cf9773644297b8da3f5da276b86364",
+  "indexSHA256": "17b4de3bcfeeb17f5680497ae98091977e1b9f5193317ad80d4923252f7d8475",
+  "inputsSHA256": "9ff5de3373a527941194567c8d809b7e572172b37f67ea501c804d46362bab06",
+  "intervals": [
+    {
+      "node": "logs",
+      "run": "20261226-143524-085213-line-birth",
+      "first": 0,
+      "limit": 677,
+      "local": [
+        0,
+        677
+      ],
+      "mean": 0.115749,
+      "maximum": 0.260224
+    },
+    {
+      "node": "bench",
+      "run": "20261226-143651-452859-line-logs",
+      "first": 677,
+      "limit": 803,
+      "local": [
+        1,
+        127
+      ],
+      "mean": 0.124418,
+      "maximum": 0.257137
+    },
+    {
+      "node": "iron",
+      "run": "20261226-143815-263422-line-bench",
+      "first": 803,
+      "limit": 3728,
+      "local": [
+        1,
+        2926
+      ],
+      "mean": 0.065658,
+      "maximum": 0.266204
+    },
+    {
+      "node": "surface",
+      "run": "20261226-144002-076515-line-iron",
+      "first": 3728,
+      "limit": 3868,
+      "local": [
+        1,
+        141
+      ],
+      "mean": 0.136646,
+      "maximum": 0.250386
+    },
+    {
+      "node": "approach",
+      "run": "20261226-144043-300636-line-surface",
+      "first": 3868,
+      "limit": 8522,
+      "local": [
+        1,
+        4655
+      ],
+      "mean": 0.15751,
+      "maximum": 0.389468
+    },
+    {
+      "node": "rod1",
+      "run": "20261226-144944-643845-line-approach",
+      "first": 8522,
+      "limit": 10841,
+      "local": [
+        1,
+        2320
+      ],
+      "mean": 0.063624,
+      "maximum": 0.190586
+    },
+    {
+      "node": "last-hit",
+      "run": "20261226-145748-982499-line-rod1",
+      "first": 10841,
+      "limit": 11052,
+      "local": [
+        1,
+        212
+      ],
+      "mean": 0.07069,
+      "maximum": 0.146605
+    },
+    {
+      "node": "rod2",
+      "run": "20261226-145836-072118-line-last-hit",
+      "first": 11052,
+      "limit": 11106,
+      "local": [
+        1,
+        55
+      ],
+      "mean": 0.105546,
+      "maximum": 0.139468
+    },
+    {
+      "node": "rod4",
+      "run": "20261226-145916-298250-line-rod2",
+      "first": 11106,
+      "limit": 12961,
+      "local": [
+        1,
+        1856
+      ],
+      "mean": 0.055025,
+      "maximum": 0.184028
+    },
+    {
+      "node": "hit5",
+      "run": "20261226-150227-013297-line-rod4",
+      "first": 12961,
+      "limit": 13118,
+      "local": [
+        1,
+        158
+      ],
+      "mean": 0.092585,
+      "maximum": 0.173418
+    },
+    {
+      "node": "hit6",
+      "run": "20261226-150458-232263-line-hit5",
+      "first": 13118,
+      "limit": 13374,
+      "local": [
+        1,
+        257
+      ],
+      "mean": 0.062196,
+      "maximum": 0.152778
+    },
+    {
+      "node": "o4",
+      "run": "20261226-150617-811987-line-hit6",
+      "first": 13374,
+      "limit": 17990,
+      "local": [
+        1,
+        4617
+      ],
+      "mean": 0.11592,
+      "maximum": 0.274884
+    },
+    {
+      "node": "o5",
+      "run": "20261226-151658-627118-line-o4",
+      "first": 17990,
+      "limit": 18559,
+      "local": [
+        1,
+        570
+      ],
+      "mean": 0.148253,
+      "maximum": 0.304012
+    },
+    {
+      "node": "portal",
+      "run": "20261226-151942-137039-line-o5",
+      "first": 18559,
+      "limit": 22330,
+      "local": [
+        1,
+        3772
+      ],
+      "mean": 0.119434,
+      "maximum": 0.341628
+    },
+    {
+      "node": "six-ready",
+      "run": "20261226-153044-709455-line-portal",
+      "first": 22330,
+      "limit": 24760,
+      "local": [
+        1,
+        2431
+      ],
+      "mean": 0.117072,
+      "maximum": 0.445409
+    },
+    {
+      "node": "hide",
+      "run": "20261226-153444-936427-line-six-ready",
+      "first": 24760,
+      "limit": 24921,
+      "local": [
+        1,
+        162
+      ],
+      "mean": 0.16566,
+      "maximum": 0.360918
+    },
+    {
+      "node": "clear",
+      "run": "20261226-153648-455361-line-hide",
+      "first": 24921,
+      "limit": 26615,
+      "local": [
+        1,
+        1695
+      ],
+      "mean": 0.10581,
+      "maximum": 0.401427
+    },
+    {
+      "node": "poem",
+      "run": "20261226-153648-455361-line-hide",
+      "first": 26615,
+      "limit": 27215,
+      "local": [
+        0,
+        600
+      ],
+      "mean": 0.13326,
+      "maximum": 0.294946
+    }
+  ],
+  "firstFrames": [
+    {
+      "frame": 677,
+      "time": "00:33.85",
+      "source": "bench",
+      "local": 1,
+      "mae": 0.088349,
+      "scene": 72.099,
+      "context": "look",
+      "nextContext": "stable",
+      "reason": null
+    },
+    {
+      "frame": 803,
+      "time": "00:40.15",
+      "source": "iron",
+      "local": 1,
+      "mae": 0.204861,
+      "scene": 43.754,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 3728,
+      "time": "03:06.40",
+      "source": "surface",
+      "local": 1,
+      "mae": 0.206983,
+      "scene": 24.552,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 3868,
+      "time": "03:13.40",
+      "source": "approach",
+      "local": 1,
+      "mae": 0.264275,
+      "scene": 51.554,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 8522,
+      "time": "07:06.10",
+      "source": "rod1",
+      "local": 1,
+      "mae": 0.109954,
+      "scene": 4.656,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": null
+    },
+    {
+      "frame": 10841,
+      "time": "09:02.05",
+      "source": "last-hit",
+      "local": 1,
+      "mae": 0.128472,
+      "scene": 12.331,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": null
+    },
+    {
+      "frame": 11052,
+      "time": "09:12.60",
+      "source": "rod2",
+      "local": 1,
+      "mae": 0.021991,
+      "scene": 13.125,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": null
+    },
+    {
+      "frame": 11106,
+      "time": "09:15.30",
+      "source": "rod4",
+      "local": 1,
+      "mae": 0.0326,
+      "scene": 7.254,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": null
+    },
+    {
+      "frame": 12961,
+      "time": "10:48.05",
+      "source": "hit5",
+      "local": 1,
+      "mae": 0.018904,
+      "scene": 3.333,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": null
+    },
+    {
+      "frame": 13118,
+      "time": "10:55.90",
+      "source": "hit6",
+      "local": 1,
+      "mae": 0.016397,
+      "scene": 33.436,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 13374,
+      "time": "11:08.70",
+      "source": "o4",
+      "local": 1,
+      "mae": 0.066744,
+      "scene": 6.323,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": null
+    },
+    {
+      "frame": 17990,
+      "time": "14:59.50",
+      "source": "o5",
+      "local": 1,
+      "mae": 0.095679,
+      "scene": 29.095,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 18559,
+      "time": "15:27.95",
+      "source": "portal",
+      "local": 1,
+      "mae": 0.159529,
+      "scene": 19.844,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 22330,
+      "time": "18:36.50",
+      "source": "six-ready",
+      "local": 1,
+      "mae": 0.178627,
+      "scene": 50.104,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 24760,
+      "time": "20:38.00",
+      "source": "hide",
+      "local": 1,
+      "mae": 0.191165,
+      "scene": 30.608,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 24921,
+      "time": "20:46.05",
+      "source": "clear",
+      "local": 1,
+      "mae": 0.065586,
+      "scene": 26.232,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26615,
+      "time": "22:10.75",
+      "source": "poem",
+      "local": 0,
+      "mae": 0.0,
+      "scene": 0.0,
+      "context": "poem",
+      "nextContext": "poem",
+      "reason": "blank"
+    }
+  ],
+  "review": [
+    {
+      "frame": 363,
+      "time": "00:18.15",
+      "source": "logs",
+      "local": 363,
+      "mae": 0.115548,
+      "scene": 7.232,
+      "context": "interaction",
+      "nextContext": "interaction",
+      "reason": "contextFlash"
+    },
+    {
+      "frame": 520,
+      "time": "00:26.00",
+      "source": "logs",
+      "local": 520,
+      "mae": 0.13966,
+      "scene": 21.64,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 678,
+      "time": "00:33.90",
+      "source": "bench",
+      "local": 2,
+      "mae": 0.087384,
+      "scene": 19.552,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 679,
+      "time": "00:33.95",
+      "source": "bench",
+      "local": 3,
+      "mae": 0.104938,
+      "scene": 18.693,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 680,
+      "time": "00:34.00",
+      "source": "bench",
+      "local": 4,
+      "mae": 0.112461,
+      "scene": 18.713,
+      "context": "stable",
+      "nextContext": "screen",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 803,
+      "time": "00:40.15",
+      "source": "iron",
+      "local": 1,
+      "mae": 0.204861,
+      "scene": 43.754,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 804,
+      "time": "00:40.20",
+      "source": "iron",
+      "local": 2,
+      "mae": 0.142554,
+      "scene": 32.389,
+      "context": "stable",
+      "nextContext": "look",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 1033,
+      "time": "00:51.65",
+      "source": "iron",
+      "local": 231,
+      "mae": 0.08777,
+      "scene": 6.273,
+      "context": "interaction",
+      "nextContext": "interaction",
+      "reason": "contextFlash"
+    },
+    {
+      "frame": 1062,
+      "time": "00:53.10",
+      "source": "iron",
+      "local": 260,
+      "mae": 0.09375,
+      "scene": 6.548,
+      "context": "interaction",
+      "nextContext": "interaction",
+      "reason": "contextFlash"
+    },
+    {
+      "frame": 3728,
+      "time": "03:06.40",
+      "source": "surface",
+      "local": 1,
+      "mae": 0.206983,
+      "scene": 24.552,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 3729,
+      "time": "03:06.45",
+      "source": "surface",
+      "local": 2,
+      "mae": 0.231674,
+      "scene": 19.535,
+      "context": "stable",
+      "nextContext": "look",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 3868,
+      "time": "03:13.40",
+      "source": "approach",
+      "local": 1,
+      "mae": 0.264275,
+      "scene": 51.554,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 3869,
+      "time": "03:13.45",
+      "source": "approach",
+      "local": 2,
+      "mae": 0.293017,
+      "scene": 34.185,
+      "context": "stable",
+      "nextContext": "look",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 4637,
+      "time": "03:51.85",
+      "source": "approach",
+      "local": 770,
+      "mae": 0.176505,
+      "scene": 14.112,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 4722,
+      "time": "03:56.10",
+      "source": "approach",
+      "local": 855,
+      "mae": 0.070409,
+      "scene": 10.423,
+      "context": "interaction",
+      "nextContext": "stable",
+      "reason": "contextFlash"
+    },
+    {
+      "frame": 5721,
+      "time": "04:46.05",
+      "source": "approach",
+      "local": 1854,
+      "mae": 0.103588,
+      "scene": 6.002,
+      "context": "interaction",
+      "nextContext": "interaction",
+      "reason": "contextFlash"
+    },
+    {
+      "frame": 5793,
+      "time": "04:49.65",
+      "source": "approach",
+      "local": 1926,
+      "mae": 0.219522,
+      "scene": 16.588,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 5794,
+      "time": "04:49.70",
+      "source": "approach",
+      "local": 1927,
+      "mae": 0.239005,
+      "scene": 17.069,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 5795,
+      "time": "04:49.75",
+      "source": "approach",
+      "local": 1928,
+      "mae": 0.229745,
+      "scene": 14.605,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 6020,
+      "time": "05:01.00",
+      "source": "approach",
+      "local": 2153,
+      "mae": 0.197338,
+      "scene": 20.689,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 6021,
+      "time": "05:01.05",
+      "source": "approach",
+      "local": 2154,
+      "mae": 0.187114,
+      "scene": 18.34,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 6558,
+      "time": "05:27.90",
+      "source": "approach",
+      "local": 2691,
+      "mae": 0.138117,
+      "scene": 24.539,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 6597,
+      "time": "05:29.85",
+      "source": "approach",
+      "local": 2730,
+      "mae": 0.14564,
+      "scene": 18.051,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 6744,
+      "time": "05:37.20",
+      "source": "approach",
+      "local": 2877,
+      "mae": 0.11439,
+      "scene": 16.945,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 7023,
+      "time": "05:51.15",
+      "source": "approach",
+      "local": 3156,
+      "mae": 0.121914,
+      "scene": 28.57,
+      "context": "interaction",
+      "nextContext": "interaction",
+      "reason": "contextFlash"
+    },
+    {
+      "frame": 7226,
+      "time": "06:01.30",
+      "source": "approach",
+      "local": 3359,
+      "mae": 0.051119,
+      "scene": 143.633,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 8698,
+      "time": "07:14.90",
+      "source": "rod1",
+      "local": 177,
+      "mae": 0.144483,
+      "scene": 22.099,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 8718,
+      "time": "07:15.90",
+      "source": "rod1",
+      "local": 197,
+      "mae": 0.11767,
+      "scene": 19.747,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 8824,
+      "time": "07:21.20",
+      "source": "rod1",
+      "local": 303,
+      "mae": 0.132909,
+      "scene": 16.63,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 8980,
+      "time": "07:29.00",
+      "source": "rod1",
+      "local": 459,
+      "mae": 0.185957,
+      "scene": 43.445,
+      "context": "stable",
+      "nextContext": "look",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 9000,
+      "time": "07:30.00",
+      "source": "rod1",
+      "local": 479,
+      "mae": 0.166667,
+      "scene": 21.473,
+      "context": "stable",
+      "nextContext": "look",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 10574,
+      "time": "08:48.70",
+      "source": "rod1",
+      "local": 2053,
+      "mae": 0.154128,
+      "scene": 50.435,
+      "context": "stable",
+      "nextContext": "move",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 10620,
+      "time": "08:51.00",
+      "source": "rod1",
+      "local": 2099,
+      "mae": 0.130015,
+      "scene": 20.427,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 10621,
+      "time": "08:51.05",
+      "source": "rod1",
+      "local": 2100,
+      "mae": 0.099923,
+      "scene": 16.517,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 10663,
+      "time": "08:53.15",
+      "source": "rod1",
+      "local": 2142,
+      "mae": 0.128279,
+      "scene": 15.131,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 10664,
+      "time": "08:53.20",
+      "source": "rod1",
+      "local": 2143,
+      "mae": 0.118248,
+      "scene": 18.926,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 10680,
+      "time": "08:54.00",
+      "source": "rod1",
+      "local": 2159,
+      "mae": 0.127701,
+      "scene": 14.738,
+      "context": "stable",
+      "nextContext": "interaction",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 10844,
+      "time": "09:02.20",
+      "source": "last-hit",
+      "local": 4,
+      "mae": 0.111883,
+      "scene": 26.498,
+      "context": "stable",
+      "nextContext": "interaction",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 11082,
+      "time": "09:14.10",
+      "source": "rod2",
+      "local": 31,
+      "mae": 0.13098,
+      "scene": 40.667,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 11083,
+      "time": "09:14.15",
+      "source": "rod2",
+      "local": 32,
+      "mae": 0.139468,
+      "scene": 23.348,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 11084,
+      "time": "09:14.20",
+      "source": "rod2",
+      "local": 33,
+      "mae": 0.128086,
+      "scene": 34.168,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 11085,
+      "time": "09:14.25",
+      "source": "rod2",
+      "local": 34,
+      "mae": 0.110147,
+      "scene": 32.277,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 11089,
+      "time": "09:14.45",
+      "source": "rod2",
+      "local": 38,
+      "mae": 0.076196,
+      "scene": 44.479,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 11090,
+      "time": "09:14.50",
+      "source": "rod2",
+      "local": 39,
+      "mae": 0.109182,
+      "scene": 41.572,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 11091,
+      "time": "09:14.55",
+      "source": "rod2",
+      "local": 40,
+      "mae": 0.127508,
+      "scene": 34.619,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 11092,
+      "time": "09:14.60",
+      "source": "rod2",
+      "local": 41,
+      "mae": 0.118634,
+      "scene": 50.542,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 11093,
+      "time": "09:14.65",
+      "source": "rod2",
+      "local": 42,
+      "mae": 0.113233,
+      "scene": 35.733,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 11094,
+      "time": "09:14.70",
+      "source": "rod2",
+      "local": 43,
+      "mae": 0.10436,
+      "scene": 17.219,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 11095,
+      "time": "09:14.75",
+      "source": "rod2",
+      "local": 44,
+      "mae": 0.089699,
+      "scene": 39.059,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 11096,
+      "time": "09:14.80",
+      "source": "rod2",
+      "local": 45,
+      "mae": 0.086227,
+      "scene": 39.848,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 11097,
+      "time": "09:14.85",
+      "source": "rod2",
+      "local": 46,
+      "mae": 0.086227,
+      "scene": 58.953,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 11175,
+      "time": "09:18.75",
+      "source": "rod4",
+      "local": 70,
+      "mae": 0.090471,
+      "scene": 14.263,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 11182,
+      "time": "09:19.10",
+      "source": "rod4",
+      "local": 77,
+      "mae": 0.136767,
+      "scene": 33.903,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 11183,
+      "time": "09:19.15",
+      "source": "rod4",
+      "local": 78,
+      "mae": 0.137153,
+      "scene": 26.666,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 11202,
+      "time": "09:20.10",
+      "source": "rod4",
+      "local": 97,
+      "mae": 0.124614,
+      "scene": 18.798,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 11204,
+      "time": "09:20.20",
+      "source": "rod4",
+      "local": 99,
+      "mae": 0.127122,
+      "scene": 18.179,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 11211,
+      "time": "09:20.55",
+      "source": "rod4",
+      "local": 106,
+      "mae": 0.105131,
+      "scene": 14.621,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 11242,
+      "time": "09:22.10",
+      "source": "rod4",
+      "local": 137,
+      "mae": 0.109954,
+      "scene": 16.176,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 11243,
+      "time": "09:22.15",
+      "source": "rod4",
+      "local": 138,
+      "mae": 0.117477,
+      "scene": 14.875,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 11262,
+      "time": "09:23.10",
+      "source": "rod4",
+      "local": 157,
+      "mae": 0.168017,
+      "scene": 21.123,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 11268,
+      "time": "09:23.40",
+      "source": "rod4",
+      "local": 163,
+      "mae": 0.132909,
+      "scene": 14.016,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 11275,
+      "time": "09:23.75",
+      "source": "rod4",
+      "local": 170,
+      "mae": 0.115355,
+      "scene": 16.275,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 13116,
+      "time": "10:55.80",
+      "source": "hit5",
+      "local": 156,
+      "mae": 0.130015,
+      "scene": 14.343,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 13117,
+      "time": "10:55.85",
+      "source": "hit5",
+      "local": 157,
+      "mae": 0.144676,
+      "scene": 14.223,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 13118,
+      "time": "10:55.90",
+      "source": "hit6",
+      "local": 1,
+      "mae": 0.016397,
+      "scene": 33.436,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 13119,
+      "time": "10:55.95",
+      "source": "hit6",
+      "local": 2,
+      "mae": 0.106289,
+      "scene": 13.5,
+      "context": "stable",
+      "nextContext": "look",
+      "reason": "contextFlash"
+    },
+    {
+      "frame": 15845,
+      "time": "13:12.25",
+      "source": "o4",
+      "local": 2472,
+      "mae": 0.138503,
+      "scene": 6.572,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "flash"
+    },
+    {
+      "frame": 16258,
+      "time": "13:32.90",
+      "source": "o4",
+      "local": 2885,
+      "mae": 0.135417,
+      "scene": 15.247,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 16260,
+      "time": "13:33.00",
+      "source": "o4",
+      "local": 2887,
+      "mae": 0.143519,
+      "scene": 15.102,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 16504,
+      "time": "13:45.20",
+      "source": "o4",
+      "local": 3131,
+      "mae": 0.109375,
+      "scene": 16.087,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "flash"
+    },
+    {
+      "frame": 16505,
+      "time": "13:45.25",
+      "source": "o4",
+      "local": 3132,
+      "mae": 0.11034,
+      "scene": 17.679,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 16750,
+      "time": "13:57.50",
+      "source": "o4",
+      "local": 3377,
+      "mae": 0.046103,
+      "scene": 16.792,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 16751,
+      "time": "13:57.55",
+      "source": "o4",
+      "local": 3378,
+      "mae": 0.127701,
+      "scene": 26.088,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 16994,
+      "time": "14:09.70",
+      "source": "o4",
+      "local": 3621,
+      "mae": 0.093943,
+      "scene": 19.055,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "flash"
+    },
+    {
+      "frame": 16995,
+      "time": "14:09.75",
+      "source": "o4",
+      "local": 3622,
+      "mae": 0.174576,
+      "scene": 20.761,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 17252,
+      "time": "14:22.60",
+      "source": "o4",
+      "local": 3879,
+      "mae": 0.100309,
+      "scene": 35.964,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "flash"
+    },
+    {
+      "frame": 17253,
+      "time": "14:22.65",
+      "source": "o4",
+      "local": 3880,
+      "mae": 0.152392,
+      "scene": 44.248,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 17357,
+      "time": "14:27.85",
+      "source": "o4",
+      "local": 3984,
+      "mae": 0.096065,
+      "scene": 21.441,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 17358,
+      "time": "14:27.90",
+      "source": "o4",
+      "local": 3985,
+      "mae": 0.178434,
+      "scene": 20.315,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 17363,
+      "time": "14:28.15",
+      "source": "o4",
+      "local": 3990,
+      "mae": 0.090856,
+      "scene": 27.453,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 17364,
+      "time": "14:28.20",
+      "source": "o4",
+      "local": 3991,
+      "mae": 0.124614,
+      "scene": 21.332,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 17368,
+      "time": "14:28.40",
+      "source": "o4",
+      "local": 3995,
+      "mae": 0.086034,
+      "scene": 19.94,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 17369,
+      "time": "14:28.45",
+      "source": "o4",
+      "local": 3996,
+      "mae": 0.090856,
+      "scene": 26.143,
+      "context": "stable",
+      "nextContext": "interaction",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 17372,
+      "time": "14:28.60",
+      "source": "o4",
+      "local": 3999,
+      "mae": 0.159336,
+      "scene": 21.729,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 17458,
+      "time": "14:32.90",
+      "source": "o4",
+      "local": 4085,
+      "mae": 0.168789,
+      "scene": 14.16,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 17644,
+      "time": "14:42.20",
+      "source": "o4",
+      "local": 4271,
+      "mae": 0.13233,
+      "scene": 16.966,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 17645,
+      "time": "14:42.25",
+      "source": "o4",
+      "local": 4272,
+      "mae": 0.131173,
+      "scene": 16.771,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 17646,
+      "time": "14:42.30",
+      "source": "o4",
+      "local": 4273,
+      "mae": 0.128279,
+      "scene": 22.695,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 17647,
+      "time": "14:42.35",
+      "source": "o4",
+      "local": 4274,
+      "mae": 0.151813,
+      "scene": 19.487,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 17648,
+      "time": "14:42.40",
+      "source": "o4",
+      "local": 4275,
+      "mae": 0.121528,
+      "scene": 16.414,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 17649,
+      "time": "14:42.45",
+      "source": "o4",
+      "local": 4276,
+      "mae": 0.133873,
+      "scene": 14.483,
+      "context": "stable",
+      "nextContext": "move",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 17675,
+      "time": "14:43.75",
+      "source": "o4",
+      "local": 4302,
+      "mae": 0.18017,
+      "scene": 15.383,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 17676,
+      "time": "14:43.80",
+      "source": "o4",
+      "local": 4303,
+      "mae": 0.146412,
+      "scene": 19.294,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 17677,
+      "time": "14:43.85",
+      "source": "o4",
+      "local": 4304,
+      "mae": 0.13831,
+      "scene": 20.709,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 17678,
+      "time": "14:43.90",
+      "source": "o4",
+      "local": 4305,
+      "mae": 0.118634,
+      "scene": 27.162,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 17679,
+      "time": "14:43.95",
+      "source": "o4",
+      "local": 4306,
+      "mae": 0.146605,
+      "scene": 22.99,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 17680,
+      "time": "14:44.00",
+      "source": "o4",
+      "local": 4307,
+      "mae": 0.137731,
+      "scene": 21.528,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 17681,
+      "time": "14:44.05",
+      "source": "o4",
+      "local": 4308,
+      "mae": 0.152199,
+      "scene": 36.671,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 17683,
+      "time": "14:44.15",
+      "source": "o4",
+      "local": 4310,
+      "mae": 0.115162,
+      "scene": 15.845,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 17990,
+      "time": "14:59.50",
+      "source": "o5",
+      "local": 1,
+      "mae": 0.095679,
+      "scene": 29.095,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 17991,
+      "time": "14:59.55",
+      "source": "o5",
+      "local": 2,
+      "mae": 0.154128,
+      "scene": 17.277,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 17992,
+      "time": "14:59.60",
+      "source": "o5",
+      "local": 3,
+      "mae": 0.216242,
+      "scene": 15.41,
+      "context": "stable",
+      "nextContext": "look",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 18024,
+      "time": "15:01.20",
+      "source": "o5",
+      "local": 35,
+      "mae": 0.190008,
+      "scene": 14.814,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 18025,
+      "time": "15:01.25",
+      "source": "o5",
+      "local": 36,
+      "mae": 0.159915,
+      "scene": 14.192,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 18033,
+      "time": "15:01.65",
+      "source": "o5",
+      "local": 44,
+      "mae": 0.147184,
+      "scene": 20.209,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 18034,
+      "time": "15:01.70",
+      "source": "o5",
+      "local": 45,
+      "mae": 0.113619,
+      "scene": 25.244,
+      "context": "stable",
+      "nextContext": "move",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 18036,
+      "time": "15:01.80",
+      "source": "o5",
+      "local": 47,
+      "mae": 0.191551,
+      "scene": 18.954,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 18559,
+      "time": "15:27.95",
+      "source": "portal",
+      "local": 1,
+      "mae": 0.159529,
+      "scene": 19.844,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 18560,
+      "time": "15:28.00",
+      "source": "portal",
+      "local": 2,
+      "mae": 0.21875,
+      "scene": 25.265,
+      "context": "stable",
+      "nextContext": "look",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 18786,
+      "time": "15:39.30",
+      "source": "portal",
+      "local": 228,
+      "mae": 0.048804,
+      "scene": 9.258,
+      "context": "interaction",
+      "nextContext": "interaction",
+      "reason": "contextFlash"
+    },
+    {
+      "frame": 20056,
+      "time": "16:42.80",
+      "source": "portal",
+      "local": 1498,
+      "mae": 0.085262,
+      "scene": 19.218,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 20057,
+      "time": "16:42.85",
+      "source": "portal",
+      "local": 1499,
+      "mae": 0.13966,
+      "scene": 22.967,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 20178,
+      "time": "16:48.90",
+      "source": "portal",
+      "local": 1620,
+      "mae": 0.064622,
+      "scene": 27.605,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "flash"
+    },
+    {
+      "frame": 20179,
+      "time": "16:48.95",
+      "source": "portal",
+      "local": 1621,
+      "mae": 0.135224,
+      "scene": 28.139,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 20301,
+      "time": "16:55.05",
+      "source": "portal",
+      "local": 1743,
+      "mae": 0.135802,
+      "scene": 14.987,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 20845,
+      "time": "17:22.25",
+      "source": "portal",
+      "local": 2287,
+      "mae": 0.131173,
+      "scene": 16.127,
+      "context": "stable",
+      "nextContext": "move",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 20950,
+      "time": "17:27.50",
+      "source": "portal",
+      "local": 2392,
+      "mae": 0.040509,
+      "scene": 39.005,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "flash"
+    },
+    {
+      "frame": 20951,
+      "time": "17:27.55",
+      "source": "portal",
+      "local": 2393,
+      "mae": 0.1576,
+      "scene": 40.833,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 21207,
+      "time": "17:40.35",
+      "source": "portal",
+      "local": 2649,
+      "mae": 0.081597,
+      "scene": 7.31,
+      "context": "screen",
+      "nextContext": "screen",
+      "reason": "contextFlash"
+    },
+    {
+      "frame": 21355,
+      "time": "17:47.75",
+      "source": "portal",
+      "local": 2797,
+      "mae": 0.151235,
+      "scene": 17.814,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "flash"
+    },
+    {
+      "frame": 21356,
+      "time": "17:47.80",
+      "source": "portal",
+      "local": 2798,
+      "mae": 0.18287,
+      "scene": 20.539,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 21472,
+      "time": "17:53.60",
+      "source": "portal",
+      "local": 2914,
+      "mae": 0.159336,
+      "scene": 15.953,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 21479,
+      "time": "17:53.95",
+      "source": "portal",
+      "local": 2921,
+      "mae": 0.140432,
+      "scene": 14.297,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 21480,
+      "time": "17:54.00",
+      "source": "portal",
+      "local": 2922,
+      "mae": 0.13561,
+      "scene": 14.006,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 22036,
+      "time": "18:21.80",
+      "source": "portal",
+      "local": 3478,
+      "mae": 0.078318,
+      "scene": 20.357,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 22330,
+      "time": "18:36.50",
+      "source": "six-ready",
+      "local": 1,
+      "mae": 0.178627,
+      "scene": 50.104,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 22331,
+      "time": "18:36.55",
+      "source": "six-ready",
+      "local": 2,
+      "mae": 0.241512,
+      "scene": 20.538,
+      "context": "stable",
+      "nextContext": "look",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 23249,
+      "time": "19:22.45",
+      "source": "six-ready",
+      "local": 920,
+      "mae": 0.117284,
+      "scene": 11.197,
+      "context": "interaction",
+      "nextContext": "interaction",
+      "reason": "contextFlash"
+    },
+    {
+      "frame": 23302,
+      "time": "19:25.10",
+      "source": "six-ready",
+      "local": 973,
+      "mae": 0.121142,
+      "scene": 9.032,
+      "context": "interaction",
+      "nextContext": "interaction",
+      "reason": "contextFlash"
+    },
+    {
+      "frame": 24426,
+      "time": "20:21.30",
+      "source": "six-ready",
+      "local": 2097,
+      "mae": 0.138889,
+      "scene": 13.539,
+      "context": "interaction",
+      "nextContext": "interaction",
+      "reason": "contextFlash"
+    },
+    {
+      "frame": 24760,
+      "time": "20:38.00",
+      "source": "hide",
+      "local": 1,
+      "mae": 0.191165,
+      "scene": 30.608,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 24761,
+      "time": "20:38.05",
+      "source": "hide",
+      "local": 2,
+      "mae": 0.320602,
+      "scene": 30.767,
+      "context": "stable",
+      "nextContext": "screen",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 24842,
+      "time": "20:42.10",
+      "source": "hide",
+      "local": 83,
+      "mae": 0.13233,
+      "scene": 8.398,
+      "context": "interaction",
+      "nextContext": "interaction",
+      "reason": "contextFlash"
+    },
+    {
+      "frame": 24921,
+      "time": "20:46.05",
+      "source": "clear",
+      "local": 1,
+      "mae": 0.065586,
+      "scene": 26.232,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 24922,
+      "time": "20:46.10",
+      "source": "clear",
+      "local": 2,
+      "mae": 0.068673,
+      "scene": 14.43,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 25624,
+      "time": "21:21.20",
+      "source": "clear",
+      "local": 704,
+      "mae": 0.109568,
+      "scene": 15.405,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 25625,
+      "time": "21:21.25",
+      "source": "clear",
+      "local": 705,
+      "mae": 0.111497,
+      "scene": 14.653,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 25626,
+      "time": "21:21.30",
+      "source": "clear",
+      "local": 706,
+      "mae": 0.106289,
+      "scene": 17.721,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26061,
+      "time": "21:43.05",
+      "source": "clear",
+      "local": 1141,
+      "mae": 0.102238,
+      "scene": 15.301,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "flash"
+    },
+    {
+      "frame": 26062,
+      "time": "21:43.10",
+      "source": "clear",
+      "local": 1142,
+      "mae": 0.134259,
+      "scene": 14.713,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26112,
+      "time": "21:45.60",
+      "source": "clear",
+      "local": 1192,
+      "mae": 0.201196,
+      "scene": 23.719,
+      "context": "stable",
+      "nextContext": "interaction",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26115,
+      "time": "21:45.75",
+      "source": "clear",
+      "local": 1195,
+      "mae": 0.101659,
+      "scene": 32.227,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26116,
+      "time": "21:45.80",
+      "source": "clear",
+      "local": 1196,
+      "mae": 0.092785,
+      "scene": 28.569,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26117,
+      "time": "21:45.85",
+      "source": "clear",
+      "local": 1197,
+      "mae": 0.11767,
+      "scene": 69.714,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26118,
+      "time": "21:45.90",
+      "source": "clear",
+      "local": 1198,
+      "mae": 0.164738,
+      "scene": 58.776,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26119,
+      "time": "21:45.95",
+      "source": "clear",
+      "local": 1199,
+      "mae": 0.236111,
+      "scene": 35.358,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26120,
+      "time": "21:46.00",
+      "source": "clear",
+      "local": 1200,
+      "mae": 0.193673,
+      "scene": 36.799,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26121,
+      "time": "21:46.05",
+      "source": "clear",
+      "local": 1201,
+      "mae": 0.196181,
+      "scene": 53.987,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26122,
+      "time": "21:46.10",
+      "source": "clear",
+      "local": 1202,
+      "mae": 0.201775,
+      "scene": 44.731,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26123,
+      "time": "21:46.15",
+      "source": "clear",
+      "local": 1203,
+      "mae": 0.193094,
+      "scene": 68.35,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26124,
+      "time": "21:46.20",
+      "source": "clear",
+      "local": 1204,
+      "mae": 0.204475,
+      "scene": 50.701,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26125,
+      "time": "21:46.25",
+      "source": "clear",
+      "local": 1205,
+      "mae": 0.195602,
+      "scene": 32.086,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26176,
+      "time": "21:48.80",
+      "source": "clear",
+      "local": 1256,
+      "mae": 0.180556,
+      "scene": 33.162,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26177,
+      "time": "21:48.85",
+      "source": "clear",
+      "local": 1257,
+      "mae": 0.17554,
+      "scene": 45.12,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26178,
+      "time": "21:48.90",
+      "source": "clear",
+      "local": 1258,
+      "mae": 0.132909,
+      "scene": 52.813,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26179,
+      "time": "21:48.95",
+      "source": "clear",
+      "local": 1259,
+      "mae": 0.146605,
+      "scene": 83.802,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26180,
+      "time": "21:49.00",
+      "source": "clear",
+      "local": 1260,
+      "mae": 0.141011,
+      "scene": 92.463,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26181,
+      "time": "21:49.05",
+      "source": "clear",
+      "local": 1261,
+      "mae": 0.160687,
+      "scene": 83.893,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26182,
+      "time": "21:49.10",
+      "source": "clear",
+      "local": 1262,
+      "mae": 0.199267,
+      "scene": 41.603,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26183,
+      "time": "21:49.15",
+      "source": "clear",
+      "local": 1263,
+      "mae": 0.196952,
+      "scene": 27.044,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26184,
+      "time": "21:49.20",
+      "source": "clear",
+      "local": 1264,
+      "mae": 0.182292,
+      "scene": 22.127,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26185,
+      "time": "21:49.25",
+      "source": "clear",
+      "local": 1265,
+      "mae": 0.177662,
+      "scene": 14.547,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26235,
+      "time": "21:51.75",
+      "source": "clear",
+      "local": 1315,
+      "mae": 0.19213,
+      "scene": 23.784,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26236,
+      "time": "21:51.80",
+      "source": "clear",
+      "local": 1316,
+      "mae": 0.219329,
+      "scene": 36.041,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26237,
+      "time": "21:51.85",
+      "source": "clear",
+      "local": 1317,
+      "mae": 0.208333,
+      "scene": 48.565,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26238,
+      "time": "21:51.90",
+      "source": "clear",
+      "local": 1318,
+      "mae": 0.208333,
+      "scene": 52.01,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26239,
+      "time": "21:51.95",
+      "source": "clear",
+      "local": 1319,
+      "mae": 0.202739,
+      "scene": 59.466,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26240,
+      "time": "21:52.00",
+      "source": "clear",
+      "local": 1320,
+      "mae": 0.194444,
+      "scene": 51.877,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26241,
+      "time": "21:52.05",
+      "source": "clear",
+      "local": 1321,
+      "mae": 0.198688,
+      "scene": 54.184,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26242,
+      "time": "21:52.10",
+      "source": "clear",
+      "local": 1322,
+      "mae": 0.192708,
+      "scene": 51.54,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26243,
+      "time": "21:52.15",
+      "source": "clear",
+      "local": 1323,
+      "mae": 0.131366,
+      "scene": 60.499,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26244,
+      "time": "21:52.20",
+      "source": "clear",
+      "local": 1324,
+      "mae": 0.05054,
+      "scene": 33.789,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26245,
+      "time": "21:52.25",
+      "source": "clear",
+      "local": 1325,
+      "mae": 0.168017,
+      "scene": 89.916,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26246,
+      "time": "21:52.30",
+      "source": "clear",
+      "local": 1326,
+      "mae": 0.158179,
+      "scene": 15.814,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26280,
+      "time": "21:54.00",
+      "source": "clear",
+      "local": 1360,
+      "mae": 0.151235,
+      "scene": 16.204,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26281,
+      "time": "21:54.05",
+      "source": "clear",
+      "local": 1361,
+      "mae": 0.150849,
+      "scene": 16.473,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26282,
+      "time": "21:54.10",
+      "source": "clear",
+      "local": 1362,
+      "mae": 0.146605,
+      "scene": 21.763,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26283,
+      "time": "21:54.15",
+      "source": "clear",
+      "local": 1363,
+      "mae": 0.159722,
+      "scene": 21.851,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26284,
+      "time": "21:54.20",
+      "source": "clear",
+      "local": 1364,
+      "mae": 0.151235,
+      "scene": 15.235,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26295,
+      "time": "21:54.75",
+      "source": "clear",
+      "local": 1375,
+      "mae": 0.203318,
+      "scene": 15.57,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26296,
+      "time": "21:54.80",
+      "source": "clear",
+      "local": 1376,
+      "mae": 0.163773,
+      "scene": 35.032,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26297,
+      "time": "21:54.85",
+      "source": "clear",
+      "local": 1377,
+      "mae": 0.169753,
+      "scene": 37.494,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26298,
+      "time": "21:54.90",
+      "source": "clear",
+      "local": 1378,
+      "mae": 0.179012,
+      "scene": 42.634,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26299,
+      "time": "21:54.95",
+      "source": "clear",
+      "local": 1379,
+      "mae": 0.172068,
+      "scene": 37.847,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26300,
+      "time": "21:55.00",
+      "source": "clear",
+      "local": 1380,
+      "mae": 0.169946,
+      "scene": 34.809,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26301,
+      "time": "21:55.05",
+      "source": "clear",
+      "local": 1381,
+      "mae": 0.165316,
+      "scene": 43.831,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26302,
+      "time": "21:55.10",
+      "source": "clear",
+      "local": 1382,
+      "mae": 0.18287,
+      "scene": 48.569,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26303,
+      "time": "21:55.15",
+      "source": "clear",
+      "local": 1383,
+      "mae": 0.183835,
+      "scene": 40.654,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26304,
+      "time": "21:55.20",
+      "source": "clear",
+      "local": 1384,
+      "mae": 0.201582,
+      "scene": 37.057,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26305,
+      "time": "21:55.25",
+      "source": "clear",
+      "local": 1385,
+      "mae": 0.174383,
+      "scene": 16.861,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26310,
+      "time": "21:55.50",
+      "source": "clear",
+      "local": 1390,
+      "mae": 0.186535,
+      "scene": 14.595,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26314,
+      "time": "21:55.70",
+      "source": "clear",
+      "local": 1394,
+      "mae": 0.149691,
+      "scene": 15.258,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26315,
+      "time": "21:55.75",
+      "source": "clear",
+      "local": 1395,
+      "mae": 0.157407,
+      "scene": 15.917,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26325,
+      "time": "21:56.25",
+      "source": "clear",
+      "local": 1405,
+      "mae": 0.157986,
+      "scene": 15.914,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26328,
+      "time": "21:56.40",
+      "source": "clear",
+      "local": 1408,
+      "mae": 0.138117,
+      "scene": 16.65,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26329,
+      "time": "21:56.45",
+      "source": "clear",
+      "local": 1409,
+      "mae": 0.146412,
+      "scene": 20.854,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26330,
+      "time": "21:56.50",
+      "source": "clear",
+      "local": 1410,
+      "mae": 0.154707,
+      "scene": 14.798,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26351,
+      "time": "21:57.55",
+      "source": "clear",
+      "local": 1431,
+      "mae": 0.182677,
+      "scene": 28.292,
+      "context": "stable",
+      "nextContext": "interaction",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26354,
+      "time": "21:57.70",
+      "source": "clear",
+      "local": 1434,
+      "mae": 0.096836,
+      "scene": 54.958,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26355,
+      "time": "21:57.75",
+      "source": "clear",
+      "local": 1435,
+      "mae": 0.088156,
+      "scene": 40.336,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26356,
+      "time": "21:57.80",
+      "source": "clear",
+      "local": 1436,
+      "mae": 0.062307,
+      "scene": 52.935,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26357,
+      "time": "21:57.85",
+      "source": "clear",
+      "local": 1437,
+      "mae": 0.091435,
+      "scene": 67.679,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26358,
+      "time": "21:57.90",
+      "source": "clear",
+      "local": 1438,
+      "mae": 0.118634,
+      "scene": 51.173,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26359,
+      "time": "21:57.95",
+      "source": "clear",
+      "local": 1439,
+      "mae": 0.126543,
+      "scene": 37.748,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26360,
+      "time": "21:58.00",
+      "source": "clear",
+      "local": 1440,
+      "mae": 0.148148,
+      "scene": 66.226,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26361,
+      "time": "21:58.05",
+      "source": "clear",
+      "local": 1441,
+      "mae": 0.17689,
+      "scene": 62.48,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26362,
+      "time": "21:58.10",
+      "source": "clear",
+      "local": 1442,
+      "mae": 0.187307,
+      "scene": 47.746,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26363,
+      "time": "21:58.15",
+      "source": "clear",
+      "local": 1443,
+      "mae": 0.190779,
+      "scene": 48.712,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26364,
+      "time": "21:58.20",
+      "source": "clear",
+      "local": 1444,
+      "mae": 0.171682,
+      "scene": 35.823,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26398,
+      "time": "21:59.90",
+      "source": "clear",
+      "local": 1478,
+      "mae": 0.186343,
+      "scene": 10.339,
+      "context": "move",
+      "nextContext": "move",
+      "reason": "contextFlash"
+    },
+    {
+      "frame": 26410,
+      "time": "22:00.50",
+      "source": "clear",
+      "local": 1490,
+      "mae": 0.160108,
+      "scene": 8.143,
+      "context": "move",
+      "nextContext": "move",
+      "reason": "contextFlash"
+    },
+    {
+      "frame": 26464,
+      "time": "22:03.20",
+      "source": "clear",
+      "local": 1544,
+      "mae": 0.135031,
+      "scene": 19.277,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26487,
+      "time": "22:04.35",
+      "source": "clear",
+      "local": 1567,
+      "mae": 0.219522,
+      "scene": 14.962,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26588,
+      "time": "22:09.40",
+      "source": "clear",
+      "local": 1668,
+      "mae": 0.194059,
+      "scene": 15.1,
+      "context": "stable",
+      "nextContext": "stable",
+      "reason": "stableScene"
+    },
+    {
+      "frame": 26614,
+      "time": "22:10.70",
+      "source": "clear",
+      "local": 1694,
+      "mae": 0.0,
+      "scene": 72.048,
+      "context": "screen",
+      "nextContext": "poem",
+      "reason": "blank"
+    },
+    {
+      "frame": 26615,
+      "time": "22:10.75",
+      "source": "poem",
+      "local": 0,
+      "mae": 0.0,
+      "scene": 0.0,
+      "context": "poem",
+      "nextContext": "poem",
+      "reason": "blank"
+    },
+    {
+      "frame": 26616,
+      "time": "22:10.80",
+      "source": "poem",
+      "local": 1,
+      "mae": 0.0,
+      "scene": 0.0,
+      "context": "poem",
+      "nextContext": "poem",
+      "reason": "blank"
+    },
+    {
+      "frame": 26617,
+      "time": "22:10.85",
+      "source": "poem",
+      "local": 2,
+      "mae": 0.0,
+      "scene": 0.0,
+      "context": "poem",
+      "nextContext": "poem",
+      "reason": "blank"
+    },
+    {
+      "frame": 26618,
+      "time": "22:10.90",
+      "source": "poem",
+      "local": 3,
+      "mae": 0.0,
+      "scene": 0.0,
+      "context": "poem",
+      "nextContext": "poem",
+      "reason": "blank"
+    },
+    {
+      "frame": 26619,
+      "time": "22:10.95",
+      "source": "poem",
+      "local": 4,
+      "mae": 0.0,
+      "scene": 0.0,
+      "context": "poem",
+      "nextContext": "poem",
+      "reason": "blank"
+    },
+    {
+      "frame": 26620,
+      "time": "22:11.00",
+      "source": "poem",
+      "local": 5,
+      "mae": 0.0,
+      "scene": 0.0,
+      "context": "poem",
+      "nextContext": "poem",
+      "reason": "blank"
+    },
+    {
+      "frame": 26621,
+      "time": "22:11.05",
+      "source": "poem",
+      "local": 6,
+      "mae": 0.0,
+      "scene": 0.0,
+      "context": "poem",
+      "nextContext": "poem",
+      "reason": "blank"
+    },
+    {
+      "frame": 26622,
+      "time": "22:11.10",
+      "source": "poem",
+      "local": 7,
+      "mae": 0.0,
+      "scene": 0.0,
+      "context": "poem",
+      "nextContext": "poem",
+      "reason": "blank"
+    },
+    {
+      "frame": 26623,
+      "time": "22:11.15",
+      "source": "poem",
+      "local": 8,
+      "mae": 0.0,
+      "scene": 0.0,
+      "context": "poem",
+      "nextContext": "poem",
+      "reason": "blank"
+    },
+    {
+      "frame": 26624,
+      "time": "22:11.20",
+      "source": "poem",
+      "local": 9,
+      "mae": 0.002894,
+      "scene": 0.014,
+      "context": "poem",
+      "nextContext": "poem",
+      "reason": "blank"
+    },
+    {
+      "frame": 26625,
+      "time": "22:11.25",
+      "source": "poem",
+      "local": 10,
+      "mae": 0.001929,
+      "scene": 0.004,
+      "context": "poem",
+      "nextContext": "poem",
+      "reason": "blank"
+    },
+    {
+      "frame": 26626,
+      "time": "22:11.30",
+      "source": "poem",
+      "local": 11,
+      "mae": 0.006752,
+      "scene": 0.208,
+      "context": "poem",
+      "nextContext": "poem",
+      "reason": "blank"
+    },
+    {
+      "frame": 26627,
+      "time": "22:11.35",
+      "source": "poem",
+      "local": 12,
+      "mae": 0.006559,
+      "scene": 0.314,
+      "context": "poem",
+      "nextContext": "poem",
+      "reason": "blank"
+    },
+    {
+      "frame": 26628,
+      "time": "22:11.40",
+      "source": "poem",
+      "local": 13,
+      "mae": 0.006366,
+      "scene": 0.096,
+      "context": "poem",
+      "nextContext": "poem",
+      "reason": "blank"
+    },
+    {
+      "frame": 26629,
+      "time": "22:11.45",
+      "source": "poem",
+      "local": 14,
+      "mae": 0.021026,
+      "scene": 0.3,
+      "context": "poem",
+      "nextContext": "poem",
+      "reason": "blank"
+    },
+    {
+      "frame": 26630,
+      "time": "22:11.50",
+      "source": "poem",
+      "local": 15,
+      "mae": 0.047261,
+      "scene": 0.386,
+      "context": "poem",
+      "nextContext": "poem",
+      "reason": "blank"
+    }
+  ],
+  "windows": [
+    {
+      "first": 363,
+      "last": 363,
+      "peak": 363,
+      "reason": "contextFlash"
+    },
+    {
+      "first": 520,
+      "last": 520,
+      "peak": 520,
+      "reason": "stableScene"
+    },
+    {
+      "first": 678,
+      "last": 680,
+      "peak": 678,
+      "reason": "stableScene"
+    },
+    {
+      "first": 803,
+      "last": 804,
+      "peak": 803,
+      "reason": "stableScene"
+    },
+    {
+      "first": 1033,
+      "last": 1033,
+      "peak": 1033,
+      "reason": "contextFlash"
+    },
+    {
+      "first": 1062,
+      "last": 1062,
+      "peak": 1062,
+      "reason": "contextFlash"
+    },
+    {
+      "first": 3728,
+      "last": 3729,
+      "peak": 3728,
+      "reason": "stableScene"
+    },
+    {
+      "first": 3868,
+      "last": 3869,
+      "peak": 3868,
+      "reason": "stableScene"
+    },
+    {
+      "first": 4637,
+      "last": 4637,
+      "peak": 4637,
+      "reason": "stableScene"
+    },
+    {
+      "first": 4722,
+      "last": 4722,
+      "peak": 4722,
+      "reason": "contextFlash"
+    },
+    {
+      "first": 5721,
+      "last": 5721,
+      "peak": 5721,
+      "reason": "contextFlash"
+    },
+    {
+      "first": 5793,
+      "last": 5795,
+      "peak": 5794,
+      "reason": "stableScene"
+    },
+    {
+      "first": 6020,
+      "last": 6021,
+      "peak": 6020,
+      "reason": "stableScene"
+    },
+    {
+      "first": 6558,
+      "last": 6558,
+      "peak": 6558,
+      "reason": "stableScene"
+    },
+    {
+      "first": 6597,
+      "last": 6597,
+      "peak": 6597,
+      "reason": "stableScene"
+    },
+    {
+      "first": 6744,
+      "last": 6744,
+      "peak": 6744,
+      "reason": "stableScene"
+    },
+    {
+      "first": 7023,
+      "last": 7023,
+      "peak": 7023,
+      "reason": "contextFlash"
+    },
+    {
+      "first": 7226,
+      "last": 7226,
+      "peak": 7226,
+      "reason": "stableScene"
+    },
+    {
+      "first": 8698,
+      "last": 8698,
+      "peak": 8698,
+      "reason": "stableScene"
+    },
+    {
+      "first": 8718,
+      "last": 8718,
+      "peak": 8718,
+      "reason": "stableScene"
+    },
+    {
+      "first": 8824,
+      "last": 8824,
+      "peak": 8824,
+      "reason": "stableScene"
+    },
+    {
+      "first": 8980,
+      "last": 8980,
+      "peak": 8980,
+      "reason": "stableScene"
+    },
+    {
+      "first": 9000,
+      "last": 9000,
+      "peak": 9000,
+      "reason": "stableScene"
+    },
+    {
+      "first": 10574,
+      "last": 10574,
+      "peak": 10574,
+      "reason": "stableScene"
+    },
+    {
+      "first": 10620,
+      "last": 10621,
+      "peak": 10620,
+      "reason": "stableScene"
+    },
+    {
+      "first": 10663,
+      "last": 10664,
+      "peak": 10664,
+      "reason": "stableScene"
+    },
+    {
+      "first": 10680,
+      "last": 10680,
+      "peak": 10680,
+      "reason": "stableScene"
+    },
+    {
+      "first": 10844,
+      "last": 10844,
+      "peak": 10844,
+      "reason": "stableScene"
+    },
+    {
+      "first": 11082,
+      "last": 11097,
+      "peak": 11097,
+      "reason": "stableScene"
+    },
+    {
+      "first": 11175,
+      "last": 11175,
+      "peak": 11175,
+      "reason": "stableScene"
+    },
+    {
+      "first": 11182,
+      "last": 11183,
+      "peak": 11182,
+      "reason": "stableScene"
+    },
+    {
+      "first": 11202,
+      "last": 11204,
+      "peak": 11202,
+      "reason": "stableScene"
+    },
+    {
+      "first": 11211,
+      "last": 11211,
+      "peak": 11211,
+      "reason": "stableScene"
+    },
+    {
+      "first": 11242,
+      "last": 11243,
+      "peak": 11242,
+      "reason": "stableScene"
+    },
+    {
+      "first": 11262,
+      "last": 11262,
+      "peak": 11262,
+      "reason": "stableScene"
+    },
+    {
+      "first": 11268,
+      "last": 11268,
+      "peak": 11268,
+      "reason": "stableScene"
+    },
+    {
+      "first": 11275,
+      "last": 11275,
+      "peak": 11275,
+      "reason": "stableScene"
+    },
+    {
+      "first": 13116,
+      "last": 13118,
+      "peak": 13118,
+      "reason": "stableScene"
+    },
+    {
+      "first": 13119,
+      "last": 13119,
+      "peak": 13119,
+      "reason": "contextFlash"
+    },
+    {
+      "first": 15845,
+      "last": 15845,
+      "peak": 15845,
+      "reason": "flash"
+    },
+    {
+      "first": 16258,
+      "last": 16260,
+      "peak": 16258,
+      "reason": "stableScene"
+    },
+    {
+      "first": 16504,
+      "last": 16504,
+      "peak": 16504,
+      "reason": "flash"
+    },
+    {
+      "first": 16505,
+      "last": 16505,
+      "peak": 16505,
+      "reason": "stableScene"
+    },
+    {
+      "first": 16750,
+      "last": 16751,
+      "peak": 16751,
+      "reason": "stableScene"
+    },
+    {
+      "first": 16994,
+      "last": 16994,
+      "peak": 16994,
+      "reason": "flash"
+    },
+    {
+      "first": 16995,
+      "last": 16995,
+      "peak": 16995,
+      "reason": "stableScene"
+    },
+    {
+      "first": 17252,
+      "last": 17252,
+      "peak": 17252,
+      "reason": "flash"
+    },
+    {
+      "first": 17253,
+      "last": 17253,
+      "peak": 17253,
+      "reason": "stableScene"
+    },
+    {
+      "first": 17357,
+      "last": 17358,
+      "peak": 17357,
+      "reason": "stableScene"
+    },
+    {
+      "first": 17363,
+      "last": 17372,
+      "peak": 17363,
+      "reason": "stableScene"
+    },
+    {
+      "first": 17458,
+      "last": 17458,
+      "peak": 17458,
+      "reason": "stableScene"
+    },
+    {
+      "first": 17644,
+      "last": 17649,
+      "peak": 17646,
+      "reason": "stableScene"
+    },
+    {
+      "first": 17675,
+      "last": 17683,
+      "peak": 17681,
+      "reason": "stableScene"
+    },
+    {
+      "first": 17990,
+      "last": 17992,
+      "peak": 17990,
+      "reason": "stableScene"
+    },
+    {
+      "first": 18024,
+      "last": 18025,
+      "peak": 18024,
+      "reason": "stableScene"
+    },
+    {
+      "first": 18033,
+      "last": 18036,
+      "peak": 18034,
+      "reason": "stableScene"
+    },
+    {
+      "first": 18559,
+      "last": 18560,
+      "peak": 18560,
+      "reason": "stableScene"
+    },
+    {
+      "first": 18786,
+      "last": 18786,
+      "peak": 18786,
+      "reason": "contextFlash"
+    },
+    {
+      "first": 20056,
+      "last": 20057,
+      "peak": 20057,
+      "reason": "stableScene"
+    },
+    {
+      "first": 20178,
+      "last": 20178,
+      "peak": 20178,
+      "reason": "flash"
+    },
+    {
+      "first": 20179,
+      "last": 20179,
+      "peak": 20179,
+      "reason": "stableScene"
+    },
+    {
+      "first": 20301,
+      "last": 20301,
+      "peak": 20301,
+      "reason": "stableScene"
+    },
+    {
+      "first": 20845,
+      "last": 20845,
+      "peak": 20845,
+      "reason": "stableScene"
+    },
+    {
+      "first": 20950,
+      "last": 20950,
+      "peak": 20950,
+      "reason": "flash"
+    },
+    {
+      "first": 20951,
+      "last": 20951,
+      "peak": 20951,
+      "reason": "stableScene"
+    },
+    {
+      "first": 21207,
+      "last": 21207,
+      "peak": 21207,
+      "reason": "contextFlash"
+    },
+    {
+      "first": 21355,
+      "last": 21355,
+      "peak": 21355,
+      "reason": "flash"
+    },
+    {
+      "first": 21356,
+      "last": 21356,
+      "peak": 21356,
+      "reason": "stableScene"
+    },
+    {
+      "first": 21472,
+      "last": 21472,
+      "peak": 21472,
+      "reason": "stableScene"
+    },
+    {
+      "first": 21479,
+      "last": 21480,
+      "peak": 21479,
+      "reason": "stableScene"
+    },
+    {
+      "first": 22036,
+      "last": 22036,
+      "peak": 22036,
+      "reason": "stableScene"
+    },
+    {
+      "first": 22330,
+      "last": 22331,
+      "peak": 22330,
+      "reason": "stableScene"
+    },
+    {
+      "first": 23249,
+      "last": 23249,
+      "peak": 23249,
+      "reason": "contextFlash"
+    },
+    {
+      "first": 23302,
+      "last": 23302,
+      "peak": 23302,
+      "reason": "contextFlash"
+    },
+    {
+      "first": 24426,
+      "last": 24426,
+      "peak": 24426,
+      "reason": "contextFlash"
+    },
+    {
+      "first": 24760,
+      "last": 24761,
+      "peak": 24761,
+      "reason": "stableScene"
+    },
+    {
+      "first": 24842,
+      "last": 24842,
+      "peak": 24842,
+      "reason": "contextFlash"
+    },
+    {
+      "first": 24921,
+      "last": 24922,
+      "peak": 24921,
+      "reason": "stableScene"
+    },
+    {
+      "first": 25624,
+      "last": 25626,
+      "peak": 25626,
+      "reason": "stableScene"
+    },
+    {
+      "first": 26061,
+      "last": 26061,
+      "peak": 26061,
+      "reason": "flash"
+    },
+    {
+      "first": 26062,
+      "last": 26062,
+      "peak": 26062,
+      "reason": "stableScene"
+    },
+    {
+      "first": 26112,
+      "last": 26125,
+      "peak": 26117,
+      "reason": "stableScene"
+    },
+    {
+      "first": 26176,
+      "last": 26185,
+      "peak": 26180,
+      "reason": "stableScene"
+    },
+    {
+      "first": 26235,
+      "last": 26246,
+      "peak": 26245,
+      "reason": "stableScene"
+    },
+    {
+      "first": 26280,
+      "last": 26284,
+      "peak": 26283,
+      "reason": "stableScene"
+    },
+    {
+      "first": 26295,
+      "last": 26305,
+      "peak": 26302,
+      "reason": "stableScene"
+    },
+    {
+      "first": 26310,
+      "last": 26315,
+      "peak": 26315,
+      "reason": "stableScene"
+    },
+    {
+      "first": 26325,
+      "last": 26330,
+      "peak": 26329,
+      "reason": "stableScene"
+    },
+    {
+      "first": 26351,
+      "last": 26364,
+      "peak": 26357,
+      "reason": "stableScene"
+    },
+    {
+      "first": 26398,
+      "last": 26398,
+      "peak": 26398,
+      "reason": "contextFlash"
+    },
+    {
+      "first": 26410,
+      "last": 26410,
+      "peak": 26410,
+      "reason": "contextFlash"
+    },
+    {
+      "first": 26464,
+      "last": 26464,
+      "peak": 26464,
+      "reason": "stableScene"
+    },
+    {
+      "first": 26487,
+      "last": 26487,
+      "peak": 26487,
+      "reason": "stableScene"
+    },
+    {
+      "first": 26588,
+      "last": 26588,
+      "peak": 26588,
+      "reason": "stableScene"
+    },
+    {
+      "first": 26614,
+      "last": 26630,
+      "peak": 26614,
+      "reason": "blank"
+    }
+  ],
+  "evidence": [
+    "R3-First-Clear.video-review/frames.csv",
+    "R3-First-Clear.video-review/watch.html",
+    "R3-First-Clear.video-review/check-01.jpg",
+    "R3-First-Clear.video-review/check-02.jpg",
+    "R3-First-Clear.video-review/check-03.jpg",
+    "R3-First-Clear.video-review/check-04.jpg",
+    "R3-First-Clear.video-review/check-05.jpg",
+    "R3-First-Clear.video-review/check-06.jpg",
+    "R3-First-Clear.video-review/check-07.jpg",
+    "R3-First-Clear.video-review/check-08.jpg",
+    "R3-First-Clear.video-review/check-09.jpg",
+    "R3-First-Clear.video-review/check-10.jpg",
+    "R3-First-Clear.video-review/check-11.jpg",
+    "R3-First-Clear.video-review/check-12.jpg",
+    "R3-First-Clear.video-review/check-13.jpg",
+    "R3-First-Clear.video-review/check-14.jpg",
+    "R3-First-Clear.video-review/check-15.jpg",
+    "R3-First-Clear.video-review/check-16.jpg"
+  ],
+  "notes": [
+    "Full stream including any credits, consecutive native timestamps, no skipping or output resampling.",
+    "FFmpeg area grayscale 96x54 mean absolute errors on a 0..255 scale. Each raw frame is compared to its expected output slot.",
+    "Check MAE above 1 or a neighbor better by more than 0.25. Identical static frames cannot identify a one-tick offset.",
+    "Upper scene crop avoids most of hand and HUD. Stable excludes screens, dimension changes, look or action input, >0.2 degree turn, >0.025 movement and >1 degree measured FOV change.",
+    "Stable-scene change >14, blink if both changes >6 and >1.75 times the bracket change. Frozen intervals use at least 40 identical gray frames.",
+    "Each review window shows one peak. Same-reason markers up to four frames apart are grouped. Window last is inclusive.",
+    "Review candidates include in-game lighting, particles, effects and input changes. Alignment is distinct from visual continuity.",
+    "Frame numbers and clocks refer to output slots. This is a decoded inspection, not a claim of real-time viewing."
+  ]
+}

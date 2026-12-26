@@ -1,0 +1,45 @@
+{
+  "title": "同局回档 TAS",
+  "start": 3820,
+  "end": 4043,
+  "decoded": 224,
+  "fps": 20,
+  "durationMs": 11200,
+  "width": 800,
+  "height": 450,
+  "ranges": "Each pair is [first, limit). Output frame i shows global tick start+i. The parent contributes the shared frame at each save.",
+  "segments": [
+    {
+      "node": "discarded-slope",
+      "run": "20261226-143815-263422-line-bench",
+      "start": 802,
+      "stop": 4043,
+      "frames": [
+        3018,
+        3242
+      ],
+      "outputFrames": [
+        0,
+        224
+      ],
+      "inputs": [
+        3018,
+        3241
+      ],
+      "outputInputs": [
+        0,
+        223
+      ],
+      "firstFrameMs": 0,
+      "raw": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-143815-263422-line-bench\\window.mp4",
+      "rawSHA256": "5c8c0a139ea091b2b099267e63de5ce629a273eefa56f1f224d341fb6daca787",
+      "journal": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-143815-263422-line-bench\\inputs.jsonl",
+      "journalSHA256": "81f70d419fbde36cef317922680b96f2f85b96761d2fe993e64e18f2114ca5f0",
+      "frameIndex": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-143815-263422-line-bench\\frames.csv"
+    }
+  ],
+  "video": "slope-stop.mp4",
+  "sha256": "2ae544c1bbca2ccf11cddf700103bac534d4b136956edd7b66ebc553909024b2",
+  "inputs": "slope-stop.inputs.json",
+  "inputsSHA256": "60391ad39db1be3785cc9f5d24768ab19bf206e3703759f9c9c58ea500e837d5"
+}

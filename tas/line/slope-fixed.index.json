@@ -1,0 +1,73 @@
+{
+  "title": "同局回档 TAS",
+  "start": 3820,
+  "end": 4360,
+  "decoded": 541,
+  "fps": 20,
+  "durationMs": 27050,
+  "width": 800,
+  "height": 450,
+  "ranges": "Each pair is [first, limit). Output frame i shows global tick start+i. The parent contributes the shared frame at each save.",
+  "segments": [
+    {
+      "node": "surface",
+      "run": "20261226-144002-076515-line-iron",
+      "start": 3727,
+      "stop": 3867,
+      "frames": [
+        93,
+        141
+      ],
+      "outputFrames": [
+        0,
+        48
+      ],
+      "inputs": [
+        93,
+        140
+      ],
+      "outputInputs": [
+        0,
+        47
+      ],
+      "firstFrameMs": 0,
+      "raw": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-144002-076515-line-iron\\window.mp4",
+      "rawSHA256": "27563d34cdb24579beebd368b3663245385e8cc506377a009f301cfb321c2170",
+      "journal": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-144002-076515-line-iron\\inputs.jsonl",
+      "journalSHA256": "5b7dba3eb9e00e53130b13dcc25823c484972ae1f8d020fb3d1d1a58bd5100f8",
+      "frameIndex": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-144002-076515-line-iron\\frames.csv"
+    },
+    {
+      "node": "approach",
+      "run": "20261226-144043-300636-line-surface",
+      "start": 3867,
+      "stop": 8521,
+      "frames": [
+        1,
+        494
+      ],
+      "outputFrames": [
+        48,
+        541
+      ],
+      "inputs": [
+        0,
+        493
+      ],
+      "outputInputs": [
+        47,
+        540
+      ],
+      "firstFrameMs": 2400,
+      "raw": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-144043-300636-line-surface\\window.mp4",
+      "rawSHA256": "b9da0ef3504c0efd3ecbf95f1e252ba87c9d42bcb28fad0d34116c04a7eb9030",
+      "journal": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-144043-300636-line-surface\\inputs.jsonl",
+      "journalSHA256": "a486935f9d41cbb9507deab14fbf4e86b136e8a36d57e2a99a24012be46b13b1",
+      "frameIndex": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-144043-300636-line-surface\\frames.csv"
+    }
+  ],
+  "video": "slope-fixed.mp4",
+  "sha256": "15dec77bef02a08b4afb995655990e0d67e4b9b6838f597b040416238fd0b212",
+  "inputs": "slope-fixed.inputs.json",
+  "inputsSHA256": "e91bb0676ff1266451db27a4736701faa60ad533dcf15ca2dae83b0eb673dc2a"
+}

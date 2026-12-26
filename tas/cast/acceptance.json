@@ -1,0 +1,407 @@
+{
+  "fixtureOnly": true,
+  "kind": "A",
+  "draft": "20261223-233328-705783-cast2",
+  "controls": "double-cage.json",
+  "sha256": "7c3e654425b7336e8388a0a7917e87a206739b28bd11c0a74d030ac149c8ef5c",
+  "passed": 3,
+  "exactEndpoint": 2,
+  "finished": 3,
+  "runs": [
+    {
+      "folder": "20261223-233851-317617-cast-r1",
+      "passed": true,
+      "checks": {
+        "fixed": true,
+        "inputs": true,
+        "clock": true,
+        "video": true,
+        "fixture": true,
+        "survival": true,
+        "c04": true,
+        "east": true,
+        "west": true,
+        "C37": true,
+        "released": true
+      },
+      "mod": "1276c8898dc50e40dd10b103b291742b3d4368d9045a109b97a82b07c10e6be5",
+      "video": {
+        "sha256": "588df2ba7d117af8685dd469d25b9f7a9e94b4f19c3d66bad74e5f27caf9f119",
+        "decoded": 3341,
+        "distinct": 3341,
+        "minContrast": 5.76
+      },
+      "inputHash": "ca5af149b4fcd69b2978ad869c7f52a3604b231208544b0a14432d3a0d8b34a6",
+      "ticks": 3340,
+      "serverTime": 4055,
+      "firstNether": 338,
+      "firstMotionDifference": null,
+      "firstInventoryDifference": {
+        "t": 656,
+        "field": "inventory",
+        "expected": [
+          [
+            0,
+            "cobblestone",
+            1,
+            0
+          ],
+          [
+            1,
+            "netherrack",
+            30,
+            0
+          ],
+          [
+            3,
+            "fire_charge",
+            3,
+            0
+          ],
+          [
+            5,
+            "obsidian",
+            1,
+            0
+          ],
+          [
+            6,
+            "obsidian",
+            4,
+            0
+          ],
+          [
+            7,
+            "water_bucket",
+            1,
+            0
+          ],
+          [
+            8,
+            "iron_pickaxe",
+            1,
+            32
+          ]
+        ],
+        "actual": [
+          [
+            0,
+            "cobblestone",
+            1,
+            0
+          ],
+          [
+            1,
+            "netherrack",
+            29,
+            0
+          ],
+          [
+            3,
+            "fire_charge",
+            3,
+            0
+          ],
+          [
+            5,
+            "obsidian",
+            1,
+            0
+          ],
+          [
+            6,
+            "obsidian",
+            4,
+            0
+          ],
+          [
+            7,
+            "water_bucket",
+            1,
+            0
+          ],
+          [
+            8,
+            "iron_pickaxe",
+            1,
+            32
+          ]
+        ]
+      },
+      "firstHealthDifference": {
+        "t": 2589,
+        "field": "health",
+        "expected": 19.0,
+        "actual": 20.0
+      },
+      "finalInventoryMatches": true,
+      "exactEndpoint": true,
+      "finalFeet": [
+        -164.48930336071595,
+        82.0,
+        58.49187957296365
+      ],
+      "finalHealth": 20.0
+    },
+    {
+      "folder": "20261223-234114-464581-cast-r2",
+      "passed": true,
+      "checks": {
+        "fixed": true,
+        "inputs": true,
+        "clock": true,
+        "video": true,
+        "fixture": true,
+        "survival": true,
+        "c04": true,
+        "east": true,
+        "west": true,
+        "C37": true,
+        "released": true
+      },
+      "mod": "1276c8898dc50e40dd10b103b291742b3d4368d9045a109b97a82b07c10e6be5",
+      "video": {
+        "sha256": "b79e40bfbfcc553d450d91a63d94bbe3d965a4624c7a4c73154480c50ffb6557",
+        "decoded": 3341,
+        "distinct": 3341,
+        "minContrast": 5.68
+      },
+      "inputHash": "ca5af149b4fcd69b2978ad869c7f52a3604b231208544b0a14432d3a0d8b34a6",
+      "ticks": 3340,
+      "serverTime": 4053,
+      "firstNether": 338,
+      "firstMotionDifference": null,
+      "firstInventoryDifference": {
+        "t": 672,
+        "field": "inventory",
+        "expected": [
+          [
+            0,
+            "cobblestone",
+            1,
+            0
+          ],
+          [
+            1,
+            "netherrack",
+            32,
+            0
+          ],
+          [
+            3,
+            "fire_charge",
+            3,
+            0
+          ],
+          [
+            5,
+            "obsidian",
+            1,
+            0
+          ],
+          [
+            6,
+            "obsidian",
+            4,
+            0
+          ],
+          [
+            7,
+            "water_bucket",
+            1,
+            0
+          ],
+          [
+            8,
+            "iron_pickaxe",
+            1,
+            34
+          ]
+        ],
+        "actual": [
+          [
+            0,
+            "cobblestone",
+            1,
+            0
+          ],
+          [
+            1,
+            "netherrack",
+            31,
+            0
+          ],
+          [
+            3,
+            "fire_charge",
+            3,
+            0
+          ],
+          [
+            5,
+            "obsidian",
+            1,
+            0
+          ],
+          [
+            6,
+            "obsidian",
+            4,
+            0
+          ],
+          [
+            7,
+            "water_bucket",
+            1,
+            0
+          ],
+          [
+            8,
+            "iron_pickaxe",
+            1,
+            34
+          ]
+        ]
+      },
+      "firstHealthDifference": {
+        "t": 2589,
+        "field": "health",
+        "expected": 19.0,
+        "actual": 20.0
+      },
+      "finalInventoryMatches": true,
+      "exactEndpoint": true,
+      "finalFeet": [
+        -164.48930336071595,
+        82.0,
+        58.49187957296365
+      ],
+      "finalHealth": 20.0
+    },
+    {
+      "folder": "20261223-234247-256698-cast-r3",
+      "passed": true,
+      "checks": {
+        "fixed": true,
+        "inputs": true,
+        "clock": true,
+        "video": true,
+        "fixture": true,
+        "survival": true,
+        "c04": true,
+        "east": true,
+        "west": true,
+        "C37": true,
+        "released": true
+      },
+      "mod": "1276c8898dc50e40dd10b103b291742b3d4368d9045a109b97a82b07c10e6be5",
+      "video": {
+        "sha256": "76cf13a0294dcbc4f13c057721238b162eb19d4469c5dfb546d804c6bfaafecb",
+        "decoded": 3341,
+        "distinct": 3340,
+        "minContrast": 5.69
+      },
+      "inputHash": "ca5af149b4fcd69b2978ad869c7f52a3604b231208544b0a14432d3a0d8b34a6",
+      "ticks": 3340,
+      "serverTime": 4051,
+      "firstNether": 338,
+      "firstMotionDifference": {
+        "t": 3303,
+        "field": "feet",
+        "expected": [
+          -160.97830546646526,
+          82.23152379758702,
+          57.568820122750935
+        ],
+        "actual": [
+          -160.94040129688574,
+          82.23152379758702,
+          57.586563253606144
+        ]
+      },
+      "firstInventoryDifference": {
+        "t": 104,
+        "field": "inventory",
+        "expected": [
+          [
+            0,
+            "cobblestone",
+            1,
+            0
+          ],
+          [
+            3,
+            "fire_charge",
+            4,
+            0
+          ],
+          [
+            5,
+            "obsidian",
+            1,
+            0
+          ],
+          [
+            6,
+            "obsidian",
+            4,
+            0
+          ],
+          [
+            7,
+            "water_bucket",
+            1,
+            0
+          ],
+          [
+            8,
+            "iron_pickaxe",
+            1,
+            1
+          ]
+        ],
+        "actual": [
+          [
+            3,
+            "fire_charge",
+            4,
+            0
+          ],
+          [
+            5,
+            "obsidian",
+            1,
+            0
+          ],
+          [
+            6,
+            "obsidian",
+            4,
+            0
+          ],
+          [
+            7,
+            "water_bucket",
+            1,
+            0
+          ],
+          [
+            8,
+            "iron_pickaxe",
+            1,
+            1
+          ]
+        ]
+      },
+      "firstHealthDifference": null,
+      "finalInventoryMatches": true,
+      "exactEndpoint": false,
+      "finalFeet": [
+        -164.01144760656757,
+        82.0,
+        58.76249998807907
+      ],
+      "finalHealth": 20.0
+    }
+  ]
+}

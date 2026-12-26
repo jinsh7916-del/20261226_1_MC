@@ -1,0 +1,1476 @@
+{
+  "batch": "20261224-103940-401955-smooth1",
+  "tape": "smooth",
+  "openings": [
+    {
+      "run": "20261224-103941-043275-fixed-smooth1-smooth-C-1",
+      "control": {
+        "group": "C",
+        "serverTick": 34,
+        "age": 70,
+        "clientTime": 69,
+        "warmup": 34,
+        "client3x3": true,
+        "positionSynced": true,
+        "clientFeet": [
+          169.5,
+          69.0,
+          -138.5
+        ],
+        "serverFeet": [
+          169.5,
+          69.0,
+          -138.5
+        ],
+        "chunkWorker": "serial",
+        "networkBarrier": "every_tick",
+        "phase": "server t=0 pre-input, t=k after input k-1; client t=k before input k"
+      },
+      "birth": {
+        "counts": {
+          "cat": 3,
+          "villager": 9,
+          "sheep": 28
+        },
+        "matched": 40,
+        "records": [
+          {
+            "type": "cat",
+            "uuid": "08fb289b-e497-420b-9a9a-462ccfee2125",
+            "feet": [
+              261.6401005165379,
+              70.0,
+              -219.10287446715472
+            ],
+            "exactBirth": true,
+            "sourceId": "39103f9a7187adc8",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "39103f9a7187adc8:4:0:6d8f43187609052/init=7eb846cc99bb694c:6:0:e8a4e699090dc156"
+          },
+          {
+            "type": "villager",
+            "uuid": "1aa8e694-4888-4917-a9c8-64a4c666e6c7",
+            "feet": [
+              249.3576118618899,
+              70.5,
+              -220.49377025433674
+            ],
+            "exactBirth": true,
+            "sourceId": "2f15cbfdcd2f91d4",
+            "sourceMatch": true,
+            "sensorBeforeTick": true,
+            "load": "2f15cbfdcd2f91d4:4:0:6d96a1992eb15f8/init=d534ed9a5b222aa4:6:0:2c4f607d6583493c/sensor=b40991d6976748eb:30:0:73c73593562dcd34"
+          },
+          {
+            "type": "villager",
+            "uuid": "1f755048-0abf-4ac1-9724-d020a1f3c7c4",
+            "feet": [
+              262.42851104596485,
+              69.9375,
+              -221.63921418083675
+            ],
+            "exactBirth": true,
+            "sourceId": "9419f9ff5c99165b",
+            "sourceMatch": true,
+            "sensorBeforeTick": true,
+            "load": "9419f9ff5c99165b:4:0:56565d3d1422904/init=40158dd73bc0b82b:6:0:b0d725d5e3329831/sensor=6af72169893a4b48:30:0:a9e98ea67717f22f"
+          },
+          {
+            "type": "sheep",
+            "uuid": "22952ac1-c913-4c8a-8ad7-427cc2949694",
+            "feet": [
+              177.0,
+              66.0,
+              -295.0
+            ],
+            "exactBirth": true,
+            "sourceId": "596c7a7d666db114",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "596c7a7d666db114:4:0:40d272ec0a31d9c/init=5d41c70f6e46b797:6:0:878db2e87517f434"
+          },
+          {
+            "type": "sheep",
+            "uuid": "2c0a02fe-0bbc-4ce9-b999-3d6fca8265b0",
+            "feet": [
+              229.0,
+              66.0,
+              -165.0
+            ],
+            "exactBirth": true,
+            "sourceId": "6f6f29f7ba56045f",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "6f6f29f7ba56045f:4:0:752236761b7b8b7/init=e36a94e85821068a:6:0:5874f7b7ba09b4b0"
+          },
+          {
+            "type": "sheep",
+            "uuid": "2f4a6f43-cc92-4965-a9f0-c546f54838ea",
+            "feet": [
+              193.0,
+              64.0,
+              -99.0
+            ],
+            "exactBirth": true,
+            "sourceId": "de160904084a16b8",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "de160904084a16b8:4:0:63d468229b319d4/init=88c51578635457a:6:0:6e7fcef0f51063cf"
+          },
+          {
+            "type": "sheep",
+            "uuid": "3157397c-8b57-4b90-ad58-b66985d8d3b2",
+            "feet": [
+              195.0,
+              64.0,
+              -97.0
+            ],
+            "exactBirth": true,
+            "sourceId": "1664fa10c6b8be72",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "1664fa10c6b8be72:4:0:54d431a9713d067/init=c87b8a49b925e0c5:6:0:8062f2e686a1e3cc"
+          },
+          {
+            "type": "sheep",
+            "uuid": "3548cfe4-ff06-4ac0-b82b-d94302866fc7",
+            "feet": [
+              180.0,
+              63.0,
+              -261.0
+            ],
+            "exactBirth": true,
+            "sourceId": "8091a351af37f785",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "8091a351af37f785:4:0:510bfa5c6fbd4d7/init=a8b768660af19375:6:0:5ed055388bf20bdb"
+          },
+          {
+            "type": "villager",
+            "uuid": "3bbb6144-4489-49c3-b408-1a136c857ca7",
+            "feet": [
+              303.4794770135947,
+              72.0,
+              -216.0554071357141
+            ],
+            "exactBirth": true,
+            "sourceId": "dc48ec0f40864f09",
+            "sourceMatch": true,
+            "sensorBeforeTick": true,
+            "load": "dc48ec0f40864f09:4:0:79b184cca5b86e7/init=1b2a49ed274ee49:6:0:f634a4ecf190ea9/sensor=cde0cbf591a18c8b:30:0:d41002c3c1483e24"
+          },
+          {
+            "type": "sheep",
+            "uuid": "3cf4255e-bea8-46cb-a250-e289c4442a79",
+            "feet": [
+              113.3938972855896,
+              71.0,
+              -148.3128775261973
+            ],
+            "exactBirth": true,
+            "sourceId": "156b519919266c75",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "156b519919266c75:4:0:1832d488ed09d97/init=5317a8d71047c706:6:0:203863c049081134"
+          },
+          {
+            "type": "sheep",
+            "uuid": "3d003ad9-6442-4d77-a8f3-0ca8e5174146",
+            "feet": [
+              328.0,
+              80.0,
+              -284.0
+            ],
+            "exactBirth": true,
+            "sourceId": "d0220f5c742d03d1",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "d0220f5c742d03d1:4:0:1a97cdf8915dd34/init=94011a08018ce999:6:0:d20bfb022e7d8d7a"
+          },
+          {
+            "type": "cat",
+            "uuid": "422f4bff-2f45-45cc-8201-f7616f4e20b8",
+            "feet": [
+              261.1028744671547,
+              69.9375,
+              -222.35989948346204
+            ],
+            "exactBirth": true,
+            "sourceId": "8b39d51a0fb70c69",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "8b39d51a0fb70c69:4:0:4608072d7f1b167/init=525b0a7cc80dd552:6:0:d19d95c3e374cfe7"
+          },
+          {
+            "type": "sheep",
+            "uuid": "4450deac-879b-48dc-9a01-254ecb3afc12",
+            "feet": [
+              114.0431802395014,
+              71.0,
+              -146.96012472781507
+            ],
+            "exactBirth": true,
+            "sourceId": "97a4113ea137da77",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "97a4113ea137da77:4:0:71c3a0e97ec1918/init=306fdf2232995aa6:6:0:b220054df81e9a63"
+          },
+          {
+            "type": "sheep",
+            "uuid": "451c86c0-1c1b-4dd3-9f5a-6d8fdbb2dce5",
+            "feet": [
+              228.0,
+              66.0,
+              -165.0
+            ],
+            "exactBirth": true,
+            "sourceId": "7d32626b2f754507",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "7d32626b2f754507:4:0:56538b3b06cbed5/init=4951347808238b13:6:0:8380ad250aeea86e"
+          },
+          {
+            "type": "sheep",
+            "uuid": "4f7b1788-23a5-494d-a9eb-dd2f800c39e1",
+            "feet": [
+              325.02090793367955,
+              72.0,
+              -243.4853809966494
+            ],
+            "exactBirth": true,
+            "sourceId": "ab0bf02153584775",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "ab0bf02153584775:4:0:496ccf4eeaf28aa/init=a7bdb1dfc8fc8c05:6:0:199fcea694791ffb"
+          },
+          {
+            "type": "villager",
+            "uuid": "532cd032-77e0-4d03-a967-5d1ed04706c2",
+            "feet": [
+              293.5,
+              71.0000002,
+              -213.5
+            ],
+            "exactBirth": true,
+            "sourceId": "fe06bac75fbb4679",
+            "sourceMatch": true,
+            "sensorBeforeTick": true,
+            "load": "fe06bac75fbb4679:4:0:47beedfd64e6c6c/init=23a33f2d8a88eed4:6:0:39a23d37a01657fa/sensor=7712ce1658325f76:30:0:4896a7e7716e5689"
+          },
+          {
+            "type": "villager",
+            "uuid": "584d5ca8-2274-4fbd-837d-7051bc24ecc6",
+            "feet": [
+              265.1926076383592,
+              69.9375,
+              -223.79370583440598
+            ],
+            "exactBirth": true,
+            "sourceId": "c6d248987091bd7d",
+            "sourceMatch": true,
+            "sensorBeforeTick": true,
+            "load": "c6d248987091bd7d:4:0:7efe746808f2ba3/init=9cdea0cf6e1c2477:6:0:b7d0a257e437ebdd/sensor=d9926cd2cb7a2441:30:0:c8f0112421bc1590"
+          },
+          {
+            "type": "sheep",
+            "uuid": "5b14845c-58d7-4ed2-8141-ae53270f62a3",
+            "feet": [
+              324.6753626696045,
+              77.0,
+              -287.41318280380574
+            ],
+            "exactBirth": true,
+            "sourceId": "641261e3045b295b",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "641261e3045b295b:4:0:1d4afbe1ec4ed27/init=f37ecbe4acb33339:6:0:5082bc0fd1cf8915"
+          },
+          {
+            "type": "villager",
+            "uuid": "6bb159ca-d50d-4f8d-9609-8944485c2729",
+            "feet": [
+              265.278107120516,
+              69.9375,
+              -222.25527408915434
+            ],
+            "exactBirth": true,
+            "sourceId": "1d94d7f7d63c55e7",
+            "sourceMatch": true,
+            "sensorBeforeTick": true,
+            "load": "1d94d7f7d63c55e7:4:0:9f197d3ac711f9/init=a3de817d535a5487:6:0:6cabc93f31efb1bc/sensor=446a1e5f3e7b97e2:30:0:c1709ad789e692bc"
+          },
+          {
+            "type": "cat",
+            "uuid": "711529e2-9e44-47ee-ae7f-50a0cd1a28c4",
+            "feet": [
+              268.38,
+              69.9375,
+              -219.92500001192093
+            ],
+            "exactBirth": true,
+            "sourceId": "83e704e102ac197d",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "83e704e102ac197d:4:0:3ef89fed972d7d/init=cbb630781c4978e8:6:0:5eb69a4bd4883f7b"
+          },
+          {
+            "type": "sheep",
+            "uuid": "739b5bff-3e80-4d83-a93b-a96d7166533e",
+            "feet": [
+              176.89999997615814,
+              63.0,
+              -262.0
+            ],
+            "exactBirth": true,
+            "sourceId": "7d2aaa1fa8678455",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "7d2aaa1fa8678455:4:0:2b5cf82f2548c18/init=fec2dad64cd7b6cd:6:0:6793ea0df008a5b"
+          },
+          {
+            "type": "sheep",
+            "uuid": "7bc4ffd6-9274-4aa6-a803-36fd2d338fd1",
+            "feet": [
+              324.0,
+              77.0,
+              -287.10000002384186
+            ],
+            "exactBirth": true,
+            "sourceId": "d697608c43317f37",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "d697608c43317f37:4:0:30071d1bec78cdd/init=ef357aac98c9e4b4:6:0:2ab6cd261b79b446"
+          },
+          {
+            "type": "sheep",
+            "uuid": "7cc5a341-c7b9-4f88-aa6c-133101a4f7d6",
+            "feet": [
+              273.55000001192093,
+              66.0,
+              -175.0
+            ],
+            "exactBirth": true,
+            "sourceId": "be17887d4eb820ee",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "be17887d4eb820ee:4:0:67d196b25333295/init=8d421c87ddd675ed:6:0:8b7c3fa43741d24"
+          },
+          {
+            "type": "sheep",
+            "uuid": "807cdb90-8eab-431f-8f72-40eeda01e0cc",
+            "feet": [
+              277.0,
+              67.0,
+              -175.10000002384186
+            ],
+            "exactBirth": true,
+            "sourceId": "bdc227aa9a9fd077",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "bdc227aa9a9fd077:4:0:3f468debd5844f6/init=59111605afbd89c2:6:0:b08d134fd77c406e"
+          },
+          {
+            "type": "sheep",
+            "uuid": "8c389353-96b4-4ec8-9e4f-aad3f38b039c",
+            "feet": [
+              228.0,
+              66.0,
+              -169.0
+            ],
+            "exactBirth": true,
+            "sourceId": "96647330b24322e2",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "96647330b24322e2:4:0:497f3926f4068f4/init=807f47eaf2444884:6:0:a93b5cff92c2e358"
+          },
+          {
+            "type": "sheep",
+            "uuid": "8e23e1f0-6105-4c43-91f0-c6c1da90e2b0",
+            "feet": [
+              194.0,
+              64.0,
+              -98.0
+            ],
+            "exactBirth": true,
+            "sourceId": "368b5053f6833b0b",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "368b5053f6833b0b:4:0:14805f6cb64dbe2/init=22bac296f168ab0d:6:0:6f0d3da082b8509f"
+          },
+          {
+            "type": "villager",
+            "uuid": "90063658-d18a-45ec-9af7-9f14009747f9",
+            "feet": [
+              253.90833384515213,
+              69.0,
+              -247.4999941277295
+            ],
+            "exactBirth": true,
+            "sourceId": "245bc8c7261f6477",
+            "sourceMatch": true,
+            "sensorBeforeTick": true,
+            "load": "245bc8c7261f6477:4:0:6609cd7382df9b1/init=862b96f7831f5e82:6:0:2f738a06fa9280ce/sensor=4f94aa53b2d4440:30:0:67861e8406cb1cb7"
+          },
+          {
+            "type": "sheep",
+            "uuid": "981bd789-5f1e-4a98-917d-3ece6ab8e082",
+            "feet": [
+              325.0,
+              77.0,
+              -286.0
+            ],
+            "exactBirth": true,
+            "sourceId": "6cc90dc5d048f7e0",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "6cc90dc5d048f7e0:4:0:4b1c5a58b3a5e68/init=5022c86a4838d47b:6:0:c44d754847077544"
+          },
+          {
+            "type": "sheep",
+            "uuid": "9a47ec97-6a0e-45d3-a3c2-73b4dd245423",
+            "feet": [
+              114.94158188245981,
+              71.0,
+              -147.6066857346449
+            ],
+            "exactBirth": true,
+            "sourceId": "5f9f27458d553c01",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "5f9f27458d553c01:4:0:1807acaacc1e9bb/init=7dcd7b38d332bb63:6:0:ce9e5540f6570d92"
+          },
+          {
+            "type": "sheep",
+            "uuid": "a8b6b859-6bed-4d6d-ade5-75419f1b5298",
+            "feet": [
+              178.0,
+              66.0,
+              -292.0
+            ],
+            "exactBirth": true,
+            "sourceId": "9eb14848d29f117d",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "9eb14848d29f117d:4:0:78237680e381ee6/init=205ddf70d9dfe0f4:6:0:640824c1dab91e49"
+          },
+          {
+            "type": "sheep",
+            "uuid": "af51c532-9048-4d9e-9a79-8bba7fd15374",
+            "feet": [
+              179.0,
+              66.0,
+              -292.0
+            ],
+            "exactBirth": true,
+            "sourceId": "2879382f27f38f5",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "2879382f27f38f5:4:0:7f64aea9dc25d51/init=f1709cba8fcf9748:6:0:9b2e733b99bffa0e"
+          },
+          {
+            "type": "sheep",
+            "uuid": "afaeba31-8f25-4dd5-852e-56dc89615e88",
+            "feet": [
+              180.0,
+              67.0,
+              -290.0
+            ],
+            "exactBirth": true,
+            "sourceId": "df36622476754ba6",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "df36622476754ba6:4:0:6a6ab523a40f5a/init=82ae156f0ed1eb92:6:0:535977db81ba292f"
+          },
+          {
+            "type": "sheep",
+            "uuid": "b7e98f13-eeb8-4c9e-824d-69e42f89a810",
+            "feet": [
+              277.0,
+              67.0,
+              -175.10000002384186
+            ],
+            "exactBirth": true,
+            "sourceId": "6bc43de35fdd3ba9",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "6bc43de35fdd3ba9:4:0:181ce459e50c711/init=2533bdbe3297edf:6:0:7f4e759afe6d7227"
+          },
+          {
+            "type": "villager",
+            "uuid": "cbea0d08-36f1-4608-8ed3-1a1c08bcfe5a",
+            "feet": [
+              267.9275413185826,
+              69.92159999847412,
+              -209.99798113955833
+            ],
+            "exactBirth": true,
+            "sourceId": "4f9b6e4c6ad3a9b8",
+            "sourceMatch": true,
+            "sensorBeforeTick": true,
+            "load": "4f9b6e4c6ad3a9b8:4:0:6f3f3458432a234/init=222a86530d2d7f64:6:0:44aa51571e3429a5/sensor=8eb6f577cf1d7654:30:0:aa53998cc8ac0e13"
+          },
+          {
+            "type": "sheep",
+            "uuid": "d182cfe9-4647-40b6-86b9-9b8fd3f80106",
+            "feet": [
+              181.0,
+              63.0,
+              -260.0
+            ],
+            "exactBirth": true,
+            "sourceId": "839d05d177ca6ce8",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "839d05d177ca6ce8:4:0:45cafb46d320296/init=3e2bd4e79749342:6:0:704d28dac084de9c"
+          },
+          {
+            "type": "sheep",
+            "uuid": "dbe41c2e-4384-4d39-ae83-fd8f13b5dc33",
+            "feet": [
+              272.2112199627448,
+              66.0,
+              -175.0
+            ],
+            "exactBirth": true,
+            "sourceId": "ae5b6576b388384",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "ae5b6576b388384:4:0:573d247df6f1fbc/init=717e0ed6eb2e00a:6:0:6281778d95953b83"
+          },
+          {
+            "type": "villager",
+            "uuid": "e74fa02c-0ada-4260-8d92-245b09fb5768",
+            "feet": [
+              247.74160898645277,
+              70.0,
+              -232.48091614391186
+            ],
+            "exactBirth": true,
+            "sourceId": "dac4b657738f4ee0",
+            "sourceMatch": true,
+            "sensorBeforeTick": true,
+            "load": "dac4b657738f4ee0:4:0:33edd20ff35d22a/init=e7e877f0d2d749ac:6:0:b7dfd08c7902a50b/sensor=d56606a94010ea1b:30:0:afe349440e71f0ea"
+          },
+          {
+            "type": "sheep",
+            "uuid": "e7f5a9af-71e5-45b0-abba-52eff6ff5316",
+            "feet": [
+              196.0,
+              64.0,
+              -97.0
+            ],
+            "exactBirth": true,
+            "sourceId": "4e8082af92304150",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "4e8082af92304150:4:0:636122e3b5f3f6/init=29d7e42180abfef4:6:0:c021865590921c9f"
+          },
+          {
+            "type": "sheep",
+            "uuid": "e8cedf6e-456b-4934-adb4-2b83a04b16ba",
+            "feet": [
+              114.0,
+              71.0,
+              -151.0
+            ],
+            "exactBirth": true,
+            "sourceId": "57b7f0e635853b3a",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "57b7f0e635853b3a:4:0:364974c3bbdd2e2/init=750b310fd82265ef:6:0:28a14419839fc669"
+          },
+          {
+            "type": "sheep",
+            "uuid": "f2c83003-6561-4145-bfa5-d30b12b73831",
+            "feet": [
+              230.0,
+              66.0,
+              -165.0
+            ],
+            "exactBirth": true,
+            "sourceId": "b35eb88403aa098b",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "b35eb88403aa098b:4:0:3ea05256fd0a208/init=56cd18600833fb3f:6:0:df89ffff7102a204"
+          }
+        ]
+      },
+      "t0Chunks": {
+        "overworld": {
+          "levelCounts": {
+            "1": 88,
+            "2": 80,
+            "3": 361
+          },
+          "total": 529,
+          "aroundPlayer": [
+            [
+              9,
+              -10,
+              3
+            ],
+            [
+              9,
+              -9,
+              3
+            ],
+            [
+              9,
+              -8,
+              3
+            ],
+            [
+              10,
+              -10,
+              3
+            ],
+            [
+              10,
+              -9,
+              3
+            ],
+            [
+              10,
+              -8,
+              3
+            ],
+            [
+              11,
+              -10,
+              3
+            ],
+            [
+              11,
+              -9,
+              3
+            ],
+            [
+              11,
+              -8,
+              3
+            ]
+          ]
+        },
+        "the_end": {
+          "levelCounts": {},
+          "total": 0
+        },
+        "the_nether": {
+          "levelCounts": {},
+          "total": 0
+        }
+      },
+      "t0OrderCount": 152,
+      "firstSpawns": [
+        {
+          "t": 131,
+          "uuid": "a4ce35ea-36f1-4613-a210-52b7d59d7f61",
+          "item": "spruce_log",
+          "feet": [
+            175.67270883917809,
+            69.65973660349846,
+            -144.34192889928818
+          ],
+          "velocity": [
+            -0.07792641158210381,
+            0.2,
+            -0.06513925137379628
+          ],
+          "rng": "8cfac9a97c7eb9c6:9:0:58dc9dea6bca8fda",
+          "blockPos": [
+            175,
+            69,
+            -145
+          ],
+          "birth": "spruce_log",
+          "saved": "air",
+          "dropStream": "c14df919efe80ffe:42:0:d9391643526e7c51"
+        },
+        {
+          "t": 530,
+          "uuid": "69d735c6-c012-4a51-8e56-f83f0f534742",
+          "item": "stick",
+          "feet": [
+            174.5083182156086,
+            71.36684858798981,
+            -144.60896188020706
+          ],
+          "velocity": [
+            -0.021885156989001314,
+            0.2,
+            -0.0004634032036558988
+          ],
+          "rng": "8ef0ca602ce1d3ca:9:0:34a57c6d00a154ee",
+          "blockPos": [
+            174,
+            71,
+            -145
+          ],
+          "birth": "spruce_leaves",
+          "saved": "air",
+          "dropStream": "c14df919efe80ffe:60:0:70ba157776115ca7"
+        },
+        {
+          "t": 551,
+          "uuid": "733895eb-2382-4f82-8862-4b1da5200cfa",
+          "item": "stick",
+          "feet": [
+            175.50764097523344,
+            69.31999999284744,
+            -144.42314679845222
+          ],
+          "velocity": [
+            0.30170156778923796,
+            0.1277696043252945,
+            0.000756477594977843
+          ],
+          "rng": "959a6d755fb8f8aa:9:0:18accc512693025a",
+          "blockPos": [
+            175,
+            69,
+            -145
+          ],
+          "birth": "spruce_log",
+          "saved": "air",
+          "dropStream": "c14df919efe80ffe:60:0:70ba157776115ca7"
+        }
+      ]
+    },
+    {
+      "run": "20261224-104102-550427-fixed-smooth1-smooth-C-2",
+      "control": {
+        "group": "C",
+        "serverTick": 34,
+        "age": 70,
+        "clientTime": 69,
+        "warmup": 34,
+        "client3x3": true,
+        "positionSynced": true,
+        "clientFeet": [
+          169.5,
+          69.0,
+          -138.5
+        ],
+        "serverFeet": [
+          169.5,
+          69.0,
+          -138.5
+        ],
+        "chunkWorker": "serial",
+        "networkBarrier": "every_tick",
+        "phase": "server t=0 pre-input, t=k after input k-1; client t=k before input k"
+      },
+      "birth": {
+        "counts": {
+          "cat": 3,
+          "villager": 9,
+          "sheep": 28
+        },
+        "matched": 40,
+        "records": [
+          {
+            "type": "cat",
+            "uuid": "08fb289b-e497-420b-9a9a-462ccfee2125",
+            "feet": [
+              261.6401005165379,
+              70.0,
+              -219.10287446715472
+            ],
+            "exactBirth": true,
+            "sourceId": "39103f9a7187adc8",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "39103f9a7187adc8:4:0:6d8f43187609052/init=7eb846cc99bb694c:6:0:e8a4e699090dc156"
+          },
+          {
+            "type": "villager",
+            "uuid": "1aa8e694-4888-4917-a9c8-64a4c666e6c7",
+            "feet": [
+              249.3576118618899,
+              70.5,
+              -220.49377025433674
+            ],
+            "exactBirth": true,
+            "sourceId": "2f15cbfdcd2f91d4",
+            "sourceMatch": true,
+            "sensorBeforeTick": true,
+            "load": "2f15cbfdcd2f91d4:4:0:6d96a1992eb15f8/init=d534ed9a5b222aa4:6:0:2c4f607d6583493c/sensor=b40991d6976748eb:30:0:73c73593562dcd34"
+          },
+          {
+            "type": "villager",
+            "uuid": "1f755048-0abf-4ac1-9724-d020a1f3c7c4",
+            "feet": [
+              262.42851104596485,
+              69.9375,
+              -221.63921418083675
+            ],
+            "exactBirth": true,
+            "sourceId": "9419f9ff5c99165b",
+            "sourceMatch": true,
+            "sensorBeforeTick": true,
+            "load": "9419f9ff5c99165b:4:0:56565d3d1422904/init=40158dd73bc0b82b:6:0:b0d725d5e3329831/sensor=6af72169893a4b48:30:0:a9e98ea67717f22f"
+          },
+          {
+            "type": "sheep",
+            "uuid": "22952ac1-c913-4c8a-8ad7-427cc2949694",
+            "feet": [
+              177.0,
+              66.0,
+              -295.0
+            ],
+            "exactBirth": true,
+            "sourceId": "596c7a7d666db114",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "596c7a7d666db114:4:0:40d272ec0a31d9c/init=5d41c70f6e46b797:6:0:878db2e87517f434"
+          },
+          {
+            "type": "sheep",
+            "uuid": "2c0a02fe-0bbc-4ce9-b999-3d6fca8265b0",
+            "feet": [
+              229.0,
+              66.0,
+              -165.0
+            ],
+            "exactBirth": true,
+            "sourceId": "6f6f29f7ba56045f",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "6f6f29f7ba56045f:4:0:752236761b7b8b7/init=e36a94e85821068a:6:0:5874f7b7ba09b4b0"
+          },
+          {
+            "type": "sheep",
+            "uuid": "2f4a6f43-cc92-4965-a9f0-c546f54838ea",
+            "feet": [
+              193.0,
+              64.0,
+              -99.0
+            ],
+            "exactBirth": true,
+            "sourceId": "de160904084a16b8",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "de160904084a16b8:4:0:63d468229b319d4/init=88c51578635457a:6:0:6e7fcef0f51063cf"
+          },
+          {
+            "type": "sheep",
+            "uuid": "3157397c-8b57-4b90-ad58-b66985d8d3b2",
+            "feet": [
+              195.0,
+              64.0,
+              -97.0
+            ],
+            "exactBirth": true,
+            "sourceId": "1664fa10c6b8be72",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "1664fa10c6b8be72:4:0:54d431a9713d067/init=c87b8a49b925e0c5:6:0:8062f2e686a1e3cc"
+          },
+          {
+            "type": "sheep",
+            "uuid": "3548cfe4-ff06-4ac0-b82b-d94302866fc7",
+            "feet": [
+              180.0,
+              63.0,
+              -261.0
+            ],
+            "exactBirth": true,
+            "sourceId": "8091a351af37f785",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "8091a351af37f785:4:0:510bfa5c6fbd4d7/init=a8b768660af19375:6:0:5ed055388bf20bdb"
+          },
+          {
+            "type": "villager",
+            "uuid": "3bbb6144-4489-49c3-b408-1a136c857ca7",
+            "feet": [
+              303.4794770135947,
+              72.0,
+              -216.0554071357141
+            ],
+            "exactBirth": true,
+            "sourceId": "dc48ec0f40864f09",
+            "sourceMatch": true,
+            "sensorBeforeTick": true,
+            "load": "dc48ec0f40864f09:4:0:79b184cca5b86e7/init=1b2a49ed274ee49:6:0:f634a4ecf190ea9/sensor=cde0cbf591a18c8b:30:0:d41002c3c1483e24"
+          },
+          {
+            "type": "sheep",
+            "uuid": "3cf4255e-bea8-46cb-a250-e289c4442a79",
+            "feet": [
+              113.3938972855896,
+              71.0,
+              -148.3128775261973
+            ],
+            "exactBirth": true,
+            "sourceId": "156b519919266c75",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "156b519919266c75:4:0:1832d488ed09d97/init=5317a8d71047c706:6:0:203863c049081134"
+          },
+          {
+            "type": "sheep",
+            "uuid": "3d003ad9-6442-4d77-a8f3-0ca8e5174146",
+            "feet": [
+              328.0,
+              80.0,
+              -284.0
+            ],
+            "exactBirth": true,
+            "sourceId": "d0220f5c742d03d1",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "d0220f5c742d03d1:4:0:1a97cdf8915dd34/init=94011a08018ce999:6:0:d20bfb022e7d8d7a"
+          },
+          {
+            "type": "cat",
+            "uuid": "422f4bff-2f45-45cc-8201-f7616f4e20b8",
+            "feet": [
+              261.1028744671547,
+              69.9375,
+              -222.35989948346204
+            ],
+            "exactBirth": true,
+            "sourceId": "8b39d51a0fb70c69",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "8b39d51a0fb70c69:4:0:4608072d7f1b167/init=525b0a7cc80dd552:6:0:d19d95c3e374cfe7"
+          },
+          {
+            "type": "sheep",
+            "uuid": "4450deac-879b-48dc-9a01-254ecb3afc12",
+            "feet": [
+              114.0431802395014,
+              71.0,
+              -146.96012472781507
+            ],
+            "exactBirth": true,
+            "sourceId": "97a4113ea137da77",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "97a4113ea137da77:4:0:71c3a0e97ec1918/init=306fdf2232995aa6:6:0:b220054df81e9a63"
+          },
+          {
+            "type": "sheep",
+            "uuid": "451c86c0-1c1b-4dd3-9f5a-6d8fdbb2dce5",
+            "feet": [
+              228.0,
+              66.0,
+              -165.0
+            ],
+            "exactBirth": true,
+            "sourceId": "7d32626b2f754507",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "7d32626b2f754507:4:0:56538b3b06cbed5/init=4951347808238b13:6:0:8380ad250aeea86e"
+          },
+          {
+            "type": "sheep",
+            "uuid": "4f7b1788-23a5-494d-a9eb-dd2f800c39e1",
+            "feet": [
+              325.02090793367955,
+              72.0,
+              -243.4853809966494
+            ],
+            "exactBirth": true,
+            "sourceId": "ab0bf02153584775",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "ab0bf02153584775:4:0:496ccf4eeaf28aa/init=a7bdb1dfc8fc8c05:6:0:199fcea694791ffb"
+          },
+          {
+            "type": "villager",
+            "uuid": "532cd032-77e0-4d03-a967-5d1ed04706c2",
+            "feet": [
+              293.5,
+              71.0000002,
+              -213.5
+            ],
+            "exactBirth": true,
+            "sourceId": "fe06bac75fbb4679",
+            "sourceMatch": true,
+            "sensorBeforeTick": true,
+            "load": "fe06bac75fbb4679:4:0:47beedfd64e6c6c/init=23a33f2d8a88eed4:6:0:39a23d37a01657fa/sensor=7712ce1658325f76:30:0:4896a7e7716e5689"
+          },
+          {
+            "type": "villager",
+            "uuid": "584d5ca8-2274-4fbd-837d-7051bc24ecc6",
+            "feet": [
+              265.1926076383592,
+              69.9375,
+              -223.79370583440598
+            ],
+            "exactBirth": true,
+            "sourceId": "c6d248987091bd7d",
+            "sourceMatch": true,
+            "sensorBeforeTick": true,
+            "load": "c6d248987091bd7d:4:0:7efe746808f2ba3/init=9cdea0cf6e1c2477:6:0:b7d0a257e437ebdd/sensor=d9926cd2cb7a2441:30:0:c8f0112421bc1590"
+          },
+          {
+            "type": "sheep",
+            "uuid": "5b14845c-58d7-4ed2-8141-ae53270f62a3",
+            "feet": [
+              324.6753626696045,
+              77.0,
+              -287.41318280380574
+            ],
+            "exactBirth": true,
+            "sourceId": "641261e3045b295b",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "641261e3045b295b:4:0:1d4afbe1ec4ed27/init=f37ecbe4acb33339:6:0:5082bc0fd1cf8915"
+          },
+          {
+            "type": "villager",
+            "uuid": "6bb159ca-d50d-4f8d-9609-8944485c2729",
+            "feet": [
+              265.278107120516,
+              69.9375,
+              -222.25527408915434
+            ],
+            "exactBirth": true,
+            "sourceId": "1d94d7f7d63c55e7",
+            "sourceMatch": true,
+            "sensorBeforeTick": true,
+            "load": "1d94d7f7d63c55e7:4:0:9f197d3ac711f9/init=a3de817d535a5487:6:0:6cabc93f31efb1bc/sensor=446a1e5f3e7b97e2:30:0:c1709ad789e692bc"
+          },
+          {
+            "type": "cat",
+            "uuid": "711529e2-9e44-47ee-ae7f-50a0cd1a28c4",
+            "feet": [
+              268.38,
+              69.9375,
+              -219.92500001192093
+            ],
+            "exactBirth": true,
+            "sourceId": "83e704e102ac197d",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "83e704e102ac197d:4:0:3ef89fed972d7d/init=cbb630781c4978e8:6:0:5eb69a4bd4883f7b"
+          },
+          {
+            "type": "sheep",
+            "uuid": "739b5bff-3e80-4d83-a93b-a96d7166533e",
+            "feet": [
+              176.89999997615814,
+              63.0,
+              -262.0
+            ],
+            "exactBirth": true,
+            "sourceId": "7d2aaa1fa8678455",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "7d2aaa1fa8678455:4:0:2b5cf82f2548c18/init=fec2dad64cd7b6cd:6:0:6793ea0df008a5b"
+          },
+          {
+            "type": "sheep",
+            "uuid": "7bc4ffd6-9274-4aa6-a803-36fd2d338fd1",
+            "feet": [
+              324.0,
+              77.0,
+              -287.10000002384186
+            ],
+            "exactBirth": true,
+            "sourceId": "d697608c43317f37",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "d697608c43317f37:4:0:30071d1bec78cdd/init=ef357aac98c9e4b4:6:0:2ab6cd261b79b446"
+          },
+          {
+            "type": "sheep",
+            "uuid": "7cc5a341-c7b9-4f88-aa6c-133101a4f7d6",
+            "feet": [
+              273.55000001192093,
+              66.0,
+              -175.0
+            ],
+            "exactBirth": true,
+            "sourceId": "be17887d4eb820ee",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "be17887d4eb820ee:4:0:67d196b25333295/init=8d421c87ddd675ed:6:0:8b7c3fa43741d24"
+          },
+          {
+            "type": "sheep",
+            "uuid": "807cdb90-8eab-431f-8f72-40eeda01e0cc",
+            "feet": [
+              277.0,
+              67.0,
+              -175.10000002384186
+            ],
+            "exactBirth": true,
+            "sourceId": "bdc227aa9a9fd077",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "bdc227aa9a9fd077:4:0:3f468debd5844f6/init=59111605afbd89c2:6:0:b08d134fd77c406e"
+          },
+          {
+            "type": "sheep",
+            "uuid": "8c389353-96b4-4ec8-9e4f-aad3f38b039c",
+            "feet": [
+              228.0,
+              66.0,
+              -169.0
+            ],
+            "exactBirth": true,
+            "sourceId": "96647330b24322e2",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "96647330b24322e2:4:0:497f3926f4068f4/init=807f47eaf2444884:6:0:a93b5cff92c2e358"
+          },
+          {
+            "type": "sheep",
+            "uuid": "8e23e1f0-6105-4c43-91f0-c6c1da90e2b0",
+            "feet": [
+              194.0,
+              64.0,
+              -98.0
+            ],
+            "exactBirth": true,
+            "sourceId": "368b5053f6833b0b",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "368b5053f6833b0b:4:0:14805f6cb64dbe2/init=22bac296f168ab0d:6:0:6f0d3da082b8509f"
+          },
+          {
+            "type": "villager",
+            "uuid": "90063658-d18a-45ec-9af7-9f14009747f9",
+            "feet": [
+              253.90833384515213,
+              69.0,
+              -247.4999941277295
+            ],
+            "exactBirth": true,
+            "sourceId": "245bc8c7261f6477",
+            "sourceMatch": true,
+            "sensorBeforeTick": true,
+            "load": "245bc8c7261f6477:4:0:6609cd7382df9b1/init=862b96f7831f5e82:6:0:2f738a06fa9280ce/sensor=4f94aa53b2d4440:30:0:67861e8406cb1cb7"
+          },
+          {
+            "type": "sheep",
+            "uuid": "981bd789-5f1e-4a98-917d-3ece6ab8e082",
+            "feet": [
+              325.0,
+              77.0,
+              -286.0
+            ],
+            "exactBirth": true,
+            "sourceId": "6cc90dc5d048f7e0",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "6cc90dc5d048f7e0:4:0:4b1c5a58b3a5e68/init=5022c86a4838d47b:6:0:c44d754847077544"
+          },
+          {
+            "type": "sheep",
+            "uuid": "9a47ec97-6a0e-45d3-a3c2-73b4dd245423",
+            "feet": [
+              114.94158188245981,
+              71.0,
+              -147.6066857346449
+            ],
+            "exactBirth": true,
+            "sourceId": "5f9f27458d553c01",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "5f9f27458d553c01:4:0:1807acaacc1e9bb/init=7dcd7b38d332bb63:6:0:ce9e5540f6570d92"
+          },
+          {
+            "type": "sheep",
+            "uuid": "a8b6b859-6bed-4d6d-ade5-75419f1b5298",
+            "feet": [
+              178.0,
+              66.0,
+              -292.0
+            ],
+            "exactBirth": true,
+            "sourceId": "9eb14848d29f117d",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "9eb14848d29f117d:4:0:78237680e381ee6/init=205ddf70d9dfe0f4:6:0:640824c1dab91e49"
+          },
+          {
+            "type": "sheep",
+            "uuid": "af51c532-9048-4d9e-9a79-8bba7fd15374",
+            "feet": [
+              179.0,
+              66.0,
+              -292.0
+            ],
+            "exactBirth": true,
+            "sourceId": "2879382f27f38f5",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "2879382f27f38f5:4:0:7f64aea9dc25d51/init=f1709cba8fcf9748:6:0:9b2e733b99bffa0e"
+          },
+          {
+            "type": "sheep",
+            "uuid": "afaeba31-8f25-4dd5-852e-56dc89615e88",
+            "feet": [
+              180.0,
+              67.0,
+              -290.0
+            ],
+            "exactBirth": true,
+            "sourceId": "df36622476754ba6",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "df36622476754ba6:4:0:6a6ab523a40f5a/init=82ae156f0ed1eb92:6:0:535977db81ba292f"
+          },
+          {
+            "type": "sheep",
+            "uuid": "b7e98f13-eeb8-4c9e-824d-69e42f89a810",
+            "feet": [
+              277.0,
+              67.0,
+              -175.10000002384186
+            ],
+            "exactBirth": true,
+            "sourceId": "6bc43de35fdd3ba9",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "6bc43de35fdd3ba9:4:0:181ce459e50c711/init=2533bdbe3297edf:6:0:7f4e759afe6d7227"
+          },
+          {
+            "type": "villager",
+            "uuid": "cbea0d08-36f1-4608-8ed3-1a1c08bcfe5a",
+            "feet": [
+              267.9275413185826,
+              69.92159999847412,
+              -209.99798113955833
+            ],
+            "exactBirth": true,
+            "sourceId": "4f9b6e4c6ad3a9b8",
+            "sourceMatch": true,
+            "sensorBeforeTick": true,
+            "load": "4f9b6e4c6ad3a9b8:4:0:6f3f3458432a234/init=222a86530d2d7f64:6:0:44aa51571e3429a5/sensor=8eb6f577cf1d7654:30:0:aa53998cc8ac0e13"
+          },
+          {
+            "type": "sheep",
+            "uuid": "d182cfe9-4647-40b6-86b9-9b8fd3f80106",
+            "feet": [
+              181.0,
+              63.0,
+              -260.0
+            ],
+            "exactBirth": true,
+            "sourceId": "839d05d177ca6ce8",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "839d05d177ca6ce8:4:0:45cafb46d320296/init=3e2bd4e79749342:6:0:704d28dac084de9c"
+          },
+          {
+            "type": "sheep",
+            "uuid": "dbe41c2e-4384-4d39-ae83-fd8f13b5dc33",
+            "feet": [
+              272.2112199627448,
+              66.0,
+              -175.0
+            ],
+            "exactBirth": true,
+            "sourceId": "ae5b6576b388384",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "ae5b6576b388384:4:0:573d247df6f1fbc/init=717e0ed6eb2e00a:6:0:6281778d95953b83"
+          },
+          {
+            "type": "villager",
+            "uuid": "e74fa02c-0ada-4260-8d92-245b09fb5768",
+            "feet": [
+              247.74160898645277,
+              70.0,
+              -232.48091614391186
+            ],
+            "exactBirth": true,
+            "sourceId": "dac4b657738f4ee0",
+            "sourceMatch": true,
+            "sensorBeforeTick": true,
+            "load": "dac4b657738f4ee0:4:0:33edd20ff35d22a/init=e7e877f0d2d749ac:6:0:b7dfd08c7902a50b/sensor=d56606a94010ea1b:30:0:afe349440e71f0ea"
+          },
+          {
+            "type": "sheep",
+            "uuid": "e7f5a9af-71e5-45b0-abba-52eff6ff5316",
+            "feet": [
+              196.0,
+              64.0,
+              -97.0
+            ],
+            "exactBirth": true,
+            "sourceId": "4e8082af92304150",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "4e8082af92304150:4:0:636122e3b5f3f6/init=29d7e42180abfef4:6:0:c021865590921c9f"
+          },
+          {
+            "type": "sheep",
+            "uuid": "e8cedf6e-456b-4934-adb4-2b83a04b16ba",
+            "feet": [
+              114.0,
+              71.0,
+              -151.0
+            ],
+            "exactBirth": true,
+            "sourceId": "57b7f0e635853b3a",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "57b7f0e635853b3a:4:0:364974c3bbdd2e2/init=750b310fd82265ef:6:0:28a14419839fc669"
+          },
+          {
+            "type": "sheep",
+            "uuid": "f2c83003-6561-4145-bfa5-d30b12b73831",
+            "feet": [
+              230.0,
+              66.0,
+              -165.0
+            ],
+            "exactBirth": true,
+            "sourceId": "b35eb88403aa098b",
+            "sourceMatch": true,
+            "sensorBeforeTick": false,
+            "load": "b35eb88403aa098b:4:0:3ea05256fd0a208/init=56cd18600833fb3f:6:0:df89ffff7102a204"
+          }
+        ]
+      },
+      "t0Chunks": {
+        "overworld": {
+          "levelCounts": {
+            "1": 88,
+            "2": 80,
+            "3": 361
+          },
+          "total": 529,
+          "aroundPlayer": [
+            [
+              9,
+              -10,
+              3
+            ],
+            [
+              9,
+              -9,
+              3
+            ],
+            [
+              9,
+              -8,
+              3
+            ],
+            [
+              10,
+              -10,
+              3
+            ],
+            [
+              10,
+              -9,
+              3
+            ],
+            [
+              10,
+              -8,
+              3
+            ],
+            [
+              11,
+              -10,
+              3
+            ],
+            [
+              11,
+              -9,
+              3
+            ],
+            [
+              11,
+              -8,
+              3
+            ]
+          ]
+        },
+        "the_end": {
+          "levelCounts": {},
+          "total": 0
+        },
+        "the_nether": {
+          "levelCounts": {},
+          "total": 0
+        }
+      },
+      "t0OrderCount": 152,
+      "firstSpawns": [
+        {
+          "t": 131,
+          "uuid": "a4ce35ea-36f1-4613-a210-52b7d59d7f61",
+          "item": "spruce_log",
+          "feet": [
+            175.67270883917809,
+            69.65973660349846,
+            -144.34192889928818
+          ],
+          "velocity": [
+            -0.07792641158210381,
+            0.2,
+            -0.06513925137379628
+          ],
+          "rng": "8cfac9a97c7eb9c6:9:0:58dc9dea6bca8fda",
+          "blockPos": [
+            175,
+            69,
+            -145
+          ],
+          "birth": "spruce_log",
+          "saved": "air",
+          "dropStream": "c14df919efe80ffe:42:0:d9391643526e7c51"
+        },
+        {
+          "t": 530,
+          "uuid": "69d735c6-c012-4a51-8e56-f83f0f534742",
+          "item": "stick",
+          "feet": [
+            174.5083182156086,
+            71.36684858798981,
+            -144.60896188020706
+          ],
+          "velocity": [
+            -0.021885156989001314,
+            0.2,
+            -0.0004634032036558988
+          ],
+          "rng": "8ef0ca602ce1d3ca:9:0:34a57c6d00a154ee",
+          "blockPos": [
+            174,
+            71,
+            -145
+          ],
+          "birth": "spruce_leaves",
+          "saved": "air",
+          "dropStream": "c14df919efe80ffe:60:0:70ba157776115ca7"
+        },
+        {
+          "t": 551,
+          "uuid": "733895eb-2382-4f82-8862-4b1da5200cfa",
+          "item": "stick",
+          "feet": [
+            175.50764097523344,
+            69.31999999284744,
+            -144.42314679845222
+          ],
+          "velocity": [
+            0.30170156778923796,
+            0.1277696043252945,
+            0.000756477594977843
+          ],
+          "rng": "959a6d755fb8f8aa:9:0:18accc512693025a",
+          "blockPos": [
+            175,
+            69,
+            -145
+          ],
+          "birth": "spruce_log",
+          "saved": "air",
+          "dropStream": "c14df919efe80ffe:60:0:70ba157776115ca7"
+        }
+      ]
+    }
+  ]
+}

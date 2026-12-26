@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>从出生到末地 · Minecraft TAS 实机回放</title>
+<style>
+:root {
+  --ink:#1d2c28; --paper:#f4f4ef; --leaf:#146450; --muted:#5f7068;
+  --line:#d8dfd9; --mint:#dcf1df; --rust:#a4481c;
+  --mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace;
+}
+* {box-sizing:border-box}
+body {margin:0; color:var(--ink); background:var(--paper); font:15px/1.55 system-ui,"Microsoft YaHei","PingFang SC",sans-serif}
+button, input, select {font:inherit; color:inherit}
+button, a, select, input[type=range] {cursor:pointer; touch-action:manipulation}
+button, select, input {border:1px solid var(--line); background:white; border-radius:8px}
+button, select {min-height:38px; padding:6px 12px}
+button:hover, a:hover {background:#e9f2ea}
+:focus-visible {outline:3px solid #e18a39; outline-offset:1px}
+a {color:var(--leaf); text-decoration:none}
+h1, h2, p {margin:0}
+h1 {font-size:clamp(23px,3.5vw,34px); line-height:1.24; letter-spacing:.02em}
+h2 {font-size:17px}
+main {max-width:1350px; padding:24px clamp(14px,3.4vw,48px) 36px; margin:auto}
+.row, header, .identity, .runs, .transport, .metrics, .pair, #links {display:flex; align-items:center; flex-wrap:wrap; gap:10px}
+header, .row {justify-content:space-between}
+header {margin-bottom:20px; gap:18px}
+.identity {gap:15px}
+.logo {width:56px; border-radius:13px}
+.kicker {font:700 12px/1.7 var(--mono); letter-spacing:.14em; color:var(--leaf)}
+.metrics {gap:22px; font-size:13px; color:var(--muted)}
+.metrics b {color:var(--leaf); font:bold 24px var(--mono); margin-left:6px}
+.metrics span {display:flex; align-items:center}
+.runs {margin-bottom:15px; gap:8px}
+.runs button {font-weight:600; font-size:14px; padding:7px 14px}
+.runs button::before {content:""; display:inline-block; width:8px; height:8px; background:var(--flag); margin-right:8px; border-radius:2px}
+.runs button[aria-pressed=true] {background:var(--ink); color:#fff; border-color:var(--ink); --flag:#97e5b6}
+.runs button.fail[aria-pressed=true] {--flag:#ffc692}
+.pass {--flag:#399676}
+.fail {--flag:#d5743b}
+.made {--flag:#7891ac}
+.panel {background:white; border:1px solid var(--line); border-radius:15px; overflow:hidden}
+.workspace {display:grid; gap:18px; grid-template-columns:minmax(0,1fr) clamp(315px,28%,372px)}
+.result {padding:12px 16px; gap:6px 12px}
+.result strong {color:var(--leaf)}
+.fail strong {color:var(--rust)}
+small, .detail {font-size:13px; color:var(--muted)}
+.detail, .stamp, .index, #now, #last, #go input {font-family:var(--mono); font-variant-numeric:tabular-nums}
+video {display:block; width:100%; aspect-ratio:16/9; object-fit:contain; background:#101a18}
+#error {padding:10px 16px; color:var(--rust); background:#fff3df}
+.deck {padding:13px 16px 16px}
+#current {font-weight:600; color:var(--leaf)}
+#seek {display:block; width:100%; height:26px; margin:3px 0 8px; accent-color:var(--leaf)}
+.transport {justify-content:space-between}
+.transport button {font-weight:600; font-size:14px}
+.pair {gap:6px}
+#go {font-size:14px}
+#go input {min-height:38px; width:79px; text-align:center; padding-left:4px; font-size:16px}
+#go button {background:var(--leaf); color:white; border-color:var(--leaf)}
+aside {display:flex; flex-direction:column; min-height:0}
+aside .row {padding:15px 16px 11px; border-bottom:1px solid var(--line)}
+#chapters {flex:1; height:0; overflow:auto; scrollbar-width:thin; scrollbar-color:#b9ccc0 transparent}
+.group {position:sticky; top:0; background:#f0f4ef; font-weight:bold; color:#52675c; font-size:12px; letter-spacing:.09em; padding:6px 16px}
+.chapter {display:grid; grid-template-columns:1fr 66px 47px; align-items:center; text-align:left; border:0; border-bottom:1px solid #edf0ec; border-radius:0; width:100%; padding:9px 13px 9px 16px; font-size:14px; min-height:42px}
+.chapter[aria-current=true] {background:var(--mint); box-shadow:inset 4px 0 var(--leaf); font-weight:bold; color:var(--leaf)}
+.stamp, .index {text-align:right; color:var(--muted); font-size:12px}
+.index {color:var(--leaf)}
+.notice {background:#fcebcf; color:#643e19; padding:12px 16px; margin:15px 0; border-radius:12px; font-size:14px}
+.notice b {margin-right:10px}
+.sources {padding:15px 16px}
+.sources .detail {overflow-wrap:anywhere}
+#links {gap:6px 8px; margin-top:11px}
+#links a {display:inline-block; padding:7px 12px; border:1px solid var(--line); border-radius:8px; font-size:14px}
+#links a:first-child {background:var(--mint); font-weight:bold}
+footer {margin-top:13px; font-size:13px; color:var(--muted)}
+@media (max-width:940px) {
+  .workspace {grid-template-columns:1fr; gap:14px}
+  #chapters {flex:none; height:340px}
+  main {padding-top:16px}
+  header {gap:10px; margin-bottom:12px}
+  .metrics {gap:16px}
+  .metrics b {font-size:19px}
+  .runs {gap:6px}
+  .runs button {flex:auto; font-size:13px; padding:6px 10px}
+}
+@media (max-width:540px) {
+  .logo {width:43px}
+  .identity {gap:10px}
+  .kicker {letter-spacing:.05em; font-size:11px}
+  .deck, .result, .sources {padding:10px 12px}
+  .metrics {gap:11px; font-size:12px}
+  .metrics b {font-size:17px}
+  .transport {gap:7px}
+  .transport button, .transport select {padding:7px 10px; min-height:40px}
+  #go {width:100%; justify-content:space-between}
+  #go input {flex:1}
+  .desktop {display:none}
+  .chapter {min-height:46px}
+  #current {font-size:14px}
+  .runs {display:grid; grid-template-columns:repeat(3,1fr)}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="identity">
+    <svg class="logo" viewBox="0 0 56 56" aria-hidden="true" shape-rendering="crispEdges">
+      <rect width="56" height="56" fill="#163c32"/>
+      <path fill="#f8d391" d="M37 9h10v10H37z"/>
+      <path fill="#589c76" d="M0 31h8v-8h7v-7h7v7h7v8h10v-5h10v6h7v24H0z"/>
+      <path fill="#b7df9d" d="M0 37h11v4h13v-4h13v-4h19v23H0z"/>
+      <path fill="#183f35" d="M0 41h11v4h13v-4h13v-4h19v19H0z"/>
+      <path fill="#f5f5eb" d="M20 18v20l17-10z"/>
+    </svg>
+    <div><div class="kicker">MINECRAFT 1.16.1 · TAS / STEP 01</div><h1>从出生到末地</h1></div>
+  </div>
+  <div class="metrics" aria-label="进入末地的回放次数">
+    <span>进末地</span><span>原版路线 <b>3/5</b></span><span>岸线修订 <b>2/3</b></span>
+  </div>
+</header>
+<nav class="runs" aria-label="选择实机录像" id="runs"></nav>
+<noscript>请启用本地 JavaScript 以查看章节和录像。</noscript>
+<section class="workspace" aria-label="实机回放">
+  <article class="panel">
+    <div class="row result" id="summary" aria-live="polite"><strong id="outcome"></strong><span id="length" class="detail"></span></div>
+    <video id="film" controls playsinline preload="auto" aria-label="游戏窗口录像"></video>
+    <p id="error" hidden>录像载入失败。请确认 runs 目录与 tas 目录同级，或从下方直接打开 MP4。</p>
+    <div class="deck">
+      <div class="row"><span id="current"></span><span id="now"></span></div>
+      <input type="range" aria-label="按 tick 定位" id="seek" min="0" value="0" step="1">
+      <div class="transport">
+        <div class="pair">
+          <button type="button" id="prev" aria-label="前一个 tick">−1 tick</button>
+          <button type="button" id="next" aria-label="后一个 tick">+1 tick</button>
+        </div>
+        <select id="speed" aria-label="播放速度">
+          <option value=".25">0.25×</option><option value=".5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option><option value="2">2×</option><option value="4">4×</option>
+        </select>
+        <form id="go" class="pair">
+          <label for="tick">Tick</label><input id="tick" type="number" min="0" step="1" inputmode="numeric" required>
+          <span id="last"></span><button type="submit">跳转</button>
+        </form>
+      </div>
+    </div>
+  </article>
+  <aside class="panel" aria-label="录像章节">
+    <div class="row"><h2>路线章节</h2><small>时间　 /　 Tick</small></div>
+    <div id="chapters"></div>
+  </aside>
+</section>
+<p class="notice"><b>和平难度 · 生存模式</b>在 C37 执行开发补给，发放 13 颗末影珍珠、12 份烈焰粉和 3 块黑曜石。验证终点为进入末地，未击杀末影龙，未通关。<span id="supply"></span></p>
+<section class="panel sources" aria-label="所选录像的原始文件">
+  <div class="row"><h2>实机记录与核验</h2><span id="folder" class="detail"></span></div>
+  <div id="links"></div>
+</section>
+<footer class="row"><span>种子 1764513580　·　20 帧/秒　·　1 tick = 50 毫秒</span><span class="desktop">← → 单步　·　空格播放或暂停　·　点击章节暂停定位</span></footer>
+</main>
+<!-- 数据来自各局 verification.json，保留实际进度，避免从 file:// 发起跨文件请求。 -->
+<script type="application/json" id="records">
+[
+  {"dir":"20261223-235335-630037-full-1","total":10884,"state":"pass","marks":{"firstLog":208,"woodenPick":827,"sixOre":1199,"dualFurnace":1666,"sixIngots":3516,"ironTools":3558,"C02":4445,"villageFood":4462,"beds":5076,"water":5584,"C04":5719,"C04Loot":5738,"spark":5816,"gold":6943,"nether":7125,"east":8624,"westCage":9009,"C37":10132,"C37Open":10168,"assisted":10149,"tenObsidian":10173,"thrown":10310,"landed":10345,"returned":10674,"eyes":10788,"active":10843,"end":10862},"lava":[6188,6195,6201,6207,6213]},
+  {"dir":"20261223-235535-880928-full-2","total":10884,"state":"pass","marks":{"firstLog":207,"woodenPick":827,"sixOre":1199,"dualFurnace":1666,"sixIngots":3516,"ironTools":3558,"C02":4445,"villageFood":4462,"beds":5078,"water":5584,"C04":5719,"C04Loot":5738,"spark":5816,"gold":6943,"nether":7125,"east":8624,"westCage":9009,"C37":10132,"C37Open":10168,"assisted":10149,"tenObsidian":10173,"thrown":10310,"landed":10346,"returned":10674,"eyes":10788,"active":10843,"end":10862},"lava":[6188,6195,6201,6207,6213]},
+  {"dir":"20261223-235841-020039-full-3","total":5725,"state":"miss","marks":{"firstLog":211,"woodenPick":827,"sixOre":1199,"dualFurnace":1666,"sixIngots":3516,"ironTools":3558,"C02":4445,"villageFood":4462,"beds":5048,"water":5576},"lava":[]},
+  {"dir":"20261223-235843-692213-full-4","total":10884,"state":"pass","marks":{"firstLog":140,"woodenPick":827,"sixOre":1199,"dualFurnace":1666,"sixIngots":3516,"ironTools":3558,"C02":4445,"villageFood":4462,"beds":5046,"water":5584,"C04":5719,"C04Loot":5738,"spark":5816,"gold":6943,"nether":7125,"east":8624,"westCage":9009,"C37":10132,"C37Open":10168,"assisted":10149,"tenObsidian":10173,"thrown":10310,"landed":10344,"returned":10674,"eyes":10788,"active":10843,"end":10862},"lava":[6188,6195,6201,6207,6213]},
+  {"dir":"20261223-235917-140705-full-5","total":10884,"state":"gate","marks":{"firstLog":209,"woodenPick":827,"sixOre":1198,"dualFurnace":1666,"sixIngots":3516,"ironTools":3558,"C02":4445,"villageFood":4462,"beds":5078,"water":5584,"C04":5719,"C04Loot":5738,"spark":5816,"gold":6943,"nether":7125,"east":8624,"westCage":9009,"C37":10132,"C37Open":10168,"assisted":10149,"tenObsidian":10173,"thrown":10310,"landed":10347,"eyes":10788},"lava":[6188,6195,6201,6207,6213]},
+  {"dir":"20261224-000300-303796-shore-test","total":10937,"state":"pass","marks":{"firstLog":209,"woodenPick":827,"sixOre":1199,"dualFurnace":1666,"sixIngots":3516,"ironTools":3558,"C02":4445,"villageFood":4462,"beds":5078,"water":5637,"C04":5772,"C04Loot":5791,"spark":5869,"gold":6996,"nether":7178,"east":8677,"westCage":9062,"C37":10185,"C37Open":10221,"assisted":10202,"tenObsidian":10226,"thrown":10363,"landed":10401,"returned":10727,"eyes":10841,"active":10896,"end":10915},"lava":[6241,6248,6254,6260,6266]},
+  {"dir":"20261224-000846-322960-shore-2","total":10202,"state":"shift","marks":{"firstLog":212,"woodenPick":827,"sixOre":1199,"dualFurnace":1666,"sixIngots":3516,"ironTools":3558,"C02":4445,"villageFood":4462,"beds":5077,"water":5637,"C04":5772,"C04Loot":5791,"spark":5869,"gold":6996,"nether":7178,"east":8677,"westCage":9062,"C37":10164},"lava":[6241,6248,6254,6260,6266]},
+  {"dir":"20261224-000856-832700-shore-3","total":10937,"state":"pass","marks":{"firstLog":209,"woodenPick":827,"sixOre":1199,"dualFurnace":1666,"sixIngots":3516,"ironTools":3558,"C02":4445,"villageFood":4462,"beds":5076,"water":5637,"C04":5772,"C04Loot":5791,"spark":5869,"gold":6996,"nether":7178,"east":8677,"westCage":9062,"C37":10185,"C37Open":10221,"assisted":10202,"tenObsidian":10226,"thrown":10363,"landed":10402,"returned":10727,"eyes":10841,"active":10896,"end":10915},"lava":[6241,6248,6254,6260,6266]},
+  {"dir":"20261223-233055-996345-spawn","total":10038,"state":"made","marks":{"firstLog":140,"woodenPick":827,"sixOre":1199,"dualFurnace":1666,"sixIngots":3516,"ironTools":3558,"C02":4405,"villageFood":4422,"beds":4968,"water":5478,"C04":5613,"C04Loot":5632,"spark":5710,"gold":6837,"nether":7019,"east":8518,"westCage":8903,"C37":10026},"lava":[6082,6089,6095,6101,6107]}
+]
+</script>
+<script>
+'use strict';
+const $ = id => document.getElementById(id);
+const runs = JSON.parse($('records').textContent);
+const film = $('film'), seek = $('seek'), tick = $('tick'), chapters = $('chapters');
+const fps = 20;
+const results = {
+  pass: '已进入末地', miss: 'C04 未能开箱，界面校验中止',
+  gate: '回程门未通过，结束于下界', shift: 'C37 交接条件不符，中止补给',
+  made: '分段制作至 C37，未计入复跑'
+};
+const pad = n => String(n).padStart(2,'0');
+const clock = t => pad(Math.floor(t/1200)) + ':' + pad(Math.floor(t/fps)%60) + '.' + pad((t%fps)*5);
+const label = i => i < 5 ? '原版 ' + (i+1) : i < 8 ? '修订 ' + (i-4) : '制作局';
+const statusClass = r => ['pass','made'].includes(r.state) ? r.state : 'fail';
+let run, entries, frame = 0, active = -1, pending = null;
+
+function buildChapters(r) {
+  const m = r.marks;
+  // 与 main、shore、authored-A 中相应的输入段起点一致。
+  const shift = r.dir.includes('-shore-') ? 53 : r.state === 'made' ? -106 : 0;
+  const list = [];
+  let group;
+  function add(t, title) {
+    if (Number.isInteger(t) && t>=0 && t<=r.total) list.push({group,t,title});
+  }
+  group = '01　主世界 · 开局';
+  add(0,'自然出生');
+  add(m.firstLog,'第一块云杉原木');
+  add(642,'向下开挖');
+  add(m.woodenPick,'木镐');
+  add(m.sixOre,'集齐六块铁矿石');
+  add(m.dualFurnace,'制成双炉');
+  add(1705,'开始烧铁');
+  add(1780,'向北采石');
+  add(2471,'向东采石');
+  add(m.sixIngots,'取出六块铁锭');
+  add(m.ironTools,'铁镐与桶');
+  add(3639,'返回地表');
+  group = '02　村庄与岸线';
+  add(4050,'村庄取床');
+  add(m.C02,'C02 开箱');
+  add(m.villageFood,'面包与苹果');
+  add(m.beds,'集齐四张床');
+  add(5295 + Math.min(shift,0),'沿岸疾跑');
+  add(m.water,'取水');
+  group = '03　C04 · 修复传送门';
+  add(5686 + shift,'接近 C04');
+  add(m.C04,'C04 开箱');
+  add(m.C04Loot,'取出箱内物资');
+  add(m.spark,'打火石');
+  if (r.lava.length) {
+    add(5867 + shift,'搭设施工平台');
+    add(6162 + shift,'开始五次浇筑');
+    r.lava.forEach((t,i) => add(t,'取岩浆 · 第 ' + (i+1) + ' 桶'));
+    add(6451 + shift,'冷却南侧岩浆');
+    add(m.gold,'集齐三块金块');
+    add(7043 + shift,'点火进门');
+  }
+  if (m.nether) {
+    group = '04　下界 · 双笼与 C37';
+    add(m.nether,'进入下界');
+    add(7182 + shift,'开挖通道');
+    add(7893 + shift,'前往东笼');
+    add(m.east,'瞄准东侧刷怪笼');
+    add(m.westCage,'瞄准西侧刷怪笼');
+    add(9261 + shift,'沿山脊前往 C37');
+    add(m.C37,'瞄准 C37 箱子');
+  }
+  if (m.assisted) {
+    group = '05　开发补给与回程';
+    add(m.assisted,'C37 开发补给');
+    add(m.C37Open,'C37 开箱');
+    add(m.tenObsidian,'集齐十块黑曜石');
+    add(m.thrown,'投出末影珍珠');
+    add(m.landed,'落地');
+    add(10457 + shift,'搭建回程门');
+    add(m.returned,'返回主世界');
+    add(m.eyes,'合成十二颗末影之眼');
+    add(m.active,'激活末地传送门');
+    add(m.end,'进入末地');
+  }
+  add(r.total, statusClass(r)==='fail' ? '失败现场' : '录像末帧');
+  return list;
+}
+function display(t) {
+  frame = Math.min(run.total,Math.max(0,Math.round(t)));
+  seek.value = frame;
+  if (document.activeElement !== tick) tick.value = frame;
+  $('now').textContent = clock(frame);
+  let i = entries.length-1;
+  while (i>0 && frame<entries[i].t) i--;
+  if (active === i) return;
+  if (active>=0) entries[active].button.removeAttribute('aria-current');
+  active = i;
+  const e = entries[i], b = e.button;
+  b.setAttribute('aria-current','true');
+  $('current').textContent = e.title;
+  const delta = b.getBoundingClientRect().top - chapters.getBoundingClientRect().top;
+  if (delta<30 || delta+b.offsetHeight>chapters.clientHeight)
+    chapters.scrollTop += delta - chapters.clientHeight*.42;
+}
+function position() {
+  // 取帧内时刻，防止媒体时间边界的浮点误差落到上一帧。
+  if (pending===null || film.readyState<1) return;
+  const target = pending;
+  pending = null;
+  film.currentTime = (target + .2) / fps;
+}
+function jump(t) {
+  film.pause();
+  display(t);
+  pending = frame;
+  position();
+}
+function sync() {
+  if (pending!==null || film.seeking || !film.readyState) return;
+  display(film.ended ? run.total : Math.floor(film.currentTime*fps + .0001));
+}
+function playPause() {
+  if (!film.paused) film.pause();
+  else film.play().catch(() => { if (film.error) $('error').hidden = false; });
+}
+function link(path,name) {
+  const a = document.createElement('a');
+  a.href = '../runs/tas-step1/' + run.dir + '/' + path;
+  a.textContent = name;
+  a.title = path;
+  a.target = '_blank';
+  a.rel = 'noopener';
+  $('links').append(a);
+}
+function selectRun(i) {
+  film.pause();
+  pending = null;
+  run = runs[i];
+  [...$('runs').children].forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));
+  $('summary').className = 'row result ' + statusClass(run);
+  $('outcome').textContent = label(i) + ' · ' + results[run.state];
+  $('length').textContent = clock(run.total) + ' / ' + run.total + ' ticks';
+  $('folder').textContent = run.dir;
+  $('supply').textContent = run.marks.assisted ? ' 本局补给发生在 tick ' + run.marks.assisted + '。' : ' 本局未发放补给。';
+  $('links').replaceChildren();
+  link('verification.json','核验结果');
+  link('window.mp4','原始录像');
+  link('inputs.jsonl','逐 tick 输入');
+  link('states.jsonl','逐 tick 状态');
+  link('events.jsonl','事件日志');
+  link('frames.csv','帧与 tick 对照');
+  link('client.log','客户端日志');
+  link('result.json','结束状态');
+  if (run.state!=='made') link('fixed.json','固定输入表');
+  if (run.marks.assisted) link('development-handoff.json','开发补给记录');
+  if (run.marks.active) link('west-compare.json','西侧入门比对');
+  entries = buildChapters(run);
+  active = -1;
+  chapters.replaceChildren();
+  let group;
+  for (const e of entries) {
+    if (e.group !== group) {
+      group = e.group;
+      const h = document.createElement('div');
+      h.className = 'group';
+      h.textContent = group;
+      chapters.append(h);
+    }
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'chapter';
+    b.append(e.title);
+    for (const [cls,text] of [['stamp',clock(e.t)],['index',e.t]]) {
+      const value = document.createElement('span');
+      value.className = cls;
+      value.textContent = text;
+      b.append(value);
+    }
+    b.addEventListener('click',()=>jump(e.t));
+    e.button = b;
+    chapters.append(b);
+  }
+  chapters.scrollTop = 0;
+  $('error').hidden = true;
+  seek.max = tick.max = run.total;
+  $('last').textContent = '/ ' + run.total;
+  film.src = '../runs/tas-step1/' + run.dir + '/window.mp4';
+  film.playbackRate = Number($('speed').value);
+  display(0);
+}
+runs.forEach((r,i)=>{
+  const b = document.createElement('button');
+  b.type = 'button';
+  b.className = statusClass(r);
+  b.textContent = label(i);
+  b.title = results[r.state];
+  b.setAttribute('aria-label',label(i) + '，' + results[r.state]);
+  b.addEventListener('click',()=>selectRun(i));
+  $('runs').append(b);
+});
+$('prev').onclick = ()=>jump(frame-1);
+$('next').onclick = ()=>jump(frame+1);
+$('go').onsubmit = ev=>{ ev.preventDefault(); jump(tick.valueAsNumber); tick.blur(); };
+$('speed').onchange = ev=>{ film.playbackRate = Number(ev.target.value); };
+seek.oninput = ()=>jump(seek.valueAsNumber);
+document.addEventListener('keydown',ev=>{
+  if (ev.altKey || ev.ctrlKey || ev.metaKey || ev.target.closest('input,select,video')) return;
+  if (ev.key==='ArrowLeft' || ev.key==='ArrowRight') {
+    ev.preventDefault();
+    jump(frame + (ev.key==='ArrowLeft' ? -1 : 1));
+  } else if (ev.code==='Space' && !ev.target.closest('button,a')) {
+    ev.preventDefault();
+    if (!ev.repeat) playPause();
+  }
+});
+film.addEventListener('loadedmetadata',()=>{
+  film.playbackRate = Number($('speed').value);
+  position();
+});
+film.addEventListener('error',()=>{ if (film.error) $('error').hidden = false; });
+film.addEventListener('seeked',sync);
+film.addEventListener('ended',sync);
+film.addEventListener('pause',sync);
+if ('requestVideoFrameCallback' in film) {
+  function track(_,metadata) {
+    if (!film.paused && !film.seeking && pending===null)
+      display(Math.round(metadata.mediaTime*fps));
+    film.requestVideoFrameCallback(track);
+  }
+  film.requestVideoFrameCallback(track);
+} else {
+  function track() {
+    if (!film.paused) sync();
+    requestAnimationFrame(track);
+  }
+  requestAnimationFrame(track);
+}
+selectRun(0);
+</script>
+</body>
+</html>

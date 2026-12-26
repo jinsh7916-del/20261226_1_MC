@@ -1,0 +1,3013 @@
+{
+  "seed": 1764513580,
+  "source": "20261223-233055-996345-spawn",
+  "sections": [
+    {
+      "t": 0,
+      "name": "clock-acceptance",
+      "length": 8
+    },
+    {
+      "t": 8,
+      "name": "to-spruce",
+      "length": 35
+    },
+    {
+      "t": 43,
+      "name": "under-canopy",
+      "length": 15
+    },
+    {
+      "t": 58,
+      "name": "lower-logs",
+      "length": 148
+    },
+    {
+      "t": 206,
+      "name": "upper-logs",
+      "length": 300
+    },
+    {
+      "t": 506,
+      "name": "leave-tree",
+      "length": 33
+    },
+    {
+      "t": 539,
+      "name": "planks",
+      "length": 13
+    },
+    {
+      "t": 552,
+      "name": "workbench-and-sticks",
+      "length": 90
+    },
+    {
+      "t": 642,
+      "name": "dig-shaft",
+      "length": 111
+    },
+    {
+      "t": 753,
+      "name": "bench-in-wall",
+      "length": 61
+    },
+    {
+      "t": 814,
+      "name": "wood-pick-and-rock",
+      "length": 118
+    },
+    {
+      "t": 932,
+      "name": "reach-workbench",
+      "length": 9
+    },
+    {
+      "t": 941,
+      "name": "stone-pick-and-iron",
+      "length": 176
+    },
+    {
+      "t": 1117,
+      "name": "six-iron",
+      "length": 90
+    },
+    {
+      "t": 1207,
+      "name": "west-stone",
+      "length": 181
+    },
+    {
+      "t": 1388,
+      "name": "second-west-stone",
+      "length": 172
+    },
+    {
+      "t": 1560,
+      "name": "return-and-bench",
+      "length": 84
+    },
+    {
+      "t": 1644,
+      "name": "furnaces-and-axe",
+      "length": 46
+    },
+    {
+      "t": 1690,
+      "name": "place-furnace-one",
+      "length": 15
+    },
+    {
+      "t": 1705,
+      "name": "light-furnace-one",
+      "length": 31
+    },
+    {
+      "t": 1736,
+      "name": "light-furnace-two",
+      "length": 44
+    },
+    {
+      "t": 1780,
+      "name": "quarry-north-during-smelt",
+      "length": 691
+    },
+    {
+      "t": 2471,
+      "name": "quarry-east-extended",
+      "length": 880
+    },
+    {
+      "t": 3351,
+      "name": "return-to-furnaces",
+      "length": 147
+    },
+    {
+      "t": 3498,
+      "name": "take-iron-two",
+      "length": 17
+    },
+    {
+      "t": 3515,
+      "name": "take-iron-one",
+      "length": 17
+    },
+    {
+      "t": 3532,
+      "name": "pick-and-bucket",
+      "length": 33
+    },
+    {
+      "t": 3565,
+      "name": "pillar-three",
+      "length": 36
+    },
+    {
+      "t": 3601,
+      "name": "recover-bench",
+      "length": 38
+    },
+    {
+      "t": 3639,
+      "name": "back-to-surface",
+      "length": 51
+    }
+  ],
+  "length": 3690,
+  "commands": [
+    {
+      "t": 8,
+      "look": [
+        -125.62790729142098,
+        12
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          true
+        ],
+        [
+          "hold",
+          "key.sprint",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 33,
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          false
+        ],
+        [
+          "hold",
+          "key.sprint",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 43,
+      "look": [
+        -164.75271992011753,
+        12
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 49,
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 56,
+      "look": [
+        180,
+        0
+      ]
+    },
+    {
+      "t": 58,
+      "ops": [
+        [
+          "hold",
+          "key.attack",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 133,
+      "look": [
+        179.75678166683872,
+        34.128307251876855
+      ]
+    },
+    {
+      "t": 202,
+      "ops": [
+        [
+          "hold",
+          "key.attack",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 206,
+      "look": [
+        180,
+        12
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 214,
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 220,
+      "look": [
+        180,
+        -90
+      ]
+    },
+    {
+      "t": 222,
+      "ops": [
+        [
+          "hold",
+          "key.attack",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 491,
+      "ops": [
+        [
+          "hold",
+          "key.attack",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 506,
+      "look": [
+        -90,
+        0
+      ]
+    },
+    {
+      "t": 508,
+      "ops": [
+        [
+          "hold",
+          "key.attack",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 517,
+      "ops": [
+        [
+          "hold",
+          "key.attack",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 534,
+      "ops": [
+        [
+          "tap",
+          "key.inventory"
+        ]
+      ]
+    },
+    {
+      "t": 539,
+      "ops": [
+        [
+          "click_slot",
+          36,
+          0,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 540,
+      "ops": [
+        [
+          "click_slot",
+          1,
+          0,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 545,
+      "ops": [
+        [
+          "click_slot",
+          0,
+          0,
+          "QUICK_MOVE"
+        ]
+      ]
+    },
+    {
+      "t": 552,
+      "ops": [
+        [
+          "click_slot",
+          44,
+          0,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 553,
+      "ops": [
+        [
+          "click_slot",
+          1,
+          1,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 554,
+      "ops": [
+        [
+          "click_slot",
+          2,
+          1,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 555,
+      "ops": [
+        [
+          "click_slot",
+          3,
+          1,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 556,
+      "ops": [
+        [
+          "click_slot",
+          4,
+          1,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 557,
+      "ops": [
+        [
+          "click_slot",
+          44,
+          0,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 561,
+      "ops": [
+        [
+          "click_slot",
+          0,
+          0,
+          "QUICK_MOVE"
+        ]
+      ]
+    },
+    {
+      "t": 566,
+      "ops": [
+        [
+          "click_slot",
+          44,
+          0,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 567,
+      "ops": [
+        [
+          "click_slot",
+          1,
+          1,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 568,
+      "ops": [
+        [
+          "click_slot",
+          1,
+          1,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 569,
+      "ops": [
+        [
+          "click_slot",
+          3,
+          1,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 570,
+      "ops": [
+        [
+          "click_slot",
+          3,
+          1,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 571,
+      "ops": [
+        [
+          "click_slot",
+          44,
+          0,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 575,
+      "ops": [
+        [
+          "click_slot",
+          0,
+          0,
+          "QUICK_MOVE"
+        ]
+      ]
+    },
+    {
+      "t": 580,
+      "ops": [
+        [
+          "close_screen"
+        ]
+      ]
+    },
+    {
+      "t": 583,
+      "look": [
+        -90.31469459895862,
+        12
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          true
+        ],
+        [
+          "hold",
+          "key.sprint",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 631,
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          false
+        ],
+        [
+          "hold",
+          "key.sprint",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 642,
+      "look": [
+        -90,
+        12
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 646,
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 652,
+      "look": [
+        0,
+        90
+      ]
+    },
+    {
+      "t": 654,
+      "ops": [
+        [
+          "hold",
+          "key.attack",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 746,
+      "ops": [
+        [
+          "hold",
+          "key.attack",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 753,
+      "look": [
+        0,
+        0
+      ]
+    },
+    {
+      "t": 755,
+      "ops": [
+        [
+          "hold",
+          "key.attack",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 776,
+      "look": [
+        0,
+        54
+      ]
+    },
+    {
+      "t": 798,
+      "ops": [
+        [
+          "hold",
+          "key.attack",
+          false
+        ],
+        [
+          "tap",
+          "key.hotbar.8"
+        ]
+      ]
+    },
+    {
+      "t": 802,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 807,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 814,
+      "ops": [
+        [
+          "click_slot",
+          45,
+          0,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 815,
+      "ops": [
+        [
+          "click_slot",
+          1,
+          1,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 816,
+      "ops": [
+        [
+          "click_slot",
+          2,
+          1,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 817,
+      "ops": [
+        [
+          "click_slot",
+          3,
+          1,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 818,
+      "ops": [
+        [
+          "click_slot",
+          45,
+          0,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 819,
+      "ops": [
+        [
+          "click_slot",
+          43,
+          0,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 820,
+      "ops": [
+        [
+          "click_slot",
+          5,
+          1,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 821,
+      "ops": [
+        [
+          "click_slot",
+          8,
+          1,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 822,
+      "ops": [
+        [
+          "click_slot",
+          43,
+          0,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 826,
+      "ops": [
+        [
+          "click_slot",
+          0,
+          0,
+          "QUICK_MOVE"
+        ]
+      ]
+    },
+    {
+      "t": 831,
+      "ops": [
+        [
+          "close_screen"
+        ]
+      ]
+    },
+    {
+      "t": 834,
+      "look": [
+        0,
+        90
+      ]
+    },
+    {
+      "t": 836,
+      "ops": [
+        [
+          "hold",
+          "key.attack",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 921,
+      "ops": [
+        [
+          "hold",
+          "key.attack",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 932,
+      "look": [
+        0,
+        -76
+      ]
+    },
+    {
+      "t": 934,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 941,
+      "ops": [
+        [
+          "click_slot",
+          38,
+          0,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 942,
+      "ops": [
+        [
+          "click_slot",
+          1,
+          1,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 943,
+      "ops": [
+        [
+          "click_slot",
+          2,
+          1,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 944,
+      "ops": [
+        [
+          "click_slot",
+          3,
+          1,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 945,
+      "ops": [
+        [
+          "click_slot",
+          38,
+          0,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 946,
+      "ops": [
+        [
+          "click_slot",
+          43,
+          0,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 947,
+      "ops": [
+        [
+          "click_slot",
+          5,
+          1,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 948,
+      "ops": [
+        [
+          "click_slot",
+          8,
+          1,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 949,
+      "ops": [
+        [
+          "click_slot",
+          43,
+          0,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 953,
+      "ops": [
+        [
+          "click_slot",
+          0,
+          0,
+          "QUICK_MOVE"
+        ]
+      ]
+    },
+    {
+      "t": 958,
+      "ops": [
+        [
+          "close_screen"
+        ]
+      ]
+    },
+    {
+      "t": 961,
+      "ops": [
+        [
+          "tap",
+          "key.hotbar.6"
+        ]
+      ],
+      "look": [
+        90,
+        0
+      ]
+    },
+    {
+      "t": 963,
+      "ops": [
+        [
+          "hold",
+          "key.attack",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 1019,
+      "look": [
+        90,
+        -27
+      ]
+    },
+    {
+      "t": 1076,
+      "look": [
+        90,
+        34
+      ]
+    },
+    {
+      "t": 1112,
+      "ops": [
+        [
+          "hold",
+          "key.attack",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 1117,
+      "look": [
+        90,
+        12
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 1126,
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 1132,
+      "look": [
+        0,
+        0
+      ]
+    },
+    {
+      "t": 1134,
+      "ops": [
+        [
+          "hold",
+          "key.attack",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 1163,
+      "look": [
+        0,
+        -38
+      ]
+    },
+    {
+      "t": 1193,
+      "ops": [
+        [
+          "hold",
+          "key.attack",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 1207,
+      "look": [
+        90,
+        0
+      ]
+    },
+    {
+      "t": 1209,
+      "ops": [
+        [
+          "hold",
+          "key.attack",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 1283,
+      "look": [
+        90,
+        22.7
+      ]
+    },
+    {
+      "t": 1356,
+      "ops": [
+        [
+          "hold",
+          "key.attack",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 1358,
+      "look": [
+        90,
+        12
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          true
+        ],
+        [
+          "hold",
+          "key.sprint",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 1382,
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          false
+        ],
+        [
+          "hold",
+          "key.sprint",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 1388,
+      "look": [
+        90,
+        0
+      ]
+    },
+    {
+      "t": 1390,
+      "ops": [
+        [
+          "hold",
+          "key.attack",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 1463,
+      "look": [
+        90,
+        31
+      ]
+    },
+    {
+      "t": 1499,
+      "look": [
+        90,
+        16
+      ]
+    },
+    {
+      "t": 1535,
+      "ops": [
+        [
+          "hold",
+          "key.attack",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 1537,
+      "look": [
+        90,
+        12
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          true
+        ],
+        [
+          "hold",
+          "key.sprint",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 1556,
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          false
+        ],
+        [
+          "hold",
+          "key.sprint",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 1560,
+      "look": [
+        -90,
+        12
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          true
+        ],
+        [
+          "hold",
+          "key.sprint",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 1599,
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          false
+        ],
+        [
+          "hold",
+          "key.sprint",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 1603,
+      "look": [
+        -90,
+        0
+      ]
+    },
+    {
+      "t": 1605,
+      "ops": [
+        [
+          "hold",
+          "key.attack",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 1625,
+      "ops": [
+        [
+          "hold",
+          "key.attack",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 1634,
+      "look": [
+        0,
+        -76
+      ]
+    },
+    {
+      "t": 1636,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 1644,
+      "ops": [
+        [
+          "click_slot",
+          39,
+          0,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 1645,
+      "ops": [
+        [
+          "click_slot",
+          1,
+          1,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 1646,
+      "ops": [
+        [
+          "click_slot",
+          2,
+          1,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 1647,
+      "ops": [
+        [
+          "click_slot",
+          3,
+          1,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 1648,
+      "ops": [
+        [
+          "click_slot",
+          4,
+          1,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 1649,
+      "ops": [
+        [
+          "click_slot",
+          6,
+          1,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 1650,
+      "ops": [
+        [
+          "click_slot",
+          7,
+          1,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 1651,
+      "ops": [
+        [
+          "click_slot",
+          8,
+          1,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 1652,
+      "ops": [
+        [
+          "click_slot",
+          9,
+          1,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 1653,
+      "ops": [
+        [
+          "click_slot",
+          1,
+          1,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 1654,
+      "ops": [
+        [
+          "click_slot",
+          2,
+          1,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 1655,
+      "ops": [
+        [
+          "click_slot",
+          3,
+          1,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 1656,
+      "ops": [
+        [
+          "click_slot",
+          4,
+          1,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 1657,
+      "ops": [
+        [
+          "click_slot",
+          6,
+          1,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 1658,
+      "ops": [
+        [
+          "click_slot",
+          7,
+          1,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 1659,
+      "ops": [
+        [
+          "click_slot",
+          8,
+          1,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 1660,
+      "ops": [
+        [
+          "click_slot",
+          9,
+          1,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 1661,
+      "ops": [
+        [
+          "click_slot",
+          39,
+          0,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 1665,
+      "ops": [
+        [
+          "click_slot",
+          0,
+          0,
+          "QUICK_MOVE"
+        ]
+      ]
+    },
+    {
+      "t": 1670,
+      "ops": [
+        [
+          "click_slot",
+          39,
+          0,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 1671,
+      "ops": [
+        [
+          "click_slot",
+          1,
+          1,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 1672,
+      "ops": [
+        [
+          "click_slot",
+          2,
+          1,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 1673,
+      "ops": [
+        [
+          "click_slot",
+          4,
+          1,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 1674,
+      "ops": [
+        [
+          "click_slot",
+          39,
+          0,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 1675,
+      "ops": [
+        [
+          "click_slot",
+          43,
+          0,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 1676,
+      "ops": [
+        [
+          "click_slot",
+          5,
+          1,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 1677,
+      "ops": [
+        [
+          "click_slot",
+          8,
+          1,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 1678,
+      "ops": [
+        [
+          "click_slot",
+          43,
+          0,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 1682,
+      "ops": [
+        [
+          "click_slot",
+          0,
+          0,
+          "QUICK_MOVE"
+        ]
+      ]
+    },
+    {
+      "t": 1687,
+      "ops": [
+        [
+          "close_screen"
+        ]
+      ]
+    },
+    {
+      "t": 1690,
+      "ops": [
+        [
+          "tap",
+          "key.hotbar.5"
+        ]
+      ],
+      "look": [
+        90,
+        36
+      ]
+    },
+    {
+      "t": 1692,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 1697,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 1705,
+      "ops": [
+        [
+          "click_slot",
+          31,
+          1,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 1706,
+      "ops": [
+        [
+          "click_slot",
+          0,
+          0,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 1707,
+      "ops": [
+        [
+          "click_slot",
+          38,
+          0,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 1708,
+      "ops": [
+        [
+          "click_slot",
+          1,
+          1,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 1709,
+      "ops": [
+        [
+          "click_slot",
+          1,
+          1,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 1710,
+      "ops": [
+        [
+          "click_slot",
+          38,
+          0,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 1717,
+      "ops": [
+        [
+          "close_screen"
+        ]
+      ]
+    },
+    {
+      "t": 1720,
+      "look": [
+        90,
+        54
+      ]
+    },
+    {
+      "t": 1722,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 1728,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 1736,
+      "ops": [
+        [
+          "click_slot",
+          31,
+          0,
+          "QUICK_MOVE"
+        ]
+      ]
+    },
+    {
+      "t": 1739,
+      "ops": [
+        [
+          "click_slot",
+          38,
+          0,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 1740,
+      "ops": [
+        [
+          "click_slot",
+          1,
+          1,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 1741,
+      "ops": [
+        [
+          "click_slot",
+          1,
+          1,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 1742,
+      "ops": [
+        [
+          "click_slot",
+          38,
+          0,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 1780,
+      "ops": [
+        [
+          "close_screen"
+        ]
+      ]
+    },
+    {
+      "t": 1783,
+      "ops": [
+        [
+          "tap",
+          "key.hotbar.6"
+        ]
+      ],
+      "look": [
+        180,
+        0
+      ]
+    },
+    {
+      "t": 1785,
+      "ops": [
+        [
+          "hold",
+          "key.attack",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 1858,
+      "look": [
+        180,
+        31
+      ]
+    },
+    {
+      "t": 1894,
+      "look": [
+        180,
+        16
+      ]
+    },
+    {
+      "t": 1930,
+      "ops": [
+        [
+          "hold",
+          "key.attack",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 1932,
+      "look": [
+        180,
+        12
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          true
+        ],
+        [
+          "hold",
+          "key.sprint",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 1951,
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          false
+        ],
+        [
+          "hold",
+          "key.sprint",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 1955,
+      "look": [
+        180,
+        0
+      ]
+    },
+    {
+      "t": 1957,
+      "ops": [
+        [
+          "hold",
+          "key.attack",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 2030,
+      "look": [
+        180,
+        31
+      ]
+    },
+    {
+      "t": 2066,
+      "look": [
+        180,
+        16
+      ]
+    },
+    {
+      "t": 2102,
+      "ops": [
+        [
+          "hold",
+          "key.attack",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 2104,
+      "look": [
+        180,
+        12
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          true
+        ],
+        [
+          "hold",
+          "key.sprint",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 2123,
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          false
+        ],
+        [
+          "hold",
+          "key.sprint",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 2127,
+      "look": [
+        180,
+        0
+      ]
+    },
+    {
+      "t": 2129,
+      "ops": [
+        [
+          "hold",
+          "key.attack",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 2202,
+      "look": [
+        180,
+        31
+      ]
+    },
+    {
+      "t": 2238,
+      "look": [
+        180,
+        16
+      ]
+    },
+    {
+      "t": 2274,
+      "ops": [
+        [
+          "hold",
+          "key.attack",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 2276,
+      "look": [
+        180,
+        12
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          true
+        ],
+        [
+          "hold",
+          "key.sprint",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 2295,
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          false
+        ],
+        [
+          "hold",
+          "key.sprint",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 2299,
+      "look": [
+        180,
+        0
+      ]
+    },
+    {
+      "t": 2301,
+      "ops": [
+        [
+          "hold",
+          "key.attack",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 2374,
+      "look": [
+        180,
+        31
+      ]
+    },
+    {
+      "t": 2410,
+      "look": [
+        180,
+        16
+      ]
+    },
+    {
+      "t": 2446,
+      "ops": [
+        [
+          "hold",
+          "key.attack",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 2448,
+      "look": [
+        180,
+        12
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          true
+        ],
+        [
+          "hold",
+          "key.sprint",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 2467,
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          false
+        ],
+        [
+          "hold",
+          "key.sprint",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 2471,
+      "look": [
+        -90,
+        0
+      ]
+    },
+    {
+      "t": 2473,
+      "ops": [
+        [
+          "hold",
+          "key.attack",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 2546,
+      "look": [
+        -90,
+        31
+      ]
+    },
+    {
+      "t": 2582,
+      "look": [
+        -90,
+        16
+      ]
+    },
+    {
+      "t": 2622,
+      "ops": [
+        [
+          "hold",
+          "key.attack",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 2624,
+      "look": [
+        -90,
+        12
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          true
+        ],
+        [
+          "hold",
+          "key.sprint",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 2643,
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          false
+        ],
+        [
+          "hold",
+          "key.sprint",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 2647,
+      "look": [
+        -90,
+        0
+      ]
+    },
+    {
+      "t": 2649,
+      "ops": [
+        [
+          "hold",
+          "key.attack",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 2722,
+      "look": [
+        -90,
+        31
+      ]
+    },
+    {
+      "t": 2758,
+      "look": [
+        -90,
+        16
+      ]
+    },
+    {
+      "t": 2798,
+      "ops": [
+        [
+          "hold",
+          "key.attack",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 2800,
+      "look": [
+        -90,
+        12
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          true
+        ],
+        [
+          "hold",
+          "key.sprint",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 2819,
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          false
+        ],
+        [
+          "hold",
+          "key.sprint",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 2823,
+      "look": [
+        -90,
+        0
+      ]
+    },
+    {
+      "t": 2825,
+      "ops": [
+        [
+          "hold",
+          "key.attack",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 2898,
+      "look": [
+        -90,
+        31
+      ]
+    },
+    {
+      "t": 2934,
+      "look": [
+        -90,
+        16
+      ]
+    },
+    {
+      "t": 2974,
+      "ops": [
+        [
+          "hold",
+          "key.attack",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 2976,
+      "look": [
+        -90,
+        12
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          true
+        ],
+        [
+          "hold",
+          "key.sprint",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 2995,
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          false
+        ],
+        [
+          "hold",
+          "key.sprint",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 2999,
+      "look": [
+        -90,
+        0
+      ]
+    },
+    {
+      "t": 3001,
+      "ops": [
+        [
+          "hold",
+          "key.attack",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 3074,
+      "look": [
+        -90,
+        31
+      ]
+    },
+    {
+      "t": 3110,
+      "look": [
+        -90,
+        16
+      ]
+    },
+    {
+      "t": 3150,
+      "ops": [
+        [
+          "hold",
+          "key.attack",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 3152,
+      "look": [
+        -90,
+        12
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          true
+        ],
+        [
+          "hold",
+          "key.sprint",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 3171,
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          false
+        ],
+        [
+          "hold",
+          "key.sprint",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 3175,
+      "look": [
+        -90,
+        0
+      ]
+    },
+    {
+      "t": 3177,
+      "ops": [
+        [
+          "hold",
+          "key.attack",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 3250,
+      "look": [
+        -90,
+        31
+      ]
+    },
+    {
+      "t": 3286,
+      "look": [
+        -90,
+        16
+      ]
+    },
+    {
+      "t": 3326,
+      "ops": [
+        [
+          "hold",
+          "key.attack",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 3328,
+      "look": [
+        -90,
+        12
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          true
+        ],
+        [
+          "hold",
+          "key.sprint",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 3347,
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          false
+        ],
+        [
+          "hold",
+          "key.sprint",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 3351,
+      "look": [
+        90,
+        12
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          true
+        ],
+        [
+          "hold",
+          "key.sprint",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 3430,
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          false
+        ],
+        [
+          "hold",
+          "key.sprint",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 3433,
+      "look": [
+        0,
+        12
+      ],
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          true
+        ],
+        [
+          "hold",
+          "key.sprint",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 3485,
+      "ops": [
+        [
+          "hold",
+          "key.forward",
+          false
+        ],
+        [
+          "hold",
+          "key.sprint",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 3489,
+      "look": [
+        90,
+        55
+      ]
+    },
+    {
+      "t": 3491,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 3498,
+      "ops": [
+        [
+          "click_slot",
+          2,
+          0,
+          "QUICK_MOVE"
+        ]
+      ]
+    },
+    {
+      "t": 3503,
+      "ops": [
+        [
+          "close_screen"
+        ]
+      ]
+    },
+    {
+      "t": 3506,
+      "look": [
+        90,
+        21
+      ]
+    },
+    {
+      "t": 3508,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 3515,
+      "ops": [
+        [
+          "click_slot",
+          2,
+          0,
+          "QUICK_MOVE"
+        ]
+      ]
+    },
+    {
+      "t": 3520,
+      "ops": [
+        [
+          "close_screen"
+        ]
+      ]
+    },
+    {
+      "t": 3523,
+      "look": [
+        0,
+        -81
+      ]
+    },
+    {
+      "t": 3525,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 3532,
+      "ops": [
+        [
+          "click_slot",
+          41,
+          0,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 3533,
+      "ops": [
+        [
+          "click_slot",
+          1,
+          1,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 3534,
+      "ops": [
+        [
+          "click_slot",
+          2,
+          1,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 3535,
+      "ops": [
+        [
+          "click_slot",
+          3,
+          1,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 3536,
+      "ops": [
+        [
+          "click_slot",
+          41,
+          0,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 3537,
+      "ops": [
+        [
+          "click_slot",
+          43,
+          0,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 3538,
+      "ops": [
+        [
+          "click_slot",
+          5,
+          1,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 3539,
+      "ops": [
+        [
+          "click_slot",
+          8,
+          1,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 3540,
+      "ops": [
+        [
+          "click_slot",
+          43,
+          0,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 3544,
+      "ops": [
+        [
+          "click_slot",
+          0,
+          0,
+          "QUICK_MOVE"
+        ]
+      ]
+    },
+    {
+      "t": 3549,
+      "ops": [
+        [
+          "click_slot",
+          41,
+          0,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 3550,
+      "ops": [
+        [
+          "click_slot",
+          1,
+          1,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 3551,
+      "ops": [
+        [
+          "click_slot",
+          3,
+          1,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 3552,
+      "ops": [
+        [
+          "click_slot",
+          5,
+          1,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 3553,
+      "ops": [
+        [
+          "click_slot",
+          41,
+          0,
+          "PICKUP"
+        ]
+      ]
+    },
+    {
+      "t": 3557,
+      "ops": [
+        [
+          "click_slot",
+          0,
+          0,
+          "QUICK_MOVE"
+        ]
+      ]
+    },
+    {
+      "t": 3562,
+      "ops": [
+        [
+          "close_screen"
+        ]
+      ]
+    },
+    {
+      "t": 3565,
+      "look": [
+        0,
+        90
+      ],
+      "ops": [
+        [
+          "tap",
+          "key.hotbar.3"
+        ],
+        [
+          "tap",
+          "key.jump"
+        ]
+      ]
+    },
+    {
+      "t": 3570,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 3577,
+      "ops": [
+        [
+          "tap",
+          "key.hotbar.1"
+        ],
+        [
+          "tap",
+          "key.jump"
+        ]
+      ]
+    },
+    {
+      "t": 3582,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 3589,
+      "ops": [
+        [
+          "tap",
+          "key.hotbar.1"
+        ],
+        [
+          "tap",
+          "key.jump"
+        ]
+      ]
+    },
+    {
+      "t": 3594,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 3601,
+      "ops": [
+        [
+          "tap",
+          "key.hotbar.4"
+        ]
+      ],
+      "look": [
+        0,
+        58
+      ]
+    },
+    {
+      "t": 3603,
+      "ops": [
+        [
+          "hold",
+          "key.attack",
+          true
+        ]
+      ]
+    },
+    {
+      "t": 3625,
+      "ops": [
+        [
+          "hold",
+          "key.attack",
+          false
+        ]
+      ]
+    },
+    {
+      "t": 3639,
+      "look": [
+        0,
+        90
+      ],
+      "ops": [
+        [
+          "tap",
+          "key.hotbar.1"
+        ],
+        [
+          "tap",
+          "key.jump"
+        ]
+      ]
+    },
+    {
+      "t": 3644,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 3651,
+      "ops": [
+        [
+          "tap",
+          "key.jump"
+        ]
+      ]
+    },
+    {
+      "t": 3656,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 3663,
+      "ops": [
+        [
+          "tap",
+          "key.jump"
+        ]
+      ]
+    },
+    {
+      "t": 3668,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 3675,
+      "ops": [
+        [
+          "tap",
+          "key.jump"
+        ]
+      ]
+    },
+    {
+      "t": 3680,
+      "ops": [
+        [
+          "tap",
+          "key.use"
+        ]
+      ]
+    },
+    {
+      "t": 3687,
+      "look": [
+        -154,
+        12
+      ],
+      "ops": [
+        [
+          "tap",
+          "key.hotbar.4"
+        ]
+      ]
+    }
+  ]
+}

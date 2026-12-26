@@ -1,0 +1,4400 @@
+{
+  "source": "Survey",
+  "save_state": "pending",
+  "version": "1.16.1",
+  "container_count": 43,
+  "chest_blocks": 38,
+  "chest_inventories": 37,
+  "cart_inventories": 6,
+  "copies": {
+    "lab-A": "D:\\1_MC_Spdrun\\runs\\survey-work\\20261223-1639\\lab-A",
+    "lab-B": "D:\\1_MC_Spdrun\\runs\\survey-work\\20261223-1639\\lab-B",
+    "lab-C": "D:\\1_MC_Spdrun\\runs\\survey-work\\20261223-1639\\lab-C"
+  },
+  "names": {
+    "minecraft:activator_rail": "激活铁轨",
+    "minecraft:apple": "苹果",
+    "minecraft:arrow": "箭",
+    "minecraft:beetroot_seeds": "甜菜种子",
+    "minecraft:bone": "骨头",
+    "minecraft:bone_block": "骨块",
+    "minecraft:book": "书",
+    "minecraft:bread": "面包",
+    "minecraft:bucket": "桶",
+    "minecraft:chain": "锁链",
+    "minecraft:coal": "煤炭",
+    "minecraft:crying_obsidian": "哭泣的黑曜石",
+    "minecraft:detector_rail": "探测铁轨",
+    "minecraft:diamond": "钻石",
+    "minecraft:diamond_horse_armor": "钻石马铠",
+    "minecraft:diamond_sword": "钻石剑",
+    "minecraft:emerald": "绿宝石",
+    "minecraft:enchanted_book": "附魔书",
+    "minecraft:ender_pearl": "末影珍珠",
+    "minecraft:fire_charge": "火焰弹",
+    "minecraft:flint": "燧石",
+    "minecraft:flint_and_steel": "打火石",
+    "minecraft:gilded_blackstone": "镶金黑石",
+    "minecraft:gold_block": "金块",
+    "minecraft:gold_ingot": "金锭",
+    "minecraft:gold_nugget": "金粒",
+    "minecraft:golden_apple": "金苹果",
+    "minecraft:golden_boots": "金靴子",
+    "minecraft:golden_chestplate": "金胸甲",
+    "minecraft:golden_horse_armor": "金马铠",
+    "minecraft:golden_leggings": "金护腿",
+    "minecraft:golden_sword": "金剑",
+    "minecraft:gunpowder": "火药",
+    "minecraft:iron_chestplate": "铁胸甲",
+    "minecraft:iron_horse_armor": "铁马铠",
+    "minecraft:iron_ingot": "铁锭",
+    "minecraft:iron_nugget": "铁粒",
+    "minecraft:lapis_lazuli": "青金石",
+    "minecraft:magma_cream": "岩浆膏",
+    "minecraft:melon_seeds": "西瓜种子",
+    "minecraft:music_disc_13": "音乐唱片 · 13",
+    "minecraft:music_disc_cat": "音乐唱片 · cat",
+    "minecraft:music_disc_pigstep": "音乐唱片 · pigstep",
+    "minecraft:name_tag": "命名牌",
+    "minecraft:nether_wart": "下界疣",
+    "minecraft:netherite_scrap": "下界合金碎片",
+    "minecraft:oak_sapling": "橡树树苗",
+    "minecraft:obsidian": "黑曜石",
+    "minecraft:paper": "纸",
+    "minecraft:potato": "马铃薯",
+    "minecraft:powered_rail": "动力铁轨",
+    "minecraft:pumpkin_seeds": "南瓜种子",
+    "minecraft:rail": "铁轨",
+    "minecraft:redstone": "红石粉",
+    "minecraft:rotten_flesh": "腐肉",
+    "minecraft:saddle": "鞍",
+    "minecraft:spectral_arrow": "光灵箭",
+    "minecraft:string": "线",
+    "minecraft:torch": "火把",
+    "minecraft:wheat": "小麦"
+  },
+  "totals_by_loot_table": {
+    "minecraft:chests/village/village_plains_house": {
+      "minecraft:potato": 30,
+      "minecraft:apple": 13,
+      "minecraft:emerald": 4,
+      "minecraft:oak_sapling": 7,
+      "minecraft:bread": 14
+    },
+    "minecraft:chests/ruined_portal": {
+      "minecraft:gold_nugget": 14,
+      "minecraft:iron_nugget": 11,
+      "minecraft:flint": 4,
+      "minecraft:obsidian": 2,
+      "minecraft:fire_charge": 1
+    },
+    "minecraft:chests/simple_dungeon": {
+      "minecraft:string": 60,
+      "minecraft:wheat": 10,
+      "minecraft:rotten_flesh": 23,
+      "minecraft:music_disc_13": 6,
+      "minecraft:iron_horse_armor": 3,
+      "minecraft:redstone": 10,
+      "minecraft:bucket": 1,
+      "minecraft:bone": 31,
+      "minecraft:gunpowder": 33,
+      "minecraft:pumpkin_seeds": 8,
+      "minecraft:saddle": 1,
+      "minecraft:music_disc_cat": 4,
+      "minecraft:bread": 4,
+      "minecraft:coal": 12,
+      "minecraft:melon_seeds": 6,
+      "minecraft:enchanted_book": 2,
+      "minecraft:gold_ingot": 7,
+      "minecraft:iron_ingot": 11,
+      "minecraft:golden_apple": 2,
+      "minecraft:diamond_horse_armor": 1,
+      "minecraft:golden_horse_armor": 3,
+      "minecraft:beetroot_seeds": 3,
+      "minecraft:name_tag": 1
+    },
+    "minecraft:chests/stronghold_corridor": {
+      "minecraft:iron_ingot": 4,
+      "minecraft:iron_chestplate": 1,
+      "minecraft:apple": 11,
+      "minecraft:ender_pearl": 1,
+      "minecraft:golden_apple": 3,
+      "minecraft:iron_horse_armor": 1
+    },
+    "minecraft:chests/stronghold_library": {
+      "minecraft:paper": 53,
+      "minecraft:book": 22,
+      "minecraft:enchanted_book": 6
+    },
+    "minecraft:chests/igloo_chest": {
+      "minecraft:apple": 5,
+      "minecraft:rotten_flesh": 1,
+      "minecraft:golden_apple": 1
+    },
+    "minecraft:chests/nether_bridge": {
+      "minecraft:iron_horse_armor": 2,
+      "minecraft:gold_ingot": 6,
+      "minecraft:iron_ingot": 4,
+      "minecraft:golden_chestplate": 2,
+      "minecraft:diamond": 1,
+      "minecraft:saddle": 3,
+      "minecraft:golden_horse_armor": 1,
+      "minecraft:nether_wart": 14,
+      "minecraft:flint_and_steel": 1
+    },
+    "minecraft:chests/bastion_treasure": {
+      "minecraft:iron_nugget": 15,
+      "minecraft:gilded_blackstone": 5,
+      "minecraft:gold_block": 2,
+      "minecraft:crying_obsidian": 2,
+      "minecraft:diamond_sword": 1
+    },
+    "minecraft:chests/bastion_other": {
+      "minecraft:arrow": 50,
+      "minecraft:iron_nugget": 25,
+      "minecraft:bone_block": 17,
+      "minecraft:golden_boots": 4,
+      "minecraft:music_disc_pigstep": 1,
+      "minecraft:chain": 9,
+      "minecraft:gold_nugget": 14,
+      "minecraft:crying_obsidian": 9,
+      "minecraft:gold_block": 1,
+      "minecraft:gilded_blackstone": 2,
+      "minecraft:golden_chestplate": 2,
+      "minecraft:magma_cream": 9,
+      "minecraft:golden_leggings": 1,
+      "minecraft:iron_ingot": 1,
+      "minecraft:golden_sword": 3,
+      "minecraft:netherite_scrap": 1,
+      "minecraft:obsidian": 11,
+      "minecraft:string": 11,
+      "minecraft:gold_ingot": 2,
+      "minecraft:spectral_arrow": 5
+    },
+    "minecraft:chests/abandoned_mineshaft": {
+      "minecraft:torch": 38,
+      "minecraft:coal": 13,
+      "minecraft:rail": 38,
+      "minecraft:activator_rail": 5,
+      "minecraft:pumpkin_seeds": 11,
+      "minecraft:name_tag": 3,
+      "minecraft:bread": 10,
+      "minecraft:powered_rail": 6,
+      "minecraft:enchanted_book": 1,
+      "minecraft:lapis_lazuli": 5,
+      "minecraft:beetroot_seeds": 5,
+      "minecraft:gold_ingot": 4,
+      "minecraft:golden_apple": 1,
+      "minecraft:melon_seeds": 4,
+      "minecraft:detector_rail": 4,
+      "minecraft:diamond": 2,
+      "minecraft:iron_ingot": 2
+    }
+  },
+  "records": [
+    {
+      "record": "c01",
+      "container": "c01",
+      "kind": "chest",
+      "dimension": 0,
+      "pos": [
+        227,
+        65,
+        -247
+      ],
+      "part": "single",
+      "source_state": "pending",
+      "source_table": "minecraft:chests/village/village_plains_house",
+      "source_loot_seed": "-6819257209690721748",
+      "lab": "lab-A",
+      "proof": "evidence/chests/c01.png",
+      "items": [
+        {
+          "Slot": 2,
+          "id": "minecraft:oak_sapling",
+          "Count": 1
+        },
+        {
+          "Slot": 3,
+          "id": "minecraft:oak_sapling",
+          "Count": 1
+        },
+        {
+          "Slot": 6,
+          "id": "minecraft:potato",
+          "Count": 2
+        },
+        {
+          "Slot": 8,
+          "id": "minecraft:bread",
+          "Count": 1
+        },
+        {
+          "Slot": 9,
+          "id": "minecraft:oak_sapling",
+          "Count": 1
+        },
+        {
+          "Slot": 10,
+          "id": "minecraft:potato",
+          "Count": 4
+        },
+        {
+          "Slot": 12,
+          "id": "minecraft:potato",
+          "Count": 5
+        },
+        {
+          "Slot": 13,
+          "id": "minecraft:apple",
+          "Count": 1
+        },
+        {
+          "Slot": 14,
+          "id": "minecraft:apple",
+          "Count": 1
+        },
+        {
+          "Slot": 16,
+          "id": "minecraft:potato",
+          "Count": 1
+        },
+        {
+          "Slot": 17,
+          "id": "minecraft:potato",
+          "Count": 1
+        },
+        {
+          "Slot": 18,
+          "id": "minecraft:emerald",
+          "Count": 1
+        },
+        {
+          "Slot": 19,
+          "id": "minecraft:potato",
+          "Count": 2
+        },
+        {
+          "Slot": 20,
+          "id": "minecraft:potato",
+          "Count": 1
+        },
+        {
+          "Slot": 22,
+          "id": "minecraft:emerald",
+          "Count": 3
+        },
+        {
+          "Slot": 24,
+          "id": "minecraft:apple",
+          "Count": 2
+        }
+      ],
+      "totals": {
+        "minecraft:potato": 16,
+        "minecraft:apple": 4,
+        "minecraft:emerald": 4,
+        "minecraft:oak_sapling": 3,
+        "minecraft:bread": 1
+      }
+    },
+    {
+      "record": "c02",
+      "container": "c02",
+      "kind": "chest",
+      "dimension": 0,
+      "pos": [
+        244,
+        71,
+        -222
+      ],
+      "part": "single",
+      "source_state": "pending",
+      "source_table": "minecraft:chests/village/village_plains_house",
+      "source_loot_seed": "-4623651185773928639",
+      "lab": "lab-A",
+      "proof": "evidence/chests/c02.png",
+      "items": [
+        {
+          "Slot": 0,
+          "id": "minecraft:oak_sapling",
+          "Count": 1
+        },
+        {
+          "Slot": 1,
+          "id": "minecraft:bread",
+          "Count": 1
+        },
+        {
+          "Slot": 2,
+          "id": "minecraft:oak_sapling",
+          "Count": 1
+        },
+        {
+          "Slot": 3,
+          "id": "minecraft:bread",
+          "Count": 2
+        },
+        {
+          "Slot": 4,
+          "id": "minecraft:apple",
+          "Count": 1
+        },
+        {
+          "Slot": 6,
+          "id": "minecraft:apple",
+          "Count": 3
+        },
+        {
+          "Slot": 7,
+          "id": "minecraft:bread",
+          "Count": 1
+        },
+        {
+          "Slot": 8,
+          "id": "minecraft:potato",
+          "Count": 1
+        },
+        {
+          "Slot": 9,
+          "id": "minecraft:potato",
+          "Count": 1
+        },
+        {
+          "Slot": 10,
+          "id": "minecraft:bread",
+          "Count": 1
+        },
+        {
+          "Slot": 15,
+          "id": "minecraft:bread",
+          "Count": 1
+        },
+        {
+          "Slot": 16,
+          "id": "minecraft:apple",
+          "Count": 1
+        },
+        {
+          "Slot": 17,
+          "id": "minecraft:oak_sapling",
+          "Count": 1
+        },
+        {
+          "Slot": 18,
+          "id": "minecraft:potato",
+          "Count": 1
+        },
+        {
+          "Slot": 19,
+          "id": "minecraft:oak_sapling",
+          "Count": 1
+        },
+        {
+          "Slot": 20,
+          "id": "minecraft:apple",
+          "Count": 1
+        },
+        {
+          "Slot": 22,
+          "id": "minecraft:apple",
+          "Count": 1
+        },
+        {
+          "Slot": 25,
+          "id": "minecraft:bread",
+          "Count": 1
+        },
+        {
+          "Slot": 26,
+          "id": "minecraft:apple",
+          "Count": 1
+        }
+      ],
+      "totals": {
+        "minecraft:apple": 8,
+        "minecraft:bread": 7,
+        "minecraft:oak_sapling": 4,
+        "minecraft:potato": 3
+      }
+    },
+    {
+      "record": "c03",
+      "container": "c03",
+      "kind": "chest",
+      "dimension": 0,
+      "pos": [
+        328,
+        74,
+        -223
+      ],
+      "part": "single",
+      "source_state": "pending",
+      "source_table": "minecraft:chests/village/village_plains_house",
+      "source_loot_seed": "4764106690939010646",
+      "lab": "lab-A",
+      "proof": "evidence/chests/c03.png",
+      "items": [
+        {
+          "Slot": 2,
+          "id": "minecraft:bread",
+          "Count": 1
+        },
+        {
+          "Slot": 3,
+          "id": "minecraft:bread",
+          "Count": 1
+        },
+        {
+          "Slot": 6,
+          "id": "minecraft:potato",
+          "Count": 1
+        },
+        {
+          "Slot": 8,
+          "id": "minecraft:potato",
+          "Count": 1
+        },
+        {
+          "Slot": 9,
+          "id": "minecraft:apple",
+          "Count": 1
+        },
+        {
+          "Slot": 10,
+          "id": "minecraft:potato",
+          "Count": 1
+        },
+        {
+          "Slot": 13,
+          "id": "minecraft:potato",
+          "Count": 1
+        },
+        {
+          "Slot": 14,
+          "id": "minecraft:potato",
+          "Count": 1
+        },
+        {
+          "Slot": 15,
+          "id": "minecraft:potato",
+          "Count": 1
+        },
+        {
+          "Slot": 16,
+          "id": "minecraft:potato",
+          "Count": 2
+        },
+        {
+          "Slot": 17,
+          "id": "minecraft:bread",
+          "Count": 1
+        },
+        {
+          "Slot": 18,
+          "id": "minecraft:bread",
+          "Count": 1
+        },
+        {
+          "Slot": 21,
+          "id": "minecraft:bread",
+          "Count": 1
+        },
+        {
+          "Slot": 24,
+          "id": "minecraft:potato",
+          "Count": 3
+        },
+        {
+          "Slot": 25,
+          "id": "minecraft:bread",
+          "Count": 1
+        }
+      ],
+      "totals": {
+        "minecraft:potato": 11,
+        "minecraft:bread": 6,
+        "minecraft:apple": 1
+      }
+    },
+    {
+      "record": "c04",
+      "container": "c04",
+      "kind": "chest",
+      "dimension": 0,
+      "pos": [
+        165,
+        51,
+        -321
+      ],
+      "part": "single",
+      "source_state": "pending",
+      "source_table": "minecraft:chests/ruined_portal",
+      "source_loot_seed": "-5371482494123842229",
+      "lab": "lab-A",
+      "proof": "evidence/chests/c04.png",
+      "items": [
+        {
+          "Slot": 1,
+          "id": "minecraft:gold_nugget",
+          "Count": 3
+        },
+        {
+          "Slot": 2,
+          "id": "minecraft:gold_nugget",
+          "Count": 6
+        },
+        {
+          "Slot": 4,
+          "id": "minecraft:gold_nugget",
+          "Count": 2
+        },
+        {
+          "Slot": 6,
+          "id": "minecraft:iron_nugget",
+          "Count": 1
+        },
+        {
+          "Slot": 9,
+          "id": "minecraft:fire_charge",
+          "Count": 1
+        },
+        {
+          "Slot": 10,
+          "id": "minecraft:gold_nugget",
+          "Count": 2
+        },
+        {
+          "Slot": 13,
+          "id": "minecraft:obsidian",
+          "Count": 1
+        },
+        {
+          "Slot": 15,
+          "id": "minecraft:obsidian",
+          "Count": 1
+        },
+        {
+          "Slot": 16,
+          "id": "minecraft:flint",
+          "Count": 1
+        },
+        {
+          "Slot": 18,
+          "id": "minecraft:iron_nugget",
+          "Count": 10
+        },
+        {
+          "Slot": 23,
+          "id": "minecraft:gold_nugget",
+          "Count": 1
+        },
+        {
+          "Slot": 24,
+          "id": "minecraft:flint",
+          "Count": 2
+        },
+        {
+          "Slot": 26,
+          "id": "minecraft:flint",
+          "Count": 1
+        }
+      ],
+      "totals": {
+        "minecraft:gold_nugget": 14,
+        "minecraft:iron_nugget": 11,
+        "minecraft:flint": 4,
+        "minecraft:obsidian": 2,
+        "minecraft:fire_charge": 1
+      }
+    },
+    {
+      "record": "c05",
+      "container": "c05",
+      "kind": "chest",
+      "dimension": 0,
+      "pos": [
+        146,
+        28,
+        -186
+      ],
+      "part": "single",
+      "source_state": "pending",
+      "source_table": "minecraft:chests/simple_dungeon",
+      "source_loot_seed": "-174402541332829160",
+      "lab": "lab-A",
+      "proof": "evidence/chests/c05.png",
+      "items": [
+        {
+          "Slot": 1,
+          "id": "minecraft:string",
+          "Count": 2
+        },
+        {
+          "Slot": 2,
+          "id": "minecraft:iron_horse_armor",
+          "Count": 1
+        },
+        {
+          "Slot": 4,
+          "id": "minecraft:music_disc_13",
+          "Count": 1
+        },
+        {
+          "Slot": 6,
+          "id": "minecraft:wheat",
+          "Count": 1
+        },
+        {
+          "Slot": 7,
+          "id": "minecraft:string",
+          "Count": 1
+        },
+        {
+          "Slot": 10,
+          "id": "minecraft:rotten_flesh",
+          "Count": 1
+        },
+        {
+          "Slot": 11,
+          "id": "minecraft:string",
+          "Count": 5
+        },
+        {
+          "Slot": 12,
+          "id": "minecraft:redstone",
+          "Count": 1
+        },
+        {
+          "Slot": 15,
+          "id": "minecraft:string",
+          "Count": 1
+        },
+        {
+          "Slot": 16,
+          "id": "minecraft:rotten_flesh",
+          "Count": 1
+        },
+        {
+          "Slot": 17,
+          "id": "minecraft:string",
+          "Count": 1
+        },
+        {
+          "Slot": 18,
+          "id": "minecraft:wheat",
+          "Count": 1
+        },
+        {
+          "Slot": 19,
+          "id": "minecraft:wheat",
+          "Count": 1
+        },
+        {
+          "Slot": 20,
+          "id": "minecraft:string",
+          "Count": 1
+        },
+        {
+          "Slot": 21,
+          "id": "minecraft:bucket",
+          "Count": 1
+        },
+        {
+          "Slot": 22,
+          "id": "minecraft:rotten_flesh",
+          "Count": 1
+        },
+        {
+          "Slot": 23,
+          "id": "minecraft:string",
+          "Count": 1
+        },
+        {
+          "Slot": 24,
+          "id": "minecraft:music_disc_13",
+          "Count": 1
+        },
+        {
+          "Slot": 25,
+          "id": "minecraft:string",
+          "Count": 1
+        }
+      ],
+      "totals": {
+        "minecraft:string": 13,
+        "minecraft:wheat": 3,
+        "minecraft:rotten_flesh": 3,
+        "minecraft:music_disc_13": 2,
+        "minecraft:iron_horse_armor": 1,
+        "minecraft:redstone": 1,
+        "minecraft:bucket": 1
+      }
+    },
+    {
+      "record": "c06",
+      "container": "c06",
+      "kind": "chest",
+      "dimension": 0,
+      "pos": [
+        148,
+        28,
+        -182
+      ],
+      "part": "single",
+      "source_state": "pending",
+      "source_table": "minecraft:chests/simple_dungeon",
+      "source_loot_seed": "-6414620771546486861",
+      "lab": "lab-A",
+      "proof": "evidence/chests/c06.png",
+      "items": [
+        {
+          "Slot": 0,
+          "id": "minecraft:gunpowder",
+          "Count": 1
+        },
+        {
+          "Slot": 2,
+          "id": "minecraft:bone",
+          "Count": 1
+        },
+        {
+          "Slot": 8,
+          "id": "minecraft:gunpowder",
+          "Count": 1
+        },
+        {
+          "Slot": 9,
+          "id": "minecraft:pumpkin_seeds",
+          "Count": 1
+        },
+        {
+          "Slot": 10,
+          "id": "minecraft:bone",
+          "Count": 1
+        },
+        {
+          "Slot": 12,
+          "id": "minecraft:bone",
+          "Count": 1
+        },
+        {
+          "Slot": 13,
+          "id": "minecraft:bone",
+          "Count": 1
+        },
+        {
+          "Slot": 15,
+          "id": "minecraft:gunpowder",
+          "Count": 1
+        },
+        {
+          "Slot": 18,
+          "id": "minecraft:gunpowder",
+          "Count": 2
+        },
+        {
+          "Slot": 19,
+          "id": "minecraft:pumpkin_seeds",
+          "Count": 1
+        },
+        {
+          "Slot": 20,
+          "id": "minecraft:saddle",
+          "Count": 1
+        },
+        {
+          "Slot": 22,
+          "id": "minecraft:bone",
+          "Count": 1
+        },
+        {
+          "Slot": 23,
+          "id": "minecraft:music_disc_cat",
+          "Count": 1
+        },
+        {
+          "Slot": 24,
+          "id": "minecraft:bone",
+          "Count": 3
+        }
+      ],
+      "totals": {
+        "minecraft:bone": 8,
+        "minecraft:gunpowder": 5,
+        "minecraft:pumpkin_seeds": 2,
+        "minecraft:saddle": 1,
+        "minecraft:music_disc_cat": 1
+      }
+    },
+    {
+      "record": "c07",
+      "container": "c07",
+      "kind": "chest",
+      "dimension": 0,
+      "pos": [
+        227,
+        17,
+        -187
+      ],
+      "part": "single",
+      "source_state": "pending",
+      "source_table": "minecraft:chests/simple_dungeon",
+      "source_loot_seed": "-3758982185717636907",
+      "lab": "lab-A",
+      "proof": "evidence/chests/c07.png",
+      "items": [
+        {
+          "Slot": 0,
+          "id": "minecraft:string",
+          "Count": 3
+        },
+        {
+          "Slot": 2,
+          "id": "minecraft:gunpowder",
+          "Count": 4
+        },
+        {
+          "Slot": 3,
+          "id": "minecraft:redstone",
+          "Count": 2
+        },
+        {
+          "Slot": 4,
+          "id": "minecraft:gunpowder",
+          "Count": 1
+        },
+        {
+          "Slot": 5,
+          "id": "minecraft:music_disc_cat",
+          "Count": 1
+        },
+        {
+          "Slot": 10,
+          "id": "minecraft:bread",
+          "Count": 1
+        },
+        {
+          "Slot": 11,
+          "id": "minecraft:gunpowder",
+          "Count": 1
+        },
+        {
+          "Slot": 13,
+          "id": "minecraft:music_disc_13",
+          "Count": 1
+        },
+        {
+          "Slot": 15,
+          "id": "minecraft:string",
+          "Count": 1
+        },
+        {
+          "Slot": 16,
+          "id": "minecraft:wheat",
+          "Count": 1
+        },
+        {
+          "Slot": 18,
+          "id": "minecraft:gunpowder",
+          "Count": 2
+        },
+        {
+          "Slot": 21,
+          "id": "minecraft:wheat",
+          "Count": 1
+        },
+        {
+          "Slot": 22,
+          "id": "minecraft:string",
+          "Count": 2
+        },
+        {
+          "Slot": 23,
+          "id": "minecraft:string",
+          "Count": 1
+        },
+        {
+          "Slot": 24,
+          "id": "minecraft:redstone",
+          "Count": 1
+        },
+        {
+          "Slot": 25,
+          "id": "minecraft:gunpowder",
+          "Count": 1
+        }
+      ],
+      "totals": {
+        "minecraft:gunpowder": 9,
+        "minecraft:string": 7,
+        "minecraft:redstone": 3,
+        "minecraft:wheat": 2,
+        "minecraft:music_disc_cat": 1,
+        "minecraft:bread": 1,
+        "minecraft:music_disc_13": 1
+      }
+    },
+    {
+      "record": "c08",
+      "container": "c08",
+      "kind": "chest",
+      "dimension": 0,
+      "pos": [
+        224,
+        17,
+        -184
+      ],
+      "part": "single",
+      "source_state": "pending",
+      "source_table": "minecraft:chests/simple_dungeon",
+      "source_loot_seed": "-1687820212912199747",
+      "lab": "lab-A",
+      "proof": "evidence/chests/c08.png",
+      "items": [
+        {
+          "Slot": 0,
+          "id": "minecraft:bread",
+          "Count": 1
+        },
+        {
+          "Slot": 4,
+          "id": "minecraft:redstone",
+          "Count": 1
+        },
+        {
+          "Slot": 5,
+          "id": "minecraft:rotten_flesh",
+          "Count": 1
+        },
+        {
+          "Slot": 6,
+          "id": "minecraft:bone",
+          "Count": 4
+        },
+        {
+          "Slot": 7,
+          "id": "minecraft:iron_horse_armor",
+          "Count": 1
+        },
+        {
+          "Slot": 12,
+          "id": "minecraft:coal",
+          "Count": 1
+        },
+        {
+          "Slot": 16,
+          "id": "minecraft:redstone",
+          "Count": 1
+        },
+        {
+          "Slot": 19,
+          "id": "minecraft:coal",
+          "Count": 1
+        },
+        {
+          "Slot": 22,
+          "id": "minecraft:bone",
+          "Count": 4
+        },
+        {
+          "Slot": 24,
+          "id": "minecraft:coal",
+          "Count": 2
+        },
+        {
+          "Slot": 26,
+          "id": "minecraft:string",
+          "Count": 1
+        }
+      ],
+      "totals": {
+        "minecraft:bone": 8,
+        "minecraft:coal": 4,
+        "minecraft:redstone": 2,
+        "minecraft:bread": 1,
+        "minecraft:rotten_flesh": 1,
+        "minecraft:iron_horse_armor": 1,
+        "minecraft:string": 1
+      }
+    },
+    {
+      "record": "c09",
+      "container": "c09",
+      "kind": "chest",
+      "dimension": 0,
+      "pos": [
+        268,
+        35,
+        -169
+      ],
+      "part": "single",
+      "source_state": "pending",
+      "source_table": "minecraft:chests/simple_dungeon",
+      "source_loot_seed": "-5282085231044930191",
+      "lab": "lab-A",
+      "proof": "evidence/chests/c09.png",
+      "items": [
+        {
+          "Slot": 1,
+          "id": "minecraft:melon_seeds",
+          "Count": 1
+        },
+        {
+          "Slot": 2,
+          "id": "minecraft:string",
+          "Count": 4
+        },
+        {
+          "Slot": 5,
+          "id": "minecraft:rotten_flesh",
+          "Count": 2
+        },
+        {
+          "Slot": 10,
+          "id": "minecraft:melon_seeds",
+          "Count": 1
+        },
+        {
+          "Slot": 13,
+          "id": "minecraft:enchanted_book",
+          "Count": 1,
+          "tag": {
+            "StoredEnchantments": [
+              {
+                "lvl": 1,
+                "id": "minecraft:punch"
+              }
+            ]
+          }
+        },
+        {
+          "Slot": 16,
+          "id": "minecraft:string",
+          "Count": 3
+        },
+        {
+          "Slot": 17,
+          "id": "minecraft:melon_seeds",
+          "Count": 1
+        },
+        {
+          "Slot": 20,
+          "id": "minecraft:melon_seeds",
+          "Count": 1
+        },
+        {
+          "Slot": 21,
+          "id": "minecraft:melon_seeds",
+          "Count": 1
+        },
+        {
+          "Slot": 22,
+          "id": "minecraft:melon_seeds",
+          "Count": 1
+        },
+        {
+          "Slot": 23,
+          "id": "minecraft:rotten_flesh",
+          "Count": 2
+        },
+        {
+          "Slot": 24,
+          "id": "minecraft:string",
+          "Count": 1
+        },
+        {
+          "Slot": 25,
+          "id": "minecraft:bone",
+          "Count": 1
+        }
+      ],
+      "totals": {
+        "minecraft:string": 8,
+        "minecraft:melon_seeds": 6,
+        "minecraft:rotten_flesh": 4,
+        "minecraft:enchanted_book": 1,
+        "minecraft:bone": 1
+      }
+    },
+    {
+      "record": "c10",
+      "container": "c10",
+      "kind": "chest",
+      "dimension": 0,
+      "pos": [
+        -1220,
+        49,
+        608
+      ],
+      "part": "single",
+      "source_state": "pending",
+      "source_table": "minecraft:chests/simple_dungeon",
+      "source_loot_seed": "-4614609192384367056",
+      "lab": "lab-A",
+      "proof": "evidence/chests/c10.png",
+      "items": [
+        {
+          "Slot": 0,
+          "id": "minecraft:wheat",
+          "Count": 1
+        },
+        {
+          "Slot": 1,
+          "id": "minecraft:string",
+          "Count": 3
+        },
+        {
+          "Slot": 2,
+          "id": "minecraft:gold_ingot",
+          "Count": 2
+        },
+        {
+          "Slot": 5,
+          "id": "minecraft:bone",
+          "Count": 1
+        },
+        {
+          "Slot": 6,
+          "id": "minecraft:coal",
+          "Count": 3
+        },
+        {
+          "Slot": 7,
+          "id": "minecraft:iron_ingot",
+          "Count": 1
+        },
+        {
+          "Slot": 8,
+          "id": "minecraft:wheat",
+          "Count": 2
+        },
+        {
+          "Slot": 9,
+          "id": "minecraft:rotten_flesh",
+          "Count": 1
+        },
+        {
+          "Slot": 10,
+          "id": "minecraft:iron_ingot",
+          "Count": 1
+        },
+        {
+          "Slot": 11,
+          "id": "minecraft:bone",
+          "Count": 1
+        },
+        {
+          "Slot": 12,
+          "id": "minecraft:rotten_flesh",
+          "Count": 1
+        },
+        {
+          "Slot": 13,
+          "id": "minecraft:string",
+          "Count": 5
+        },
+        {
+          "Slot": 14,
+          "id": "minecraft:iron_ingot",
+          "Count": 1
+        },
+        {
+          "Slot": 15,
+          "id": "minecraft:gold_ingot",
+          "Count": 1
+        },
+        {
+          "Slot": 16,
+          "id": "minecraft:rotten_flesh",
+          "Count": 1
+        },
+        {
+          "Slot": 17,
+          "id": "minecraft:bone",
+          "Count": 1
+        },
+        {
+          "Slot": 20,
+          "id": "minecraft:rotten_flesh",
+          "Count": 2
+        },
+        {
+          "Slot": 21,
+          "id": "minecraft:gold_ingot",
+          "Count": 1
+        },
+        {
+          "Slot": 22,
+          "id": "minecraft:bone",
+          "Count": 1
+        },
+        {
+          "Slot": 23,
+          "id": "minecraft:coal",
+          "Count": 1
+        },
+        {
+          "Slot": 24,
+          "id": "minecraft:wheat",
+          "Count": 1
+        },
+        {
+          "Slot": 25,
+          "id": "minecraft:iron_horse_armor",
+          "Count": 1
+        },
+        {
+          "Slot": 26,
+          "id": "minecraft:golden_apple",
+          "Count": 1
+        }
+      ],
+      "totals": {
+        "minecraft:string": 8,
+        "minecraft:rotten_flesh": 5,
+        "minecraft:wheat": 4,
+        "minecraft:gold_ingot": 4,
+        "minecraft:bone": 4,
+        "minecraft:coal": 4,
+        "minecraft:iron_ingot": 3,
+        "minecraft:iron_horse_armor": 1,
+        "minecraft:golden_apple": 1
+      }
+    },
+    {
+      "record": "c11",
+      "container": "c11",
+      "kind": "chest",
+      "dimension": 0,
+      "pos": [
+        -1356,
+        60,
+        659
+      ],
+      "part": "single",
+      "source_state": "pending",
+      "source_table": "minecraft:chests/simple_dungeon",
+      "source_loot_seed": "-3078883481361403609",
+      "lab": "lab-A",
+      "proof": "evidence/chests/c11.png",
+      "items": [
+        {
+          "Slot": 0,
+          "id": "minecraft:string",
+          "Count": 1
+        },
+        {
+          "Slot": 1,
+          "id": "minecraft:string",
+          "Count": 1
+        },
+        {
+          "Slot": 2,
+          "id": "minecraft:string",
+          "Count": 4
+        },
+        {
+          "Slot": 8,
+          "id": "minecraft:string",
+          "Count": 3
+        },
+        {
+          "Slot": 13,
+          "id": "minecraft:music_disc_13",
+          "Count": 1
+        },
+        {
+          "Slot": 14,
+          "id": "minecraft:string",
+          "Count": 1
+        },
+        {
+          "Slot": 16,
+          "id": "minecraft:bread",
+          "Count": 1
+        },
+        {
+          "Slot": 18,
+          "id": "minecraft:string",
+          "Count": 3
+        },
+        {
+          "Slot": 19,
+          "id": "minecraft:diamond_horse_armor",
+          "Count": 1
+        },
+        {
+          "Slot": 22,
+          "id": "minecraft:music_disc_13",
+          "Count": 1
+        },
+        {
+          "Slot": 25,
+          "id": "minecraft:string",
+          "Count": 3
+        }
+      ],
+      "totals": {
+        "minecraft:string": 16,
+        "minecraft:music_disc_13": 2,
+        "minecraft:bread": 1,
+        "minecraft:diamond_horse_armor": 1
+      }
+    },
+    {
+      "record": "c12",
+      "container": "c12",
+      "kind": "chest",
+      "dimension": 0,
+      "pos": [
+        -1265,
+        17,
+        761
+      ],
+      "part": "single",
+      "source_state": "pending",
+      "source_table": "minecraft:chests/simple_dungeon",
+      "source_loot_seed": "3045168128194598826",
+      "lab": "lab-A",
+      "proof": "evidence/chests/c12.png",
+      "items": [
+        {
+          "Slot": 0,
+          "id": "minecraft:pumpkin_seeds",
+          "Count": 1
+        },
+        {
+          "Slot": 1,
+          "id": "minecraft:gunpowder",
+          "Count": 1
+        },
+        {
+          "Slot": 2,
+          "id": "minecraft:pumpkin_seeds",
+          "Count": 1
+        },
+        {
+          "Slot": 3,
+          "id": "minecraft:coal",
+          "Count": 1
+        },
+        {
+          "Slot": 4,
+          "id": "minecraft:iron_ingot",
+          "Count": 1
+        },
+        {
+          "Slot": 6,
+          "id": "minecraft:enchanted_book",
+          "Count": 1,
+          "tag": {
+            "StoredEnchantments": [
+              {
+                "lvl": 3,
+                "id": "minecraft:loyalty"
+              }
+            ]
+          }
+        },
+        {
+          "Slot": 7,
+          "id": "minecraft:bone",
+          "Count": 1
+        },
+        {
+          "Slot": 9,
+          "id": "minecraft:gunpowder",
+          "Count": 1
+        },
+        {
+          "Slot": 10,
+          "id": "minecraft:iron_ingot",
+          "Count": 1
+        },
+        {
+          "Slot": 12,
+          "id": "minecraft:rotten_flesh",
+          "Count": 1
+        },
+        {
+          "Slot": 13,
+          "id": "minecraft:rotten_flesh",
+          "Count": 2
+        },
+        {
+          "Slot": 14,
+          "id": "minecraft:bone",
+          "Count": 3
+        },
+        {
+          "Slot": 15,
+          "id": "minecraft:coal",
+          "Count": 3
+        },
+        {
+          "Slot": 17,
+          "id": "minecraft:pumpkin_seeds",
+          "Count": 1
+        },
+        {
+          "Slot": 18,
+          "id": "minecraft:rotten_flesh",
+          "Count": 2
+        },
+        {
+          "Slot": 19,
+          "id": "minecraft:gunpowder",
+          "Count": 1
+        },
+        {
+          "Slot": 22,
+          "id": "minecraft:iron_ingot",
+          "Count": 1
+        },
+        {
+          "Slot": 25,
+          "id": "minecraft:golden_horse_armor",
+          "Count": 1
+        },
+        {
+          "Slot": 26,
+          "id": "minecraft:iron_ingot",
+          "Count": 1
+        }
+      ],
+      "totals": {
+        "minecraft:rotten_flesh": 5,
+        "minecraft:coal": 4,
+        "minecraft:iron_ingot": 4,
+        "minecraft:bone": 4,
+        "minecraft:pumpkin_seeds": 3,
+        "minecraft:gunpowder": 3,
+        "minecraft:enchanted_book": 1,
+        "minecraft:golden_horse_armor": 1
+      }
+    },
+    {
+      "record": "c13",
+      "container": "c13",
+      "kind": "chest",
+      "dimension": 0,
+      "pos": [
+        -1262,
+        17,
+        761
+      ],
+      "part": "single",
+      "source_state": "pending",
+      "source_table": "minecraft:chests/simple_dungeon",
+      "source_loot_seed": "4384723004992990835",
+      "lab": "lab-A",
+      "proof": "evidence/chests/c13.png",
+      "items": [
+        {
+          "Slot": 1,
+          "id": "minecraft:music_disc_13",
+          "Count": 1
+        },
+        {
+          "Slot": 3,
+          "id": "minecraft:beetroot_seeds",
+          "Count": 1
+        },
+        {
+          "Slot": 4,
+          "id": "minecraft:string",
+          "Count": 2
+        },
+        {
+          "Slot": 6,
+          "id": "minecraft:string",
+          "Count": 1
+        },
+        {
+          "Slot": 9,
+          "id": "minecraft:bread",
+          "Count": 1
+        },
+        {
+          "Slot": 10,
+          "id": "minecraft:beetroot_seeds",
+          "Count": 1
+        },
+        {
+          "Slot": 12,
+          "id": "minecraft:bone",
+          "Count": 4
+        },
+        {
+          "Slot": 16,
+          "id": "minecraft:string",
+          "Count": 1
+        },
+        {
+          "Slot": 17,
+          "id": "minecraft:bone",
+          "Count": 1
+        },
+        {
+          "Slot": 20,
+          "id": "minecraft:bone",
+          "Count": 1
+        },
+        {
+          "Slot": 22,
+          "id": "minecraft:wheat",
+          "Count": 1
+        },
+        {
+          "Slot": 25,
+          "id": "minecraft:golden_horse_armor",
+          "Count": 1
+        },
+        {
+          "Slot": 26,
+          "id": "minecraft:beetroot_seeds",
+          "Count": 1
+        }
+      ],
+      "totals": {
+        "minecraft:bone": 6,
+        "minecraft:string": 4,
+        "minecraft:beetroot_seeds": 3,
+        "minecraft:music_disc_13": 1,
+        "minecraft:bread": 1,
+        "minecraft:wheat": 1,
+        "minecraft:golden_horse_armor": 1
+      }
+    },
+    {
+      "record": "c14",
+      "container": "c14",
+      "kind": "chest",
+      "dimension": 0,
+      "pos": [
+        -1369,
+        27,
+        794
+      ],
+      "part": "single",
+      "source_state": "pending",
+      "source_table": "minecraft:chests/simple_dungeon",
+      "source_loot_seed": "1074581024466303405",
+      "lab": "lab-A",
+      "proof": "evidence/chests/c14.png",
+      "items": [
+        {
+          "Slot": 0,
+          "id": "minecraft:pumpkin_seeds",
+          "Count": 1
+        },
+        {
+          "Slot": 1,
+          "id": "minecraft:pumpkin_seeds",
+          "Count": 2
+        },
+        {
+          "Slot": 2,
+          "id": "minecraft:gold_ingot",
+          "Count": 1
+        },
+        {
+          "Slot": 4,
+          "id": "minecraft:gunpowder",
+          "Count": 1
+        },
+        {
+          "Slot": 5,
+          "id": "minecraft:rotten_flesh",
+          "Count": 3
+        },
+        {
+          "Slot": 6,
+          "id": "minecraft:gunpowder",
+          "Count": 1
+        },
+        {
+          "Slot": 7,
+          "id": "minecraft:redstone",
+          "Count": 1
+        },
+        {
+          "Slot": 8,
+          "id": "minecraft:gunpowder",
+          "Count": 2
+        },
+        {
+          "Slot": 10,
+          "id": "minecraft:gunpowder",
+          "Count": 1
+        },
+        {
+          "Slot": 11,
+          "id": "minecraft:gold_ingot",
+          "Count": 1
+        },
+        {
+          "Slot": 13,
+          "id": "minecraft:iron_ingot",
+          "Count": 1
+        },
+        {
+          "Slot": 14,
+          "id": "minecraft:iron_ingot",
+          "Count": 1
+        },
+        {
+          "Slot": 15,
+          "id": "minecraft:gunpowder",
+          "Count": 1
+        },
+        {
+          "Slot": 17,
+          "id": "minecraft:name_tag",
+          "Count": 1
+        },
+        {
+          "Slot": 19,
+          "id": "minecraft:rotten_flesh",
+          "Count": 2
+        },
+        {
+          "Slot": 20,
+          "id": "minecraft:gold_ingot",
+          "Count": 1
+        },
+        {
+          "Slot": 21,
+          "id": "minecraft:golden_apple",
+          "Count": 1
+        },
+        {
+          "Slot": 22,
+          "id": "minecraft:redstone",
+          "Count": 1
+        },
+        {
+          "Slot": 23,
+          "id": "minecraft:iron_ingot",
+          "Count": 1
+        },
+        {
+          "Slot": 25,
+          "id": "minecraft:gunpowder",
+          "Count": 1
+        },
+        {
+          "Slot": 26,
+          "id": "minecraft:redstone",
+          "Count": 2
+        }
+      ],
+      "totals": {
+        "minecraft:gunpowder": 7,
+        "minecraft:rotten_flesh": 5,
+        "minecraft:redstone": 4,
+        "minecraft:pumpkin_seeds": 3,
+        "minecraft:gold_ingot": 3,
+        "minecraft:iron_ingot": 3,
+        "minecraft:name_tag": 1,
+        "minecraft:golden_apple": 1
+      }
+    },
+    {
+      "record": "c15",
+      "container": "c15",
+      "kind": "chest",
+      "dimension": 0,
+      "pos": [
+        -1369,
+        27,
+        795
+      ],
+      "part": "single",
+      "source_state": "pending",
+      "source_table": "minecraft:chests/simple_dungeon",
+      "source_loot_seed": "9205936856083336246",
+      "lab": "lab-A",
+      "proof": "evidence/chests/c15.png",
+      "items": [
+        {
+          "Slot": 1,
+          "id": "minecraft:music_disc_cat",
+          "Count": 1
+        },
+        {
+          "Slot": 2,
+          "id": "minecraft:iron_ingot",
+          "Count": 1
+        },
+        {
+          "Slot": 3,
+          "id": "minecraft:golden_horse_armor",
+          "Count": 1
+        },
+        {
+          "Slot": 4,
+          "id": "minecraft:music_disc_cat",
+          "Count": 1
+        },
+        {
+          "Slot": 6,
+          "id": "minecraft:gunpowder",
+          "Count": 5
+        },
+        {
+          "Slot": 7,
+          "id": "minecraft:string",
+          "Count": 1
+        },
+        {
+          "Slot": 8,
+          "id": "minecraft:gunpowder",
+          "Count": 1
+        },
+        {
+          "Slot": 16,
+          "id": "minecraft:string",
+          "Count": 1
+        },
+        {
+          "Slot": 18,
+          "id": "minecraft:gunpowder",
+          "Count": 1
+        },
+        {
+          "Slot": 20,
+          "id": "minecraft:gunpowder",
+          "Count": 2
+        },
+        {
+          "Slot": 24,
+          "id": "minecraft:string",
+          "Count": 1
+        }
+      ],
+      "totals": {
+        "minecraft:gunpowder": 9,
+        "minecraft:string": 3,
+        "minecraft:music_disc_cat": 2,
+        "minecraft:iron_ingot": 1,
+        "minecraft:golden_horse_armor": 1
+      }
+    },
+    {
+      "record": "c16",
+      "container": "c16",
+      "kind": "chest",
+      "dimension": 0,
+      "pos": [
+        -1291,
+        38,
+        674
+      ],
+      "part": "single",
+      "source_state": "pending",
+      "source_table": "minecraft:chests/stronghold_corridor",
+      "source_loot_seed": "-1666234110225990123",
+      "lab": "lab-A",
+      "proof": "evidence/chests/c16.png",
+      "items": [
+        {
+          "Slot": 3,
+          "id": "minecraft:iron_chestplate",
+          "Count": 1,
+          "tag": {
+            "Damage": 0
+          }
+        },
+        {
+          "Slot": 7,
+          "id": "minecraft:iron_ingot",
+          "Count": 1
+        },
+        {
+          "Slot": 14,
+          "id": "minecraft:iron_ingot",
+          "Count": 1
+        },
+        {
+          "Slot": 21,
+          "id": "minecraft:iron_ingot",
+          "Count": 1
+        },
+        {
+          "Slot": 26,
+          "id": "minecraft:iron_ingot",
+          "Count": 1
+        }
+      ],
+      "totals": {
+        "minecraft:iron_ingot": 4,
+        "minecraft:iron_chestplate": 1
+      }
+    },
+    {
+      "record": "c17",
+      "container": "c17",
+      "kind": "chest",
+      "dimension": 0,
+      "pos": [
+        -1308,
+        38,
+        702
+      ],
+      "part": "single",
+      "source_state": "pending",
+      "source_table": "minecraft:chests/stronghold_corridor",
+      "source_loot_seed": "-2516802428652185266",
+      "lab": "lab-A",
+      "proof": "evidence/chests/c17.png",
+      "items": [
+        {
+          "Slot": 0,
+          "id": "minecraft:ender_pearl",
+          "Count": 1
+        },
+        {
+          "Slot": 1,
+          "id": "minecraft:golden_apple",
+          "Count": 1
+        },
+        {
+          "Slot": 9,
+          "id": "minecraft:apple",
+          "Count": 1
+        },
+        {
+          "Slot": 19,
+          "id": "minecraft:apple",
+          "Count": 1
+        },
+        {
+          "Slot": 25,
+          "id": "minecraft:apple",
+          "Count": 1
+        }
+      ],
+      "totals": {
+        "minecraft:apple": 3,
+        "minecraft:ender_pearl": 1,
+        "minecraft:golden_apple": 1
+      }
+    },
+    {
+      "record": "c18",
+      "container": "c18",
+      "kind": "chest",
+      "dimension": 0,
+      "pos": [
+        -1357,
+        38,
+        714
+      ],
+      "part": "single",
+      "source_state": "pending",
+      "source_table": "minecraft:chests/stronghold_corridor",
+      "source_loot_seed": "5555092778974892709",
+      "lab": "lab-A",
+      "proof": "evidence/chests/c18.png",
+      "items": [
+        {
+          "Slot": 1,
+          "id": "minecraft:apple",
+          "Count": 1
+        },
+        {
+          "Slot": 7,
+          "id": "minecraft:iron_horse_armor",
+          "Count": 1
+        },
+        {
+          "Slot": 9,
+          "id": "minecraft:apple",
+          "Count": 2
+        },
+        {
+          "Slot": 17,
+          "id": "minecraft:apple",
+          "Count": 1
+        },
+        {
+          "Slot": 19,
+          "id": "minecraft:apple",
+          "Count": 2
+        }
+      ],
+      "totals": {
+        "minecraft:apple": 6,
+        "minecraft:iron_horse_armor": 1
+      }
+    },
+    {
+      "record": "c19",
+      "container": "c19",
+      "kind": "chest",
+      "dimension": 0,
+      "pos": [
+        -1332,
+        38,
+        707
+      ],
+      "part": "single",
+      "source_state": "pending",
+      "source_table": "minecraft:chests/stronghold_corridor",
+      "source_loot_seed": "6945951365933749567",
+      "lab": "lab-A",
+      "proof": "evidence/chests/c19.png",
+      "items": [
+        {
+          "Slot": 0,
+          "id": "minecraft:golden_apple",
+          "Count": 1
+        },
+        {
+          "Slot": 10,
+          "id": "minecraft:golden_apple",
+          "Count": 1
+        },
+        {
+          "Slot": 13,
+          "id": "minecraft:apple",
+          "Count": 1
+        },
+        {
+          "Slot": 18,
+          "id": "minecraft:apple",
+          "Count": 1
+        }
+      ],
+      "totals": {
+        "minecraft:golden_apple": 2,
+        "minecraft:apple": 2
+      }
+    },
+    {
+      "record": "c20",
+      "container": "c20",
+      "kind": "chest",
+      "dimension": 0,
+      "pos": [
+        -1299,
+        44,
+        719
+      ],
+      "part": "single",
+      "source_state": "pending",
+      "source_table": "minecraft:chests/stronghold_library",
+      "source_loot_seed": "4431796192485112761",
+      "lab": "lab-A",
+      "proof": "evidence/chests/c20.png",
+      "items": [
+        {
+          "Slot": 0,
+          "id": "minecraft:paper",
+          "Count": 3
+        },
+        {
+          "Slot": 1,
+          "id": "minecraft:book",
+          "Count": 1
+        },
+        {
+          "Slot": 2,
+          "id": "minecraft:paper",
+          "Count": 1
+        },
+        {
+          "Slot": 5,
+          "id": "minecraft:paper",
+          "Count": 1
+        },
+        {
+          "Slot": 7,
+          "id": "minecraft:paper",
+          "Count": 1
+        },
+        {
+          "Slot": 8,
+          "id": "minecraft:paper",
+          "Count": 1
+        },
+        {
+          "Slot": 9,
+          "id": "minecraft:enchanted_book",
+          "Count": 1,
+          "tag": {
+            "StoredEnchantments": [
+              {
+                "lvl": 3,
+                "id": "minecraft:respiration"
+              }
+            ]
+          }
+        },
+        {
+          "Slot": 11,
+          "id": "minecraft:paper",
+          "Count": 1
+        },
+        {
+          "Slot": 12,
+          "id": "minecraft:paper",
+          "Count": 4
+        },
+        {
+          "Slot": 13,
+          "id": "minecraft:paper",
+          "Count": 1
+        },
+        {
+          "Slot": 15,
+          "id": "minecraft:paper",
+          "Count": 1
+        },
+        {
+          "Slot": 17,
+          "id": "minecraft:paper",
+          "Count": 1
+        },
+        {
+          "Slot": 18,
+          "id": "minecraft:book",
+          "Count": 1
+        },
+        {
+          "Slot": 19,
+          "id": "minecraft:paper",
+          "Count": 5
+        },
+        {
+          "Slot": 20,
+          "id": "minecraft:book",
+          "Count": 2
+        },
+        {
+          "Slot": 21,
+          "id": "minecraft:enchanted_book",
+          "Count": 1,
+          "tag": {
+            "StoredEnchantments": [
+              {
+                "lvl": 2,
+                "id": "minecraft:knockback"
+              }
+            ]
+          }
+        },
+        {
+          "Slot": 22,
+          "id": "minecraft:paper",
+          "Count": 1
+        },
+        {
+          "Slot": 23,
+          "id": "minecraft:paper",
+          "Count": 1
+        },
+        {
+          "Slot": 25,
+          "id": "minecraft:paper",
+          "Count": 3
+        },
+        {
+          "Slot": 26,
+          "id": "minecraft:book",
+          "Count": 1
+        }
+      ],
+      "totals": {
+        "minecraft:paper": 25,
+        "minecraft:book": 5,
+        "minecraft:enchanted_book": 2
+      }
+    },
+    {
+      "record": "c21",
+      "container": "c21",
+      "kind": "chest",
+      "dimension": 0,
+      "pos": [
+        -1281,
+        39,
+        710
+      ],
+      "part": "single",
+      "source_state": "pending",
+      "source_table": "minecraft:chests/stronghold_library",
+      "source_loot_seed": "-6974434851969077820",
+      "lab": "lab-B",
+      "proof": "evidence/chests/c21.png",
+      "items": [
+        {
+          "Slot": 0,
+          "id": "minecraft:book",
+          "Count": 1
+        },
+        {
+          "Slot": 1,
+          "id": "minecraft:paper",
+          "Count": 1
+        },
+        {
+          "Slot": 4,
+          "id": "minecraft:book",
+          "Count": 1
+        },
+        {
+          "Slot": 6,
+          "id": "minecraft:enchanted_book",
+          "Count": 1,
+          "tag": {
+            "StoredEnchantments": [
+              {
+                "lvl": 3,
+                "id": "minecraft:fire_protection"
+              }
+            ]
+          }
+        },
+        {
+          "Slot": 7,
+          "id": "minecraft:paper",
+          "Count": 1
+        },
+        {
+          "Slot": 9,
+          "id": "minecraft:paper",
+          "Count": 1
+        },
+        {
+          "Slot": 10,
+          "id": "minecraft:book",
+          "Count": 1
+        },
+        {
+          "Slot": 11,
+          "id": "minecraft:book",
+          "Count": 1
+        },
+        {
+          "Slot": 12,
+          "id": "minecraft:book",
+          "Count": 2
+        },
+        {
+          "Slot": 13,
+          "id": "minecraft:paper",
+          "Count": 2
+        },
+        {
+          "Slot": 15,
+          "id": "minecraft:book",
+          "Count": 1
+        },
+        {
+          "Slot": 16,
+          "id": "minecraft:book",
+          "Count": 1
+        },
+        {
+          "Slot": 17,
+          "id": "minecraft:book",
+          "Count": 1
+        },
+        {
+          "Slot": 18,
+          "id": "minecraft:paper",
+          "Count": 2
+        },
+        {
+          "Slot": 19,
+          "id": "minecraft:enchanted_book",
+          "Count": 1,
+          "tag": {
+            "StoredEnchantments": [
+              {
+                "lvl": 4,
+                "id": "minecraft:power"
+              },
+              {
+                "lvl": 3,
+                "id": "minecraft:protection"
+              },
+              {
+                "lvl": 4,
+                "id": "minecraft:piercing"
+              },
+              {
+                "lvl": 3,
+                "id": "minecraft:sharpness"
+              }
+            ]
+          }
+        },
+        {
+          "Slot": 20,
+          "id": "minecraft:paper",
+          "Count": 2
+        },
+        {
+          "Slot": 21,
+          "id": "minecraft:paper",
+          "Count": 1
+        },
+        {
+          "Slot": 22,
+          "id": "minecraft:paper",
+          "Count": 1
+        },
+        {
+          "Slot": 24,
+          "id": "minecraft:book",
+          "Count": 1
+        },
+        {
+          "Slot": 25,
+          "id": "minecraft:paper",
+          "Count": 1
+        },
+        {
+          "Slot": 26,
+          "id": "minecraft:enchanted_book",
+          "Count": 1,
+          "tag": {
+            "StoredEnchantments": [
+              {
+                "lvl": 3,
+                "id": "minecraft:piercing"
+              },
+              {
+                "lvl": 1,
+                "id": "minecraft:punch"
+              }
+            ]
+          }
+        }
+      ],
+      "totals": {
+        "minecraft:paper": 12,
+        "minecraft:book": 10,
+        "minecraft:enchanted_book": 3
+      }
+    },
+    {
+      "record": "c22",
+      "container": "c22",
+      "kind": "chest",
+      "dimension": 0,
+      "pos": [
+        -1285,
+        44,
+        719
+      ],
+      "part": "single",
+      "source_state": "pending",
+      "source_table": "minecraft:chests/stronghold_library",
+      "source_loot_seed": "-3877546244271413765",
+      "lab": "lab-B",
+      "proof": "evidence/chests/c22.png",
+      "items": [
+        {
+          "Slot": 0,
+          "id": "minecraft:paper",
+          "Count": 4
+        },
+        {
+          "Slot": 3,
+          "id": "minecraft:paper",
+          "Count": 1
+        },
+        {
+          "Slot": 5,
+          "id": "minecraft:book",
+          "Count": 1
+        },
+        {
+          "Slot": 6,
+          "id": "minecraft:paper",
+          "Count": 1
+        },
+        {
+          "Slot": 7,
+          "id": "minecraft:book",
+          "Count": 2
+        },
+        {
+          "Slot": 9,
+          "id": "minecraft:book",
+          "Count": 1
+        },
+        {
+          "Slot": 11,
+          "id": "minecraft:book",
+          "Count": 1
+        },
+        {
+          "Slot": 12,
+          "id": "minecraft:paper",
+          "Count": 2
+        },
+        {
+          "Slot": 16,
+          "id": "minecraft:enchanted_book",
+          "Count": 1,
+          "tag": {
+            "StoredEnchantments": [
+              {
+                "lvl": 3,
+                "id": "minecraft:riptide"
+              }
+            ]
+          }
+        },
+        {
+          "Slot": 20,
+          "id": "minecraft:book",
+          "Count": 1
+        },
+        {
+          "Slot": 23,
+          "id": "minecraft:paper",
+          "Count": 1
+        },
+        {
+          "Slot": 24,
+          "id": "minecraft:paper",
+          "Count": 1
+        }
+      ],
+      "totals": {
+        "minecraft:paper": 10,
+        "minecraft:book": 6,
+        "minecraft:enchanted_book": 1
+      }
+    },
+    {
+      "record": "c23",
+      "container": "c23",
+      "kind": "chest",
+      "dimension": 0,
+      "pos": [
+        -1308,
+        39,
+        723
+      ],
+      "part": "single",
+      "source_state": "pending",
+      "source_table": "minecraft:chests/stronghold_library",
+      "source_loot_seed": "8360585787008730164",
+      "lab": "lab-B",
+      "proof": "evidence/chests/c23.png",
+      "items": [
+        {
+          "Slot": 0,
+          "id": "minecraft:paper",
+          "Count": 5
+        },
+        {
+          "Slot": 10,
+          "id": "minecraft:book",
+          "Count": 1
+        },
+        {
+          "Slot": 16,
+          "id": "minecraft:paper",
+          "Count": 1
+        }
+      ],
+      "totals": {
+        "minecraft:paper": 6,
+        "minecraft:book": 1
+      }
+    },
+    {
+      "record": "c24",
+      "container": "c24",
+      "kind": "chest",
+      "dimension": 0,
+      "pos": [
+        -1343,
+        37,
+        740
+      ],
+      "part": "single",
+      "source_state": "pending",
+      "source_table": "minecraft:chests/igloo_chest",
+      "source_loot_seed": "8786582799356738420",
+      "lab": "lab-B",
+      "proof": "evidence/chests/c24.png",
+      "items": [
+        {
+          "Slot": 6,
+          "id": "minecraft:apple",
+          "Count": 1
+        },
+        {
+          "Slot": 10,
+          "id": "minecraft:rotten_flesh",
+          "Count": 1
+        },
+        {
+          "Slot": 12,
+          "id": "minecraft:apple",
+          "Count": 1
+        },
+        {
+          "Slot": 13,
+          "id": "minecraft:apple",
+          "Count": 1
+        },
+        {
+          "Slot": 19,
+          "id": "minecraft:apple",
+          "Count": 1
+        },
+        {
+          "Slot": 20,
+          "id": "minecraft:apple",
+          "Count": 1
+        },
+        {
+          "Slot": 23,
+          "id": "minecraft:golden_apple",
+          "Count": 1
+        }
+      ],
+      "totals": {
+        "minecraft:apple": 5,
+        "minecraft:rotten_flesh": 1,
+        "minecraft:golden_apple": 1
+      }
+    },
+    {
+      "record": "c25",
+      "container": "c25",
+      "kind": "chest",
+      "dimension": -1,
+      "pos": [
+        123,
+        65,
+        113
+      ],
+      "part": "single",
+      "source_state": "pending",
+      "source_table": "minecraft:chests/nether_bridge",
+      "source_loot_seed": "-1265171951429397415",
+      "lab": "lab-B",
+      "proof": "evidence/chests/c25.png",
+      "items": [
+        {
+          "Slot": 5,
+          "id": "minecraft:iron_horse_armor",
+          "Count": 1
+        },
+        {
+          "Slot": 14,
+          "id": "minecraft:gold_ingot",
+          "Count": 1
+        }
+      ],
+      "totals": {
+        "minecraft:iron_horse_armor": 1,
+        "minecraft:gold_ingot": 1
+      }
+    },
+    {
+      "record": "c26",
+      "container": "c26",
+      "kind": "chest",
+      "dimension": -1,
+      "pos": [
+        108,
+        58,
+        138
+      ],
+      "part": "single",
+      "source_state": "pending",
+      "source_table": "minecraft:chests/nether_bridge",
+      "source_loot_seed": "-3159169173632408613",
+      "lab": "lab-B",
+      "proof": "evidence/chests/c26.png",
+      "items": [
+        {
+          "Slot": 1,
+          "id": "minecraft:gold_ingot",
+          "Count": 1
+        },
+        {
+          "Slot": 8,
+          "id": "minecraft:gold_ingot",
+          "Count": 1
+        },
+        {
+          "Slot": 9,
+          "id": "minecraft:golden_chestplate",
+          "Count": 1,
+          "tag": {
+            "Damage": 0
+          }
+        },
+        {
+          "Slot": 15,
+          "id": "minecraft:gold_ingot",
+          "Count": 1
+        },
+        {
+          "Slot": 18,
+          "id": "minecraft:iron_ingot",
+          "Count": 1
+        },
+        {
+          "Slot": 21,
+          "id": "minecraft:iron_ingot",
+          "Count": 1
+        },
+        {
+          "Slot": 22,
+          "id": "minecraft:diamond",
+          "Count": 1
+        }
+      ],
+      "totals": {
+        "minecraft:gold_ingot": 3,
+        "minecraft:iron_ingot": 2,
+        "minecraft:golden_chestplate": 1,
+        "minecraft:diamond": 1
+      }
+    },
+    {
+      "record": "c27",
+      "container": "c27",
+      "kind": "chest",
+      "dimension": -1,
+      "pos": [
+        158,
+        73,
+        143
+      ],
+      "part": "single",
+      "source_state": "pending",
+      "source_table": "minecraft:chests/nether_bridge",
+      "source_loot_seed": "-2054393628530052632",
+      "lab": "lab-B",
+      "proof": "evidence/chests/c27.png",
+      "items": [
+        {
+          "Slot": 5,
+          "id": "minecraft:saddle",
+          "Count": 1
+        },
+        {
+          "Slot": 6,
+          "id": "minecraft:golden_horse_armor",
+          "Count": 1
+        },
+        {
+          "Slot": 10,
+          "id": "minecraft:iron_horse_armor",
+          "Count": 1
+        },
+        {
+          "Slot": 20,
+          "id": "minecraft:gold_ingot",
+          "Count": 1
+        },
+        {
+          "Slot": 24,
+          "id": "minecraft:gold_ingot",
+          "Count": 1
+        }
+      ],
+      "totals": {
+        "minecraft:gold_ingot": 2,
+        "minecraft:saddle": 1,
+        "minecraft:golden_horse_armor": 1,
+        "minecraft:iron_horse_armor": 1
+      }
+    },
+    {
+      "record": "c28",
+      "container": "c28",
+      "kind": "chest",
+      "dimension": -1,
+      "pos": [
+        130,
+        58,
+        148
+      ],
+      "part": "single",
+      "source_state": "pending",
+      "source_table": "minecraft:chests/nether_bridge",
+      "source_loot_seed": "7550850279919883374",
+      "lab": "lab-B",
+      "proof": "evidence/chests/c28.png",
+      "items": [
+        {
+          "Slot": 3,
+          "id": "minecraft:nether_wart",
+          "Count": 1
+        },
+        {
+          "Slot": 11,
+          "id": "minecraft:nether_wart",
+          "Count": 1
+        },
+        {
+          "Slot": 12,
+          "id": "minecraft:nether_wart",
+          "Count": 4
+        },
+        {
+          "Slot": 16,
+          "id": "minecraft:golden_chestplate",
+          "Count": 1,
+          "tag": {
+            "Damage": 0
+          }
+        },
+        {
+          "Slot": 23,
+          "id": "minecraft:flint_and_steel",
+          "Count": 1,
+          "tag": {
+            "Damage": 0
+          }
+        },
+        {
+          "Slot": 25,
+          "id": "minecraft:nether_wart",
+          "Count": 1
+        }
+      ],
+      "totals": {
+        "minecraft:nether_wart": 7,
+        "minecraft:golden_chestplate": 1,
+        "minecraft:flint_and_steel": 1
+      }
+    },
+    {
+      "record": "c29",
+      "container": "c29",
+      "kind": "chest",
+      "dimension": -1,
+      "pos": [
+        78,
+        59,
+        168
+      ],
+      "part": "single",
+      "source_state": "pending",
+      "source_table": "minecraft:chests/nether_bridge",
+      "source_loot_seed": "8027055239394128788",
+      "lab": "lab-B",
+      "proof": "evidence/chests/c29.png",
+      "items": [
+        {
+          "Slot": 2,
+          "id": "minecraft:nether_wart",
+          "Count": 2
+        },
+        {
+          "Slot": 5,
+          "id": "minecraft:saddle",
+          "Count": 1
+        },
+        {
+          "Slot": 9,
+          "id": "minecraft:nether_wart",
+          "Count": 5
+        },
+        {
+          "Slot": 15,
+          "id": "minecraft:iron_ingot",
+          "Count": 1
+        },
+        {
+          "Slot": 20,
+          "id": "minecraft:iron_ingot",
+          "Count": 1
+        },
+        {
+          "Slot": 22,
+          "id": "minecraft:saddle",
+          "Count": 1
+        }
+      ],
+      "totals": {
+        "minecraft:nether_wart": 7,
+        "minecraft:saddle": 2,
+        "minecraft:iron_ingot": 2
+      }
+    },
+    {
+      "record": "c30",
+      "container": "c30",
+      "kind": "chest",
+      "dimension": -1,
+      "pos": [
+        -178,
+        36,
+        12
+      ],
+      "part": "single",
+      "source_state": "pending",
+      "source_table": "minecraft:chests/bastion_treasure",
+      "source_loot_seed": "3287441963143465254",
+      "lab": "lab-B",
+      "proof": "evidence/chests/c30.png",
+      "items": [
+        {
+          "Slot": 3,
+          "id": "minecraft:iron_nugget",
+          "Count": 1
+        },
+        {
+          "Slot": 4,
+          "id": "minecraft:gold_block",
+          "Count": 1
+        },
+        {
+          "Slot": 5,
+          "id": "minecraft:gilded_blackstone",
+          "Count": 1
+        },
+        {
+          "Slot": 6,
+          "id": "minecraft:crying_obsidian",
+          "Count": 1
+        },
+        {
+          "Slot": 7,
+          "id": "minecraft:crying_obsidian",
+          "Count": 1
+        },
+        {
+          "Slot": 8,
+          "id": "minecraft:diamond_sword",
+          "Count": 1,
+          "tag": {
+            "Damage": 831,
+            "Enchantments": [
+              {
+                "lvl": 2,
+                "id": "minecraft:knockback"
+              }
+            ]
+          }
+        },
+        {
+          "Slot": 9,
+          "id": "minecraft:iron_nugget",
+          "Count": 2
+        },
+        {
+          "Slot": 13,
+          "id": "minecraft:gilded_blackstone",
+          "Count": 1
+        },
+        {
+          "Slot": 17,
+          "id": "minecraft:gold_block",
+          "Count": 1
+        },
+        {
+          "Slot": 19,
+          "id": "minecraft:iron_nugget",
+          "Count": 12
+        },
+        {
+          "Slot": 22,
+          "id": "minecraft:gilded_blackstone",
+          "Count": 2
+        },
+        {
+          "Slot": 26,
+          "id": "minecraft:gilded_blackstone",
+          "Count": 1
+        }
+      ],
+      "totals": {
+        "minecraft:iron_nugget": 15,
+        "minecraft:gilded_blackstone": 5,
+        "minecraft:gold_block": 2,
+        "minecraft:crying_obsidian": 2,
+        "minecraft:diamond_sword": 1
+      }
+    },
+    {
+      "record": "c31",
+      "container": "c31",
+      "kind": "chest",
+      "dimension": -1,
+      "pos": [
+        -169,
+        38,
+        0
+      ],
+      "part": "single",
+      "source_state": "pending",
+      "source_table": "minecraft:chests/bastion_other",
+      "source_loot_seed": "3153947113544193842",
+      "lab": "lab-B",
+      "proof": "evidence/chests/c31.png",
+      "items": [
+        {
+          "Slot": 0,
+          "id": "minecraft:arrow",
+          "Count": 4
+        },
+        {
+          "Slot": 2,
+          "id": "minecraft:music_disc_pigstep",
+          "Count": 1
+        },
+        {
+          "Slot": 5,
+          "id": "minecraft:arrow",
+          "Count": 1
+        },
+        {
+          "Slot": 7,
+          "id": "minecraft:bone_block",
+          "Count": 3
+        },
+        {
+          "Slot": 8,
+          "id": "minecraft:golden_boots",
+          "Count": 1,
+          "tag": {
+            "Damage": 0,
+            "Enchantments": [
+              {
+                "lvl": 1,
+                "id": "minecraft:soul_speed"
+              }
+            ]
+          }
+        },
+        {
+          "Slot": 12,
+          "id": "minecraft:iron_nugget",
+          "Count": 1
+        },
+        {
+          "Slot": 15,
+          "id": "minecraft:golden_boots",
+          "Count": 1,
+          "tag": {
+            "Damage": 0,
+            "Enchantments": [
+              {
+                "lvl": 1,
+                "id": "minecraft:soul_speed"
+              }
+            ]
+          }
+        },
+        {
+          "Slot": 16,
+          "id": "minecraft:arrow",
+          "Count": 2
+        },
+        {
+          "Slot": 18,
+          "id": "minecraft:iron_nugget",
+          "Count": 1
+        },
+        {
+          "Slot": 21,
+          "id": "minecraft:bone_block",
+          "Count": 1
+        },
+        {
+          "Slot": 23,
+          "id": "minecraft:arrow",
+          "Count": 1
+        },
+        {
+          "Slot": 24,
+          "id": "minecraft:iron_nugget",
+          "Count": 6
+        },
+        {
+          "Slot": 25,
+          "id": "minecraft:arrow",
+          "Count": 1
+        }
+      ],
+      "totals": {
+        "minecraft:arrow": 9,
+        "minecraft:iron_nugget": 8,
+        "minecraft:bone_block": 4,
+        "minecraft:golden_boots": 2,
+        "minecraft:music_disc_pigstep": 1
+      }
+    },
+    {
+      "record": "c32",
+      "container": "c32",
+      "kind": "chest",
+      "dimension": -1,
+      "pos": [
+        -188,
+        38,
+        27
+      ],
+      "part": "single",
+      "source_state": "pending",
+      "source_table": "minecraft:chests/bastion_other",
+      "source_loot_seed": "7374142188506522165",
+      "lab": "lab-B",
+      "proof": "evidence/chests/c32.png",
+      "items": [
+        {
+          "Slot": 1,
+          "id": "minecraft:arrow",
+          "Count": 1
+        },
+        {
+          "Slot": 2,
+          "id": "minecraft:arrow",
+          "Count": 1
+        },
+        {
+          "Slot": 3,
+          "id": "minecraft:chain",
+          "Count": 2
+        },
+        {
+          "Slot": 4,
+          "id": "minecraft:arrow",
+          "Count": 1
+        },
+        {
+          "Slot": 5,
+          "id": "minecraft:crying_obsidian",
+          "Count": 1
+        },
+        {
+          "Slot": 6,
+          "id": "minecraft:arrow",
+          "Count": 1
+        },
+        {
+          "Slot": 7,
+          "id": "minecraft:chain",
+          "Count": 1
+        },
+        {
+          "Slot": 9,
+          "id": "minecraft:gold_block",
+          "Count": 1
+        },
+        {
+          "Slot": 11,
+          "id": "minecraft:arrow",
+          "Count": 2
+        },
+        {
+          "Slot": 14,
+          "id": "minecraft:arrow",
+          "Count": 2
+        },
+        {
+          "Slot": 16,
+          "id": "minecraft:gold_nugget",
+          "Count": 1
+        },
+        {
+          "Slot": 18,
+          "id": "minecraft:arrow",
+          "Count": 1
+        },
+        {
+          "Slot": 19,
+          "id": "minecraft:gold_nugget",
+          "Count": 1
+        },
+        {
+          "Slot": 20,
+          "id": "minecraft:gilded_blackstone",
+          "Count": 1
+        },
+        {
+          "Slot": 21,
+          "id": "minecraft:arrow",
+          "Count": 1
+        },
+        {
+          "Slot": 22,
+          "id": "minecraft:arrow",
+          "Count": 1
+        },
+        {
+          "Slot": 23,
+          "id": "minecraft:arrow",
+          "Count": 1
+        },
+        {
+          "Slot": 24,
+          "id": "minecraft:golden_chestplate",
+          "Count": 1,
+          "tag": {
+            "Damage": 0
+          }
+        },
+        {
+          "Slot": 26,
+          "id": "minecraft:arrow",
+          "Count": 2
+        }
+      ],
+      "totals": {
+        "minecraft:arrow": 14,
+        "minecraft:chain": 3,
+        "minecraft:gold_nugget": 2,
+        "minecraft:crying_obsidian": 1,
+        "minecraft:gold_block": 1,
+        "minecraft:gilded_blackstone": 1,
+        "minecraft:golden_chestplate": 1
+      }
+    },
+    {
+      "record": "c33",
+      "container": "c33",
+      "kind": "chest",
+      "dimension": -1,
+      "pos": [
+        -177,
+        82,
+        55
+      ],
+      "part": "single",
+      "source_state": "pending",
+      "source_table": "minecraft:chests/bastion_other",
+      "source_loot_seed": "-7759239006727794844",
+      "lab": "lab-B",
+      "proof": "evidence/chests/c33.png",
+      "items": [
+        {
+          "Slot": 3,
+          "id": "minecraft:arrow",
+          "Count": 1
+        },
+        {
+          "Slot": 4,
+          "id": "minecraft:crying_obsidian",
+          "Count": 1
+        },
+        {
+          "Slot": 5,
+          "id": "minecraft:arrow",
+          "Count": 2
+        },
+        {
+          "Slot": 6,
+          "id": "minecraft:gold_nugget",
+          "Count": 1
+        },
+        {
+          "Slot": 7,
+          "id": "minecraft:gold_nugget",
+          "Count": 1
+        },
+        {
+          "Slot": 8,
+          "id": "minecraft:arrow",
+          "Count": 1
+        },
+        {
+          "Slot": 9,
+          "id": "minecraft:gold_nugget",
+          "Count": 3
+        },
+        {
+          "Slot": 12,
+          "id": "minecraft:golden_boots",
+          "Count": 1,
+          "tag": {
+            "Damage": 0
+          }
+        },
+        {
+          "Slot": 15,
+          "id": "minecraft:golden_leggings",
+          "Count": 1,
+          "tag": {
+            "Damage": 0
+          }
+        },
+        {
+          "Slot": 18,
+          "id": "minecraft:arrow",
+          "Count": 1
+        },
+        {
+          "Slot": 19,
+          "id": "minecraft:magma_cream",
+          "Count": 1
+        },
+        {
+          "Slot": 20,
+          "id": "minecraft:gold_nugget",
+          "Count": 1
+        },
+        {
+          "Slot": 23,
+          "id": "minecraft:magma_cream",
+          "Count": 1
+        },
+        {
+          "Slot": 24,
+          "id": "minecraft:magma_cream",
+          "Count": 1
+        },
+        {
+          "Slot": 25,
+          "id": "minecraft:gold_nugget",
+          "Count": 2
+        }
+      ],
+      "totals": {
+        "minecraft:gold_nugget": 8,
+        "minecraft:arrow": 5,
+        "minecraft:magma_cream": 3,
+        "minecraft:crying_obsidian": 1,
+        "minecraft:golden_boots": 1,
+        "minecraft:golden_leggings": 1
+      }
+    },
+    {
+      "record": "c34",
+      "container": "c34",
+      "kind": "chest",
+      "dimension": -1,
+      "pos": [
+        -179,
+        82,
+        57
+      ],
+      "part": "single",
+      "source_state": "pending",
+      "source_table": "minecraft:chests/bastion_other",
+      "source_loot_seed": "7950077294193927789",
+      "lab": "lab-B",
+      "proof": "evidence/chests/c34.png",
+      "items": [
+        {
+          "Slot": 1,
+          "id": "minecraft:bone_block",
+          "Count": 1
+        },
+        {
+          "Slot": 2,
+          "id": "minecraft:chain",
+          "Count": 4
+        },
+        {
+          "Slot": 4,
+          "id": "minecraft:chain",
+          "Count": 1
+        },
+        {
+          "Slot": 5,
+          "id": "minecraft:bone_block",
+          "Count": 1
+        },
+        {
+          "Slot": 10,
+          "id": "minecraft:arrow",
+          "Count": 1
+        },
+        {
+          "Slot": 11,
+          "id": "minecraft:arrow",
+          "Count": 4
+        },
+        {
+          "Slot": 13,
+          "id": "minecraft:arrow",
+          "Count": 6
+        },
+        {
+          "Slot": 16,
+          "id": "minecraft:golden_chestplate",
+          "Count": 1,
+          "tag": {
+            "Damage": 0
+          }
+        },
+        {
+          "Slot": 20,
+          "id": "minecraft:arrow",
+          "Count": 1
+        },
+        {
+          "Slot": 23,
+          "id": "minecraft:bone_block",
+          "Count": 1
+        },
+        {
+          "Slot": 25,
+          "id": "minecraft:golden_boots",
+          "Count": 1,
+          "tag": {
+            "Damage": 0,
+            "Enchantments": [
+              {
+                "lvl": 2,
+                "id": "minecraft:soul_speed"
+              }
+            ]
+          }
+        },
+        {
+          "Slot": 26,
+          "id": "minecraft:chain",
+          "Count": 1
+        }
+      ],
+      "totals": {
+        "minecraft:arrow": 12,
+        "minecraft:chain": 6,
+        "minecraft:bone_block": 3,
+        "minecraft:golden_chestplate": 1,
+        "minecraft:golden_boots": 1
+      }
+    },
+    {
+      "record": "c35",
+      "container": "c35",
+      "kind": "chest",
+      "dimension": -1,
+      "pos": [
+        -189,
+        59,
+        0
+      ],
+      "part": "single",
+      "source_state": "pending",
+      "source_table": "minecraft:chests/bastion_other",
+      "source_loot_seed": "4285647533896940232",
+      "lab": "lab-B",
+      "proof": "evidence/chests/c35.png",
+      "items": [
+        {
+          "Slot": 2,
+          "id": "minecraft:bone_block",
+          "Count": 1
+        },
+        {
+          "Slot": 3,
+          "id": "minecraft:bone_block",
+          "Count": 1
+        },
+        {
+          "Slot": 7,
+          "id": "minecraft:bone_block",
+          "Count": 1
+        },
+        {
+          "Slot": 8,
+          "id": "minecraft:crying_obsidian",
+          "Count": 1
+        },
+        {
+          "Slot": 11,
+          "id": "minecraft:iron_nugget",
+          "Count": 3
+        },
+        {
+          "Slot": 12,
+          "id": "minecraft:iron_nugget",
+          "Count": 2
+        },
+        {
+          "Slot": 13,
+          "id": "minecraft:iron_ingot",
+          "Count": 1
+        },
+        {
+          "Slot": 14,
+          "id": "minecraft:crying_obsidian",
+          "Count": 1
+        },
+        {
+          "Slot": 15,
+          "id": "minecraft:bone_block",
+          "Count": 1
+        },
+        {
+          "Slot": 16,
+          "id": "minecraft:bone_block",
+          "Count": 1
+        },
+        {
+          "Slot": 17,
+          "id": "minecraft:golden_sword",
+          "Count": 1,
+          "tag": {
+            "Damage": 0
+          }
+        },
+        {
+          "Slot": 20,
+          "id": "minecraft:bone_block",
+          "Count": 1
+        },
+        {
+          "Slot": 26,
+          "id": "minecraft:netherite_scrap",
+          "Count": 1
+        }
+      ],
+      "totals": {
+        "minecraft:bone_block": 6,
+        "minecraft:iron_nugget": 5,
+        "minecraft:crying_obsidian": 2,
+        "minecraft:iron_ingot": 1,
+        "minecraft:golden_sword": 1,
+        "minecraft:netherite_scrap": 1
+      }
+    },
+    {
+      "record": "c36",
+      "container": "c36",
+      "kind": "chest",
+      "dimension": -1,
+      "pos": [
+        -192,
+        59,
+        24
+      ],
+      "part": "single",
+      "source_state": "pending",
+      "source_table": "minecraft:chests/bastion_other",
+      "source_loot_seed": "8236481679858917386",
+      "lab": "lab-B",
+      "proof": "evidence/chests/c36.png",
+      "items": [
+        {
+          "Slot": 1,
+          "id": "minecraft:golden_sword",
+          "Count": 1,
+          "tag": {
+            "Damage": 0
+          }
+        },
+        {
+          "Slot": 2,
+          "id": "minecraft:obsidian",
+          "Count": 1
+        },
+        {
+          "Slot": 3,
+          "id": "minecraft:obsidian",
+          "Count": 2
+        },
+        {
+          "Slot": 6,
+          "id": "minecraft:iron_nugget",
+          "Count": 3
+        },
+        {
+          "Slot": 7,
+          "id": "minecraft:iron_nugget",
+          "Count": 1
+        },
+        {
+          "Slot": 8,
+          "id": "minecraft:string",
+          "Count": 2
+        },
+        {
+          "Slot": 11,
+          "id": "minecraft:iron_nugget",
+          "Count": 1
+        },
+        {
+          "Slot": 12,
+          "id": "minecraft:obsidian",
+          "Count": 2
+        },
+        {
+          "Slot": 16,
+          "id": "minecraft:iron_nugget",
+          "Count": 1
+        },
+        {
+          "Slot": 21,
+          "id": "minecraft:obsidian",
+          "Count": 1
+        },
+        {
+          "Slot": 22,
+          "id": "minecraft:iron_nugget",
+          "Count": 2
+        },
+        {
+          "Slot": 25,
+          "id": "minecraft:string",
+          "Count": 4
+        }
+      ],
+      "totals": {
+        "minecraft:iron_nugget": 8,
+        "minecraft:obsidian": 6,
+        "minecraft:string": 6,
+        "minecraft:golden_sword": 1
+      }
+    },
+    {
+      "record": "c37",
+      "container": "c37",
+      "kind": "chest",
+      "dimension": -1,
+      "pos": [
+        -165,
+        82,
+        59
+      ],
+      "part": "left",
+      "source_state": "pending",
+      "source_table": "minecraft:chests/bastion_other",
+      "source_loot_seed": "-6007951342885872298",
+      "lab": "lab-B",
+      "proof": "evidence/chests/c37.png",
+      "items": [
+        {
+          "Slot": 0,
+          "id": "minecraft:gold_ingot",
+          "Count": 1
+        },
+        {
+          "Slot": 1,
+          "id": "minecraft:crying_obsidian",
+          "Count": 1
+        },
+        {
+          "Slot": 2,
+          "id": "minecraft:gilded_blackstone",
+          "Count": 1
+        },
+        {
+          "Slot": 5,
+          "id": "minecraft:crying_obsidian",
+          "Count": 4
+        },
+        {
+          "Slot": 6,
+          "id": "minecraft:gold_ingot",
+          "Count": 1
+        },
+        {
+          "Slot": 7,
+          "id": "minecraft:bone_block",
+          "Count": 1
+        },
+        {
+          "Slot": 9,
+          "id": "minecraft:bone_block",
+          "Count": 1
+        },
+        {
+          "Slot": 12,
+          "id": "minecraft:arrow",
+          "Count": 7
+        },
+        {
+          "Slot": 15,
+          "id": "minecraft:bone_block",
+          "Count": 1
+        },
+        {
+          "Slot": 16,
+          "id": "minecraft:bone_block",
+          "Count": 1
+        },
+        {
+          "Slot": 26,
+          "id": "minecraft:arrow",
+          "Count": 3
+        }
+      ],
+      "totals": {
+        "minecraft:arrow": 10,
+        "minecraft:crying_obsidian": 5,
+        "minecraft:bone_block": 4,
+        "minecraft:gold_ingot": 2,
+        "minecraft:gilded_blackstone": 1
+      }
+    },
+    {
+      "record": "c38",
+      "container": "c37",
+      "kind": "chest",
+      "dimension": -1,
+      "pos": [
+        -164,
+        82,
+        59
+      ],
+      "part": "right",
+      "source_state": "pending",
+      "source_table": "minecraft:chests/bastion_other",
+      "source_loot_seed": "5554795407643393092",
+      "lab": "lab-B",
+      "proof": "evidence/chests/c37.png",
+      "items": [
+        {
+          "Slot": 0,
+          "id": "minecraft:obsidian",
+          "Count": 1
+        },
+        {
+          "Slot": 1,
+          "id": "minecraft:string",
+          "Count": 2
+        },
+        {
+          "Slot": 2,
+          "id": "minecraft:spectral_arrow",
+          "Count": 1
+        },
+        {
+          "Slot": 4,
+          "id": "minecraft:iron_nugget",
+          "Count": 1
+        },
+        {
+          "Slot": 5,
+          "id": "minecraft:iron_nugget",
+          "Count": 2
+        },
+        {
+          "Slot": 6,
+          "id": "minecraft:magma_cream",
+          "Count": 2
+        },
+        {
+          "Slot": 9,
+          "id": "minecraft:spectral_arrow",
+          "Count": 1
+        },
+        {
+          "Slot": 10,
+          "id": "minecraft:gold_nugget",
+          "Count": 2
+        },
+        {
+          "Slot": 11,
+          "id": "minecraft:iron_nugget",
+          "Count": 1
+        },
+        {
+          "Slot": 13,
+          "id": "minecraft:string",
+          "Count": 3
+        },
+        {
+          "Slot": 14,
+          "id": "minecraft:obsidian",
+          "Count": 1
+        },
+        {
+          "Slot": 17,
+          "id": "minecraft:golden_sword",
+          "Count": 1,
+          "tag": {
+            "Damage": 0
+          }
+        },
+        {
+          "Slot": 18,
+          "id": "minecraft:spectral_arrow",
+          "Count": 1
+        },
+        {
+          "Slot": 19,
+          "id": "minecraft:spectral_arrow",
+          "Count": 1
+        },
+        {
+          "Slot": 21,
+          "id": "minecraft:gold_nugget",
+          "Count": 2
+        },
+        {
+          "Slot": 22,
+          "id": "minecraft:obsidian",
+          "Count": 3
+        },
+        {
+          "Slot": 23,
+          "id": "minecraft:magma_cream",
+          "Count": 4
+        },
+        {
+          "Slot": 25,
+          "id": "minecraft:spectral_arrow",
+          "Count": 1
+        }
+      ],
+      "totals": {
+        "minecraft:magma_cream": 6,
+        "minecraft:obsidian": 5,
+        "minecraft:string": 5,
+        "minecraft:spectral_arrow": 5,
+        "minecraft:iron_nugget": 4,
+        "minecraft:gold_nugget": 4,
+        "minecraft:golden_sword": 1
+      }
+    },
+    {
+      "record": "m01",
+      "container": "m01",
+      "kind": "chest_minecart",
+      "dimension": 0,
+      "pos": [
+        139.5,
+        29.0625,
+        -179.5
+      ],
+      "part": null,
+      "source_state": "pending",
+      "source_table": "minecraft:chests/abandoned_mineshaft",
+      "source_loot_seed": "3906942075335135123",
+      "lab": "lab-C",
+      "proof": "evidence/chests/m01.png",
+      "items": [
+        {
+          "Slot": 2,
+          "id": "minecraft:activator_rail",
+          "Count": 1
+        },
+        {
+          "Slot": 3,
+          "id": "minecraft:rail",
+          "Count": 1
+        },
+        {
+          "Slot": 5,
+          "id": "minecraft:name_tag",
+          "Count": 1
+        },
+        {
+          "Slot": 6,
+          "id": "minecraft:pumpkin_seeds",
+          "Count": 1
+        },
+        {
+          "Slot": 9,
+          "id": "minecraft:torch",
+          "Count": 3
+        },
+        {
+          "Slot": 11,
+          "id": "minecraft:activator_rail",
+          "Count": 1
+        },
+        {
+          "Slot": 12,
+          "id": "minecraft:torch",
+          "Count": 1
+        },
+        {
+          "Slot": 13,
+          "id": "minecraft:pumpkin_seeds",
+          "Count": 1
+        },
+        {
+          "Slot": 15,
+          "id": "minecraft:coal",
+          "Count": 4
+        },
+        {
+          "Slot": 17,
+          "id": "minecraft:torch",
+          "Count": 3
+        },
+        {
+          "Slot": 18,
+          "id": "minecraft:rail",
+          "Count": 1
+        },
+        {
+          "Slot": 20,
+          "id": "minecraft:pumpkin_seeds",
+          "Count": 1
+        },
+        {
+          "Slot": 21,
+          "id": "minecraft:rail",
+          "Count": 1
+        },
+        {
+          "Slot": 22,
+          "id": "minecraft:coal",
+          "Count": 1
+        },
+        {
+          "Slot": 24,
+          "id": "minecraft:activator_rail",
+          "Count": 1
+        },
+        {
+          "Slot": 25,
+          "id": "minecraft:rail",
+          "Count": 1
+        }
+      ],
+      "totals": {
+        "minecraft:torch": 7,
+        "minecraft:coal": 5,
+        "minecraft:rail": 4,
+        "minecraft:activator_rail": 3,
+        "minecraft:pumpkin_seeds": 3,
+        "minecraft:name_tag": 1
+      },
+      "matched_by": "entity_uuid_and_position"
+    },
+    {
+      "record": "m02",
+      "container": "m02",
+      "kind": "chest_minecart",
+      "dimension": 0,
+      "pos": [
+        136.5,
+        30.0625,
+        -129.5
+      ],
+      "part": null,
+      "source_state": "pending",
+      "source_table": "minecraft:chests/abandoned_mineshaft",
+      "source_loot_seed": "-8760440057289110629",
+      "lab": "lab-C",
+      "proof": "evidence/chests/m02.png",
+      "items": [
+        {
+          "Slot": 0,
+          "id": "minecraft:rail",
+          "Count": 1
+        },
+        {
+          "Slot": 1,
+          "id": "minecraft:enchanted_book",
+          "Count": 1,
+          "tag": {
+            "StoredEnchantments": [
+              {
+                "lvl": 3,
+                "id": "minecraft:smite"
+              }
+            ]
+          }
+        },
+        {
+          "Slot": 3,
+          "id": "minecraft:rail",
+          "Count": 1
+        },
+        {
+          "Slot": 4,
+          "id": "minecraft:rail",
+          "Count": 1
+        },
+        {
+          "Slot": 6,
+          "id": "minecraft:rail",
+          "Count": 1
+        },
+        {
+          "Slot": 7,
+          "id": "minecraft:bread",
+          "Count": 1
+        },
+        {
+          "Slot": 8,
+          "id": "minecraft:bread",
+          "Count": 1
+        },
+        {
+          "Slot": 9,
+          "id": "minecraft:rail",
+          "Count": 1
+        },
+        {
+          "Slot": 10,
+          "id": "minecraft:rail",
+          "Count": 1
+        },
+        {
+          "Slot": 11,
+          "id": "minecraft:pumpkin_seeds",
+          "Count": 2
+        },
+        {
+          "Slot": 12,
+          "id": "minecraft:coal",
+          "Count": 2
+        },
+        {
+          "Slot": 14,
+          "id": "minecraft:powered_rail",
+          "Count": 1
+        },
+        {
+          "Slot": 17,
+          "id": "minecraft:rail",
+          "Count": 1
+        },
+        {
+          "Slot": 18,
+          "id": "minecraft:coal",
+          "Count": 2
+        },
+        {
+          "Slot": 19,
+          "id": "minecraft:pumpkin_seeds",
+          "Count": 1
+        },
+        {
+          "Slot": 20,
+          "id": "minecraft:pumpkin_seeds",
+          "Count": 1
+        },
+        {
+          "Slot": 21,
+          "id": "minecraft:bread",
+          "Count": 1
+        },
+        {
+          "Slot": 22,
+          "id": "minecraft:powered_rail",
+          "Count": 2
+        },
+        {
+          "Slot": 23,
+          "id": "minecraft:rail",
+          "Count": 1
+        },
+        {
+          "Slot": 24,
+          "id": "minecraft:rail",
+          "Count": 1
+        },
+        {
+          "Slot": 25,
+          "id": "minecraft:pumpkin_seeds",
+          "Count": 1
+        },
+        {
+          "Slot": 26,
+          "id": "minecraft:pumpkin_seeds",
+          "Count": 1
+        }
+      ],
+      "totals": {
+        "minecraft:rail": 9,
+        "minecraft:pumpkin_seeds": 6,
+        "minecraft:coal": 4,
+        "minecraft:bread": 3,
+        "minecraft:powered_rail": 3,
+        "minecraft:enchanted_book": 1
+      },
+      "matched_by": "entity_uuid_and_position"
+    },
+    {
+      "record": "m03",
+      "container": "m03",
+      "kind": "chest_minecart",
+      "dimension": 0,
+      "pos": [
+        -1245.5,
+        13.0625,
+        607.5
+      ],
+      "part": null,
+      "source_state": "pending",
+      "source_table": "minecraft:chests/abandoned_mineshaft",
+      "source_loot_seed": "9151526856460499798",
+      "lab": "lab-C",
+      "proof": "evidence/chests/m03.png",
+      "items": [
+        {
+          "Slot": 0,
+          "id": "minecraft:torch",
+          "Count": 1
+        },
+        {
+          "Slot": 1,
+          "id": "minecraft:bread",
+          "Count": 1
+        },
+        {
+          "Slot": 2,
+          "id": "minecraft:rail",
+          "Count": 2
+        },
+        {
+          "Slot": 3,
+          "id": "minecraft:lapis_lazuli",
+          "Count": 1
+        },
+        {
+          "Slot": 4,
+          "id": "minecraft:powered_rail",
+          "Count": 1
+        },
+        {
+          "Slot": 5,
+          "id": "minecraft:rail",
+          "Count": 1
+        },
+        {
+          "Slot": 6,
+          "id": "minecraft:beetroot_seeds",
+          "Count": 1
+        },
+        {
+          "Slot": 7,
+          "id": "minecraft:lapis_lazuli",
+          "Count": 1
+        },
+        {
+          "Slot": 8,
+          "id": "minecraft:torch",
+          "Count": 1
+        },
+        {
+          "Slot": 9,
+          "id": "minecraft:golden_apple",
+          "Count": 1
+        },
+        {
+          "Slot": 10,
+          "id": "minecraft:gold_ingot",
+          "Count": 1
+        },
+        {
+          "Slot": 11,
+          "id": "minecraft:rail",
+          "Count": 1
+        },
+        {
+          "Slot": 12,
+          "id": "minecraft:powered_rail",
+          "Count": 1
+        },
+        {
+          "Slot": 13,
+          "id": "minecraft:torch",
+          "Count": 1
+        },
+        {
+          "Slot": 14,
+          "id": "minecraft:rail",
+          "Count": 2
+        },
+        {
+          "Slot": 15,
+          "id": "minecraft:torch",
+          "Count": 1
+        },
+        {
+          "Slot": 16,
+          "id": "minecraft:rail",
+          "Count": 1
+        },
+        {
+          "Slot": 17,
+          "id": "minecraft:torch",
+          "Count": 1
+        },
+        {
+          "Slot": 18,
+          "id": "minecraft:torch",
+          "Count": 5
+        },
+        {
+          "Slot": 19,
+          "id": "minecraft:lapis_lazuli",
+          "Count": 1
+        },
+        {
+          "Slot": 20,
+          "id": "minecraft:rail",
+          "Count": 1
+        },
+        {
+          "Slot": 21,
+          "id": "minecraft:beetroot_seeds",
+          "Count": 2
+        },
+        {
+          "Slot": 22,
+          "id": "minecraft:lapis_lazuli",
+          "Count": 1
+        },
+        {
+          "Slot": 23,
+          "id": "minecraft:gold_ingot",
+          "Count": 1
+        },
+        {
+          "Slot": 25,
+          "id": "minecraft:lapis_lazuli",
+          "Count": 1
+        },
+        {
+          "Slot": 26,
+          "id": "minecraft:torch",
+          "Count": 1
+        }
+      ],
+      "totals": {
+        "minecraft:torch": 11,
+        "minecraft:rail": 8,
+        "minecraft:lapis_lazuli": 5,
+        "minecraft:beetroot_seeds": 3,
+        "minecraft:powered_rail": 2,
+        "minecraft:gold_ingot": 2,
+        "minecraft:bread": 1,
+        "minecraft:golden_apple": 1
+      },
+      "matched_by": "entity_uuid_and_position"
+    },
+    {
+      "record": "m04",
+      "container": "m04",
+      "kind": "chest_minecart",
+      "dimension": 0,
+      "pos": [
+        -1314.5,
+        16.0625,
+        758.5
+      ],
+      "part": null,
+      "source_state": "pending",
+      "source_table": "minecraft:chests/abandoned_mineshaft",
+      "source_loot_seed": "5759236278105174988",
+      "lab": "lab-C",
+      "proof": "evidence/chests/m04.png",
+      "items": [
+        {
+          "Slot": 0,
+          "id": "minecraft:rail",
+          "Count": 1
+        },
+        {
+          "Slot": 1,
+          "id": "minecraft:torch",
+          "Count": 1
+        },
+        {
+          "Slot": 2,
+          "id": "minecraft:rail",
+          "Count": 1
+        },
+        {
+          "Slot": 3,
+          "id": "minecraft:beetroot_seeds",
+          "Count": 1
+        },
+        {
+          "Slot": 4,
+          "id": "minecraft:torch",
+          "Count": 11
+        },
+        {
+          "Slot": 5,
+          "id": "minecraft:rail",
+          "Count": 1
+        },
+        {
+          "Slot": 6,
+          "id": "minecraft:beetroot_seeds",
+          "Count": 1
+        },
+        {
+          "Slot": 7,
+          "id": "minecraft:gold_ingot",
+          "Count": 1
+        },
+        {
+          "Slot": 8,
+          "id": "minecraft:rail",
+          "Count": 2
+        },
+        {
+          "Slot": 11,
+          "id": "minecraft:rail",
+          "Count": 1
+        },
+        {
+          "Slot": 12,
+          "id": "minecraft:torch",
+          "Count": 1
+        },
+        {
+          "Slot": 13,
+          "id": "minecraft:pumpkin_seeds",
+          "Count": 1
+        },
+        {
+          "Slot": 14,
+          "id": "minecraft:gold_ingot",
+          "Count": 1
+        },
+        {
+          "Slot": 15,
+          "id": "minecraft:torch",
+          "Count": 1
+        },
+        {
+          "Slot": 16,
+          "id": "minecraft:torch",
+          "Count": 1
+        },
+        {
+          "Slot": 17,
+          "id": "minecraft:rail",
+          "Count": 3
+        },
+        {
+          "Slot": 18,
+          "id": "minecraft:rail",
+          "Count": 1
+        },
+        {
+          "Slot": 19,
+          "id": "minecraft:pumpkin_seeds",
+          "Count": 1
+        },
+        {
+          "Slot": 22,
+          "id": "minecraft:rail",
+          "Count": 1
+        },
+        {
+          "Slot": 23,
+          "id": "minecraft:rail",
+          "Count": 2
+        }
+      ],
+      "totals": {
+        "minecraft:torch": 15,
+        "minecraft:rail": 13,
+        "minecraft:beetroot_seeds": 2,
+        "minecraft:gold_ingot": 2,
+        "minecraft:pumpkin_seeds": 2
+      },
+      "matched_by": "entity_uuid_and_position"
+    },
+    {
+      "record": "m05",
+      "container": "m05",
+      "kind": "chest_minecart",
+      "dimension": 0,
+      "pos": [
+        -1273.5,
+        17.0625,
+        781.5
+      ],
+      "part": null,
+      "source_state": "pending",
+      "source_table": "minecraft:chests/abandoned_mineshaft",
+      "source_loot_seed": "1278043593667054996",
+      "lab": "lab-C",
+      "proof": "evidence/chests/m05.png",
+      "items": [
+        {
+          "Slot": 0,
+          "id": "minecraft:torch",
+          "Count": 3
+        },
+        {
+          "Slot": 3,
+          "id": "minecraft:coal",
+          "Count": 1
+        },
+        {
+          "Slot": 4,
+          "id": "minecraft:coal",
+          "Count": 1
+        },
+        {
+          "Slot": 7,
+          "id": "minecraft:detector_rail",
+          "Count": 1
+        },
+        {
+          "Slot": 8,
+          "id": "minecraft:powered_rail",
+          "Count": 1
+        },
+        {
+          "Slot": 12,
+          "id": "minecraft:bread",
+          "Count": 2
+        },
+        {
+          "Slot": 13,
+          "id": "minecraft:torch",
+          "Count": 1
+        },
+        {
+          "Slot": 14,
+          "id": "minecraft:bread",
+          "Count": 1
+        },
+        {
+          "Slot": 15,
+          "id": "minecraft:melon_seeds",
+          "Count": 2
+        },
+        {
+          "Slot": 16,
+          "id": "minecraft:coal",
+          "Count": 2
+        },
+        {
+          "Slot": 17,
+          "id": "minecraft:detector_rail",
+          "Count": 1
+        },
+        {
+          "Slot": 18,
+          "id": "minecraft:torch",
+          "Count": 1
+        },
+        {
+          "Slot": 21,
+          "id": "minecraft:melon_seeds",
+          "Count": 2
+        },
+        {
+          "Slot": 23,
+          "id": "minecraft:name_tag",
+          "Count": 1
+        }
+      ],
+      "totals": {
+        "minecraft:torch": 5,
+        "minecraft:coal": 4,
+        "minecraft:melon_seeds": 4,
+        "minecraft:bread": 3,
+        "minecraft:detector_rail": 2,
+        "minecraft:powered_rail": 1,
+        "minecraft:name_tag": 1
+      },
+      "matched_by": "entity_uuid_and_position"
+    },
+    {
+      "record": "m06",
+      "container": "m06",
+      "kind": "chest_minecart",
+      "dimension": 0,
+      "pos": [
+        -1317.5,
+        22.0625,
+        799.5
+      ],
+      "part": null,
+      "source_state": "pending",
+      "source_table": "minecraft:chests/abandoned_mineshaft",
+      "source_loot_seed": "-6516367801614956966",
+      "lab": "lab-C",
+      "proof": "evidence/chests/m06.png",
+      "items": [
+        {
+          "Slot": 1,
+          "id": "minecraft:diamond",
+          "Count": 1
+        },
+        {
+          "Slot": 3,
+          "id": "minecraft:activator_rail",
+          "Count": 1
+        },
+        {
+          "Slot": 5,
+          "id": "minecraft:bread",
+          "Count": 2
+        },
+        {
+          "Slot": 6,
+          "id": "minecraft:bread",
+          "Count": 1
+        },
+        {
+          "Slot": 7,
+          "id": "minecraft:rail",
+          "Count": 1
+        },
+        {
+          "Slot": 8,
+          "id": "minecraft:detector_rail",
+          "Count": 1
+        },
+        {
+          "Slot": 9,
+          "id": "minecraft:iron_ingot",
+          "Count": 1
+        },
+        {
+          "Slot": 15,
+          "id": "minecraft:rail",
+          "Count": 1
+        },
+        {
+          "Slot": 16,
+          "id": "minecraft:iron_ingot",
+          "Count": 1
+        },
+        {
+          "Slot": 17,
+          "id": "minecraft:rail",
+          "Count": 1
+        },
+        {
+          "Slot": 19,
+          "id": "minecraft:diamond",
+          "Count": 1
+        },
+        {
+          "Slot": 21,
+          "id": "minecraft:activator_rail",
+          "Count": 1
+        },
+        {
+          "Slot": 22,
+          "id": "minecraft:rail",
+          "Count": 1
+        },
+        {
+          "Slot": 24,
+          "id": "minecraft:name_tag",
+          "Count": 1
+        },
+        {
+          "Slot": 25,
+          "id": "minecraft:detector_rail",
+          "Count": 1
+        }
+      ],
+      "totals": {
+        "minecraft:rail": 4,
+        "minecraft:bread": 3,
+        "minecraft:diamond": 2,
+        "minecraft:activator_rail": 2,
+        "minecraft:detector_rail": 2,
+        "minecraft:iron_ingot": 2,
+        "minecraft:name_tag": 1
+      },
+      "matched_by": "entity_uuid_and_position"
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "title": "同局回档 TAS",
+  "start": 0,
+  "end": 8521,
+  "decoded": 8522,
+  "fps": 20,
+  "durationMs": 426100,
+  "width": 800,
+  "height": 450,
+  "ranges": "Each pair is [first, limit). Output frame i shows global tick start+i. The parent contributes the shared frame at each save.",
+  "segments": [
+    {
+      "node": "logs",
+      "run": "20261226-143524-085213-line-birth",
+      "start": 0,
+      "stop": 676,
+      "frames": [
+        0,
+        677
+      ],
+      "outputFrames": [
+        0,
+        677
+      ],
+      "inputs": [
+        0,
+        676
+      ],
+      "outputInputs": [
+        0,
+        676
+      ],
+      "firstFrameMs": 0,
+      "raw": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-143524-085213-line-birth\\window.mp4",
+      "rawSHA256": "b4dad60a9d0e5198f34275644ea0cbbdb9c069668c933c3dd198bc7252099a0e",
+      "journal": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-143524-085213-line-birth\\inputs.jsonl",
+      "journalSHA256": "b0696e9b4b97e35c477da61bd92ca8fb2b7fab87ec3ac10b9d5eaf0a5fff3f4c",
+      "frameIndex": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-143524-085213-line-birth\\frames.csv"
+    },
+    {
+      "node": "bench",
+      "run": "20261226-143651-452859-line-logs",
+      "start": 676,
+      "stop": 802,
+      "frames": [
+        1,
+        127
+      ],
+      "outputFrames": [
+        677,
+        803
+      ],
+      "inputs": [
+        0,
+        126
+      ],
+      "outputInputs": [
+        676,
+        802
+      ],
+      "firstFrameMs": 33850,
+      "raw": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-143651-452859-line-logs\\window.mp4",
+      "rawSHA256": "b998c0352383d8422ea96a301c9b8af2855248a0a44d6606115d61606741871e",
+      "journal": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-143651-452859-line-logs\\inputs.jsonl",
+      "journalSHA256": "879b3d724dbe3cba298ebaf29b223304e26cb9ed420515f7f49d2590f0642109",
+      "frameIndex": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-143651-452859-line-logs\\frames.csv"
+    },
+    {
+      "node": "iron",
+      "run": "20261226-143815-263422-line-bench",
+      "start": 802,
+      "stop": 3727,
+      "frames": [
+        1,
+        2926
+      ],
+      "outputFrames": [
+        803,
+        3728
+      ],
+      "inputs": [
+        0,
+        2925
+      ],
+      "outputInputs": [
+        802,
+        3727
+      ],
+      "firstFrameMs": 40150,
+      "raw": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-143815-263422-line-bench\\window.mp4",
+      "rawSHA256": "5c8c0a139ea091b2b099267e63de5ce629a273eefa56f1f224d341fb6daca787",
+      "journal": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-143815-263422-line-bench\\inputs.jsonl",
+      "journalSHA256": "81f70d419fbde36cef317922680b96f2f85b96761d2fe993e64e18f2114ca5f0",
+      "frameIndex": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-143815-263422-line-bench\\frames.csv"
+    },
+    {
+      "node": "surface",
+      "run": "20261226-144002-076515-line-iron",
+      "start": 3727,
+      "stop": 3867,
+      "frames": [
+        1,
+        141
+      ],
+      "outputFrames": [
+        3728,
+        3868
+      ],
+      "inputs": [
+        0,
+        140
+      ],
+      "outputInputs": [
+        3727,
+        3867
+      ],
+      "firstFrameMs": 186400,
+      "raw": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-144002-076515-line-iron\\window.mp4",
+      "rawSHA256": "27563d34cdb24579beebd368b3663245385e8cc506377a009f301cfb321c2170",
+      "journal": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-144002-076515-line-iron\\inputs.jsonl",
+      "journalSHA256": "5b7dba3eb9e00e53130b13dcc25823c484972ae1f8d020fb3d1d1a58bd5100f8",
+      "frameIndex": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-144002-076515-line-iron\\frames.csv"
+    },
+    {
+      "node": "approach",
+      "run": "20261226-144043-300636-line-surface",
+      "start": 3867,
+      "stop": 8521,
+      "frames": [
+        1,
+        4655
+      ],
+      "outputFrames": [
+        3868,
+        8522
+      ],
+      "inputs": [
+        0,
+        4654
+      ],
+      "outputInputs": [
+        3867,
+        8521
+      ],
+      "firstFrameMs": 193400,
+      "raw": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-144043-300636-line-surface\\window.mp4",
+      "rawSHA256": "b9da0ef3504c0efd3ecbf95f1e252ba87c9d42bcb28fad0d34116c04a7eb9030",
+      "journal": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-144043-300636-line-surface\\inputs.jsonl",
+      "journalSHA256": "a486935f9d41cbb9507deab14fbf4e86b136e8a36d57e2a99a24012be46b13b1",
+      "frameIndex": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-144043-300636-line-surface\\frames.csv"
+    }
+  ],
+  "video": "R3-approach.mp4",
+  "sha256": "e60a36a687941b076b3047e3e9bcf6a0253b8aa5389be5dcffbab290c053422e",
+  "inputs": "R3-approach.inputs.json",
+  "inputsSHA256": "e0e6f482b7d046245887dcd668f41c87df9cbd6bc4343188cc34956da9ddc3de"
+}

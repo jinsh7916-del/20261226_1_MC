@@ -1,0 +1,19 @@
+[
+  {"t":3546,"expect":{"screen":"CraftingScreen","cursor":["air",0,0],"slot":[43,"iron_pickaxe"]}},
+  {"t":3565,"expect":{"screen":"","slot":[42,"iron_pickaxe"],"items":{"bucket":1}}},
+  {"t":3978,"expect":{"hand":"iron_pickaxe","target":"cobblestone","targetPos":[227,69,-218]}},
+  {"t":3995,"expect":{"hand":"iron_pickaxe","target":"cobblestone","targetPos":[227,70,-218]}},
+  {"t":4136,"expect":{"items":{"white_bed":1}}},
+  {"t":4368,"expect":{"items":{"white_bed":1,"yellow_bed":1}}},
+  {"t":4370,"expect":{"target":"chest","targetPos":[244,71,-222]}},
+  {"t":4376,"expect":{"screen":"GenericContainerScreen","handler":"GenericContainerScreenHandler","slot":[1,"bread"]}},
+  {"t":4448,"expect":{"screen":"","items":{"apple":8,"bread":7}}},
+  {"t":4780,"expect":{"items":{"white_bed":1,"yellow_bed":2}}},
+  {"t":4995,"expect":{"items":{"white_bed":1,"yellow_bed":3}}},
+  {"t":5572,"expect":{"items":{"water_bucket":1}}},
+  {"t":5611,"expect":{"screen":"GenericContainerScreen","targetPos":[165,51,-321],"slot":[13,"obsidian"]}},
+  {"t":5651,"expect":{"screen":"","items":{"obsidian":2,"fire_charge":1,"flint":1,"iron_nugget":9}}},
+  {"t":6048,"expect":{"items":{"flint_and_steel":1,"fire_charge":1,"water_bucket":1}}},
+  {"t":6929,"expect":{"items":{"gold_block":3,"obsidian":2,"flint_and_steel":1},"hand":"fire_charge"}},
+  {"t":7068,"expect":{"dimension":"minecraft:the_nether","items":{"flint_and_steel":1,"obsidian":2}}}
+]

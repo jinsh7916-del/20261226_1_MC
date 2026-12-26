@@ -1,0 +1,97 @@
+{
+  "batch": "20261224-103940-401955-smooth1",
+  "tape": "smooth",
+  "formal": true,
+  "freezeSHA256": "7435d09f77e989fd182cb4330e710290302cd57ac6f239d0944df1aeb090c14d",
+  "summarySHA256": "bd373da64584b4c42c81c906b6b481e38fc01d2dcd98935a8b6ba7259e214648",
+  "checks": {
+    "sourceGuards": true,
+    "closed": true,
+    "freeze": true,
+    "originals": true,
+    "submitted": true,
+    "tape": true,
+    "settings": true,
+    "scripts": true,
+    "order": true,
+    "uniqueRuns": true,
+    "uniqueJVMs": true
+  },
+  "staticSourceChecks": {
+    "defaultReplay": true,
+    "optIn": true,
+    "defaultOff": true,
+    "restoreOnly": true,
+    "takeover": true,
+    "random": true
+  },
+  "videoMethod": "Original verify_run decode counts, MP4 SHA-256 and frames.csv checked offline",
+  "evidencePassed": true,
+  "routeWins": 0,
+  "trials": [
+    {
+      "run": "20261224-103941-043275-fixed-smooth1-smooth-C-1",
+      "group": "C",
+      "pid": 25268,
+      "ticks": 4376,
+      "routePassed": false,
+      "reason": "error_java.lang.IllegalStateException: tas_wrong_screen",
+      "checks": {
+        "row": true,
+        "paths": true,
+        "hashes": true,
+        "instance": true,
+        "mode": true,
+        "t0": true,
+        "verification": true,
+        "onePlay": true,
+        "journal": true,
+        "C37": true,
+        "server": true,
+        "savedWorld": true,
+        "video": true
+      },
+      "fileCount": 18,
+      "t0": [
+        34,
+        70
+      ],
+      "rejectedPreStates": 1,
+      "supplyAt": null,
+      "verifiedFrames": 4377,
+      "evidencePassed": true
+    },
+    {
+      "run": "20261224-104102-550427-fixed-smooth1-smooth-C-2",
+      "group": "C",
+      "pid": 34932,
+      "ticks": 4376,
+      "routePassed": false,
+      "reason": "error_java.lang.IllegalStateException: tas_wrong_screen",
+      "checks": {
+        "row": true,
+        "paths": true,
+        "hashes": true,
+        "instance": true,
+        "mode": true,
+        "t0": true,
+        "verification": true,
+        "onePlay": true,
+        "journal": true,
+        "C37": true,
+        "server": true,
+        "savedWorld": true,
+        "video": true
+      },
+      "fileCount": 18,
+      "t0": [
+        34,
+        70
+      ],
+      "rejectedPreStates": 1,
+      "supplyAt": null,
+      "verifiedFrames": 4377,
+      "evidencePassed": true
+    }
+  ]
+}

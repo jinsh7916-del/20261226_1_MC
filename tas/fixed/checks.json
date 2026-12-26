@@ -1,0 +1,27 @@
+{
+  "inputSHA256": {
+    "main": "ba4458eaa3654d10e7965983ce0e798d7468e6254d2957a5fbd146eb933818c3",
+    "shore": "fc66189f9f86341219a3d76343333269b4649b5809f36dd33ad41cb7a758cc25",
+    "smooth": "666694fb81a1b3369f693b34fa6421d16046b17045aea62fb771f7aa188621d9"
+  },
+  "birth": "44c5b625c688e99b94fc0bbfcda2e4a94d47f8e66a9114aa4df6c7769efeff2f",
+  "files": 16,
+  "verifiedJVMs": [
+    35176,
+    30464,
+    26864,
+    27220,
+    15508,
+    9896,
+    30752,
+    25496,
+    15000,
+    25268,
+    34932
+  ],
+  "groupsSeparate": true,
+  "environmentIdentical": true,
+  "verifiedLinks": 291,
+  "allCComparisonsExactThroughRejection": true,
+  "offlineTests": 81
+}

@@ -1,0 +1,5062 @@
+{
+  "name": "portal",
+  "chainVerified": true,
+  "complete": false,
+  "passed": false,
+  "dragonConfirmed": false,
+  "creditsConfirmed": false,
+  "ticks": 22329,
+  "expectedFrames": 22330,
+  "frameIndexVerified": true,
+  "videoDecoded": false,
+  "seed": 1764513580,
+  "difficulty": "NORMAL",
+  "birthSHA256": "44c5b625c688e99b94fc0bbfcda2e4a94d47f8e66a9114aa4df6c7769efeff2f",
+  "nodes": [
+    {
+      "name": "logs",
+      "parent": "birth",
+      "sha256": "c25c72009baffe577ce2c55f198b4b5bf84359b55c578ad2e5aa5e5fc05f6058",
+      "parentSHA256": "44c5b625c688e99b94fc0bbfcda2e4a94d47f8e66a9114aa4df6c7769efeff2f",
+      "start": 0,
+      "stop": 676,
+      "note": "六木入包，合成前",
+      "inputs": "D:\\1_MC_Spdrun\\runs\\tas-step1\\line-store\\logs\\inputs.json",
+      "inputsSHA256": "8a24ac91d530b981eb9f98d6602d6c6811a4afae9cb0940f852e6a42f7513532",
+      "frames": [
+        0,
+        676
+      ],
+      "inventory": {
+        "spruce_log": 6
+      },
+      "t": 676,
+      "run": "20261226-143524-085213-line-birth",
+      "frame": 676,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        175.50747018486936,
+        68.0,
+        -144.42314679845222
+      ],
+      "health": 20.0,
+      "food": 20
+    },
+    {
+      "name": "bench",
+      "parent": "logs",
+      "sha256": "6f4137df17c3aac6c92822c3ad02f97fc9ba904063a32e3254feb8401c099cc1",
+      "parentSHA256": "c25c72009baffe577ce2c55f198b4b5bf84359b55c578ad2e5aa5e5fc05f6058",
+      "start": 676,
+      "stop": 802,
+      "note": "改向西丢弃杂物，工作台、木棍、木板齐备",
+      "inputs": "D:\\1_MC_Spdrun\\runs\\tas-step1\\line-store\\bench\\inputs.json",
+      "inputsSHA256": "276a14ea1b43e8dbc9cb0388be90bcb02741c62b2bb3470a6abbbd00ba376662",
+      "frames": [
+        0,
+        126
+      ],
+      "inventory": {
+        "stick": 8,
+        "crafting_table": 1,
+        "spruce_planks": 16
+      },
+      "t": 802,
+      "run": "20261226-143651-452859-line-logs",
+      "frame": 126,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        188.68950376726627,
+        67.0,
+        -144.45433713807327
+      ],
+      "health": 20.0,
+      "food": 20
+    },
+    {
+      "name": "pit",
+      "parent": "bench",
+      "sha256": "618a02ef0a176dede79550460aae405fc2da359c1c2caa7b7a287a8b5bd5ffb6",
+      "parentSHA256": "6f4137df17c3aac6c92822c3ad02f97fc9ba904063a32e3254feb8401c099cc1",
+      "start": 802,
+      "stop": 915,
+      "note": "恢复后另录两刻松键，四块泥土入包，竖井下至 Y63",
+      "inputs": "D:\\1_MC_Spdrun\\runs\\tas-step1\\line-store\\pit\\inputs.json",
+      "inputsSHA256": "76ec326a52d3c7c0b9b23d472745660728e52d054ac5242d8248795c42949246",
+      "frames": [
+        0,
+        113
+      ],
+      "inventory": {
+        "dirt": 4,
+        "stick": 8,
+        "crafting_table": 1,
+        "spruce_planks": 16
+      },
+      "t": 915,
+      "run": "20261226-143815-263422-line-bench",
+      "frame": 113,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        189.5466732935798,
+        63.0,
+        -144.45433713807327
+      ],
+      "health": 20.0,
+      "food": 20
+    },
+    {
+      "name": "iron",
+      "parent": "pit",
+      "sha256": "322d7c75b86149de912e06de72a17b9b7f9d3362ad26cd01b270e3324921927b",
+      "parentSHA256": "618a02ef0a176dede79550460aae405fc2da359c1c2caa7b7a287a8b5bd5ffb6",
+      "start": 915,
+      "stop": 3727,
+      "note": "六铁已炼，铁镐在快捷栏索引6，桶在索引4",
+      "inputs": "D:\\1_MC_Spdrun\\runs\\tas-step1\\line-store\\iron\\inputs.json",
+      "inputsSHA256": "6d5cff8e08dcf23941b4dde1d20c56efbba60dce175afe7c1f0bd001c80af621",
+      "frames": [
+        113,
+        2925
+      ],
+      "inventory": {
+        "dirt": 6,
+        "cobblestone": 64,
+        "stone_axe": 1,
+        "bucket": 1,
+        "stone_pickaxe": 1,
+        "iron_pickaxe": 1,
+        "wooden_pickaxe": 1,
+        "spruce_planks": 9
+      },
+      "t": 3727,
+      "run": "20261226-143815-263422-line-bench",
+      "frame": 2925,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        189.30000001192093,
+        60.0,
+        -144.30000001192093
+      ],
+      "health": 20.0,
+      "food": 20
+    },
+    {
+      "name": "surface",
+      "parent": "iron",
+      "sha256": "19a3a9e4d10389392c09b354e84917ca6cd505011df7bae1d56db23efab68c5a",
+      "parentSHA256": "322d7c75b86149de912e06de72a17b9b7f9d3362ad26cd01b270e3324921927b",
+      "start": 3727,
+      "stop": 3867,
+      "note": "改第一跳垫脚槽，Y67 村庄跑线前",
+      "inputs": "D:\\1_MC_Spdrun\\runs\\tas-step1\\line-store\\surface\\inputs.json",
+      "inputsSHA256": "ba19462ecdc078b2511f59b31bce3575eab48d98b7578d0cad2c6a61e85b6686",
+      "frames": [
+        0,
+        140
+      ],
+      "inventory": {
+        "cobblestone": 63,
+        "crafting_table": 1,
+        "stone_axe": 1,
+        "bucket": 1,
+        "stone_pickaxe": 1,
+        "iron_pickaxe": 1,
+        "wooden_pickaxe": 1,
+        "spruce_planks": 9
+      },
+      "t": 3867,
+      "run": "20261226-144002-076515-line-iron",
+      "frame": 140,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        189.30000001192093,
+        67.0,
+        -144.30000001192093
+      ],
+      "health": 20.0,
+      "food": 20
+    },
+    {
+      "name": "window",
+      "parent": "surface",
+      "sha256": "e56041b17749263aa2ec84a6fe215c553eb5569200c27eeacd16c6d6b3a86ae0",
+      "parentSHA256": "19a3a9e4d10389392c09b354e84917ca6cd505011df7bae1d56db23efab68c5a",
+      "start": 3867,
+      "stop": 4173,
+      "note": "绕开羊和橡树，第一张床前",
+      "inputs": "D:\\1_MC_Spdrun\\runs\\tas-step1\\line-store\\window\\inputs.json",
+      "inputsSHA256": "9c60c15c8387420ee986694610ecd9248dcf9b08306fcbae3bdc5a4b2684c78d",
+      "frames": [
+        0,
+        306
+      ],
+      "inventory": {
+        "cobblestone": 63,
+        "crafting_table": 1,
+        "stone_axe": 1,
+        "bucket": 1,
+        "stone_pickaxe": 1,
+        "iron_pickaxe": 1,
+        "wooden_pickaxe": 1,
+        "spruce_planks": 9
+      },
+      "t": 4173,
+      "run": "20261226-144043-300636-line-surface",
+      "frame": 306,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        226.72794584098256,
+        68.0,
+        -214.64753244102315
+      ],
+      "health": 20.0,
+      "food": 20
+    },
+    {
+      "name": "c02",
+      "parent": "window",
+      "sha256": "c6d381a13fbebb5b636bb84c562af640f23cc94f8313b4214fc260780259dddd",
+      "parentSHA256": "e56041b17749263aa2ec84a6fe215c553eb5569200c27eeacd16c6d6b3a86ae0",
+      "start": 4173,
+      "stop": 4645,
+      "note": "白床一黄床一、面包7苹果8",
+      "inputs": "D:\\1_MC_Spdrun\\runs\\tas-step1\\line-store\\c02\\inputs.json",
+      "inputsSHA256": "bd41539d86822d08b6dd2449e1bc92a8583a52ea82a2cc6e71b3878dc1443a96",
+      "frames": [
+        306,
+        778
+      ],
+      "inventory": {
+        "cobblestone": 66,
+        "crafting_table": 1,
+        "stone_axe": 1,
+        "bucket": 1,
+        "stone_pickaxe": 1,
+        "iron_pickaxe": 1,
+        "wooden_pickaxe": 1,
+        "spruce_planks": 9,
+        "white_bed": 1,
+        "mossy_cobblestone": 1,
+        "yellow_bed": 1,
+        "apple": 8,
+        "bread": 7
+      },
+      "t": 4645,
+      "run": "20261226-144043-300636-line-surface",
+      "frame": 778,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        245.63014419526004,
+        71.0,
+        -222.13749998807907
+      ],
+      "health": 20.0,
+      "food": 20
+    },
+    {
+      "name": "beds",
+      "parent": "c02",
+      "sha256": "9290b21bf39e2ef1d351d2c3a9fa78d9825aa033c5a9fa4041c6ac0b59437bff",
+      "parentSHA256": "c6d381a13fbebb5b636bb84c562af640f23cc94f8313b4214fc260780259dddd",
+      "start": 4645,
+      "stop": 5137,
+      "note": "四床齐备，离村前",
+      "inputs": "D:\\1_MC_Spdrun\\runs\\tas-step1\\line-store\\beds\\inputs.json",
+      "inputsSHA256": "77dbeb57fda39aac1b610bdbadbbcfd10c46a4364c5775fd8b265aeaddbf94f5",
+      "frames": [
+        778,
+        1270
+      ],
+      "inventory": {
+        "cobblestone": 68,
+        "crafting_table": 1,
+        "stone_axe": 1,
+        "bucket": 1,
+        "stone_pickaxe": 1,
+        "iron_pickaxe": 1,
+        "wooden_pickaxe": 1,
+        "spruce_planks": 9,
+        "white_bed": 1,
+        "mossy_cobblestone": 1,
+        "yellow_bed": 3,
+        "apple": 8,
+        "bread": 7
+      },
+      "t": 5137,
+      "run": "20261226-144043-300636-line-surface",
+      "frame": 1270,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        224.30000001192093,
+        65.0,
+        -245.38137590933943
+      ],
+      "health": 20.0,
+      "food": 20
+    },
+    {
+      "name": "shore",
+      "parent": "beds",
+      "sha256": "e58f000217147ee25774833b8c870a825f49fe5cec33f4a101e3b8694080c4e4",
+      "parentSHA256": "9290b21bf39e2ef1d351d2c3a9fa78d9825aa033c5a9fa4041c6ac0b59437bff",
+      "start": 5137,
+      "stop": 5580,
+      "note": "岸边取水前",
+      "inputs": "D:\\1_MC_Spdrun\\runs\\tas-step1\\line-store\\shore\\inputs.json",
+      "inputsSHA256": "736d8bda40c6eba9b3cc19ee85a6d063b4cfaf00c2ae069b0c4e4ec7686aa7f4",
+      "frames": [
+        1270,
+        1713
+      ],
+      "inventory": {
+        "cobblestone": 69,
+        "crafting_table": 1,
+        "stone_axe": 1,
+        "bucket": 1,
+        "stone_pickaxe": 1,
+        "iron_pickaxe": 1,
+        "wooden_pickaxe": 1,
+        "spruce_planks": 9,
+        "white_bed": 1,
+        "mossy_cobblestone": 1,
+        "yellow_bed": 3,
+        "apple": 8,
+        "bread": 6
+      },
+      "t": 5580,
+      "run": "20261226-144043-300636-line-surface",
+      "frame": 1713,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        170.30000001192093,
+        63.0,
+        -319.85019640957177
+      ],
+      "health": 20.0,
+      "food": 20
+    },
+    {
+      "name": "c04",
+      "parent": "shore",
+      "sha256": "40c2ed41b549d5c64dbccc4d0f4f4f9619129a83ea87c63e2feab6e9b0281bab",
+      "parentSHA256": "e58f000217147ee25774833b8c870a825f49fe5cec33f4a101e3b8694080c4e4",
+      "start": 5580,
+      "stop": 5864,
+      "note": "取水下井，废门箱已取",
+      "inputs": "D:\\1_MC_Spdrun\\runs\\tas-step1\\line-store\\c04\\inputs.json",
+      "inputsSHA256": "e759ce27fa123abef58ec676eed9a5a4ccf274033aafc1a568d5e0cc4c847c93",
+      "frames": [
+        1713,
+        1997
+      ],
+      "inventory": {
+        "cobblestone": 74,
+        "crafting_table": 1,
+        "stone_axe": 1,
+        "water_bucket": 1,
+        "stone_pickaxe": 1,
+        "iron_pickaxe": 1,
+        "wooden_pickaxe": 1,
+        "spruce_planks": 9,
+        "white_bed": 1,
+        "mossy_cobblestone": 1,
+        "yellow_bed": 3,
+        "dirt": 1,
+        "flint": 4,
+        "obsidian": 2,
+        "fire_charge": 1,
+        "iron_nugget": 11,
+        "gold_nugget": 14,
+        "apple": 8,
+        "bread": 6
+      },
+      "t": 5864,
+      "run": "20261226-144043-300636-line-surface",
+      "frame": 1997,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        167.43911280926577,
+        51.0,
+        -320.4445241179727
+      ],
+      "health": 20.0,
+      "food": 20
+    },
+    {
+      "name": "gold",
+      "parent": "c04",
+      "sha256": "f1992be429d3c52026531241336f19648802c0d8b7f3210b6b18af75adb36e4d",
+      "parentSHA256": "40c2ed41b549d5c64dbccc4d0f4f4f9619129a83ea87c63e2feab6e9b0281bab",
+      "start": 5864,
+      "stop": 7142,
+      "note": "五浇筑，三金块，点火前",
+      "inputs": "D:\\1_MC_Spdrun\\runs\\tas-step1\\line-store\\gold\\inputs.json",
+      "inputsSHA256": "cdd9c40a38ba88aff31f443b07f82ee5805e9b516807615b28f97926ce71a0bf",
+      "frames": [
+        1997,
+        3275
+      ],
+      "inventory": {
+        "cobblestone": 61,
+        "flint_and_steel": 1,
+        "stone_axe": 1,
+        "water_bucket": 1,
+        "stone_pickaxe": 1,
+        "iron_pickaxe": 1,
+        "fire_charge": 1,
+        "spruce_planks": 9,
+        "white_bed": 1,
+        "mossy_cobblestone": 1,
+        "yellow_bed": 3,
+        "dirt": 1,
+        "gold_block": 3,
+        "stone_slab": 1,
+        "netherrack": 1,
+        "flint": 3,
+        "obsidian": 2,
+        "wooden_pickaxe": 1,
+        "iron_nugget": 2,
+        "gold_nugget": 14,
+        "apple": 8,
+        "bread": 6
+      },
+      "t": 7142,
+      "run": "20261226-144043-300636-line-surface",
+      "frame": 3275,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        167.59149852118088,
+        51.0,
+        -319.6108016836079
+      ],
+      "health": 20.0,
+      "food": 20
+    },
+    {
+      "name": "nether",
+      "parent": "gold",
+      "sha256": "e874e2b29e6639c22b78a8415acc06f8a17d9a2ac43442c416ab767e3aabf1e8",
+      "parentSHA256": "f1992be429d3c52026531241336f19648802c0d8b7f3210b6b18af75adb36e4d",
+      "start": 7142,
+      "stop": 7289,
+      "note": "入下界，三金块、两黑曜石，保留打火石",
+      "inputs": "D:\\1_MC_Spdrun\\runs\\tas-step1\\line-store\\nether\\inputs.json",
+      "inputsSHA256": "19bdf8e329dba6afce6e3b2053716f78e14820b146c1af7c4ebc15f5e094d2cf",
+      "frames": [
+        3275,
+        3422
+      ],
+      "inventory": {
+        "cobblestone": 61,
+        "flint_and_steel": 1,
+        "stone_axe": 1,
+        "water_bucket": 1,
+        "stone_pickaxe": 1,
+        "iron_pickaxe": 1,
+        "spruce_planks": 9,
+        "white_bed": 1,
+        "mossy_cobblestone": 1,
+        "yellow_bed": 3,
+        "dirt": 1,
+        "gold_block": 3,
+        "stone_slab": 1,
+        "netherrack": 1,
+        "flint": 3,
+        "obsidian": 2,
+        "wooden_pickaxe": 1,
+        "iron_nugget": 2,
+        "gold_nugget": 14,
+        "apple": 8,
+        "bread": 6
+      },
+      "t": 7289,
+      "run": "20261226-144043-300636-line-surface",
+      "frame": 3422,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        20.582261940198688,
+        50.0,
+        -38.496715108607795
+      ],
+      "health": 20.0,
+      "food": 20
+    },
+    {
+      "name": "approach",
+      "parent": "nether",
+      "sha256": "1d2075647b8ac4f9205d17938c47dd07bdec665a23bdb71dd0e97fe46216e078",
+      "parentSHA256": "e874e2b29e6639c22b78a8415acc06f8a17d9a2ac43442c416ab767e3aabf1e8",
+      "start": 7289,
+      "stop": 8521,
+      "note": "东笼激活前，南侧桥头",
+      "inputs": "D:\\1_MC_Spdrun\\runs\\tas-step1\\line-store\\approach\\inputs.json",
+      "inputsSHA256": "8c2c2fd4a0e1b9bb017afa1c738840f8608ec873c46e659abf6a2f2bde5c3e9b",
+      "frames": [
+        3422,
+        4654
+      ],
+      "inventory": {
+        "cobblestone": 46,
+        "flint_and_steel": 1,
+        "stone_axe": 1,
+        "water_bucket": 1,
+        "stone_pickaxe": 1,
+        "iron_pickaxe": 1,
+        "spruce_planks": 9,
+        "white_bed": 1,
+        "mossy_cobblestone": 1,
+        "yellow_bed": 3,
+        "dirt": 1,
+        "gold_block": 3,
+        "stone_slab": 1,
+        "netherrack": 63,
+        "flint": 3,
+        "obsidian": 2,
+        "wooden_pickaxe": 1,
+        "iron_nugget": 2,
+        "gold_nugget": 14,
+        "apple": 8,
+        "bread": 5
+      },
+      "t": 8521,
+      "run": "20261226-144043-300636-line-surface",
+      "frame": 4654,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        65.77919246082443,
+        59.0,
+        77.62540136822226
+      ],
+      "health": 20.0,
+      "food": 20
+    },
+    {
+      "name": "shelter",
+      "parent": "approach",
+      "sha256": "0532445418d845cb7886eb4331138b9ae9feb5cc457d1a8c3a0c9c007fc22af0",
+      "parentSHA256": "1d2075647b8ac4f9205d17938c47dd07bdec665a23bdb71dd0e97fe46216e078",
+      "start": 8521,
+      "stop": 8722,
+      "note": "东笼南梯，封后路并搭横梁",
+      "inputs": "D:\\1_MC_Spdrun\\runs\\tas-step1\\line-store\\shelter\\inputs.json",
+      "inputsSHA256": "82d22b6f3e1fdd0fafe4e649ed4ebbb7be09b2424c75a7a81fabf382237cb983",
+      "frames": [
+        0,
+        201
+      ],
+      "inventory": {
+        "cobblestone": 37,
+        "flint_and_steel": 1,
+        "stone_axe": 1,
+        "water_bucket": 1,
+        "stone_pickaxe": 1,
+        "iron_pickaxe": 1,
+        "spruce_planks": 9,
+        "white_bed": 1,
+        "mossy_cobblestone": 1,
+        "yellow_bed": 3,
+        "dirt": 1,
+        "gold_block": 3,
+        "stone_slab": 1,
+        "netherrack": 63,
+        "flint": 3,
+        "obsidian": 2,
+        "wooden_pickaxe": 1,
+        "iron_nugget": 2,
+        "gold_nugget": 14,
+        "apple": 8,
+        "bread": 5
+      },
+      "t": 8722,
+      "run": "20261226-144944-643845-line-approach",
+      "frame": 201,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        48.06407366198331,
+        54.0,
+        73.3965308658673
+      ],
+      "health": 9.333334,
+      "food": 20
+    },
+    {
+      "name": "under",
+      "parent": "shelter",
+      "sha256": "c84ce6b72d5affcc88c140b1859618e2afd35c8e4d6809453337cc0f6c79dfe9",
+      "parentSHA256": "0532445418d845cb7886eb4331138b9ae9feb5cc457d1a8c3a0c9c007fc22af0",
+      "start": 8722,
+      "stop": 9313,
+      "note": "东笼南侧地下掩体",
+      "inputs": "D:\\1_MC_Spdrun\\runs\\tas-step1\\line-store\\under\\inputs.json",
+      "inputsSHA256": "3282c35b533151fea0341fd1d5da2b42370b3bf2d470d262cfcbf2da8995f074",
+      "frames": [
+        201,
+        792
+      ],
+      "inventory": {
+        "cobblestone": 34,
+        "flint_and_steel": 1,
+        "stone_axe": 1,
+        "water_bucket": 1,
+        "stone_pickaxe": 1,
+        "iron_pickaxe": 1,
+        "nether_bricks": 7,
+        "spruce_planks": 9,
+        "white_bed": 1,
+        "mossy_cobblestone": 1,
+        "yellow_bed": 3,
+        "dirt": 1,
+        "gold_block": 3,
+        "stone_slab": 1,
+        "netherrack": 63,
+        "flint": 3,
+        "obsidian": 2,
+        "wooden_pickaxe": 1,
+        "iron_nugget": 2,
+        "gold_nugget": 14,
+        "apple": 8,
+        "bread": 3
+      },
+      "t": 9313,
+      "run": "20261226-144944-643845-line-approach",
+      "frame": 792,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        47.58393448620977,
+        53.0,
+        70.37825852097619
+      ],
+      "health": 11.666669,
+      "food": 20
+    },
+    {
+      "name": "cellar",
+      "parent": "under",
+      "sha256": "5cd7dc63d1cc13e9184f856cbda69f762833cfa28ef456c07868e4afdd26d0f4",
+      "parentSHA256": "c84ce6b72d5affcc88c140b1859618e2afd35c8e4d6809453337cc0f6c79dfe9",
+      "start": 9313,
+      "stop": 9700,
+      "note": "击杀首只未获棒，笼下通道",
+      "inputs": "D:\\1_MC_Spdrun\\runs\\tas-step1\\line-store\\cellar\\inputs.json",
+      "inputsSHA256": "9402071bb010c60a29943ee3b2d5db54f8815d10ac837d4f73ac26d0e5dd4213",
+      "frames": [
+        792,
+        1179
+      ],
+      "inventory": {
+        "cobblestone": 34,
+        "flint_and_steel": 1,
+        "stone_axe": 1,
+        "water_bucket": 1,
+        "stone_pickaxe": 1,
+        "iron_pickaxe": 1,
+        "nether_bricks": 15,
+        "spruce_planks": 9,
+        "white_bed": 1,
+        "mossy_cobblestone": 1,
+        "yellow_bed": 3,
+        "dirt": 1,
+        "gold_block": 3,
+        "stone_slab": 1,
+        "netherrack": 63,
+        "flint": 3,
+        "obsidian": 2,
+        "wooden_pickaxe": 1,
+        "iron_nugget": 2,
+        "gold_nugget": 14,
+        "apple": 8,
+        "bread": 2
+      },
+      "t": 9700,
+      "run": "20261226-144944-643845-line-approach",
+      "frame": 1179,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        47.58406010418281,
+        53.0,
+        68.30000001192093
+      ],
+      "health": 18.5,
+      "food": 19
+    },
+    {
+      "name": "rod1",
+      "parent": "cellar",
+      "sha256": "f5f3bb67c7a940800b74a9c956b989a7d65faff49d008d88f8b3b516cc967531",
+      "parentSHA256": "5cd7dc63d1cc13e9184f856cbda69f762833cfa28ef456c07868e4afdd26d0f4",
+      "start": 9700,
+      "stop": 10840,
+      "note": "东笼第一根烈焰棒，入包后撤回笼下",
+      "inputs": "D:\\1_MC_Spdrun\\runs\\tas-step1\\line-store\\rod1\\inputs.json",
+      "inputsSHA256": "ac7f2fb2e0a17ae5304e014c8ca0e89193ade5939f76d56c766585e936f39e1a",
+      "frames": [
+        1179,
+        2319
+      ],
+      "inventory": {
+        "cobblestone": 34,
+        "flint_and_steel": 1,
+        "stone_axe": 1,
+        "water_bucket": 1,
+        "stone_pickaxe": 1,
+        "iron_pickaxe": 1,
+        "nether_bricks": 23,
+        "spruce_planks": 9,
+        "white_bed": 1,
+        "mossy_cobblestone": 1,
+        "yellow_bed": 3,
+        "dirt": 1,
+        "gold_block": 3,
+        "stone_slab": 1,
+        "netherrack": 63,
+        "blaze_rod": 1,
+        "flint": 3,
+        "obsidian": 2,
+        "wooden_pickaxe": 1,
+        "iron_nugget": 2,
+        "gold_nugget": 14,
+        "apple": 8,
+        "bread": 1
+      },
+      "t": 10840,
+      "run": "20261226-144944-643845-line-approach",
+      "frame": 2319,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        47.56022711783028,
+        53.0,
+        68.64565202694074
+      ],
+      "health": 11.500001,
+      "food": 20
+    },
+    {
+      "name": "last-hit",
+      "parent": "rod1",
+      "sha256": "5331a8967ad2c6667b83df32af02f28702bb6c4948df7a2c54f13e9fc4d1e80c",
+      "parentSHA256": "f5f3bb67c7a940800b74a9c956b989a7d65faff49d008d88f8b3b516cc967531",
+      "start": 10840,
+      "stop": 11051,
+      "note": "东笼第二只收尾前备份",
+      "inputs": "D:\\1_MC_Spdrun\\runs\\tas-step1\\line-store\\last-hit\\inputs.json",
+      "inputsSHA256": "c9c057c62dc75e808f85b943454889b5ed86f594394f7e1691243c005f70ee0d",
+      "frames": [
+        0,
+        211
+      ],
+      "inventory": {
+        "cobblestone": 34,
+        "flint_and_steel": 1,
+        "stone_axe": 1,
+        "water_bucket": 1,
+        "stone_pickaxe": 1,
+        "iron_pickaxe": 1,
+        "nether_bricks": 21,
+        "spruce_planks": 9,
+        "white_bed": 1,
+        "mossy_cobblestone": 1,
+        "yellow_bed": 3,
+        "dirt": 1,
+        "gold_block": 3,
+        "stone_slab": 1,
+        "netherrack": 63,
+        "blaze_rod": 1,
+        "flint": 3,
+        "obsidian": 2,
+        "wooden_pickaxe": 1,
+        "iron_nugget": 2,
+        "gold_nugget": 14,
+        "apple": 8,
+        "bread": 1
+      },
+      "t": 11051,
+      "run": "20261226-145748-982499-line-rod1",
+      "frame": 211,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        47.56022711783028,
+        53.0,
+        68.64565202694074
+      ],
+      "health": 13.500001,
+      "food": 17
+    },
+    {
+      "name": "rod2",
+      "parent": "last-hit",
+      "sha256": "2c06255b82cb50c6415b91b94247aa79283125947b20989ff1a63714e099dfb5",
+      "parentSHA256": "5331a8967ad2c6667b83df32af02f28702bb6c4948df7a2c54f13e9fc4d1e80c",
+      "start": 11051,
+      "stop": 11105,
+      "note": "回读收尾档，第二根入包",
+      "inputs": "D:\\1_MC_Spdrun\\runs\\tas-step1\\line-store\\rod2\\inputs.json",
+      "inputsSHA256": "b8359efba83437e8db54fb57d64e5099dff866e52ae6b003c02a30ec26d8bc3e",
+      "frames": [
+        0,
+        54
+      ],
+      "inventory": {
+        "cobblestone": 34,
+        "flint_and_steel": 1,
+        "stone_axe": 1,
+        "water_bucket": 1,
+        "stone_pickaxe": 1,
+        "iron_pickaxe": 1,
+        "nether_bricks": 21,
+        "spruce_planks": 9,
+        "white_bed": 1,
+        "mossy_cobblestone": 1,
+        "yellow_bed": 3,
+        "dirt": 1,
+        "gold_block": 3,
+        "stone_slab": 1,
+        "netherrack": 63,
+        "blaze_rod": 2,
+        "flint": 3,
+        "obsidian": 2,
+        "wooden_pickaxe": 1,
+        "iron_nugget": 2,
+        "gold_nugget": 14,
+        "apple": 8,
+        "bread": 1
+      },
+      "t": 11105,
+      "run": "20261226-145836-072118-line-last-hit",
+      "frame": 54,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        47.56022711783028,
+        53.0,
+        68.64565202694074
+      ],
+      "health": 13.500001,
+      "food": 17
+    },
+    {
+      "name": "hit3",
+      "parent": "rod2",
+      "sha256": "0742aad6946dd75b1750903ead4dd5ad0cdfb6801d8d1d22ebae0edbe154dd87",
+      "parentSHA256": "2c06255b82cb50c6415b91b94247aa79283125947b20989ff1a63714e099dfb5",
+      "start": 11105,
+      "stop": 12115,
+      "note": "西侧支路隔墙攻击，烈焰人剩2血",
+      "inputs": "D:\\1_MC_Spdrun\\runs\\tas-step1\\line-store\\hit3\\inputs.json",
+      "inputsSHA256": "cf484b59afbf492108428115ef6384bad68320ee4965ee1d51388461d715d259",
+      "frames": [
+        0,
+        1010
+      ],
+      "inventory": {
+        "cobblestone": 34,
+        "flint_and_steel": 1,
+        "stone_axe": 1,
+        "water_bucket": 1,
+        "stone_pickaxe": 1,
+        "iron_pickaxe": 1,
+        "nether_bricks": 26,
+        "spruce_planks": 9,
+        "white_bed": 1,
+        "mossy_cobblestone": 1,
+        "yellow_bed": 3,
+        "dirt": 1,
+        "gold_block": 3,
+        "stone_slab": 1,
+        "netherrack": 63,
+        "blaze_rod": 2,
+        "flint": 3,
+        "obsidian": 2,
+        "wooden_pickaxe": 1,
+        "iron_nugget": 2,
+        "gold_nugget": 14,
+        "apple": 8
+      },
+      "t": 12115,
+      "run": "20261226-145916-298250-line-rod2",
+      "frame": 1010,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        46.48747604032013,
+        50.0,
+        68.62674983658084
+      ],
+      "health": 10.333335,
+      "food": 17
+    },
+    {
+      "name": "rod3",
+      "parent": "hit3",
+      "sha256": "5ed601688e2bb73e3208985b6c0fa6aa05230ebbc8e71ae0f66a999e6ce3acb1",
+      "parentSHA256": "0742aad6946dd75b1750903ead4dd5ad0cdfb6801d8d1d22ebae0edbe154dd87",
+      "start": 12115,
+      "stop": 12168,
+      "note": "西侧开孔捡到第三根",
+      "inputs": "D:\\1_MC_Spdrun\\runs\\tas-step1\\line-store\\rod3\\inputs.json",
+      "inputsSHA256": "1f788a2f308a23654a39e812ec66d286699aa3f98b0d8f0cd9c452474a5cd1a5",
+      "frames": [
+        1010,
+        1063
+      ],
+      "inventory": {
+        "cobblestone": 34,
+        "flint_and_steel": 1,
+        "stone_axe": 1,
+        "water_bucket": 1,
+        "stone_pickaxe": 1,
+        "iron_pickaxe": 1,
+        "nether_bricks": 27,
+        "spruce_planks": 9,
+        "white_bed": 1,
+        "mossy_cobblestone": 1,
+        "yellow_bed": 3,
+        "dirt": 1,
+        "gold_block": 3,
+        "stone_slab": 1,
+        "netherrack": 63,
+        "blaze_rod": 3,
+        "flint": 3,
+        "obsidian": 2,
+        "wooden_pickaxe": 1,
+        "iron_nugget": 2,
+        "gold_nugget": 14,
+        "apple": 8
+      },
+      "t": 12168,
+      "run": "20261226-145916-298250-line-rod2",
+      "frame": 1063,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        45.414724962809984,
+        50.0,
+        68.62674983658084
+      ],
+      "health": 10.333335,
+      "food": 17
+    },
+    {
+      "name": "hit4",
+      "parent": "rod3",
+      "sha256": "7246d99b6d82215934061ac600caa5b18cd5134f8d7c4124f031bc041fce7853",
+      "parentSHA256": "5ed601688e2bb73e3208985b6c0fa6aa05230ebbc8e71ae0f66a999e6ce3acb1",
+      "start": 12168,
+      "stop": 12851,
+      "note": "西侧夹道，收尾前",
+      "inputs": "D:\\1_MC_Spdrun\\runs\\tas-step1\\line-store\\hit4\\inputs.json",
+      "inputsSHA256": "ba26a8e8184324323fefbeb1a2e13edafb65b3b1f2f5e22bdaa1d99a34968cb6",
+      "frames": [
+        1063,
+        1746
+      ],
+      "inventory": {
+        "cobblestone": 34,
+        "flint_and_steel": 1,
+        "stone_axe": 1,
+        "water_bucket": 1,
+        "stone_pickaxe": 1,
+        "iron_pickaxe": 1,
+        "nether_bricks": 40,
+        "spruce_planks": 9,
+        "white_bed": 1,
+        "mossy_cobblestone": 1,
+        "yellow_bed": 3,
+        "dirt": 1,
+        "gold_block": 3,
+        "stone_slab": 1,
+        "netherrack": 63,
+        "blaze_rod": 3,
+        "flint": 3,
+        "obsidian": 2,
+        "wooden_pickaxe": 1,
+        "iron_nugget": 2,
+        "gold_nugget": 14,
+        "apple": 8
+      },
+      "t": 12851,
+      "run": "20261226-145916-298250-line-rod2",
+      "frame": 1746,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        46.30000001192093,
+        50.0,
+        71.86079463724974
+      ],
+      "health": 10.333335,
+      "food": 17
+    },
+    {
+      "name": "rod4",
+      "parent": "hit4",
+      "sha256": "7f7191f319a9843fbae00b128facf6b18888e7e20504a5fe00fef37fc942acc3",
+      "parentSHA256": "7246d99b6d82215934061ac600caa5b18cd5134f8d7c4124f031bc041fce7853",
+      "start": 12851,
+      "stop": 12960,
+      "note": "西侧第四根已入包",
+      "inputs": "D:\\1_MC_Spdrun\\runs\\tas-step1\\line-store\\rod4\\inputs.json",
+      "inputsSHA256": "2d7d3943f0948412272d6072c7d2f207d178106fe554ad53d904b6489db21494",
+      "frames": [
+        1746,
+        1855
+      ],
+      "inventory": {
+        "cobblestone": 34,
+        "flint_and_steel": 1,
+        "stone_axe": 1,
+        "water_bucket": 1,
+        "stone_pickaxe": 1,
+        "iron_pickaxe": 1,
+        "nether_bricks": 42,
+        "spruce_planks": 9,
+        "white_bed": 1,
+        "mossy_cobblestone": 1,
+        "yellow_bed": 3,
+        "dirt": 1,
+        "gold_block": 3,
+        "stone_slab": 1,
+        "netherrack": 63,
+        "blaze_rod": 4,
+        "flint": 3,
+        "obsidian": 2,
+        "wooden_pickaxe": 1,
+        "iron_nugget": 2,
+        "gold_nugget": 14,
+        "apple": 8
+      },
+      "t": 12960,
+      "run": "20261226-145916-298250-line-rod2",
+      "frame": 1855,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        45.44283048560743,
+        50.0,
+        70.56929612798983
+      ],
+      "health": 10.333335,
+      "food": 17
+    },
+    {
+      "name": "hit5",
+      "parent": "rod4",
+      "sha256": "d6af3b6a724003b1482ef9458b3b8fc3de946629398eb3342225ebb04ecab0a2",
+      "parentSHA256": "7f7191f319a9843fbae00b128facf6b18888e7e20504a5fe00fef37fc942acc3",
+      "start": 12960,
+      "stop": 13117,
+      "note": "夹道补刀前",
+      "inputs": "D:\\1_MC_Spdrun\\runs\\tas-step1\\line-store\\hit5\\inputs.json",
+      "inputsSHA256": "cc1d7173db91c986fc8fb4235ee5f01f311254dbb80c9480d61bf5f2735dc5b7",
+      "frames": [
+        0,
+        157
+      ],
+      "inventory": {
+        "cobblestone": 34,
+        "flint_and_steel": 1,
+        "stone_axe": 1,
+        "water_bucket": 1,
+        "stone_pickaxe": 1,
+        "iron_pickaxe": 1,
+        "nether_bricks": 44,
+        "spruce_planks": 9,
+        "white_bed": 1,
+        "mossy_cobblestone": 1,
+        "yellow_bed": 3,
+        "dirt": 1,
+        "gold_block": 3,
+        "stone_slab": 1,
+        "netherrack": 63,
+        "blaze_rod": 4,
+        "flint": 3,
+        "obsidian": 2,
+        "wooden_pickaxe": 1,
+        "iron_nugget": 2,
+        "gold_nugget": 14,
+        "apple": 8
+      },
+      "t": 13117,
+      "run": "20261226-150227-013297-line-rod4",
+      "frame": 157,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        45.44283048560743,
+        50.0,
+        71.64204720549995
+      ],
+      "health": 10.333335,
+      "food": 17
+    },
+    {
+      "name": "rod5",
+      "parent": "hit5",
+      "sha256": "2790700824a61ab37f1c064a33f01ea2005bd79a67b5a87c9fe0b103fe2b474c",
+      "parentSHA256": "d6af3b6a724003b1482ef9458b3b8fc3de946629398eb3342225ebb04ecab0a2",
+      "start": 13117,
+      "stop": 13218,
+      "note": "第五根入包，东笼下西侧夹道",
+      "inputs": "D:\\1_MC_Spdrun\\runs\\tas-step1\\line-store\\rod5\\inputs.json",
+      "inputsSHA256": "abb0688b4846ac87fe7d8f2ef6ec00d9c7293bf0f9bdfdf5f4e5144dabb70553",
+      "frames": [
+        0,
+        101
+      ],
+      "inventory": {
+        "cobblestone": 34,
+        "flint_and_steel": 1,
+        "stone_axe": 1,
+        "water_bucket": 1,
+        "stone_pickaxe": 1,
+        "iron_pickaxe": 1,
+        "nether_bricks": 45,
+        "spruce_planks": 9,
+        "white_bed": 1,
+        "mossy_cobblestone": 1,
+        "yellow_bed": 3,
+        "dirt": 1,
+        "gold_block": 3,
+        "stone_slab": 1,
+        "netherrack": 63,
+        "blaze_rod": 5,
+        "flint": 3,
+        "obsidian": 2,
+        "wooden_pickaxe": 1,
+        "iron_nugget": 2,
+        "gold_nugget": 14,
+        "apple": 8
+      },
+      "t": 13218,
+      "run": "20261226-150458-232263-line-hit5",
+      "frame": 101,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        45.30000001192093,
+        50.0,
+        72.6220568629738
+      ],
+      "health": 10.333335,
+      "food": 17
+    },
+    {
+      "name": "hit6",
+      "parent": "rod5",
+      "sha256": "9781ee75e04e2f39a0bc918a59f0b15cc8055ca4cf060250786e5d26b7c13abf",
+      "parentSHA256": "2790700824a61ab37f1c064a33f01ea2005bd79a67b5a87c9fe0b103fe2b474c",
+      "start": 13218,
+      "stop": 13373,
+      "note": "夹道第六根补刀前",
+      "inputs": "D:\\1_MC_Spdrun\\runs\\tas-step1\\line-store\\hit6\\inputs.json",
+      "inputsSHA256": "e6defcdaff40804005c904b9751f239d79684e98d421ec19ecdbeb18a1a0d46b",
+      "frames": [
+        101,
+        256
+      ],
+      "inventory": {
+        "cobblestone": 34,
+        "flint_and_steel": 1,
+        "stone_axe": 1,
+        "water_bucket": 1,
+        "stone_pickaxe": 1,
+        "iron_pickaxe": 1,
+        "nether_bricks": 45,
+        "spruce_planks": 9,
+        "white_bed": 1,
+        "mossy_cobblestone": 1,
+        "yellow_bed": 3,
+        "dirt": 1,
+        "gold_block": 3,
+        "stone_slab": 1,
+        "netherrack": 63,
+        "blaze_rod": 5,
+        "flint": 3,
+        "obsidian": 2,
+        "wooden_pickaxe": 1,
+        "iron_nugget": 2,
+        "gold_nugget": 14,
+        "apple": 7
+      },
+      "t": 13373,
+      "run": "20261226-150458-232263-line-hit5",
+      "frame": 256,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        45.30000001192093,
+        50.0,
+        71.54930578546369
+      ],
+      "health": 12.066668,
+      "food": 20
+    },
+    {
+      "name": "rod6",
+      "parent": "hit6",
+      "sha256": "3858799b050a20357fd08480b2659890c3732501f307291b94613353ebf1b24c",
+      "parentSHA256": "9781ee75e04e2f39a0bc918a59f0b15cc8055ca4cf060250786e5d26b7c13abf",
+      "start": 13373,
+      "stop": 13452,
+      "note": "六根烈焰棒到手，东笼下西行前",
+      "inputs": "D:\\1_MC_Spdrun\\runs\\tas-step1\\line-store\\rod6\\inputs.json",
+      "inputsSHA256": "f0992b5353b25858ab2a823d722c3eb5b392cb86e161b03e1ce70751c6b8110d",
+      "frames": [
+        0,
+        79
+      ],
+      "inventory": {
+        "cobblestone": 34,
+        "flint_and_steel": 1,
+        "stone_axe": 1,
+        "water_bucket": 1,
+        "stone_pickaxe": 1,
+        "iron_pickaxe": 1,
+        "nether_bricks": 46,
+        "spruce_planks": 9,
+        "white_bed": 1,
+        "mossy_cobblestone": 1,
+        "yellow_bed": 3,
+        "dirt": 1,
+        "gold_block": 3,
+        "stone_slab": 1,
+        "netherrack": 63,
+        "blaze_rod": 6,
+        "flint": 3,
+        "obsidian": 2,
+        "wooden_pickaxe": 1,
+        "iron_nugget": 2,
+        "gold_nugget": 14,
+        "apple": 7
+      },
+      "t": 13452,
+      "run": "20261226-150617-811987-line-hit6",
+      "frame": 79,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        46.15716953823443,
+        50.0,
+        71.54930578546369
+      ],
+      "health": 12.133334,
+      "food": 20
+    },
+    {
+      "name": "west",
+      "parent": "rod6",
+      "sha256": "92d02c39ee9286af4f1448553d5f96ba428ffda1d67973f08d9bacedc069ed0d",
+      "parentSHA256": "3858799b050a20357fd08480b2659890c3732501f307291b94613353ebf1b24c",
+      "start": 13452,
+      "stop": 14058,
+      "note": "六棒，桥下西出口",
+      "inputs": "D:\\1_MC_Spdrun\\runs\\tas-step1\\line-store\\west\\inputs.json",
+      "inputsSHA256": "a4ad7bb7cfb58379909c02fd8474be15e4cc6c6b9856d2fe3ead32a80abb4df5",
+      "frames": [
+        79,
+        685
+      ],
+      "inventory": {
+        "cobblestone": 34,
+        "flint_and_steel": 1,
+        "stone_axe": 1,
+        "water_bucket": 1,
+        "stone_pickaxe": 1,
+        "iron_pickaxe": 1,
+        "nether_bricks": 68,
+        "spruce_planks": 9,
+        "white_bed": 1,
+        "mossy_cobblestone": 1,
+        "yellow_bed": 3,
+        "dirt": 1,
+        "gold_block": 3,
+        "stone_slab": 1,
+        "netherrack": 63,
+        "blaze_rod": 6,
+        "flint": 3,
+        "obsidian": 2,
+        "wooden_pickaxe": 1,
+        "iron_nugget": 2,
+        "gold_nugget": 14,
+        "apple": 6
+      },
+      "t": 14058,
+      "run": "20261226-150617-811987-line-hit6",
+      "frame": 685,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        34.30000001192093,
+        50.0,
+        71.54930578546369
+      ],
+      "health": 14.533334,
+      "food": 20
+    },
+    {
+      "name": "ridge",
+      "parent": "west",
+      "sha256": "ad1f391c965e9161eadfaddc4ce4f8d3a6e3680e138fe1bf7da1776a370587f2",
+      "parentSHA256": "92d02c39ee9286af4f1448553d5f96ba428ffda1d67973f08d9bacedc069ed0d",
+      "start": 14058,
+      "stop": 14856,
+      "note": "脱离要塞，重接山脊",
+      "inputs": "D:\\1_MC_Spdrun\\runs\\tas-step1\\line-store\\ridge\\inputs.json",
+      "inputsSHA256": "2caf046d45a897e805e924bc5083259bfb6ad3bf12b1d69dad8f0d236260ff60",
+      "frames": [
+        685,
+        1483
+      ],
+      "inventory": {
+        "cobblestone": 34,
+        "flint_and_steel": 1,
+        "stone_axe": 1,
+        "water_bucket": 1,
+        "stone_pickaxe": 1,
+        "iron_pickaxe": 1,
+        "nether_bricks": 43,
+        "spruce_planks": 9,
+        "white_bed": 1,
+        "mossy_cobblestone": 1,
+        "yellow_bed": 3,
+        "dirt": 1,
+        "gold_block": 3,
+        "stone_slab": 1,
+        "netherrack": 63,
+        "blaze_rod": 6,
+        "flint": 3,
+        "obsidian": 2,
+        "wooden_pickaxe": 1,
+        "iron_nugget": 2,
+        "gold_nugget": 14,
+        "apple": 5
+      },
+      "t": 14856,
+      "run": "20261226-150617-811987-line-hit6",
+      "frame": 1483,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -70.0567001157268,
+        83.0,
+        73.02847326828214
+      ],
+      "health": 12.433333,
+      "food": 17
+    },
+    {
+      "name": "barter",
+      "parent": "ridge",
+      "sha256": "03a248742f2eedacff065121b95ce8f30601c4529164f3eff6dbafa20b19d773",
+      "parentSHA256": "ad1f391c965e9161eadfaddc4ce4f8d3a6e3680e138fe1bf7da1776a370587f2",
+      "start": 14856,
+      "stop": 15723,
+      "note": "成年猪灵前，24 金，尚未交易",
+      "inputs": "D:\\1_MC_Spdrun\\runs\\tas-step1\\line-store\\barter\\inputs.json",
+      "inputsSHA256": "3a477dda21b8b35e5c05d02fd1f51083ed5466ec3692b850648b29632083a479",
+      "frames": [
+        1483,
+        2350
+      ],
+      "inventory": {
+        "cobblestone": 23,
+        "flint_and_steel": 1,
+        "stone_axe": 1,
+        "water_bucket": 1,
+        "stone_pickaxe": 1,
+        "iron_pickaxe": 1,
+        "nether_bricks": 43,
+        "gold_ingot": 24,
+        "white_bed": 1,
+        "mossy_cobblestone": 1,
+        "yellow_bed": 3,
+        "dirt": 1,
+        "polished_blackstone_bricks": 2,
+        "stone_slab": 1,
+        "netherrack": 63,
+        "blaze_rod": 6,
+        "spruce_planks": 5,
+        "flint": 3,
+        "obsidian": 2,
+        "wooden_pickaxe": 1,
+        "iron_nugget": 2,
+        "gold_nugget": 5,
+        "apple": 4,
+        "golden_boots": 1
+      },
+      "t": 15723,
+      "run": "20261226-150617-811987-line-hit6",
+      "frame": 2350,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -158.86183244304743,
+        83.0,
+        59.50831349896205
+      ],
+      "health": 15.633333,
+      "food": 17
+    },
+    {
+      "name": "silk",
+      "parent": "barter",
+      "sha256": "9f4577a8171a8c5cd26801fc0b1c292b62c7b4ad4585e26168bf8e2d7942a026",
+      "parentSHA256": "03a248742f2eedacff065121b95ce8f30601c4529164f3eff6dbafa20b19d773",
+      "start": 15723,
+      "stop": 16001,
+      "note": "第二笔回报，线 11 已入包",
+      "inputs": "D:\\1_MC_Spdrun\\runs\\tas-step1\\line-store\\silk\\inputs.json",
+      "inputsSHA256": "bb8b0dfd11131e439d6a9fe10bb9bf98350da73b8cb3519da46aafacb9026d1f",
+      "frames": [
+        2350,
+        2628
+      ],
+      "inventory": {
+        "cobblestone": 23,
+        "flint_and_steel": 1,
+        "stone_axe": 1,
+        "water_bucket": 1,
+        "stone_pickaxe": 1,
+        "iron_pickaxe": 1,
+        "nether_bricks": 43,
+        "gold_ingot": 22,
+        "white_bed": 1,
+        "mossy_cobblestone": 1,
+        "yellow_bed": 3,
+        "dirt": 1,
+        "polished_blackstone_bricks": 2,
+        "stone_slab": 1,
+        "netherrack": 63,
+        "blaze_rod": 6,
+        "magma_cream": 3,
+        "string": 11,
+        "spruce_planks": 5,
+        "flint": 3,
+        "obsidian": 2,
+        "wooden_pickaxe": 1,
+        "iron_nugget": 2,
+        "gold_nugget": 5,
+        "apple": 4,
+        "golden_boots": 1
+      },
+      "t": 16001,
+      "run": "20261226-150617-811987-line-hit6",
+      "frame": 2628,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -160.15333095230739,
+        83.0,
+        59.50831349896205
+      ],
+      "health": 15.633333,
+      "food": 17
+    },
+    {
+      "name": "o3",
+      "parent": "silk",
+      "sha256": "e7030110f8797ac24ff665692aa7dad456d883ebb01a7483c4f109a2b0c92a08",
+      "parentSHA256": "9f4577a8171a8c5cd26801fc0b1c292b62c7b4ad4585e26168bf8e2d7942a026",
+      "start": 16001,
+      "stop": 16377,
+      "note": "三普通黑曜石，十九金",
+      "inputs": "D:\\1_MC_Spdrun\\runs\\tas-step1\\line-store\\o3\\inputs.json",
+      "inputsSHA256": "36493f88dec4622f6c0c3b685f9643d60c4e14a455227213e9cae01775029121",
+      "frames": [
+        2628,
+        3004
+      ],
+      "inventory": {
+        "cobblestone": 23,
+        "flint_and_steel": 1,
+        "stone_axe": 1,
+        "water_bucket": 1,
+        "stone_pickaxe": 1,
+        "iron_pickaxe": 1,
+        "nether_bricks": 43,
+        "gold_ingot": 19,
+        "white_bed": 1,
+        "mossy_cobblestone": 1,
+        "yellow_bed": 3,
+        "dirt": 1,
+        "polished_blackstone_bricks": 2,
+        "stone_slab": 1,
+        "netherrack": 63,
+        "blaze_rod": 6,
+        "magma_cream": 3,
+        "string": 11,
+        "quartz": 11,
+        "glowstone_dust": 7,
+        "spruce_planks": 5,
+        "flint": 3,
+        "obsidian": 3,
+        "wooden_pickaxe": 1,
+        "iron_nugget": 2,
+        "gold_nugget": 5,
+        "apple": 4,
+        "golden_boots": 1
+      },
+      "t": 16377,
+      "run": "20261226-150617-811987-line-hit6",
+      "frame": 3004,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -161.69999998807907,
+        81.0,
+        59.50831349896205
+      ],
+      "health": 15.633333,
+      "food": 17
+    },
+    {
+      "name": "p4",
+      "parent": "o3",
+      "sha256": "9a988530d07e1a926e9886ca2db5044578f05f8552c1f88cf975c36e25781f20",
+      "parentSHA256": "e7030110f8797ac24ff665692aa7dad456d883ebb01a7483c4f109a2b0c92a08",
+      "start": 16377,
+      "stop": 16999,
+      "note": "四颗珍珠",
+      "inputs": "D:\\1_MC_Spdrun\\runs\\tas-step1\\line-store\\p4\\inputs.json",
+      "inputsSHA256": "990a89512559ed9fc609eb0a7909e407da759a46843ced8e124a05e5542b8142",
+      "frames": [
+        3004,
+        3626
+      ],
+      "inventory": {
+        "cobblestone": 23,
+        "flint_and_steel": 1,
+        "stone_axe": 1,
+        "water_bucket": 1,
+        "stone_pickaxe": 1,
+        "iron_pickaxe": 1,
+        "nether_bricks": 43,
+        "gold_ingot": 14,
+        "white_bed": 1,
+        "mossy_cobblestone": 1,
+        "yellow_bed": 3,
+        "dirt": 1,
+        "polished_blackstone_bricks": 2,
+        "stone_slab": 1,
+        "netherrack": 63,
+        "blaze_rod": 6,
+        "magma_cream": 3,
+        "string": 11,
+        "quartz": 11,
+        "glowstone_dust": 7,
+        "soul_sand": 10,
+        "nether_brick": 28,
+        "crying_obsidian": 3,
+        "ender_pearl": 4,
+        "spruce_planks": 5,
+        "flint": 3,
+        "obsidian": 3,
+        "wooden_pickaxe": 1,
+        "iron_nugget": 2,
+        "gold_nugget": 5,
+        "apple": 4,
+        "golden_boots": 1
+      },
+      "t": 16999,
+      "run": "20261226-150617-811987-line-hit6",
+      "frame": 3626,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -161.69999998807907,
+        81.0,
+        59.50831349896205
+      ],
+      "health": 15.633333,
+      "food": 17
+    },
+    {
+      "name": "o4",
+      "parent": "p4",
+      "sha256": "c7d1c1486ba83fc1058c18c1ab6f7653f4e809d36e2484660af78125b2f7be12",
+      "parentSHA256": "9a988530d07e1a926e9886ca2db5044578f05f8552c1f88cf975c36e25781f20",
+      "start": 16999,
+      "stop": 17989,
+      "note": "四珍珠，四普通黑曜石，六金",
+      "inputs": "D:\\1_MC_Spdrun\\runs\\tas-step1\\line-store\\o4\\inputs.json",
+      "inputsSHA256": "419720f0b78247e02b3754251acf6a7816e9a2cd23fd4d0bd9e83096bf661ac3",
+      "frames": [
+        3626,
+        4616
+      ],
+      "inventory": {
+        "cobblestone": 23,
+        "flint_and_steel": 1,
+        "stone_axe": 1,
+        "water_bucket": 1,
+        "stone_pickaxe": 1,
+        "iron_pickaxe": 1,
+        "nether_bricks": 43,
+        "gold_ingot": 6,
+        "white_bed": 1,
+        "mossy_cobblestone": 1,
+        "yellow_bed": 3,
+        "dirt": 1,
+        "polished_blackstone_bricks": 2,
+        "stone_slab": 1,
+        "netherrack": 63,
+        "blaze_rod": 6,
+        "magma_cream": 6,
+        "string": 11,
+        "quartz": 27,
+        "glowstone_dust": 7,
+        "soul_sand": 10,
+        "nether_brick": 28,
+        "crying_obsidian": 4,
+        "ender_pearl": 4,
+        "spruce_planks": 5,
+        "flint": 3,
+        "obsidian": 4,
+        "wooden_pickaxe": 1,
+        "iron_nugget": 2,
+        "gold_nugget": 5,
+        "apple": 4,
+        "leather": 10,
+        "golden_boots": 1
+      },
+      "t": 17989,
+      "run": "20261226-150617-811987-line-hit6",
+      "frame": 4616,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -161.48936953241596,
+        81.0,
+        59.69999998807907
+      ],
+      "health": 15.633333,
+      "food": 17
+    },
+    {
+      "name": "counter",
+      "parent": "o4",
+      "sha256": "584b2207ce622aae03c7d021873910bc48dbd5e752870034020ef63ca05b80fa",
+      "parentSHA256": "c7d1c1486ba83fc1058c18c1ab6f7653f4e809d36e2484660af78125b2f7be12",
+      "start": 17989,
+      "stop": 18057,
+      "note": "交易点，两只成年猪灵",
+      "inputs": "D:\\1_MC_Spdrun\\runs\\tas-step1\\line-store\\counter\\inputs.json",
+      "inputsSHA256": "32c1e75ab1b1366bcd4084037a02451641ae58613793da0ed0ed6e0eaf0cbb1b",
+      "frames": [
+        0,
+        68
+      ],
+      "inventory": {
+        "cobblestone": 23,
+        "flint_and_steel": 1,
+        "stone_axe": 1,
+        "water_bucket": 1,
+        "stone_pickaxe": 1,
+        "iron_pickaxe": 1,
+        "nether_bricks": 43,
+        "gold_ingot": 6,
+        "white_bed": 1,
+        "mossy_cobblestone": 1,
+        "yellow_bed": 3,
+        "dirt": 1,
+        "polished_blackstone_bricks": 2,
+        "stone_slab": 1,
+        "netherrack": 63,
+        "blaze_rod": 6,
+        "magma_cream": 6,
+        "string": 11,
+        "quartz": 27,
+        "glowstone_dust": 7,
+        "soul_sand": 10,
+        "nether_brick": 28,
+        "crying_obsidian": 4,
+        "ender_pearl": 4,
+        "spruce_planks": 5,
+        "flint": 3,
+        "obsidian": 4,
+        "wooden_pickaxe": 1,
+        "iron_nugget": 2,
+        "gold_nugget": 5,
+        "apple": 4,
+        "leather": 10,
+        "golden_boots": 1
+      },
+      "t": 18057,
+      "run": "20261226-151658-627118-line-o4",
+      "frame": 68,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -162.19255455481536,
+        82.0,
+        58.70092556067947
+      ],
+      "health": 15.633333,
+      "food": 17
+    },
+    {
+      "name": "o5",
+      "parent": "counter",
+      "sha256": "a750c527ea07ec637aabbcd4e6db9af4c25021f6337d4c070c84d394d4c3bb52",
+      "parentSHA256": "584b2207ce622aae03c7d021873910bc48dbd5e752870034020ef63ca05b80fa",
+      "start": 18057,
+      "stop": 18558,
+      "note": "5 普通黑曜石，另 5 块在箱中",
+      "inputs": "D:\\1_MC_Spdrun\\runs\\tas-step1\\line-store\\o5\\inputs.json",
+      "inputsSHA256": "d90e24cd011265dd65d3506db3cce3ebe3e4d2757c83328ccdf49dc9de6debfb",
+      "frames": [
+        68,
+        569
+      ],
+      "inventory": {
+        "cobblestone": 23,
+        "flint_and_steel": 1,
+        "stone_axe": 1,
+        "water_bucket": 1,
+        "stone_pickaxe": 1,
+        "iron_pickaxe": 1,
+        "nether_bricks": 43,
+        "gold_ingot": 2,
+        "white_bed": 1,
+        "mossy_cobblestone": 1,
+        "yellow_bed": 3,
+        "dirt": 1,
+        "polished_blackstone_bricks": 2,
+        "stone_slab": 1,
+        "netherrack": 63,
+        "blaze_rod": 6,
+        "magma_cream": 6,
+        "string": 11,
+        "quartz": 37,
+        "glowstone_dust": 7,
+        "soul_sand": 10,
+        "nether_brick": 40,
+        "crying_obsidian": 4,
+        "ender_pearl": 4,
+        "spruce_planks": 5,
+        "flint": 3,
+        "obsidian": 5,
+        "wooden_pickaxe": 1,
+        "iron_nugget": 2,
+        "gold_nugget": 5,
+        "apple": 4,
+        "leather": 10,
+        "golden_boots": 1
+      },
+      "t": 18558,
+      "run": "20261226-151658-627118-line-o4",
+      "frame": 569,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -162.19255455481536,
+        82.0,
+        58.70092556067947
+      ],
+      "health": 15.633333,
+      "food": 17
+    },
+    {
+      "name": "vault",
+      "parent": "o5",
+      "sha256": "ee9acb7fa22f942c1193d4f0d9c745aee9c2f575051db134d427f2d2fe0585bb",
+      "parentSHA256": "a750c527ea07ec637aabbcd4e6db9af4c25021f6337d4c070c84d394d4c3bb52",
+      "start": 18558,
+      "stop": 18848,
+      "note": "封住入口取额外金块",
+      "inputs": "D:\\1_MC_Spdrun\\runs\\tas-step1\\line-store\\vault\\inputs.json",
+      "inputsSHA256": "be24c858d34224e05728a2265651648aed53ded3d1fed2c92d13302245b838a8",
+      "frames": [
+        0,
+        290
+      ],
+      "inventory": {
+        "cobblestone": 23,
+        "flint_and_steel": 1,
+        "stone_axe": 1,
+        "water_bucket": 1,
+        "stone_pickaxe": 1,
+        "iron_pickaxe": 1,
+        "nether_bricks": 42,
+        "gold_ingot": 2,
+        "white_bed": 1,
+        "cracked_polished_blackstone_bricks": 3,
+        "yellow_bed": 3,
+        "polished_blackstone_bricks": 8,
+        "netherrack": 63,
+        "blaze_rod": 6,
+        "string": 11,
+        "ender_pearl": 4,
+        "spruce_planks": 5,
+        "flint": 3,
+        "obsidian": 5,
+        "iron_nugget": 2,
+        "gold_nugget": 5,
+        "apple": 4,
+        "golden_boots": 1
+      },
+      "t": 18848,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 290,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -160.56052247768542,
+        82.0,
+        61.69999998807907
+      ],
+      "health": 15.633333,
+      "food": 17
+    },
+    {
+      "name": "c37",
+      "parent": "vault",
+      "sha256": "1c8cfd5ab130f059c29110510a1f8c78a1d1f9e65b8e2bdaf6e4a5d8d446a3ff",
+      "parentSHA256": "ee9acb7fa22f942c1193d4f0d9c745aee9c2f575051db134d427f2d2fe0585bb",
+      "start": 18848,
+      "stop": 19202,
+      "note": "原版大箱取 5 普通黑曜石，2 金锭，5 线，4 金粒",
+      "inputs": "D:\\1_MC_Spdrun\\runs\\tas-step1\\line-store\\c37\\inputs.json",
+      "inputsSHA256": "1bb92f28e410d3c14242ac6a404d4c4e638d307e055511c3228f2728332d02e1",
+      "frames": [
+        290,
+        644
+      ],
+      "inventory": {
+        "cobblestone": 23,
+        "flint_and_steel": 1,
+        "stone_axe": 1,
+        "water_bucket": 1,
+        "stone_pickaxe": 1,
+        "iron_pickaxe": 1,
+        "nether_bricks": 42,
+        "gold_ingot": 4,
+        "white_bed": 1,
+        "cracked_polished_blackstone_bricks": 4,
+        "yellow_bed": 3,
+        "gold_block": 1,
+        "polished_blackstone_bricks": 12,
+        "netherrack": 63,
+        "blaze_rod": 6,
+        "string": 16,
+        "ender_pearl": 4,
+        "spruce_planks": 5,
+        "flint": 3,
+        "obsidian": 10,
+        "iron_nugget": 2,
+        "gold_nugget": 9,
+        "apple": 4,
+        "golden_boots": 1
+      },
+      "t": 19202,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 644,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -164.43850730233157,
+        82.0,
+        61.69999998807907
+      ],
+      "health": 15.633333,
+      "food": 17
+    },
+    {
+      "name": "mint",
+      "parent": "c37",
+      "sha256": "0dca0e887d66cf3b1dd62c4e5ac9f667c0af6422a5a4110a4e09233eac44e360",
+      "parentSHA256": "1c8cfd5ab130f059c29110510a1f8c78a1d1f9e65b8e2bdaf6e4a5d8d446a3ff",
+      "start": 19202,
+      "stop": 19850,
+      "note": "补金完成，22 金锭，10 黑曜石，12 烈焰粉，4 珍珠",
+      "inputs": "D:\\1_MC_Spdrun\\runs\\tas-step1\\line-store\\mint\\inputs.json",
+      "inputsSHA256": "c5ce69a305a3963f443fa1f89b7e3aed0429c6d57980aed2faf399f47ab4d00e",
+      "frames": [
+        644,
+        1292
+      ],
+      "inventory": {
+        "cobblestone": 23,
+        "flint_and_steel": 1,
+        "stone_axe": 1,
+        "water_bucket": 1,
+        "stone_pickaxe": 1,
+        "iron_pickaxe": 1,
+        "nether_bricks": 42,
+        "gold_ingot": 22,
+        "white_bed": 1,
+        "cracked_polished_blackstone_bricks": 6,
+        "yellow_bed": 3,
+        "polished_blackstone_bricks": 13,
+        "netherrack": 63,
+        "string": 16,
+        "ender_pearl": 4,
+        "spruce_planks": 5,
+        "flint": 3,
+        "obsidian": 10,
+        "iron_nugget": 2,
+        "gold_nugget": 9,
+        "apple": 3,
+        "blaze_powder": 12,
+        "golden_boots": 1
+      },
+      "t": 19850,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 1292,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -165.4023253863484,
+        82.0,
+        61.69999998807907
+      ],
+      "health": 19.03334,
+      "food": 17
+    },
+    {
+      "name": "p12",
+      "parent": "mint",
+      "sha256": "d58c0a1883b54820c99ee031ec84362a62e38fd4650b6a5569d9a475ad4aae08",
+      "parentSHA256": "0dca0e887d66cf3b1dd62c4e5ac9f667c0af6422a5a4110a4e09233eac44e360",
+      "start": 19850,
+      "stop": 20306,
+      "note": "12 珍珠，10 普通黑曜石，12 粉",
+      "inputs": "D:\\1_MC_Spdrun\\runs\\tas-step1\\line-store\\p12\\inputs.json",
+      "inputsSHA256": "7e06af8cb3fd94a73a92654bf71a658240e1c28ebe538f9ceb478899ca97afd8",
+      "frames": [
+        1292,
+        1748
+      ],
+      "inventory": {
+        "cobblestone": 23,
+        "flint_and_steel": 1,
+        "stone_axe": 1,
+        "water_bucket": 1,
+        "stone_pickaxe": 1,
+        "iron_pickaxe": 1,
+        "nether_bricks": 42,
+        "gold_ingot": 19,
+        "white_bed": 1,
+        "cracked_polished_blackstone_bricks": 8,
+        "yellow_bed": 3,
+        "fire_charge": 2,
+        "polished_blackstone_bricks": 14,
+        "gravel": 14,
+        "netherrack": 63,
+        "string": 16,
+        "ender_pearl": 12,
+        "spruce_planks": 5,
+        "flint": 3,
+        "obsidian": 10,
+        "iron_nugget": 2,
+        "gold_nugget": 9,
+        "apple": 3,
+        "blaze_powder": 12,
+        "golden_boots": 1
+      },
+      "t": 20306,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 1748,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -165.4023253863484,
+        82.0,
+        58.69212902997366
+      ],
+      "health": 19.03334,
+      "food": 17
+    },
+    {
+      "name": "pearls",
+      "parent": "p12",
+      "sha256": "d35250d6fce2f3c4a7a31b6e04cdfad425ac4358c978aa32d26db6ed1a995c6c",
+      "parentSHA256": "d58c0a1883b54820c99ee031ec84362a62e38fd4650b6a5569d9a475ad4aae08",
+      "start": 20306,
+      "stop": 21484,
+      "note": "17 珍珠，13 普通黑曜石，12 粉，10 金锭",
+      "inputs": "D:\\1_MC_Spdrun\\runs\\tas-step1\\line-store\\pearls\\inputs.json",
+      "inputsSHA256": "ba3321ef76145b1d890ec383e278c45862a1cba2ee8ae51edbc21475b40e3943",
+      "frames": [
+        1748,
+        2926
+      ],
+      "inventory": {
+        "cobblestone": 23,
+        "flint_and_steel": 1,
+        "stone_axe": 1,
+        "water_bucket": 1,
+        "stone_pickaxe": 1,
+        "iron_pickaxe": 1,
+        "nether_bricks": 42,
+        "gold_ingot": 10,
+        "white_bed": 1,
+        "ender_pearl": 17,
+        "yellow_bed": 3,
+        "polished_blackstone_bricks": 14,
+        "netherrack": 63,
+        "string": 16,
+        "spruce_planks": 5,
+        "obsidian": 13,
+        "apple": 3,
+        "blaze_powder": 12,
+        "golden_boots": 1
+      },
+      "t": 21484,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 2926,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -163.89888708000285,
+        82.0,
+        58.76249998807907
+      ],
+      "health": 19.03334,
+      "food": 17
+    },
+    {
+      "name": "lake",
+      "parent": "pearls",
+      "sha256": "6e6ee5b746c4acf2ef1d00bc94bf9eab800b98d18baacd2e9ac572aa6d4322be",
+      "parentSHA256": "d35250d6fce2f3c4a7a31b6e04cdfad425ac4358c978aa32d26db6ed1a995c6c",
+      "start": 21484,
+      "stop": 21655,
+      "note": "低 A 投珠前，完整工具和四床，17 珍珠，12 粉，13 黑曜石",
+      "inputs": "D:\\1_MC_Spdrun\\runs\\tas-step1\\line-store\\lake\\inputs.json",
+      "inputsSHA256": "0d1cb90d2286a4237dd78c2268a949bd0ff6120ba07a2703dfdb6c47d79f9793",
+      "frames": [
+        2926,
+        3097
+      ],
+      "inventory": {
+        "flint_and_steel": 1,
+        "iron_pickaxe": 1,
+        "blaze_powder": 12,
+        "stone_axe": 1,
+        "water_bucket": 1,
+        "ender_pearl": 17,
+        "obsidian": 13,
+        "nether_bricks": 40,
+        "stone_slab": 1,
+        "white_bed": 1,
+        "yellow_bed": 3,
+        "flint": 3,
+        "polished_blackstone_bricks": 14,
+        "magma_cream": 6,
+        "netherrack": 63,
+        "quartz": 37,
+        "string": 16,
+        "gold_ingot": 10,
+        "stone_pickaxe": 1,
+        "spruce_planks": 5,
+        "cobblestone": 23,
+        "apple": 2,
+        "golden_boots": 1
+      },
+      "t": 21655,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 3097,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -164.0068222567767,
+        82.0,
+        62.11747097157514
+      ],
+      "health": 20.0,
+      "food": 20
+    },
+    {
+      "name": "low",
+      "parent": "lake",
+      "sha256": "0f2c7cdaa294d1c2d82366097c347b40e2a50dfb263ba2abe32397ba715ec368",
+      "parentSHA256": "6e6ee5b746c4acf2ef1d00bc94bf9eab800b98d18baacd2e9ac572aa6d4322be",
+      "start": 21655,
+      "stop": 21826,
+      "note": "实投珍珠过湖，低 A 建门前",
+      "inputs": "D:\\1_MC_Spdrun\\runs\\tas-step1\\line-store\\low\\inputs.json",
+      "inputsSHA256": "56d65461e7452a7df113d06f79a616ea31ccc78deaf9a32b5f46701674566c70",
+      "frames": [
+        3097,
+        3268
+      ],
+      "inventory": {
+        "flint_and_steel": 1,
+        "iron_pickaxe": 1,
+        "blaze_powder": 12,
+        "stone_axe": 1,
+        "water_bucket": 1,
+        "ender_pearl": 16,
+        "obsidian": 13,
+        "nether_bricks": 40,
+        "stone_slab": 1,
+        "white_bed": 1,
+        "yellow_bed": 3,
+        "flint": 3,
+        "polished_blackstone_bricks": 14,
+        "magma_cream": 6,
+        "netherrack": 63,
+        "quartz": 37,
+        "basalt": 1,
+        "string": 16,
+        "gold_ingot": 10,
+        "stone_pickaxe": 1,
+        "spruce_planks": 5,
+        "cobblestone": 23,
+        "apple": 2,
+        "golden_boots": 1
+      },
+      "t": 21826,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 3268,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -164.49686787342046,
+        43.0,
+        90.49837214603701
+      ],
+      "health": 15.933333,
+      "food": 20
+    },
+    {
+      "name": "frame",
+      "parent": "low",
+      "sha256": "12aa08c9b8cf964a2ea89349444e53e9465c946b16a9a75ec3e6925ccdbe6dc9",
+      "parentSHA256": "0f2c7cdaa294d1c2d82366097c347b40e2a50dfb263ba2abe32397ba715ec368",
+      "start": 21826,
+      "stop": 22154,
+      "note": "要塞末地门边，尚未制眼",
+      "inputs": "D:\\1_MC_Spdrun\\runs\\tas-step1\\line-store\\frame\\inputs.json",
+      "inputsSHA256": "fc2fa6ffaa8f44f1b3dd1699e2801bcc988fe1fe752d00fc2b822315a657412c",
+      "frames": [
+        3268,
+        3596
+      ],
+      "inventory": {
+        "flint_and_steel": 1,
+        "iron_pickaxe": 1,
+        "blaze_powder": 12,
+        "stone_axe": 1,
+        "water_bucket": 1,
+        "ender_pearl": 16,
+        "obsidian": 3,
+        "nether_bricks": 32,
+        "stone_slab": 1,
+        "white_bed": 1,
+        "yellow_bed": 3,
+        "flint": 3,
+        "polished_blackstone_bricks": 14,
+        "magma_cream": 6,
+        "netherrack": 63,
+        "quartz": 37,
+        "basalt": 1,
+        "string": 16,
+        "gold_ingot": 10,
+        "stone_pickaxe": 1,
+        "spruce_planks": 5,
+        "cobblestone": 23,
+        "apple": 2,
+        "golden_boots": 1
+      },
+      "t": 22154,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 3596,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        -1327.9807284930769,
+        31.0,
+        733.3289893553058
+      ],
+      "health": 16.953335,
+      "food": 17
+    },
+    {
+      "name": "eyes",
+      "parent": "frame",
+      "sha256": "369dd3aa6c9856d25685cb613958d235b928b9b6a7cb7e40be0294fab76f2f3b",
+      "parentSHA256": "12aa08c9b8cf964a2ea89349444e53e9465c946b16a9a75ec3e6925ccdbe6dc9",
+      "start": 22154,
+      "stop": 22251,
+      "note": "十二颗末影之眼已入包",
+      "inputs": "D:\\1_MC_Spdrun\\runs\\tas-step1\\line-store\\eyes\\inputs.json",
+      "inputsSHA256": "89c594129c91037017e7ba691d5af057dfcf770455bba989dc809f6140a9977c",
+      "frames": [
+        3596,
+        3693
+      ],
+      "inventory": {
+        "flint_and_steel": 1,
+        "iron_pickaxe": 1,
+        "stone_axe": 1,
+        "water_bucket": 1,
+        "obsidian": 3,
+        "nether_bricks": 30,
+        "ender_eye": 12,
+        "white_bed": 1,
+        "ender_pearl": 4,
+        "yellow_bed": 3,
+        "flint": 3,
+        "polished_blackstone_bricks": 14,
+        "magma_cream": 6,
+        "netherrack": 63,
+        "quartz": 37,
+        "basalt": 1,
+        "string": 16,
+        "stone_slab": 1,
+        "gold_ingot": 10,
+        "stone_pickaxe": 1,
+        "spruce_planks": 5,
+        "cobblestone": 23,
+        "apple": 2,
+        "golden_boots": 1
+      },
+      "t": 22251,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 3693,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        -1326.4804269607935,
+        33.8125,
+        733.4273401101237
+      ],
+      "health": 16.953335,
+      "food": 17
+    },
+    {
+      "name": "portal",
+      "parent": "eyes",
+      "sha256": "ba4b104c61de16a6f0e996d554137dfdf8b3745b747c4936c7fcb2d50df646f7",
+      "parentSHA256": "369dd3aa6c9856d25685cb613958d235b928b9b6a7cb7e40be0294fab76f2f3b",
+      "start": 22251,
+      "stop": 22329,
+      "note": "12 眼全部点亮，末地门 9 格，入末前",
+      "inputs": "D:\\1_MC_Spdrun\\runs\\tas-step1\\line-store\\portal\\inputs.json",
+      "inputsSHA256": "04aa3b32849ef9a5dced4a27cbe5eca506a80db340c29a773db41df6c96fed05",
+      "frames": [
+        3693,
+        3771
+      ],
+      "inventory": {
+        "flint_and_steel": 1,
+        "iron_pickaxe": 1,
+        "stone_axe": 1,
+        "water_bucket": 1,
+        "ender_pearl": 4,
+        "obsidian": 3,
+        "nether_bricks": 30,
+        "crafting_table": 1,
+        "white_bed": 1,
+        "yellow_bed": 3,
+        "flint": 3,
+        "polished_blackstone_bricks": 14,
+        "magma_cream": 6,
+        "netherrack": 63,
+        "quartz": 37,
+        "basalt": 1,
+        "string": 16,
+        "stone_slab": 1,
+        "gold_ingot": 10,
+        "stone_pickaxe": 1,
+        "spruce_planks": 1,
+        "cobblestone": 23,
+        "apple": 2,
+        "golden_boots": 1
+      },
+      "t": 22329,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 3771,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        -1326.4804269607935,
+        34.0,
+        733.4273401101237
+      ],
+      "health": 16.953335,
+      "food": 17
+    }
+  ],
+  "segments": [
+    {
+      "run": "20261226-143524-085213-line-birth",
+      "node": "logs",
+      "start": 0,
+      "stop": 676
+    },
+    {
+      "run": "20261226-143651-452859-line-logs",
+      "node": "bench",
+      "start": 676,
+      "stop": 802
+    },
+    {
+      "run": "20261226-143815-263422-line-bench",
+      "node": "iron",
+      "start": 802,
+      "stop": 3727
+    },
+    {
+      "run": "20261226-144002-076515-line-iron",
+      "node": "surface",
+      "start": 3727,
+      "stop": 3867
+    },
+    {
+      "run": "20261226-144043-300636-line-surface",
+      "node": "approach",
+      "start": 3867,
+      "stop": 8521
+    },
+    {
+      "run": "20261226-144944-643845-line-approach",
+      "node": "rod1",
+      "start": 8521,
+      "stop": 10840
+    },
+    {
+      "run": "20261226-145748-982499-line-rod1",
+      "node": "last-hit",
+      "start": 10840,
+      "stop": 11051
+    },
+    {
+      "run": "20261226-145836-072118-line-last-hit",
+      "node": "rod2",
+      "start": 11051,
+      "stop": 11105
+    },
+    {
+      "run": "20261226-145916-298250-line-rod2",
+      "node": "rod4",
+      "start": 11105,
+      "stop": 12960
+    },
+    {
+      "run": "20261226-150227-013297-line-rod4",
+      "node": "hit5",
+      "start": 12960,
+      "stop": 13117
+    },
+    {
+      "run": "20261226-150458-232263-line-hit5",
+      "node": "hit6",
+      "start": 13117,
+      "stop": 13373
+    },
+    {
+      "run": "20261226-150617-811987-line-hit6",
+      "node": "o4",
+      "start": 13373,
+      "stop": 17989
+    },
+    {
+      "run": "20261226-151658-627118-line-o4",
+      "node": "o5",
+      "start": 17989,
+      "stop": 18558
+    },
+    {
+      "run": "20261226-151942-137039-line-o5",
+      "node": "portal",
+      "start": 18558,
+      "stop": 22329
+    }
+  ],
+  "milestones": {
+    "firstLog": {
+      "t": 140,
+      "run": "20261226-143524-085213-line-birth",
+      "frame": 140,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        175.50747018486936,
+        68.0,
+        -142.69999998807907
+      ],
+      "health": 20.0,
+      "food": 20,
+      "count": 1
+    },
+    "sixLogs": {
+      "t": 664,
+      "run": "20261226-143524-085213-line-birth",
+      "frame": 664,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        175.50747018486936,
+        68.0,
+        -144.42314679845222
+      ],
+      "health": 20.0,
+      "food": 20,
+      "count": 6
+    },
+    "craftingTable": {
+      "t": 708,
+      "run": "20261226-143651-452859-line-logs",
+      "frame": 32,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        175.50747018486936,
+        68.0,
+        -144.42314679845222
+      ],
+      "health": 20.0,
+      "food": 20,
+      "count": 1
+    },
+    "woodenPick": {
+      "t": 989,
+      "run": "20261226-143815-263422-line-bench",
+      "frame": 187,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        189.5466732935798,
+        63.0,
+        -144.45433713807327
+      ],
+      "health": 20.0,
+      "food": 20,
+      "count": 1
+    },
+    "sixOre": {
+      "t": 1360,
+      "run": "20261226-143815-263422-line-bench",
+      "frame": 558,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        187.60768088125673,
+        60.0,
+        -144.45433713807327
+      ],
+      "health": 20.0,
+      "food": 20,
+      "count": 6
+    },
+    "dualFurnace": {
+      "t": 1828,
+      "run": "20261226-143815-263422-line-bench",
+      "frame": 1026,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        189.69999998807907,
+        60.0,
+        -144.45433713807327
+      ],
+      "health": 20.0,
+      "food": 20,
+      "count": 2
+    },
+    "sixIngots": {
+      "t": 3678,
+      "run": "20261226-143815-263422-line-bench",
+      "frame": 2876,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        189.30000001192093,
+        60.0,
+        -144.30000001192093
+      ],
+      "health": 20.0,
+      "food": 20,
+      "count": 6
+    },
+    "ironPick": {
+      "t": 3707,
+      "run": "20261226-143815-263422-line-bench",
+      "frame": 2905,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        189.30000001192093,
+        60.0,
+        -144.30000001192093
+      ],
+      "health": 20.0,
+      "food": 20,
+      "count": 1
+    },
+    "bucket": {
+      "t": 3720,
+      "run": "20261226-143815-263422-line-bench",
+      "frame": 2918,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        189.30000001192093,
+        60.0,
+        -144.30000001192093
+      ],
+      "health": 20.0,
+      "food": 20,
+      "count": 1
+    },
+    "ironTools": {
+      "t": 3720,
+      "run": "20261226-143815-263422-line-bench",
+      "frame": 2918,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        189.30000001192093,
+        60.0,
+        -144.30000001192093
+      ],
+      "health": 20.0,
+      "food": 20
+    },
+    "C02": {
+      "t": 4568,
+      "run": "20261226-144043-300636-line-surface",
+      "frame": 701,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        245.63014419526004,
+        71.0,
+        -220.93100878128146
+      ],
+      "health": 20.0,
+      "food": 20,
+      "chest": [
+        244,
+        71,
+        -222
+      ]
+    },
+    "villageFood": {
+      "t": 4585,
+      "run": "20261226-144043-300636-line-surface",
+      "frame": 718,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        245.63014419526004,
+        71.0,
+        -220.934131044591
+      ],
+      "health": 20.0,
+      "food": 20
+    },
+    "fourBeds": {
+      "t": 5120,
+      "run": "20261226-144043-300636-line-surface",
+      "frame": 1253,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        226.12706746146338,
+        65.0,
+        -245.38137590933943
+      ],
+      "health": 20.0,
+      "food": 20,
+      "count": 4
+    },
+    "water": {
+      "t": 5668,
+      "run": "20261226-144043-300636-line-surface",
+      "frame": 1801,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        165.58107108415984,
+        62.0,
+        -320.4445241179727
+      ],
+      "health": 20.0,
+      "food": 20,
+      "count": 1
+    },
+    "C04": {
+      "t": 5803,
+      "run": "20261226-144043-300636-line-surface",
+      "frame": 1936,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        165.56924980952653,
+        51.875,
+        -320.4445241179727
+      ],
+      "health": 18.666666,
+      "food": 20,
+      "chest": [
+        165,
+        51,
+        -321
+      ]
+    },
+    "C04FireAndObsidian": {
+      "t": 5817,
+      "run": "20261226-144043-300636-line-surface",
+      "frame": 1950,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        165.56924980952653,
+        51.875,
+        -320.4445241179727
+      ],
+      "health": 19.166666,
+      "food": 20
+    },
+    "spark": {
+      "t": 5915,
+      "run": "20261226-144043-300636-line-surface",
+      "frame": 2048,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        167.43911280926577,
+        51.0,
+        -320.4445241179727
+      ],
+      "health": 20.0,
+      "food": 20,
+      "count": 1
+    },
+    "threeGoldBlocks": {
+      "t": 7042,
+      "run": "20261226-144043-300636-line-surface",
+      "frame": 3175,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        166.30000001192093,
+        47.76636799395752,
+        -320.4679712099214
+      ],
+      "health": 20.0,
+      "food": 20,
+      "count": 3
+    },
+    "nether": {
+      "t": 7224,
+      "run": "20261226-144043-300636-line-surface",
+      "frame": 3357,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        20.5,
+        50.0,
+        -38.40850147881912
+      ],
+      "health": 20.0,
+      "food": 20
+    },
+    "nearBlaze": {
+      "t": 8455,
+      "run": "20261226-144043-300636-line-surface",
+      "frame": 4588,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        65.77919246082443,
+        59.0,
+        76.73156780088532
+      ],
+      "health": 20.0,
+      "food": 19,
+      "entityFeet": [
+        71.53812757566043,
+        60.028483072916664,
+        89.1324179643279
+      ]
+    },
+    "rod": {
+      "t": 10643,
+      "run": "20261226-144944-643845-line-approach",
+      "frame": 2122,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        48.006071809091964,
+        53.0,
+        70.36879883731386
+      ],
+      "health": 7.5,
+      "food": 17,
+      "count": 1
+    },
+    "twelvePowderEquivalent": {
+      "t": 13434,
+      "run": "20261226-150617-811987-line-hit6",
+      "frame": 61,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        45.73023141392243,
+        50.0,
+        71.54930578546369
+      ],
+      "health": 12.133334,
+      "food": 20,
+      "rods": 6,
+      "powder": 0
+    },
+    "piglinHoldingGold": {
+      "t": 15724,
+      "run": "20261226-150617-811987-line-hit6",
+      "frame": 2351,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -158.86183244304743,
+        83.0,
+        59.50831349896205
+      ],
+      "health": 15.633333,
+      "food": 17,
+      "entityFeet": [
+        -160.16748046875,
+        83.0,
+        59.47119140625
+      ]
+    },
+    "pearl": {
+      "t": 16997,
+      "run": "20261226-150617-811987-line-hit6",
+      "frame": 3624,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -161.69999998807907,
+        81.0,
+        59.50831349896205
+      ],
+      "health": 15.633333,
+      "food": 17,
+      "count": 4
+    },
+    "C37": {
+      "t": 19173,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 615,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -164.43850730233157,
+        82.0,
+        61.69999998807907
+      ],
+      "health": 15.633333,
+      "food": 17,
+      "chest": [
+        -165,
+        82,
+        59
+      ]
+    },
+    "tenObsidian": {
+      "t": 19183,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 625,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -164.43850730233157,
+        82.0,
+        61.69999998807907
+      ],
+      "health": 15.633333,
+      "food": 17,
+      "count": 10
+    },
+    "thirteenPearls": {
+      "t": 21481,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 2923,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -163.89888708000285,
+        82.0,
+        58.76249998807907
+      ],
+      "health": 19.03334,
+      "food": 17,
+      "count": 17
+    },
+    "lowABudget": {
+      "t": 21481,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 2923,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -163.89888708000285,
+        82.0,
+        58.76249998807907
+      ],
+      "health": 19.03334,
+      "food": 17,
+      "inventory": {
+        "cobblestone": 23,
+        "flint_and_steel": 1,
+        "stone_axe": 1,
+        "water_bucket": 1,
+        "stone_pickaxe": 1,
+        "iron_pickaxe": 1,
+        "nether_bricks": 42,
+        "gold_ingot": 10,
+        "white_bed": 1,
+        "ender_pearl": 17,
+        "yellow_bed": 3,
+        "polished_blackstone_bricks": 14,
+        "netherrack": 63,
+        "string": 16,
+        "spruce_planks": 5,
+        "obsidian": 13,
+        "apple": 3,
+        "blaze_powder": 12,
+        "golden_boots": 1
+      }
+    },
+    "returned": {
+      "t": 22035,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 3477,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        -1335.5,
+        31.0,
+        731.5554162170777
+      ],
+      "health": 17.933334,
+      "food": 17
+    },
+    "twelveEyes": {
+      "t": 22216,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 3658,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        -1326.7708187741737,
+        33.8125,
+        733.3289893553058
+      ],
+      "health": 16.953335,
+      "food": 17,
+      "count": 12
+    },
+    "activeEndPortal": {
+      "t": 22298,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 3740,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        -1326.4804269607935,
+        34.0,
+        733.4273401101237
+      ],
+      "health": 16.953335,
+      "food": 17
+    }
+  },
+  "alarms": [
+    {
+      "t": 8982,
+      "run": "20261226-144944-643845-line-approach",
+      "frame": 461,
+      "reason": "expected_targetPos [49,56,72] actual=[48,56,73]"
+    }
+  ],
+  "peakInventory": {
+    "spruce_log": 6,
+    "spruce_planks": 24,
+    "crafting_table": 1,
+    "stick": 8,
+    "dirt": 6,
+    "wooden_pickaxe": 1,
+    "cobblestone": 74,
+    "stone_pickaxe": 1,
+    "iron_ore": 6,
+    "furnace": 2,
+    "stone_axe": 1,
+    "iron_ingot": 6,
+    "iron_pickaxe": 1,
+    "bucket": 1,
+    "white_bed": 1,
+    "mossy_cobblestone": 1,
+    "yellow_bed": 3,
+    "bread": 7,
+    "apple": 8,
+    "water_bucket": 1,
+    "gold_nugget": 14,
+    "iron_nugget": 11,
+    "fire_charge": 7,
+    "obsidian": 13,
+    "flint": 4,
+    "flint_and_steel": 1,
+    "lava_bucket": 1,
+    "gold_block": 3,
+    "stone_slab": 1,
+    "netherrack": 63,
+    "nether_bricks": 68,
+    "blaze_rod": 6,
+    "gold_ingot": 27,
+    "golden_boots": 1,
+    "polished_blackstone_bricks": 14,
+    "magma_cream": 6,
+    "string": 16,
+    "quartz": 37,
+    "glowstone_dust": 7,
+    "soul_sand": 10,
+    "nether_brick": 40,
+    "crying_obsidian": 4,
+    "ender_pearl": 17,
+    "leather": 19,
+    "cracked_polished_blackstone_bricks": 8,
+    "blaze_powder": 12,
+    "gravel": 37,
+    "basalt": 1,
+    "ender_eye": 12
+  },
+  "resourceHistory": [
+    {
+      "t": 0,
+      "run": "20261226-143524-085213-line-birth",
+      "frame": 0,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        169.5,
+        69.0,
+        -138.5
+      ],
+      "health": 20.0,
+      "food": 20,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 0,
+        "obsidian": 0,
+        "string": 0,
+        "blaze_rod": 0,
+        "blaze_powder": 0,
+        "ender_pearl": 0,
+        "ender_eye": 0,
+        "beds": 0
+      }
+    },
+    {
+      "t": 4297,
+      "run": "20261226-144043-300636-line-surface",
+      "frame": 430,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        227.5711759406499,
+        69.0,
+        -217.68428840289482
+      ],
+      "health": 20.0,
+      "food": 20,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 0,
+        "obsidian": 0,
+        "string": 0,
+        "blaze_rod": 0,
+        "blaze_powder": 0,
+        "ender_pearl": 0,
+        "ender_eye": 0,
+        "beds": 1
+      }
+    },
+    {
+      "t": 4542,
+      "run": "20261226-144043-300636-line-surface",
+      "frame": 675,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        245.63014419526004,
+        71.0,
+        -217.69999998807907
+      ],
+      "health": 20.0,
+      "food": 20,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 0,
+        "obsidian": 0,
+        "string": 0,
+        "blaze_rod": 0,
+        "blaze_powder": 0,
+        "ender_pearl": 0,
+        "ender_eye": 0,
+        "beds": 2
+      }
+    },
+    {
+      "t": 4861,
+      "run": "20261226-144043-300636-line-surface",
+      "frame": 994,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        245.63014419526004,
+        70.0,
+        -231.1677858622378
+      ],
+      "health": 20.0,
+      "food": 20,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 0,
+        "obsidian": 0,
+        "string": 0,
+        "blaze_rod": 0,
+        "blaze_powder": 0,
+        "ender_pearl": 0,
+        "ender_eye": 0,
+        "beds": 3
+      }
+    },
+    {
+      "t": 5120,
+      "run": "20261226-144043-300636-line-surface",
+      "frame": 1253,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        226.12706746146338,
+        65.0,
+        -245.38137590933943
+      ],
+      "health": 20.0,
+      "food": 20,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 0,
+        "obsidian": 0,
+        "string": 0,
+        "blaze_rod": 0,
+        "blaze_powder": 0,
+        "ender_pearl": 0,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 5827,
+      "run": "20261226-144043-300636-line-surface",
+      "frame": 1960,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        165.56924980952653,
+        51.875,
+        -320.4445241179727
+      ],
+      "health": 19.666666,
+      "food": 20,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 0,
+        "obsidian": 2,
+        "string": 0,
+        "blaze_rod": 0,
+        "blaze_powder": 0,
+        "ender_pearl": 0,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 6741,
+      "run": "20261226-144043-300636-line-surface",
+      "frame": 2874,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        167.50748741720318,
+        48.0,
+        -314.40850147881906
+      ],
+      "health": 20.0,
+      "food": 20,
+      "inventory": {
+        "gold_block": 1,
+        "gold_ingot": 0,
+        "obsidian": 2,
+        "string": 0,
+        "blaze_rod": 0,
+        "blaze_powder": 0,
+        "ender_pearl": 0,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 6773,
+      "run": "20261226-144043-300636-line-surface",
+      "frame": 2906,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        167.50748741720318,
+        48.0,
+        -314.40850147881906
+      ],
+      "health": 20.0,
+      "food": 20,
+      "inventory": {
+        "gold_block": 2,
+        "gold_ingot": 0,
+        "obsidian": 2,
+        "string": 0,
+        "blaze_rod": 0,
+        "blaze_powder": 0,
+        "ender_pearl": 0,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 7042,
+      "run": "20261226-144043-300636-line-surface",
+      "frame": 3175,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        166.30000001192093,
+        47.76636799395752,
+        -320.4679712099214
+      ],
+      "health": 20.0,
+      "food": 20,
+      "inventory": {
+        "gold_block": 3,
+        "gold_ingot": 0,
+        "obsidian": 2,
+        "string": 0,
+        "blaze_rod": 0,
+        "blaze_powder": 0,
+        "ender_pearl": 0,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 10643,
+      "run": "20261226-144944-643845-line-approach",
+      "frame": 2122,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        48.006071809091964,
+        53.0,
+        70.36879883731386
+      ],
+      "health": 7.5,
+      "food": 17,
+      "inventory": {
+        "gold_block": 3,
+        "gold_ingot": 0,
+        "obsidian": 2,
+        "string": 0,
+        "blaze_rod": 1,
+        "blaze_powder": 0,
+        "ender_pearl": 0,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 11089,
+      "run": "20261226-145836-072118-line-last-hit",
+      "frame": 38,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        47.56022711783028,
+        53.0,
+        68.64565202694074
+      ],
+      "health": 13.500001,
+      "food": 17,
+      "inventory": {
+        "gold_block": 3,
+        "gold_ingot": 0,
+        "obsidian": 2,
+        "string": 0,
+        "blaze_rod": 2,
+        "blaze_powder": 0,
+        "ender_pearl": 0,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 12155,
+      "run": "20261226-145916-298250-line-rod2",
+      "frame": 1050,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        46.05724463831863,
+        50.0,
+        68.62674983658084
+      ],
+      "health": 10.333335,
+      "food": 17,
+      "inventory": {
+        "gold_block": 3,
+        "gold_ingot": 0,
+        "obsidian": 2,
+        "string": 0,
+        "blaze_rod": 3,
+        "blaze_powder": 0,
+        "ender_pearl": 0,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 12927,
+      "run": "20261226-145916-298250-line-rod2",
+      "frame": 1822,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        46.050491997131765,
+        50.0,
+        70.56929612798983
+      ],
+      "health": 10.333335,
+      "food": 17,
+      "inventory": {
+        "gold_block": 3,
+        "gold_ingot": 0,
+        "obsidian": 2,
+        "string": 0,
+        "blaze_rod": 4,
+        "blaze_powder": 0,
+        "ender_pearl": 0,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 13208,
+      "run": "20261226-150458-232263-line-hit5",
+      "frame": 91,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        45.39798833370568,
+        50.0,
+        72.21475631363853
+      ],
+      "health": 10.333335,
+      "food": 17,
+      "inventory": {
+        "gold_block": 3,
+        "gold_ingot": 0,
+        "obsidian": 2,
+        "string": 0,
+        "blaze_rod": 5,
+        "blaze_powder": 0,
+        "ender_pearl": 0,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 13434,
+      "run": "20261226-150617-811987-line-hit6",
+      "frame": 61,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        45.73023141392243,
+        50.0,
+        71.54930578546369
+      ],
+      "health": 12.133334,
+      "food": 20,
+      "inventory": {
+        "gold_block": 3,
+        "gold_ingot": 0,
+        "obsidian": 2,
+        "string": 0,
+        "blaze_rod": 6,
+        "blaze_powder": 0,
+        "ender_pearl": 0,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 14868,
+      "run": "20261226-150617-811987-line-hit6",
+      "frame": 1495,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -70.0567001157268,
+        83.0,
+        73.02847326828214
+      ],
+      "health": 12.433333,
+      "food": 17,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 27,
+        "obsidian": 2,
+        "string": 0,
+        "blaze_rod": 6,
+        "blaze_powder": 0,
+        "ender_pearl": 0,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 14944,
+      "run": "20261226-150617-811987-line-hit6",
+      "frame": 1571,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -70.0567001157268,
+        83.0,
+        73.02847326828214
+      ],
+      "health": 12.433333,
+      "food": 17,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 24,
+        "obsidian": 2,
+        "string": 0,
+        "blaze_rod": 6,
+        "blaze_powder": 0,
+        "ender_pearl": 0,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 15724,
+      "run": "20261226-150617-811987-line-hit6",
+      "frame": 2351,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -158.86183244304743,
+        83.0,
+        59.50831349896205
+      ],
+      "health": 15.633333,
+      "food": 17,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 23,
+        "obsidian": 2,
+        "string": 0,
+        "blaze_rod": 6,
+        "blaze_powder": 0,
+        "ender_pearl": 0,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 15869,
+      "run": "20261226-150617-811987-line-hit6",
+      "frame": 2496,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -158.86183244304743,
+        83.0,
+        59.50831349896205
+      ],
+      "health": 15.633333,
+      "food": 17,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 22,
+        "obsidian": 2,
+        "string": 0,
+        "blaze_rod": 6,
+        "blaze_powder": 0,
+        "ender_pearl": 0,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 15998,
+      "run": "20261226-150617-811987-line-hit6",
+      "frame": 2625,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -160.15333095230739,
+        83.0,
+        59.50831349896205
+      ],
+      "health": 15.633333,
+      "food": 17,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 22,
+        "obsidian": 2,
+        "string": 11,
+        "blaze_rod": 6,
+        "blaze_powder": 0,
+        "ender_pearl": 0,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 16002,
+      "run": "20261226-150617-811987-line-hit6",
+      "frame": 2629,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -160.15333095230739,
+        83.0,
+        59.50831349896205
+      ],
+      "health": 15.633333,
+      "food": 17,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 21,
+        "obsidian": 2,
+        "string": 11,
+        "blaze_rod": 6,
+        "blaze_powder": 0,
+        "ender_pearl": 0,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 16124,
+      "run": "20261226-150617-811987-line-hit6",
+      "frame": 2751,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -161.69999998807907,
+        81.0,
+        59.50831349896205
+      ],
+      "health": 15.633333,
+      "food": 17,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 20,
+        "obsidian": 2,
+        "string": 11,
+        "blaze_rod": 6,
+        "blaze_powder": 0,
+        "ender_pearl": 0,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 16246,
+      "run": "20261226-150617-811987-line-hit6",
+      "frame": 2873,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -161.69999998807907,
+        81.0,
+        59.50831349896205
+      ],
+      "health": 15.633333,
+      "food": 17,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 19,
+        "obsidian": 2,
+        "string": 11,
+        "blaze_rod": 6,
+        "blaze_powder": 0,
+        "ender_pearl": 0,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 16375,
+      "run": "20261226-150617-811987-line-hit6",
+      "frame": 3002,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -161.69999998807907,
+        81.0,
+        59.50831349896205
+      ],
+      "health": 15.633333,
+      "food": 17,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 19,
+        "obsidian": 3,
+        "string": 11,
+        "blaze_rod": 6,
+        "blaze_powder": 0,
+        "ender_pearl": 0,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 16378,
+      "run": "20261226-150617-811987-line-hit6",
+      "frame": 3005,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -161.69999998807907,
+        81.0,
+        59.50831349896205
+      ],
+      "health": 15.633333,
+      "food": 17,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 18,
+        "obsidian": 3,
+        "string": 11,
+        "blaze_rod": 6,
+        "blaze_powder": 0,
+        "ender_pearl": 0,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 16502,
+      "run": "20261226-150617-811987-line-hit6",
+      "frame": 3129,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -161.69999998807907,
+        81.0,
+        59.50831349896205
+      ],
+      "health": 15.633333,
+      "food": 17,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 17,
+        "obsidian": 3,
+        "string": 11,
+        "blaze_rod": 6,
+        "blaze_powder": 0,
+        "ender_pearl": 0,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 16624,
+      "run": "20261226-150617-811987-line-hit6",
+      "frame": 3251,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -161.69999998807907,
+        81.0,
+        59.50831349896205
+      ],
+      "health": 15.633333,
+      "food": 17,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 16,
+        "obsidian": 3,
+        "string": 11,
+        "blaze_rod": 6,
+        "blaze_powder": 0,
+        "ender_pearl": 0,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 16746,
+      "run": "20261226-150617-811987-line-hit6",
+      "frame": 3373,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -161.69999998807907,
+        81.0,
+        59.50831349896205
+      ],
+      "health": 15.633333,
+      "food": 17,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 15,
+        "obsidian": 3,
+        "string": 11,
+        "blaze_rod": 6,
+        "blaze_powder": 0,
+        "ender_pearl": 0,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 16868,
+      "run": "20261226-150617-811987-line-hit6",
+      "frame": 3495,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -161.69999998807907,
+        81.0,
+        59.50831349896205
+      ],
+      "health": 15.633333,
+      "food": 17,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 14,
+        "obsidian": 3,
+        "string": 11,
+        "blaze_rod": 6,
+        "blaze_powder": 0,
+        "ender_pearl": 0,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 16997,
+      "run": "20261226-150617-811987-line-hit6",
+      "frame": 3624,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -161.69999998807907,
+        81.0,
+        59.50831349896205
+      ],
+      "health": 15.633333,
+      "food": 17,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 14,
+        "obsidian": 3,
+        "string": 11,
+        "blaze_rod": 6,
+        "blaze_powder": 0,
+        "ender_pearl": 4,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 17002,
+      "run": "20261226-150617-811987-line-hit6",
+      "frame": 3629,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -161.69999998807907,
+        81.0,
+        59.50831349896205
+      ],
+      "health": 15.633333,
+      "food": 17,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 13,
+        "obsidian": 3,
+        "string": 11,
+        "blaze_rod": 6,
+        "blaze_powder": 0,
+        "ender_pearl": 4,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 17126,
+      "run": "20261226-150617-811987-line-hit6",
+      "frame": 3753,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -161.69999998807907,
+        81.0,
+        59.50831349896205
+      ],
+      "health": 15.633333,
+      "food": 17,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 12,
+        "obsidian": 3,
+        "string": 11,
+        "blaze_rod": 6,
+        "blaze_powder": 0,
+        "ender_pearl": 4,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 17248,
+      "run": "20261226-150617-811987-line-hit6",
+      "frame": 3875,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -161.69999998807907,
+        81.0,
+        59.50831349896205
+      ],
+      "health": 15.633333,
+      "food": 17,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 11,
+        "obsidian": 3,
+        "string": 11,
+        "blaze_rod": 6,
+        "blaze_powder": 0,
+        "ender_pearl": 4,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 17370,
+      "run": "20261226-150617-811987-line-hit6",
+      "frame": 3997,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -161.5448975733873,
+        81.0,
+        59.655549639972826
+      ],
+      "health": 15.633333,
+      "food": 17,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 10,
+        "obsidian": 3,
+        "string": 11,
+        "blaze_rod": 6,
+        "blaze_powder": 0,
+        "ender_pearl": 4,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 17492,
+      "run": "20261226-150617-811987-line-hit6",
+      "frame": 4119,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -161.53973526190535,
+        81.0,
+        59.66060087036707
+      ],
+      "health": 15.633333,
+      "food": 17,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 9,
+        "obsidian": 3,
+        "string": 11,
+        "blaze_rod": 6,
+        "blaze_powder": 0,
+        "ender_pearl": 4,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 17614,
+      "run": "20261226-150617-811987-line-hit6",
+      "frame": 4241,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -161.53973526190535,
+        81.0,
+        59.66060087036707
+      ],
+      "health": 15.633333,
+      "food": 17,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 8,
+        "obsidian": 3,
+        "string": 11,
+        "blaze_rod": 6,
+        "blaze_powder": 0,
+        "ender_pearl": 4,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 17736,
+      "run": "20261226-150617-811987-line-hit6",
+      "frame": 4363,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -161.48936953241596,
+        81.0,
+        59.69999998807907
+      ],
+      "health": 15.633333,
+      "food": 17,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 7,
+        "obsidian": 3,
+        "string": 11,
+        "blaze_rod": 6,
+        "blaze_powder": 0,
+        "ender_pearl": 4,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 17858,
+      "run": "20261226-150617-811987-line-hit6",
+      "frame": 4485,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -161.48936953241596,
+        81.0,
+        59.69999998807907
+      ],
+      "health": 15.633333,
+      "food": 17,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 6,
+        "obsidian": 3,
+        "string": 11,
+        "blaze_rod": 6,
+        "blaze_powder": 0,
+        "ender_pearl": 4,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 17987,
+      "run": "20261226-150617-811987-line-hit6",
+      "frame": 4614,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -161.48936953241596,
+        81.0,
+        59.69999998807907
+      ],
+      "health": 15.633333,
+      "food": 17,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 6,
+        "obsidian": 4,
+        "string": 11,
+        "blaze_rod": 6,
+        "blaze_powder": 0,
+        "ender_pearl": 4,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 18060,
+      "run": "20261226-151658-627118-line-o4",
+      "frame": 71,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -162.19255455481536,
+        82.0,
+        58.70092556067947
+      ],
+      "health": 15.633333,
+      "food": 17,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 5,
+        "obsidian": 4,
+        "string": 11,
+        "blaze_rod": 6,
+        "blaze_powder": 0,
+        "ender_pearl": 4,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 18182,
+      "run": "20261226-151658-627118-line-o4",
+      "frame": 193,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -162.19255455481536,
+        82.0,
+        58.70092556067947
+      ],
+      "health": 15.633333,
+      "food": 17,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 4,
+        "obsidian": 4,
+        "string": 11,
+        "blaze_rod": 6,
+        "blaze_powder": 0,
+        "ender_pearl": 4,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 18304,
+      "run": "20261226-151658-627118-line-o4",
+      "frame": 315,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -162.19255455481536,
+        82.0,
+        58.70092556067947
+      ],
+      "health": 15.633333,
+      "food": 17,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 3,
+        "obsidian": 4,
+        "string": 11,
+        "blaze_rod": 6,
+        "blaze_powder": 0,
+        "ender_pearl": 4,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 18426,
+      "run": "20261226-151658-627118-line-o4",
+      "frame": 437,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -162.19255455481536,
+        82.0,
+        58.70092556067947
+      ],
+      "health": 15.633333,
+      "food": 17,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 2,
+        "obsidian": 4,
+        "string": 11,
+        "blaze_rod": 6,
+        "blaze_powder": 0,
+        "ender_pearl": 4,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 18555,
+      "run": "20261226-151658-627118-line-o4",
+      "frame": 566,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -162.19255455481536,
+        82.0,
+        58.70092556067947
+      ],
+      "health": 15.633333,
+      "food": 17,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 2,
+        "obsidian": 5,
+        "string": 11,
+        "blaze_rod": 6,
+        "blaze_powder": 0,
+        "ender_pearl": 4,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 18875,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 317,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -160.56052247768542,
+        83.41999998688698,
+        61.69999998807907
+      ],
+      "health": 15.633333,
+      "food": 17,
+      "inventory": {
+        "gold_block": 1,
+        "gold_ingot": 2,
+        "obsidian": 5,
+        "string": 11,
+        "blaze_rod": 6,
+        "blaze_powder": 0,
+        "ender_pearl": 4,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 19197,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 639,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -164.43850730233157,
+        82.0,
+        61.69999998807907
+      ],
+      "health": 15.633333,
+      "food": 17,
+      "inventory": {
+        "gold_block": 1,
+        "gold_ingot": 4,
+        "obsidian": 10,
+        "string": 16,
+        "blaze_rod": 6,
+        "blaze_powder": 0,
+        "ender_pearl": 4,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 19270,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 712,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -166.79799999144674,
+        82.0,
+        61.69999998807907
+      ],
+      "health": 15.633333,
+      "food": 17,
+      "inventory": {
+        "gold_block": 2,
+        "gold_ingot": 4,
+        "obsidian": 10,
+        "string": 16,
+        "blaze_rod": 6,
+        "blaze_powder": 0,
+        "ender_pearl": 4,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 19305,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 747,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -167.5571695143926,
+        82.0,
+        61.69999998807907
+      ],
+      "health": 15.633333,
+      "food": 17,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 22,
+        "obsidian": 10,
+        "string": 16,
+        "blaze_rod": 0,
+        "blaze_powder": 12,
+        "ender_pearl": 4,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 19930,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 1372,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -165.4023253863484,
+        82.0,
+        58.70283662278651
+      ],
+      "health": 19.03334,
+      "food": 17,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 21,
+        "obsidian": 10,
+        "string": 16,
+        "blaze_rod": 0,
+        "blaze_powder": 12,
+        "ender_pearl": 4,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 20052,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 1494,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -165.4023253863484,
+        82.0,
+        58.69212902997366
+      ],
+      "health": 19.03334,
+      "food": 17,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 20,
+        "obsidian": 10,
+        "string": 16,
+        "blaze_rod": 0,
+        "blaze_powder": 12,
+        "ender_pearl": 4,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 20174,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 1616,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -165.4023253863484,
+        82.0,
+        58.69212902997366
+      ],
+      "health": 19.03334,
+      "food": 17,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 19,
+        "obsidian": 10,
+        "string": 16,
+        "blaze_rod": 0,
+        "blaze_powder": 12,
+        "ender_pearl": 4,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 20303,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 1745,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -165.4023253863484,
+        82.0,
+        58.69212902997366
+      ],
+      "health": 19.03334,
+      "food": 17,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 19,
+        "obsidian": 10,
+        "string": 16,
+        "blaze_rod": 0,
+        "blaze_powder": 12,
+        "ender_pearl": 12,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 20307,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 1749,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -165.4023253863484,
+        82.0,
+        58.69212902997366
+      ],
+      "health": 19.03334,
+      "food": 17,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 18,
+        "obsidian": 10,
+        "string": 16,
+        "blaze_rod": 0,
+        "blaze_powder": 12,
+        "ender_pearl": 12,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 20429,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 1871,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -165.4023253863484,
+        82.0,
+        58.69212902997366
+      ],
+      "health": 19.03334,
+      "food": 17,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 17,
+        "obsidian": 10,
+        "string": 16,
+        "blaze_rod": 0,
+        "blaze_powder": 12,
+        "ender_pearl": 12,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 20551,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 1993,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -165.4023253863484,
+        82.0,
+        58.69212902997366
+      ],
+      "health": 19.03334,
+      "food": 17,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 16,
+        "obsidian": 10,
+        "string": 16,
+        "blaze_rod": 0,
+        "blaze_powder": 12,
+        "ender_pearl": 12,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 20673,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 2115,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -165.4023253863484,
+        82.0,
+        58.69212902997366
+      ],
+      "health": 19.03334,
+      "food": 17,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 15,
+        "obsidian": 10,
+        "string": 16,
+        "blaze_rod": 0,
+        "blaze_powder": 12,
+        "ender_pearl": 12,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 20680,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 2122,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -165.4023253863484,
+        82.0,
+        58.69212902997366
+      ],
+      "health": 19.03334,
+      "food": 17,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 15,
+        "obsidian": 11,
+        "string": 16,
+        "blaze_rod": 0,
+        "blaze_powder": 12,
+        "ender_pearl": 12,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 20824,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 2266,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -163.2505965257141,
+        82.0,
+        58.69212902997366
+      ],
+      "health": 19.03334,
+      "food": 17,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 14,
+        "obsidian": 11,
+        "string": 16,
+        "blaze_rod": 0,
+        "blaze_powder": 12,
+        "ender_pearl": 12,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 20948,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 2390,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -163.89888708000285,
+        82.0,
+        58.76249998807907
+      ],
+      "health": 19.03334,
+      "food": 17,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 13,
+        "obsidian": 11,
+        "string": 16,
+        "blaze_rod": 0,
+        "blaze_powder": 12,
+        "ender_pearl": 12,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 21070,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 2512,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -163.89888708000285,
+        82.0,
+        58.76249998807907
+      ],
+      "health": 19.03334,
+      "food": 17,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 12,
+        "obsidian": 11,
+        "string": 16,
+        "blaze_rod": 0,
+        "blaze_powder": 12,
+        "ender_pearl": 12,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 21077,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 2519,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -163.89888708000285,
+        82.0,
+        58.76249998807907
+      ],
+      "health": 19.03334,
+      "food": 17,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 12,
+        "obsidian": 12,
+        "string": 16,
+        "blaze_rod": 0,
+        "blaze_powder": 12,
+        "ender_pearl": 12,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 21230,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 2672,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -163.89888708000285,
+        82.0,
+        58.76249998807907
+      ],
+      "health": 19.03334,
+      "food": 17,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 11,
+        "obsidian": 12,
+        "string": 16,
+        "blaze_rod": 0,
+        "blaze_powder": 12,
+        "ender_pearl": 12,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 21352,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 2794,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -163.89888708000285,
+        82.0,
+        58.76249998807907
+      ],
+      "health": 19.03334,
+      "food": 17,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 10,
+        "obsidian": 12,
+        "string": 16,
+        "blaze_rod": 0,
+        "blaze_powder": 12,
+        "ender_pearl": 12,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 21359,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 2801,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -163.89888708000285,
+        82.0,
+        58.76249998807907
+      ],
+      "health": 19.03334,
+      "food": 17,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 10,
+        "obsidian": 13,
+        "string": 16,
+        "blaze_rod": 0,
+        "blaze_powder": 12,
+        "ender_pearl": 12,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 21481,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 2923,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -163.89888708000285,
+        82.0,
+        58.76249998807907
+      ],
+      "health": 19.03334,
+      "food": 17,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 10,
+        "obsidian": 13,
+        "string": 16,
+        "blaze_rod": 0,
+        "blaze_powder": 12,
+        "ender_pearl": 17,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 21660,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 3102,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -164.0068222567767,
+        82.0,
+        62.11747097157514
+      ],
+      "health": 20.0,
+      "food": 20,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 10,
+        "obsidian": 13,
+        "string": 16,
+        "blaze_rod": 0,
+        "blaze_powder": 12,
+        "ender_pearl": 16,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 21846,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 3288,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -164.49863424819492,
+        43.0,
+        89.42562820541328
+      ],
+      "health": 15.933333,
+      "food": 20,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 10,
+        "obsidian": 12,
+        "string": 16,
+        "blaze_rod": 0,
+        "blaze_powder": 12,
+        "ender_pearl": 16,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 21867,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 3309,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -165.56843613616,
+        43.0,
+        89.50014993524249
+      ],
+      "health": 16.933334,
+      "food": 19,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 10,
+        "obsidian": 11,
+        "string": 16,
+        "blaze_rod": 0,
+        "blaze_powder": 12,
+        "ender_pearl": 16,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 21873,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 3315,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -165.56843613616,
+        43.0,
+        89.50014993524249
+      ],
+      "health": 16.933334,
+      "food": 19,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 10,
+        "obsidian": 10,
+        "string": 16,
+        "blaze_rod": 0,
+        "blaze_powder": 12,
+        "ender_pearl": 16,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 21876,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 3318,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -165.56843613616,
+        43.0,
+        89.50014993524249
+      ],
+      "health": 16.933334,
+      "food": 19,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 10,
+        "obsidian": 9,
+        "string": 16,
+        "blaze_rod": 0,
+        "blaze_powder": 12,
+        "ender_pearl": 16,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 21879,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 3321,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -165.56843613616,
+        43.0,
+        89.50014993524249
+      ],
+      "health": 16.933334,
+      "food": 19,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 10,
+        "obsidian": 8,
+        "string": 16,
+        "blaze_rod": 0,
+        "blaze_powder": 12,
+        "ender_pearl": 16,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 21882,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 3324,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -165.56843613616,
+        43.0,
+        89.50014993524249
+      ],
+      "health": 16.933334,
+      "food": 19,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 10,
+        "obsidian": 7,
+        "string": 16,
+        "blaze_rod": 0,
+        "blaze_powder": 12,
+        "ender_pearl": 16,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 21908,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 3350,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -165.56843613616,
+        45.024424088213685,
+        89.50014993524249
+      ],
+      "health": 16.933334,
+      "food": 19,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 10,
+        "obsidian": 6,
+        "string": 16,
+        "blaze_rod": 0,
+        "blaze_powder": 12,
+        "ender_pearl": 16,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 21911,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 3353,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -165.56843613616,
+        45.024424088213685,
+        89.50014993524249
+      ],
+      "health": 16.933334,
+      "food": 19,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 10,
+        "obsidian": 5,
+        "string": 16,
+        "blaze_rod": 0,
+        "blaze_powder": 12,
+        "ender_pearl": 16,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 21917,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 3359,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -165.56843613616,
+        45.024424088213685,
+        89.50014993524249
+      ],
+      "health": 16.933334,
+      "food": 19,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 10,
+        "obsidian": 4,
+        "string": 16,
+        "blaze_rod": 0,
+        "blaze_powder": 12,
+        "ender_pearl": 16,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 21920,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 3362,
+      "dimension": "minecraft:the_nether",
+      "feet": [
+        -165.56843613616,
+        45.024424088213685,
+        89.50014993524249
+      ],
+      "health": 16.933334,
+      "food": 19,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 10,
+        "obsidian": 3,
+        "string": 16,
+        "blaze_rod": 0,
+        "blaze_powder": 12,
+        "ender_pearl": 16,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    },
+    {
+      "t": 22223,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 3665,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        -1326.7708187741737,
+        33.8125,
+        733.3289893553058
+      ],
+      "health": 16.953335,
+      "food": 17,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 10,
+        "obsidian": 3,
+        "string": 16,
+        "blaze_rod": 0,
+        "blaze_powder": 0,
+        "ender_pearl": 4,
+        "ender_eye": 12,
+        "beds": 4
+      }
+    },
+    {
+      "t": 22254,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 3696,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        -1326.4804269607935,
+        33.8125,
+        733.4273401101237
+      ],
+      "health": 16.953335,
+      "food": 17,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 10,
+        "obsidian": 3,
+        "string": 16,
+        "blaze_rod": 0,
+        "blaze_powder": 0,
+        "ender_pearl": 4,
+        "ender_eye": 11,
+        "beds": 4
+      }
+    },
+    {
+      "t": 22258,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 3700,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        -1326.4804269607935,
+        33.8125,
+        733.4273401101237
+      ],
+      "health": 16.953335,
+      "food": 17,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 10,
+        "obsidian": 3,
+        "string": 16,
+        "blaze_rod": 0,
+        "blaze_powder": 0,
+        "ender_pearl": 4,
+        "ender_eye": 10,
+        "beds": 4
+      }
+    },
+    {
+      "t": 22262,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 3704,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        -1326.4804269607935,
+        33.8125,
+        733.4273401101237
+      ],
+      "health": 16.953335,
+      "food": 17,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 10,
+        "obsidian": 3,
+        "string": 16,
+        "blaze_rod": 0,
+        "blaze_powder": 0,
+        "ender_pearl": 4,
+        "ender_eye": 9,
+        "beds": 4
+      }
+    },
+    {
+      "t": 22266,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 3708,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        -1326.4804269607935,
+        33.8125,
+        733.4273401101237
+      ],
+      "health": 16.953335,
+      "food": 17,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 10,
+        "obsidian": 3,
+        "string": 16,
+        "blaze_rod": 0,
+        "blaze_powder": 0,
+        "ender_pearl": 4,
+        "ender_eye": 8,
+        "beds": 4
+      }
+    },
+    {
+      "t": 22270,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 3712,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        -1326.4804269607935,
+        33.8125,
+        733.4273401101237
+      ],
+      "health": 16.953335,
+      "food": 17,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 10,
+        "obsidian": 3,
+        "string": 16,
+        "blaze_rod": 0,
+        "blaze_powder": 0,
+        "ender_pearl": 4,
+        "ender_eye": 7,
+        "beds": 4
+      }
+    },
+    {
+      "t": 22274,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 3716,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        -1326.4804269607935,
+        33.8125,
+        733.4273401101237
+      ],
+      "health": 16.953335,
+      "food": 17,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 10,
+        "obsidian": 3,
+        "string": 16,
+        "blaze_rod": 0,
+        "blaze_powder": 0,
+        "ender_pearl": 4,
+        "ender_eye": 6,
+        "beds": 4
+      }
+    },
+    {
+      "t": 22278,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 3720,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        -1326.4804269607935,
+        33.8125,
+        733.4273401101237
+      ],
+      "health": 16.953335,
+      "food": 17,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 10,
+        "obsidian": 3,
+        "string": 16,
+        "blaze_rod": 0,
+        "blaze_powder": 0,
+        "ender_pearl": 4,
+        "ender_eye": 5,
+        "beds": 4
+      }
+    },
+    {
+      "t": 22282,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 3724,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        -1326.4804269607935,
+        33.8125,
+        733.4273401101237
+      ],
+      "health": 16.953335,
+      "food": 17,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 10,
+        "obsidian": 3,
+        "string": 16,
+        "blaze_rod": 0,
+        "blaze_powder": 0,
+        "ender_pearl": 4,
+        "ender_eye": 4,
+        "beds": 4
+      }
+    },
+    {
+      "t": 22286,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 3728,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        -1326.4804269607935,
+        33.8125,
+        733.4273401101237
+      ],
+      "health": 16.953335,
+      "food": 17,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 10,
+        "obsidian": 3,
+        "string": 16,
+        "blaze_rod": 0,
+        "blaze_powder": 0,
+        "ender_pearl": 4,
+        "ender_eye": 3,
+        "beds": 4
+      }
+    },
+    {
+      "t": 22290,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 3732,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        -1326.4804269607935,
+        33.8125,
+        733.4273401101237
+      ],
+      "health": 16.953335,
+      "food": 17,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 10,
+        "obsidian": 3,
+        "string": 16,
+        "blaze_rod": 0,
+        "blaze_powder": 0,
+        "ender_pearl": 4,
+        "ender_eye": 2,
+        "beds": 4
+      }
+    },
+    {
+      "t": 22294,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 3736,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        -1326.4804269607935,
+        33.8125,
+        733.4273401101237
+      ],
+      "health": 16.953335,
+      "food": 17,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 10,
+        "obsidian": 3,
+        "string": 16,
+        "blaze_rod": 0,
+        "blaze_powder": 0,
+        "ender_pearl": 4,
+        "ender_eye": 1,
+        "beds": 4
+      }
+    },
+    {
+      "t": 22298,
+      "run": "20261226-151942-137039-line-o5",
+      "frame": 3740,
+      "dimension": "minecraft:overworld",
+      "feet": [
+        -1326.4804269607935,
+        34.0,
+        733.4273401101237
+      ],
+      "health": 16.953335,
+      "food": 17,
+      "inventory": {
+        "gold_block": 0,
+        "gold_ingot": 10,
+        "obsidian": 3,
+        "string": 16,
+        "blaze_rod": 0,
+        "blaze_powder": 0,
+        "ender_pearl": 4,
+        "ender_eye": 0,
+        "beds": 4
+      }
+    }
+  ],
+  "final": {
+    "name": "portal",
+    "parent": "eyes",
+    "sha256": "ba4b104c61de16a6f0e996d554137dfdf8b3745b747c4936c7fcb2d50df646f7",
+    "parentSHA256": "369dd3aa6c9856d25685cb613958d235b928b9b6a7cb7e40be0294fab76f2f3b",
+    "start": 22251,
+    "stop": 22329,
+    "note": "12 眼全部点亮，末地门 9 格，入末前",
+    "inputs": "D:\\1_MC_Spdrun\\runs\\tas-step1\\line-store\\portal\\inputs.json",
+    "inputsSHA256": "04aa3b32849ef9a5dced4a27cbe5eca506a80db340c29a773db41df6c96fed05",
+    "frames": [
+      3693,
+      3771
+    ],
+    "inventory": {
+      "flint_and_steel": 1,
+      "iron_pickaxe": 1,
+      "stone_axe": 1,
+      "water_bucket": 1,
+      "ender_pearl": 4,
+      "obsidian": 3,
+      "nether_bricks": 30,
+      "crafting_table": 1,
+      "white_bed": 1,
+      "yellow_bed": 3,
+      "flint": 3,
+      "polished_blackstone_bricks": 14,
+      "magma_cream": 6,
+      "netherrack": 63,
+      "quartz": 37,
+      "basalt": 1,
+      "string": 16,
+      "stone_slab": 1,
+      "gold_ingot": 10,
+      "stone_pickaxe": 1,
+      "spruce_planks": 1,
+      "cobblestone": 23,
+      "apple": 2,
+      "golden_boots": 1
+    },
+    "t": 22329,
+    "run": "20261226-151942-137039-line-o5",
+    "frame": 3771,
+    "dimension": "minecraft:overworld",
+    "feet": [
+      -1326.4804269607935,
+      34.0,
+      733.4273401101237
+    ],
+    "health": 16.953335,
+    "food": 17
+  },
+  "note": "Selected prefix only. Milestones use server inventory and observed interactions. Per-item peaks need not coincide. Video decode is checked on export."
+}

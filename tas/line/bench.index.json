@@ -1,0 +1,73 @@
+{
+  "title": "同局回档 TAS",
+  "start": 560,
+  "end": 802,
+  "decoded": 243,
+  "fps": 20,
+  "durationMs": 12150,
+  "width": 800,
+  "height": 450,
+  "ranges": "Each pair is [first, limit). Output frame i shows global tick start+i. The parent contributes the shared frame at each save.",
+  "segments": [
+    {
+      "node": "logs",
+      "run": "20261226-143524-085213-line-birth",
+      "start": 0,
+      "stop": 676,
+      "frames": [
+        560,
+        677
+      ],
+      "outputFrames": [
+        0,
+        117
+      ],
+      "inputs": [
+        560,
+        676
+      ],
+      "outputInputs": [
+        0,
+        116
+      ],
+      "firstFrameMs": 0,
+      "raw": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-143524-085213-line-birth\\window.mp4",
+      "rawSHA256": "b4dad60a9d0e5198f34275644ea0cbbdb9c069668c933c3dd198bc7252099a0e",
+      "journal": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-143524-085213-line-birth\\inputs.jsonl",
+      "journalSHA256": "b0696e9b4b97e35c477da61bd92ca8fb2b7fab87ec3ac10b9d5eaf0a5fff3f4c",
+      "frameIndex": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-143524-085213-line-birth\\frames.csv"
+    },
+    {
+      "node": "bench",
+      "run": "20261226-143651-452859-line-logs",
+      "start": 676,
+      "stop": 802,
+      "frames": [
+        1,
+        127
+      ],
+      "outputFrames": [
+        117,
+        243
+      ],
+      "inputs": [
+        0,
+        126
+      ],
+      "outputInputs": [
+        116,
+        242
+      ],
+      "firstFrameMs": 5850,
+      "raw": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-143651-452859-line-logs\\window.mp4",
+      "rawSHA256": "b998c0352383d8422ea96a301c9b8af2855248a0a44d6606115d61606741871e",
+      "journal": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-143651-452859-line-logs\\inputs.jsonl",
+      "journalSHA256": "879b3d724dbe3cba298ebaf29b223304e26cb9ed420515f7f49d2590f0642109",
+      "frameIndex": "D:\\1_MC_Spdrun\\runs\\tas-step1\\20261226-143651-452859-line-logs\\frames.csv"
+    }
+  ],
+  "video": "bench.mp4",
+  "sha256": "1dd6aeda4471d89072d57d5373efd29bdabcf2d7e84fa605cb6dadec1435e8e5",
+  "inputs": "bench.inputs.json",
+  "inputsSHA256": "8efd58de9f4a572485b8670b859fe035c343f0d427235cb0b7a8e43d53629d3c"
+}

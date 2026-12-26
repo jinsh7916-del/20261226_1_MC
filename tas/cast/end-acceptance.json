@@ -1,0 +1,269 @@
+[
+  {
+    "folder": "20261223-234518-875475-cast-end1",
+    "reason": "stop",
+    "ticks": 4080,
+    "expected": 4080,
+    "tapeSHA256": "a30c943de78dc41f22cf1b93e7f61e98ee61da4ea92b9ee9d12582b5f578cd23",
+    "inputSHA256": "17e96361dd7b48cdeeaf864f95857bf402b5336e657b88fbdc83c90927b03a14",
+    "checks": {
+      "singleSubmission": true,
+      "complete": true,
+      "inputs": true,
+      "clock": true,
+      "survival": true,
+      "c04": true,
+      "east": true,
+      "west": true,
+      "C37": true,
+      "declaredHandoff": true,
+      "supply": true,
+      "westClickGuards": false,
+      "westReferences": false,
+      "savedEyes": false,
+      "builtGate": false,
+      "clearedChest": true,
+      "pad": true,
+      "obsidian": true,
+      "portal": false,
+      "end": false,
+      "recording": true
+    },
+    "handoffFeet": [
+      -164.48930336071595,
+      82.0,
+      58.49187957296365
+    ],
+    "entry": 338,
+    "openC37": 3361,
+    "throwFeet": [
+      -164.51013999656672,
+      82.0,
+      62.48100508326042
+    ],
+    "landing": {
+      "t": 3593,
+      "feet": [
+        -164.0650704221577,
+        43.0,
+        89.95633251903926
+      ]
+    },
+    "returnT": null,
+    "craftT": 3984,
+    "activeT": null,
+    "enterT": null,
+    "westFirstDifference": {
+      "t": 0,
+      "absolute": 3878,
+      "difference": {
+        "x": {
+          "expected": -1335.5,
+          "actual": -166.44458378292234
+        },
+        "y": {
+          "expected": 31.0,
+          "actual": 43.0
+        },
+        "z": {
+          "expected": 731.5554162170777,
+          "actual": 90.56745603465347
+        }
+      }
+    },
+    "savedDim": "minecraft:the_nether",
+    "video": {
+      "sha256": "9187edb685a70f8cf83b18b7df9f8a3e339c905bad9d68163676de6aa706091c",
+      "decoded": 4081,
+      "distinct": 4080,
+      "minContrast": 5.69
+    },
+    "passed": false
+  },
+  {
+    "folder": "20261223-234740-120147-cast-end2",
+    "reason": "stop",
+    "ticks": 4080,
+    "expected": 4080,
+    "tapeSHA256": "588a9cc5f7a6ab0d013ae979dd4b1aaf73464933aab4e4a2079fda642f37b3c4",
+    "inputSHA256": "3636512e29f897e8563176fa3d8216e083a45ae2cf57b5bf55a11c751f617cf6",
+    "checks": {
+      "singleSubmission": true,
+      "complete": true,
+      "inputs": true,
+      "clock": true,
+      "survival": true,
+      "c04": true,
+      "east": true,
+      "west": true,
+      "C37": true,
+      "declaredHandoff": true,
+      "supply": true,
+      "westClickGuards": true,
+      "westReferences": true,
+      "savedEyes": true,
+      "builtGate": true,
+      "clearedChest": true,
+      "pad": true,
+      "obsidian": true,
+      "portal": true,
+      "end": true,
+      "recording": true
+    },
+    "handoffFeet": [
+      -164.48930336071595,
+      82.0,
+      58.49187957296365
+    ],
+    "entry": 338,
+    "openC37": 3361,
+    "throwFeet": [
+      -164.51013999656672,
+      82.0,
+      62.48100508326042
+    ],
+    "landing": {
+      "t": 3596,
+      "feet": [
+        -164.05216472374045,
+        42.0,
+        89.48506649571378
+      ]
+    },
+    "returnT": 3870,
+    "craftT": 3984,
+    "activeT": 4039,
+    "enterT": 4058,
+    "westFirstDifference": null,
+    "savedDim": "minecraft:the_end",
+    "video": {
+      "sha256": "0031ddf41be00757b30be0433ecb3cfbe8c16e456a6fe9dedfbcfc04fb85b8f9",
+      "decoded": 4081,
+      "distinct": 4079,
+      "minContrast": 5.08
+    },
+    "passed": true
+  },
+  {
+    "folder": "20261223-234944-677254-cast-end3",
+    "reason": "error_java.io.IOException: not_C37_handoff",
+    "ticks": 3340,
+    "expected": 4080,
+    "tapeSHA256": "588a9cc5f7a6ab0d013ae979dd4b1aaf73464933aab4e4a2079fda642f37b3c4",
+    "inputSHA256": "ca5af149b4fcd69b2978ad869c7f52a3604b231208544b0a14432d3a0d8b34a6",
+    "checks": {
+      "singleSubmission": true,
+      "complete": false,
+      "inputs": true,
+      "clock": true,
+      "survival": true,
+      "c04": true,
+      "recording": true
+    },
+    "video": {
+      "sha256": "e153610316a5b8531c285b4883206d0db3afd68fda1aea80b32f06777c4b032d",
+      "decoded": 3341,
+      "distinct": 3341,
+      "minContrast": 5.71
+    },
+    "passed": false
+  },
+  {
+    "folder": "20261223-235124-260185-cast-end4",
+    "reason": "stop",
+    "ticks": 4080,
+    "expected": 4080,
+    "tapeSHA256": "d77b35251e9ce260860115d86b54a213b85d453e0a63b221b20563d8ca46170a",
+    "inputSHA256": "c03de2938504e972d39f50a4ae6a40705ec734a75c2812b29a2d8165b21d2bba",
+    "checks": {
+      "singleSubmission": true,
+      "complete": true,
+      "inputs": true,
+      "clock": true,
+      "survival": true,
+      "c04": true,
+      "east": true,
+      "west": true,
+      "C37": true,
+      "declaredHandoff": true,
+      "supply": true,
+      "westClickGuards": true,
+      "westReferences": true,
+      "savedEyes": true,
+      "builtGate": true,
+      "clearedChest": true,
+      "pad": true,
+      "obsidian": true,
+      "portal": true,
+      "end": true,
+      "recording": true
+    },
+    "handoffFeet": [
+      -164.48930336071595,
+      82.0,
+      58.49187957296365
+    ],
+    "entry": 338,
+    "openC37": 3361,
+    "throwFeet": [
+      -164.51013999656672,
+      82.0,
+      62.48100508326042
+    ],
+    "landing": {
+      "t": 3594,
+      "feet": [
+        -163.93974078195203,
+        43.0,
+        89.8244786149226
+      ]
+    },
+    "returnT": 3870,
+    "craftT": 3984,
+    "activeT": 4039,
+    "enterT": 4058,
+    "westFirstDifference": null,
+    "savedDim": "minecraft:the_end",
+    "video": {
+      "sha256": "1c622c0545433bdb5f06c3c6dddcbcacb252f7775268e1c9383fcb2e9f8da246",
+      "decoded": 4081,
+      "distinct": 4079,
+      "minContrast": 5.69
+    },
+    "passed": true
+  },
+  {
+    "folder": "20261223-235236-091913-cast-end5",
+    "reason": "error_java.lang.IllegalStateException: tas_key_in_screen_key.hotbar.7",
+    "ticks": 3692,
+    "expected": 4080,
+    "tapeSHA256": "cc22bb2cf21c85e8d7536a983afcab25d935db7d974a46fec7654dab12032474",
+    "inputSHA256": "4d8edf32468967132b5faac6505ac07808f216f8364139e478d504ef76c63b33",
+    "checks": {
+      "singleSubmission": true,
+      "complete": false,
+      "inputs": true,
+      "clock": true,
+      "survival": true,
+      "c04": true,
+      "east": true,
+      "west": true,
+      "C37": true,
+      "declaredHandoff": true,
+      "supply": true,
+      "recording": true
+    },
+    "handoffFeet": [
+      -164.48564679845222,
+      82.0,
+      58.40850147881914
+    ],
+    "video": {
+      "sha256": "f9528313d9e420f0e796752f99d177e7199f565e4738cb31a263617b25df034b",
+      "decoded": 3693,
+      "distinct": 3693,
+      "minContrast": 5.71
+    },
+    "passed": false
+  }
+]
